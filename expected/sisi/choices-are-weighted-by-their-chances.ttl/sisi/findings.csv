@@ -1,2 +1,2 @@
-severity;subject;element;message
-WARNING;Clerk;http://example.org/sisi-test#A;Do-State: state: A - multiple outgoing Do-Transitions with the same label found ()
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;Clerk;http://example.org/sisi-test#A;Do-State: state: A - multiple outgoing Do-Transitions with the same label found ()

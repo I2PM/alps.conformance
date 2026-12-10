@@ -1,0 +1,13 @@
+{
+  "model": "http://example.org/sisi-communication#Model",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 0, "warnings": 1, "issues": [
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/sisi-communication#Layer", "message": "ModelLayer 'Layer': A model layer should have exactly one priority number"},
+    {"severity": "INFO", "rule": "behavior-priority", "check": "STRUCTURE", "element": "http://example.org/sisi-communication#SBD_Customer", "message": "SubjectBehavior 'SBD_Customer': A behavior should have exactly one priority number"},
+    {"severity": "INFO", "rule": "model-without-start-subject", "check": "INTERACTION", "element": "http://example.org/sisi-communication#Model", "message": "ProcessModel 'Model': has no start subject"}
+  ]},
+  "simulated": true,
+  "counts": {"construction": 0, "additional": 0, "runtimeChance": 0},
+  "advice": "The simulation found no problems.",
+  "findings": []
+}

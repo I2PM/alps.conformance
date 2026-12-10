@@ -1,0 +1,13 @@
+{
+  "model": "http://example.org/sisi-test#Model",
+  "depth": 2,
+  "validation": null,
+  "simulated": true,
+  "counts": {"construction": 2, "additional": 1, "runtimeChance": 0},
+  "advice": "Fix the construction problems first (structure: messages of the SID that a behavior never sends or receives, missing start states, transitions without partner or message), then check again. The other findings are often consequences of them: ignore them until there are no construction problems.",
+  "findings": [
+    {"section": "CONSTRUCTION", "severity": "ERROR", "subject": "Clerk", "element": "http://example.org/sisi-test#Wrong", "message": "state: Send has invalid outgoing Transition: Wrong"},
+    {"section": "CONSTRUCTION", "severity": "ERROR", "subject": "Clerk", "element": "http://example.org/sisi-test#Send", "message": "state: Send - send states must have at least one out-going send transition."},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "Clerk", "element": "http://example.org/sisi-test#Unreachable", "message": "shape: Unreachable not in a valid path "}
+  ]
+}

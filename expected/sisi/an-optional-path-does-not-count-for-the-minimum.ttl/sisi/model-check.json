@@ -1,0 +1,12 @@
+{
+  "model": "http://example.org/sisi-alps#Model",
+  "depth": 2,
+  "validation": null,
+  "simulated": true,
+  "counts": {"construction": 0, "additional": 2, "runtimeChance": 0},
+  "advice": "No construction problems. The other findings are hints of the simulation (responses that never come, chances of paths and end states); for more reliable runtime chances check again with depth 3 (slower). Fix those that point to a real modelling error (e.g. subjects waiting for each other). A sum of chances to reach an end state of 0 is normal for a behavior that runs in a cycle.",
+  "findings": [
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "Clerk", "element": "http://example.org/sisi-alps#Path1", "message": "shape: Path1 not in a valid path "},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "Clerk", "element": "http://example.org/sisi-alps#Path2", "message": "shape: Path2 not in a valid path "}
+  ]
+}

@@ -1,5 +1,5 @@
-severity;subject;element;message
-WARNING;A;http://example.org/sisi-test#A;Warning! No SBD page found for subject: A
-WARNING;B;http://example.org/sisi-test#B;Warning! No SBD page found for subject: B
-WARNING;Clerk;http://example.org/sisi-test#GotM1;receive transition: GotM1 - could not get a response from: A asking for message: M1 - in response to message: 
-WARNING;Clerk;http://example.org/sisi-test#GotM2;receive transition: GotM2 - could not get a response from: B asking for message: M2 - in response to message: 
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;A;http://example.org/sisi-test#A;Warning! No SBD page found for subject: A
+CONSTRUCTION;WARNING;B;http://example.org/sisi-test#B;Warning! No SBD page found for subject: B
+ADDITIONAL;WARNING;Clerk;http://example.org/sisi-test#GotM1;receive transition: GotM1 - could not get a response from: A asking for message: M1 - in response to message: 
+ADDITIONAL;WARNING;Clerk;http://example.org/sisi-test#GotM2;receive transition: GotM2 - could not get a response from: B asking for message: M2 - in response to message: 

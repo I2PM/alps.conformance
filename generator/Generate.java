@@ -2,6 +2,8 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import net.i2pm.alps.api.*;
+import net.i2pm.alps.sisi.ModelCheck;
+import net.i2pm.alps.sisi.ModelCheckOptions;
 import net.i2pm.alps.sisi.Reports;
 import net.i2pm.alps.sisi.SiSi;
 import net.i2pm.alps.sisi.SimulationResult;
@@ -107,6 +109,10 @@ public class Generate {
             Files.writeString(dir.resolve("subjects.csv"), Reports.subjectsCsv(result), StandardCharsets.UTF_8);
             Files.writeString(dir.resolve("end-states.csv"), Reports.endStatesCsv(result), StandardCharsets.UTF_8);
             Files.writeString(dir.resolve("findings.csv"), Reports.findingsCsv(result), StandardCharsets.UTF_8);
+            Files.writeString(dir.resolve("model-check.json"), ModelCheck.run(m).toJson(), StandardCharsets.UTF_8);
+            // validation.txt above validated the unchanged document already: the model check reuses that result
+            Files.writeString(dir.resolve("model-check-validated.json"),
+                    ModelCheck.run(m, ModelCheckOptions.defaults().withValidation()).toJson(), StandardCharsets.UTF_8);
         }
     }
 

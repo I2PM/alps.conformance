@@ -1,0 +1,20 @@
+{
+  "model": "http://example.org/alps-test/order-process#OrderProcess",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 4, "warnings": 2, "issues": [
+    {"severity": "ERROR", "rule": "disjoint-types", "check": "CONTRADICTIONS", "element": "http://example.org/alps-test/order-process#C_Done", "message": "State 'C_Done': is both DoState and SendState, which the ontology declares disjoint"},
+    {"severity": "ERROR", "rule": "disjoint-types", "check": "CONTRADICTIONS", "element": "http://example.org/alps-test/order-process#C_Done", "message": "State 'C_Done': is both EndState and SendState, which the ontology declares disjoint"},
+    {"severity": "ERROR", "rule": "receive-transition-source", "check": "STRUCTURE", "element": "http://example.org/alps-test/order-process#S_T1", "message": "Transition 'S_T1': A receive transition must start at a receive state (found State 'S_Receive')"},
+    {"severity": "ERROR", "rule": "transition-source", "check": "STRUCTURE", "element": "http://example.org/alps-test/order-process#C_T1", "message": "Transition 'C_T1': A transition needs exactly one source state"},
+    {"severity": "WARNING", "rule": "state-dead-end", "check": "BEHAVIOR", "element": "http://example.org/alps-test/order-process#C_SendOrder", "message": "State 'C_SendOrder': has no outgoing transition and is not an end state"},
+    {"severity": "WARNING", "rule": "state-unreachable", "check": "BEHAVIOR", "element": "http://example.org/alps-test/order-process#C_Done", "message": "State 'C_Done': cannot be reached from the initial state of its behavior"},
+    {"severity": "INFO", "rule": "behavior-priority", "check": "STRUCTURE", "element": "http://example.org/alps-test/order-process#SBD_Shop", "message": "SubjectBehavior 'SBD_Shop': A behavior should have exactly one priority number"},
+    {"severity": "INFO", "rule": "condition-message-exchange", "check": "STRUCTURE", "element": "http://example.org/alps-test/order-process#C_T1_Condition", "message": "TransitionCondition 'C_T1_Condition': A send or receive condition should refer to exactly one message exchange"},
+    {"severity": "INFO", "rule": "condition-message-exchange", "check": "STRUCTURE", "element": "http://example.org/alps-test/order-process#S_T1_Condition", "message": "TransitionCondition 'S_T1_Condition': A send or receive condition should refer to exactly one message exchange"},
+    {"severity": "INFO", "rule": "link-target-unknown-type", "check": "LINK_TYPES", "element": "http://example.org/alps-test/order-process#GuardLayer", "message": "ModelLayer 'GuardLayer': contains points to <http://example.org/alps-test/order-process#Shop_Audit>, which has no Standard PASS or ALPS type"}
+  ]},
+  "simulated": false,
+  "counts": {"construction": 0, "additional": 0, "runtimeChance": 0},
+  "advice": "The ontology validation found 4 error(s), so SiSi did not run: its results would not be meaningful. Fix the validation errors first, then check again.",
+  "findings": []
+}

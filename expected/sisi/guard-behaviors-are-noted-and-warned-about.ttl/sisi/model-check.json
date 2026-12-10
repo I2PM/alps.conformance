@@ -1,0 +1,12 @@
+{
+  "model": "http://example.org/sisi-alps#Model",
+  "depth": 2,
+  "validation": null,
+  "simulated": true,
+  "counts": {"construction": 0, "additional": 2, "runtimeChance": 0},
+  "advice": "No construction problems. The other findings are hints of the simulation (responses that never come, chances of paths and end states); for more reliable runtime chances check again with depth 3 (slower). Fix those that point to a real modelling error (e.g. subjects waiting for each other). A sum of chances to reach an end state of 0 is normal for a behavior that runs in a cycle.",
+  "findings": [
+    {"section": "ADDITIONAL", "severity": "NOTE", "subject": "Interrupt", "element": "http://example.org/sisi-alps#Interrupt", "message": "Note: Interrupt is a guard behavior. Its runtime (once it is triggered) is listed separately, but it is not part of the runtime of the guarded subject."},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "", "element": "", "message": "Warning: the model contains guard behaviors (interrupts at an unknown point in time). SimpleSim does not consider them in the runtimes - with guards the calculated runtimes are debatable."}
+  ]
+}

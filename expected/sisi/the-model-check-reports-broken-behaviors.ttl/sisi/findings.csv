@@ -1,4 +1,4 @@
-severity;subject;element;message
-ERROR;Clerk;http://example.org/sisi-test#Wrong;state: Send has invalid outgoing Transition: Wrong
-ERROR;Clerk;http://example.org/sisi-test#Send;state: Send - send states must have at least one out-going send transition.
-WARNING;Clerk;http://example.org/sisi-test#Unreachable;shape: Unreachable not in a valid path 
+section;severity;subject;element;message
+CONSTRUCTION;ERROR;Clerk;http://example.org/sisi-test#Wrong;state: Send has invalid outgoing Transition: Wrong
+CONSTRUCTION;ERROR;Clerk;http://example.org/sisi-test#Send;state: Send - send states must have at least one out-going send transition.
+ADDITIONAL;WARNING;Clerk;http://example.org/sisi-test#Unreachable;shape: Unreachable not in a valid path 

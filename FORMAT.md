@@ -70,6 +70,44 @@ SiSi with default settings, as the reports `subjectsCsv`, `endStatesCsv` and `fi
 (semicolon-separated; times in hours with two decimals, chances with four; numbers formatted like Java's
 `String.format(Locale.ROOT, "%.2f", x)`, which rounds the shortest decimal form of `x` half up).
 
+`findings.csv` starts with the finding's section: `CONSTRUCTION`, `ADDITIONAL` or `RUNTIME_CHANCE`, the sections of
+the Visio add-in's model check report. A finding's section is the phase of the run in which SiSi first found it:
+setting up the subjects and their paths (construction), then the guard notes and the repeated calculation of the
+communication (additional), then the final calculation of each subject's runtime (runtime chance). A finding found
+again later keeps its first section and is listed once.
+
+### `sisi/model-check.json`, `sisi/model-check-validated.json`
+
+The model check (`ModelCheck.run(model)`): SiSi with the settings of the Visio add-in's Model Check button
+(recursion depth 2, 1 sigma for min/max, absolute min/max, warning below 90%), reported as JSON. In
+`model-check-validated.json` the ontology validation runs first (`withValidation()`); as `validation.txt` was made
+from the same unchanged document before, the model check reuses that result (`"reused": true`). With validation
+errors SiSi does not run (`"simulated": false`, no findings).
+
+The JSON is written, not serialized, so that it is the same text in every library:
+
+    {
+      "model": "<model iri>",
+      "depth": 2,
+      "validation": null,
+      "simulated": true,
+      "counts": {"construction": 1, "additional": 0, "runtimeChance": 2},
+      "advice": "<advice>",
+      "findings": [
+        {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "<name>", "element": "<iri>", "message": "<message>"},
+        {"section": "RUNTIME_CHANCE", ...}
+      ]
+    }
+
+- Two spaces of indentation; one finding per line; an empty list is `[]`; the file ends with a newline.
+- With validation, `"validation"` is one line opening the issue list, then one issue per line, then `  ]},`:
+  `"validation": {"reused": true, "errors": 0, "warnings": 2, "issues": [` ... `{"severity": "WARNING", "rule":
+  "<rule>", "check": "<CHECK>", "element": "<iri>", "message": "<message>"}` ... (or `"issues": []},` without issues).
+- Strings are escaped as JavaScript's `JSON.stringify` does: `\"`, `\\`, `\b`, `\f`, `\n`, `\r`, `\t`, other
+  characters below U+0020 as `\u00xx` (lowercase hex); everything else as it is (UTF-8).
+- `advice` is the library's advice for what to do next; its wording is part of the format (see `ModelCheckReport.advice()`
+  in alps.java.api).
+
 ## `scenarios/<name>.json` and `expected/scenarios/`
 
 A scenario is a list of steps that edit a document. A library runs the steps in order and saves the document twice:

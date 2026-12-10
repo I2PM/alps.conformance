@@ -1,0 +1,19 @@
+{
+  "model": "http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#Example5",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 0, "warnings": 2, "issues": [
+    {"severity": "WARNING", "rule": "receive-without-send", "check": "INTERACTION", "element": "http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#SBD_4_ReceiveTransition_115", "message": "Transition 'SBD_4_ReceiveTransition_115': receives MessageSpecification 'message_42' from Subject 'SID_1_FullySpecifiedSubject_52', whose behaviors never send it to Subject 'SID_1_FullySpecifiedSubject_2'"},
+    {"severity": "WARNING", "rule": "send-without-receive", "check": "INTERACTION", "element": "http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#SBD_4_SendTransition_95", "message": "Transition 'SBD_4_SendTransition_95': sends MessageSpecification 'message_40' to Subject 'SID_1_FullySpecifiedSubject_52', whose behaviors never receive it from Subject 'SID_1_FullySpecifiedSubject_2'"},
+    {"severity": "INFO", "rule": "model-without-start-subject", "check": "INTERACTION", "element": "http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#Example5", "message": "ProcessModel 'http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#Model': has no start subject"}
+  ]},
+  "simulated": true,
+  "counts": {"construction": 3, "additional": 1, "runtimeChance": 1},
+  "advice": "Fix the construction problems first (structure: messages of the SID that a behavior never sends or receives, missing start states, transitions without partner or message), then check again. The other findings are often consequences of them: ignore them until there are no construction problems.",
+  "findings": [
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "Subject 1", "element": "http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#SBD_4_DoState_61", "message": "Do-State: state: SBD_4_DoState_61 - (Label: Do State) - multiple outgoing Do-Transitions with the same label found (Do Transition)"},
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "Subject 2", "element": "http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#SID_1_FullySpecifiedSubject_52", "message": "The message > Answer B < is defined to be send in the SID but never send in SBD"},
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "Subject 2", "element": "http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#SID_1_FullySpecifiedSubject_52", "message": "The message > Request B < is defined to be received in the SID but never received in SBD"},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "Subject 1", "element": "http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#SBD_4_ReceiveTransition_115", "message": "receive transition: SBD_4_ReceiveTransition_115 - could not get a response from: Subject 2 asking for message: Answer B - in response to message: Request B"},
+    {"section": "RUNTIME_CHANCE", "severity": "NOTE", "subject": "Subject 1", "element": "http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#SID_1_FullySpecifiedSubject_2", "message": "Note: Sum of chances to reach an end states in subject Subject 1 is: 0.75 . -> This could be an indicator for errors if the behavior is linear (should be close to 1,0) . However, if your behavior is cyclic, this is relatively normal."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "model": "http://example.org/sisi-communication#Model",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 0, "warnings": 1, "issues": [
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/sisi-communication#Layer", "message": "ModelLayer 'Layer': A model layer should have exactly one priority number"},
+    {"severity": "INFO", "rule": "behavior-priority", "check": "STRUCTURE", "element": "http://example.org/sisi-communication#SBD_Customer", "message": "SubjectBehavior 'SBD_Customer': A behavior should have exactly one priority number"},
+    {"severity": "INFO", "rule": "behavior-priority", "check": "STRUCTURE", "element": "http://example.org/sisi-communication#SBD_Shop", "message": "SubjectBehavior 'SBD_Shop': A behavior should have exactly one priority number"},
+    {"severity": "INFO", "rule": "exchange-unused", "check": "INTERACTION", "element": "http://example.org/sisi-communication#CustomerComplains", "message": "MessageExchange 'CustomerComplains': no send or receive transition exchanges this message"},
+    {"severity": "INFO", "rule": "model-without-start-subject", "check": "INTERACTION", "element": "http://example.org/sisi-communication#Model", "message": "ProcessModel 'Model': has no start subject"}
+  ]},
+  "simulated": true,
+  "counts": {"construction": 2, "additional": 0, "runtimeChance": 0},
+  "advice": "Fix the construction problems first (structure: messages of the SID that a behavior never sends or receives, missing start states, transitions without partner or message), then check again. The other findings are often consequences of them: ignore them until there are no construction problems.",
+  "findings": [
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "Customer", "element": "http://example.org/sisi-communication#Customer", "message": "The message > Complaint < is defined to be send in the SID but never send in SBD"},
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "Shop", "element": "http://example.org/sisi-communication#Shop", "message": "The message > Complaint < is defined to be received in the SID but never received in SBD"}
+  ]
+}

@@ -1,3 +1,3 @@
-severity;subject;element;message
-NOTE;Interrupt;http://example.org/sisi-alps#Interrupt;Note: Interrupt is a guard behavior. Its runtime (once it is triggered) is listed separately, but it is not part of the runtime of the guarded subject.
-WARNING;;;Warning: the model contains guard behaviors (interrupts at an unknown point in time). SimpleSim does not consider them in the runtimes - with guards the calculated runtimes are debatable.
+section;severity;subject;element;message
+ADDITIONAL;NOTE;Interrupt;http://example.org/sisi-alps#Interrupt;Note: Interrupt is a guard behavior. Its runtime (once it is triggered) is listed separately, but it is not part of the runtime of the guarded subject.
+ADDITIONAL;WARNING;;;Warning: the model contains guard behaviors (interrupts at an unknown point in time). SimpleSim does not consider them in the runtimes - with guards the calculated runtimes are debatable.

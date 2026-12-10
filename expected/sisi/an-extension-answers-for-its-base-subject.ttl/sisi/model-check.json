@@ -1,0 +1,14 @@
+{
+  "model": "http://example.org/sisi-alps#Model",
+  "depth": 2,
+  "validation": null,
+  "simulated": true,
+  "counts": {"construction": 1, "additional": 3, "runtimeChance": 0},
+  "advice": "Fix the construction problems first (structure: messages of the SID that a behavior never sends or receives, missing start states, transitions without partner or message), then check again. The other findings are often consequences of them: ignore them until there are no construction problems.",
+  "findings": [
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "Service", "element": "http://example.org/sisi-alps#Service", "message": "The message > Info < is defined to be send in the SID but never send in SBD"},
+    {"section": "ADDITIONAL", "severity": "NOTE", "subject": "ServiceExtension", "element": "http://example.org/sisi-alps#ServiceExtension", "message": "Note: ServiceExtension is an extension behavior. It is checked from all its entry points (state extensions with outgoing transitions), but its runtime is not meaningful. For a simulation, change the base behavior instead."},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "ServiceExtension", "element": "http://example.org/sisi-alps#AtProcess", "message": "shape: AtProcess not in a valid path "},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "ServiceExtension", "element": "http://example.org/sisi-alps#Extend", "message": "shape: Extend not in a valid path "}
+  ]
+}

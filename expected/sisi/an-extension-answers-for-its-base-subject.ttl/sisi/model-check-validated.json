@@ -1,0 +1,20 @@
+{
+  "model": "http://example.org/sisi-alps#Model",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 2, "warnings": 3, "issues": [
+    {"severity": "ERROR", "rule": "state-reference-target", "check": "STRUCTURE", "element": "http://example.org/sisi-alps#AtProcess", "message": "State 'AtProcess': A state reference needs exactly one referenced state"},
+    {"severity": "ERROR", "rule": "state-reference-target", "check": "STRUCTURE", "element": "http://example.org/sisi-alps#BackToProcess", "message": "State 'BackToProcess': A state reference needs exactly one referenced state"},
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/sisi-alps#Layer", "message": "ModelLayer 'Layer': A model layer should have exactly one priority number"},
+    {"severity": "WARNING", "rule": "state-dead-end", "check": "BEHAVIOR", "element": "http://example.org/sisi-alps#BackToProcess", "message": "State 'BackToProcess': has no outgoing transition and is not an end state"},
+    {"severity": "WARNING", "rule": "state-unreachable", "check": "BEHAVIOR", "element": "http://example.org/sisi-alps#AtProcess", "message": "State 'AtProcess': cannot be reached from the initial state of its behavior"},
+    {"severity": "INFO", "rule": "behavior-priority", "check": "STRUCTURE", "element": "http://example.org/sisi-alps#SBD_Customer", "message": "SubjectBehavior 'SBD_Customer': A behavior should have exactly one priority number"},
+    {"severity": "INFO", "rule": "behavior-priority", "check": "STRUCTURE", "element": "http://example.org/sisi-alps#SBD_Extension", "message": "SubjectBehavior 'SBD_Extension': A behavior should have exactly one priority number"},
+    {"severity": "INFO", "rule": "behavior-priority", "check": "STRUCTURE", "element": "http://example.org/sisi-alps#SBD_Service", "message": "SubjectBehavior 'SBD_Service': A behavior should have exactly one priority number"},
+    {"severity": "INFO", "rule": "behavior-without-end-state", "check": "BEHAVIOR", "element": "http://example.org/sisi-alps#SBD_Extension", "message": "SubjectBehavior 'SBD_Extension': has no end state"},
+    {"severity": "INFO", "rule": "model-without-start-subject", "check": "INTERACTION", "element": "http://example.org/sisi-alps#Model", "message": "ProcessModel 'Model': has no start subject"}
+  ]},
+  "simulated": false,
+  "counts": {"construction": 0, "additional": 0, "runtimeChance": 0},
+  "advice": "The ontology validation found 2 error(s), so SiSi did not run: its results would not be meaningful. Fix the validation errors first, then check again.",
+  "findings": []
+}

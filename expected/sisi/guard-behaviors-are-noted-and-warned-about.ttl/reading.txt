@@ -1,0 +1,8 @@
+model http://example.org/sisi-alps#Model
+  layer http://example.org/sisi-alps#Layer kind=BASE priority=- extends=[]
+  subject http://example.org/sisi-alps#Interrupt kind=GUARD_EXTENSION start=false extends=http://example.org/sisi-alps#Service max=-
+    behavior http://example.org/sisi-alps#SBD_Guard kind=GUARD initial=http://example.org/sisi-alps#Handle ends=[http://example.org/sisi-alps#Handle]
+      state http://example.org/sisi-alps#Handle kind=DO initial=true end=true out=[]
+  subject http://example.org/sisi-alps#Service kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/sisi-alps#SBD_Service kind=BASE initial=http://example.org/sisi-alps#Work ends=[http://example.org/sisi-alps#Work]
+      state http://example.org/sisi-alps#Work kind=DO initial=true end=true out=[]

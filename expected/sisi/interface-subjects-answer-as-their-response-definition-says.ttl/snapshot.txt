@@ -1,0 +1,11 @@
+snapshot http://example.org/sisi-communication#Model size=14 start=[]
+  subject http://example.org/sisi-communication#Customer kind=FULLY_SPECIFIED base=http://example.org/sisi-communication#SBD_Customer behaviors=[http://example.org/sisi-communication#SBD_Customer] in=[http://example.org/sisi-communication#Reply_from_External_to_Customer] out=[http://example.org/sisi-communication#Request_from_Customer_to_External] refs=-
+    behavior http://example.org/sisi-communication#SBD_Customer initial=http://example.org/sisi-communication#SendRequest ends=[http://example.org/sisi-communication#Done] states=3 transitions=2
+      state http://example.org/sisi-communication#Done containing=- inner=[] initialInner=- out=[] in=[http://example.org/sisi-communication#Replied]
+      state http://example.org/sisi-communication#SendRequest containing=- inner=[] initialInner=- out=[http://example.org/sisi-communication#Sent] in=[]
+      state http://example.org/sisi-communication#Wait containing=- inner=[] initialInner=- out=[http://example.org/sisi-communication#Replied] in=[http://example.org/sisi-communication#Sent]
+      transition http://example.org/sisi-communication#Replied source=http://example.org/sisi-communication#Wait target=http://example.org/sisi-communication#Done message=http://example.org/sisi-communication#Reply partner=http://example.org/sisi-communication#External exchange=http://example.org/sisi-communication#Reply_from_External_to_Customer duration=-
+        sends=[]
+      transition http://example.org/sisi-communication#Sent source=http://example.org/sisi-communication#SendRequest target=http://example.org/sisi-communication#Wait message=http://example.org/sisi-communication#Request partner=http://example.org/sisi-communication#External exchange=http://example.org/sisi-communication#Request_from_Customer_to_External duration=-
+        receives=[]
+  subject http://example.org/sisi-communication#External kind=INTERFACE base=- behaviors=[] in=[http://example.org/sisi-communication#Request_from_Customer_to_External] out=[http://example.org/sisi-communication#Reply_from_External_to_Customer] refs=-

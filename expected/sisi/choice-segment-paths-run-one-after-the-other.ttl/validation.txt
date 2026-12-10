@@ -1,0 +1,3 @@
+WARNING layer-priority http://example.org/sisi-alps#Layer | ModelLayer 'Layer': A model layer should have exactly one priority number
+INFO behavior-priority http://example.org/sisi-alps#SBD | SubjectBehavior 'SBD': A behavior should have exactly one priority number
+INFO model-without-start-subject http://example.org/sisi-alps#Model | ProcessModel 'Model': has no start subject

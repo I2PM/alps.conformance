@@ -1,0 +1,7 @@
+{
+  "description": "Deleting a subject of a loaded model takes its behaviors (with their states, transitions and conditions) and its message exchanges along.",
+  "steps": [
+    {"op": "load", "file": "models/basic/order-process.ttl"},
+    {"op": "delete", "element": "Shop"}
+  ]
+}

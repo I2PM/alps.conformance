@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.owl -text
+*.ttl -text
+*.jsonld -text

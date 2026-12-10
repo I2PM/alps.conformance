@@ -1,0 +1,14 @@
+snapshot http://example.org/sisi-alps#Model size=13 start=[]
+  subject http://example.org/sisi-alps#Clerk kind=FULLY_SPECIFIED base=http://example.org/sisi-alps#SBD behaviors=[http://example.org/sisi-alps#SBD] in=[] out=[] refs=-
+    behavior http://example.org/sisi-alps#SBD initial=http://example.org/sisi-alps#A ends=[http://example.org/sisi-alps#End] states=7 transitions=4
+      state http://example.org/sisi-alps#A containing=- inner=[] initialInner=- out=[http://example.org/sisi-alps#ToSegment] in=[]
+      state http://example.org/sisi-alps#End containing=- inner=[] initialInner=- out=[] in=[http://example.org/sisi-alps#AfterSegment]
+      state http://example.org/sisi-alps#P1 containing=http://example.org/sisi-alps#Path1 inner=[] initialInner=- out=[http://example.org/sisi-alps#P1Done] in=[]
+      state http://example.org/sisi-alps#P2 containing=http://example.org/sisi-alps#Path2 inner=[] initialInner=- out=[http://example.org/sisi-alps#P2Done] in=[]
+      state http://example.org/sisi-alps#Path1 containing=http://example.org/sisi-alps#Segment inner=[http://example.org/sisi-alps#P1] initialInner=http://example.org/sisi-alps#P1 out=[] in=[http://example.org/sisi-alps#P1Done]
+      state http://example.org/sisi-alps#Path2 containing=http://example.org/sisi-alps#Segment inner=[http://example.org/sisi-alps#P2] initialInner=http://example.org/sisi-alps#P2 out=[] in=[http://example.org/sisi-alps#P2Done]
+      state http://example.org/sisi-alps#Segment containing=- inner=[http://example.org/sisi-alps#Path1,http://example.org/sisi-alps#Path2] initialInner=- out=[http://example.org/sisi-alps#AfterSegment] in=[http://example.org/sisi-alps#ToSegment]
+      transition http://example.org/sisi-alps#AfterSegment source=http://example.org/sisi-alps#Segment target=http://example.org/sisi-alps#End message=- partner=- exchange=- duration=-
+      transition http://example.org/sisi-alps#P1Done source=http://example.org/sisi-alps#P1 target=http://example.org/sisi-alps#Path1 message=- partner=- exchange=- duration=-
+      transition http://example.org/sisi-alps#P2Done source=http://example.org/sisi-alps#P2 target=http://example.org/sisi-alps#Path2 message=- partner=- exchange=- duration=-
+      transition http://example.org/sisi-alps#ToSegment source=http://example.org/sisi-alps#A target=http://example.org/sisi-alps#Segment message=- partner=- exchange=- duration=-

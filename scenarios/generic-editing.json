@@ -1,0 +1,20 @@
+{
+  "description": "IDs, labels, comments, typed values, generic links (read and removed in either direction) and types on a loaded model.",
+  "steps": [
+    {"op": "load", "file": "models/basic/order-process.ttl"},
+    {"op": "set_label", "element": "Customer", "text": "Kunde", "language": "de"},
+    {"op": "set_label", "element": "Customer", "text": "Client", "language": "en"},
+    {"op": "set_label", "element": "Shop", "text": "Online shop", "language": ""},
+    {"op": "set_comment", "element": "Shop", "text": "Sells things"},
+    {"op": "set_comment", "element": "Shop", "text": "Sells everything"},
+    {"op": "set_value", "element": "C_SendOrder", "property": "alps:hasSimpleSimDurationMeanValue", "value": "PT10M", "datatype": "xsd:dayTimeDuration"},
+    {"op": "set_value", "element": "C_SendOrder", "property": "alps:hasSimpleSimVSMTimeCategory", "value": "Main Processing Time"},
+    {"op": "add_related", "element": "SBD_Customer", "property": "pass:hasEndState", "target": "C_SendOrder"},
+    {"op": "remove_related", "element": "C_SendOrder", "property": "pass:isEndStateOf", "target": "SBD_Customer"},
+    {"op": "add_related", "element": "Customer", "property": "pass:references", "target": "Shop"},
+    {"op": "add_type", "element": "C_SendOrder", "type": "http://example.org/alps-test/order-process#Category_Approval"},
+    {"op": "add_type", "element": "Shop", "type": "pass:MultiSubject"},
+    {"op": "remove_type", "element": "C_SendOrder", "type": "http://example.org/alps-test/order-process#Category_Approval"},
+    {"op": "set_id", "element": "Shop", "value": "OnlineShop"}
+  ]
+}

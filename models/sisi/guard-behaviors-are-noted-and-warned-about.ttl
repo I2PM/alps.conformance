@@ -1,0 +1,67 @@
+@prefix : <http://example.org/sisi-alps#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/sisi-alps> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel,
+        owl:NamedIndividual ;
+    pass:contains :Interrupt,
+        :Layer,
+        :SBD_Guard,
+        :SBD_Service,
+        :Service ;
+    pass:hasModelComponentID "Model" .
+
+:Layer a alps:BaseLayer,
+        owl:NamedIndividual ;
+    pass:contains :Interrupt,
+        :SBD_Guard,
+        :SBD_Service,
+        :Service ;
+    pass:hasModelComponentID "Layer" .
+
+:Handle a pass:DoState,
+        pass:EndState,
+        pass:InitialStateOfBehavior,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Handle" ;
+    pass:isInitialStateOf :SBD_Guard ;
+    alps:hasSimpleSimDurationMeanValue "PT10M"^^xsd:dayTimeDuration .
+
+:Interrupt a alps:GuardExtension,
+        owl:NamedIndividual ;
+    pass:containsBehavior :SBD_Guard ;
+    pass:hasModelComponentID "Interrupt" ;
+    alps:extends :Service .
+
+:Work a pass:DoState,
+        pass:EndState,
+        pass:InitialStateOfBehavior,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Work" ;
+    pass:isInitialStateOf :SBD_Service ;
+    alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+
+:Service a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD_Service ;
+    pass:containsBehavior :SBD_Service ;
+    pass:hasModelComponentID "Service" .
+
+:SBD_Guard a pass:GuardBehavior,
+        owl:NamedIndividual ;
+    pass:contains :Handle ;
+    pass:hasEndState :Handle ;
+    pass:hasModelComponentID "SBD_Guard" .
+
+:SBD_Service a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :Work ;
+    pass:hasEndState :Work ;
+    pass:hasModelComponentID "SBD_Service" .
+

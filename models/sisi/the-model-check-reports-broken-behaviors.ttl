@@ -1,0 +1,60 @@
+@prefix : <http://example.org/sisi-test#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+
+<http://example.org/sisi-test> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel,
+        owl:NamedIndividual ;
+    pass:contains :Clerk,
+        :Layer,
+        :SBD_Clerk ;
+    pass:hasModelComponentID "Model" .
+
+:Layer a alps:BaseLayer,
+        owl:NamedIndividual ;
+    pass:contains :Clerk,
+        :SBD_Clerk ;
+    pass:hasModelComponentID "Layer" .
+
+:Wrong a pass:DoTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Wrong" ;
+    pass:hasSourceState :Send ;
+    pass:hasTargetState :X .
+
+:Clerk a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD_Clerk ;
+    pass:containsBehavior :SBD_Clerk ;
+    pass:hasModelComponentID "Clerk" .
+
+:Send a pass:InitialStateOfBehavior,
+        pass:SendState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Send" ;
+    pass:isInitialStateOf :SBD_Clerk .
+
+:Unreachable a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Unreachable" .
+
+:X a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "X" .
+
+:SBD_Clerk a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :Send,
+        :Unreachable,
+        :Wrong,
+        :X ;
+    pass:hasEndState :Unreachable,
+        :X ;
+    pass:hasModelComponentID "SBD_Clerk" .
+

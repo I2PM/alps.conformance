@@ -1,0 +1,3 @@
+severity;subject;element;message
+WARNING;Shop;http://example.org/sisi-communication#ReceiveOrder;Warning: 0% chance to reach end state: ReceiveOrder(ID: ReceiveOrder). -> Possible errors in process model!
+NOTE;Shop;http://example.org/sisi-communication#Shop;Note: Sum of chances to reach an end states in subject Shop is: 0.0 . -> This could be an indicator for errors if the behavior is linear (should be close to 1,0) . However, if your behavior is cyclic, this is relatively normal.

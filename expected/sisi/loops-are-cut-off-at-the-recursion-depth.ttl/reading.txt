@@ -1,0 +1,8 @@
+model http://example.org/sisi-test#Model
+  layer http://example.org/sisi-test#Layer kind=BASE priority=- extends=[]
+  subject http://example.org/sisi-test#Clerk kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/sisi-test#SBD_Clerk kind=BASE initial=http://example.org/sisi-test#Work ends=[http://example.org/sisi-test#Done]
+      state http://example.org/sisi-test#Done kind=DO initial=false end=true out=[]
+      state http://example.org/sisi-test#Work kind=DO initial=true end=false out=[http://example.org/sisi-test#Again,http://example.org/sisi-test#Finish]
+      transition http://example.org/sisi-test#Again kind=DO alps=NONE source=http://example.org/sisi-test#Work target=http://example.org/sisi-test#Work condition=- message=- partner=- timeout=-
+      transition http://example.org/sisi-test#Finish kind=DO alps=NONE source=http://example.org/sisi-test#Work target=http://example.org/sisi-test#Done condition=- message=- partner=- timeout=-

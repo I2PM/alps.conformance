@@ -1,0 +1,76 @@
+@prefix : <http://example.org/sisi-vsm#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/sisi-vsm> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel,
+        owl:NamedIndividual ;
+    pass:contains :Clerk___Co,
+        :Layer,
+        :SBD ;
+    pass:hasModelComponentID "Model" .
+
+:DoState_Category_c1 rdfs:label "Approval" .
+
+:Layer a alps:BaseLayer,
+        owl:NamedIndividual ;
+    pass:contains :Clerk___Co,
+        :SBD ;
+    pass:hasModelComponentID "Layer" .
+
+:T1 a pass:DoTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "T1" ;
+    pass:hasSourceState :Main ;
+    pass:hasTargetState :Secondary .
+
+:T2 a pass:DoTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "T2" ;
+    pass:hasSourceState :Secondary ;
+    pass:hasTargetState :Waiting .
+
+:Clerk___Co a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD ;
+    pass:containsBehavior :SBD ;
+    pass:hasModelComponentID "Clerk & Co" .
+
+:Main a :DoState_Category_c1,
+        pass:DoState,
+        pass:InitialStateOfBehavior,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Main" ;
+    pass:isInitialStateOf :SBD ;
+    alps:hasSimpleSimDurationMeanValue "PT2H"^^xsd:dayTimeDuration ;
+    alps:hasSimpleSimVSMTimeCategory "Main Processing Time" .
+
+:Secondary a pass:DoState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Secondary" ;
+    alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration ;
+    alps:hasSimpleSimVSMTimeCategory "Secondary Processing Time" .
+
+:Waiting a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Waiting" ;
+    alps:hasSimpleSimDurationMeanValue "PT30M"^^xsd:dayTimeDuration ;
+    alps:hasSimpleSimVSMTimeCategory "Waiting Time" .
+
+:SBD a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :Main,
+        :Secondary,
+        :T1,
+        :T2,
+        :Waiting ;
+    pass:hasEndState :Waiting ;
+    pass:hasModelComponentID "SBD" .
+

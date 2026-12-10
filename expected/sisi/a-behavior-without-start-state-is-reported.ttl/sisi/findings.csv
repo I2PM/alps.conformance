@@ -1,0 +1,2 @@
+severity;subject;element;message
+WARNING;Clerk;http://example.org/sisi-test#Clerk;Warning! No Start State found in SBD of: Clerk

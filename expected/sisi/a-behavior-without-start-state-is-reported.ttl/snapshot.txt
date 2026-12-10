@@ -1,0 +1,3 @@
+snapshot http://example.org/sisi-test#Model size=2 start=[]
+  subject http://example.org/sisi-test#Clerk kind=FULLY_SPECIFIED base=http://example.org/sisi-test#SBD_Clerk behaviors=[http://example.org/sisi-test#SBD_Clerk] in=[] out=[] refs=-
+    behavior http://example.org/sisi-test#SBD_Clerk initial=- ends=[] states=0 transitions=0

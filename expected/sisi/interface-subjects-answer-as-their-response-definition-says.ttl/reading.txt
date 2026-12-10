@@ -1,0 +1,16 @@
+model http://example.org/sisi-communication#Model
+  layer http://example.org/sisi-communication#Layer kind=BASE priority=- extends=[]
+  subject http://example.org/sisi-communication#Customer kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/sisi-communication#SBD_Customer kind=BASE initial=http://example.org/sisi-communication#SendRequest ends=[http://example.org/sisi-communication#Done]
+      state http://example.org/sisi-communication#Done kind=DO initial=false end=true out=[]
+      state http://example.org/sisi-communication#SendRequest kind=SEND initial=true end=false out=[http://example.org/sisi-communication#Sent]
+      state http://example.org/sisi-communication#Wait kind=RECEIVE initial=false end=false out=[http://example.org/sisi-communication#Replied]
+      transition http://example.org/sisi-communication#Replied kind=RECEIVE alps=NONE source=http://example.org/sisi-communication#Wait target=http://example.org/sisi-communication#Done condition=RECEIVE message=http://example.org/sisi-communication#Reply partner=http://example.org/sisi-communication#External timeout=-
+      transition http://example.org/sisi-communication#Sent kind=SEND alps=NONE source=http://example.org/sisi-communication#SendRequest target=http://example.org/sisi-communication#Wait condition=SEND message=http://example.org/sisi-communication#Request partner=http://example.org/sisi-communication#External timeout=-
+  subject http://example.org/sisi-communication#External kind=INTERFACE start=false extends=- max=-
+  message http://example.org/sisi-communication#Answer
+  message http://example.org/sisi-communication#Order
+  message http://example.org/sisi-communication#Reply
+  message http://example.org/sisi-communication#Request
+  exchange http://example.org/sisi-communication#Reply_from_External_to_Customer sender=http://example.org/sisi-communication#External receiver=http://example.org/sisi-communication#Customer message=http://example.org/sisi-communication#Reply
+  exchange http://example.org/sisi-communication#Request_from_Customer_to_External sender=http://example.org/sisi-communication#Customer receiver=http://example.org/sisi-communication#External message=http://example.org/sisi-communication#Request

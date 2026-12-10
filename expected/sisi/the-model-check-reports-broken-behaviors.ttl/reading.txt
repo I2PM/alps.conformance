@@ -1,0 +1,8 @@
+model http://example.org/sisi-test#Model
+  layer http://example.org/sisi-test#Layer kind=BASE priority=- extends=[]
+  subject http://example.org/sisi-test#Clerk kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/sisi-test#SBD_Clerk kind=BASE initial=http://example.org/sisi-test#Send ends=[http://example.org/sisi-test#Unreachable,http://example.org/sisi-test#X]
+      state http://example.org/sisi-test#Send kind=SEND initial=true end=false out=[http://example.org/sisi-test#Wrong]
+      state http://example.org/sisi-test#Unreachable kind=DO initial=false end=true out=[]
+      state http://example.org/sisi-test#X kind=DO initial=false end=true out=[]
+      transition http://example.org/sisi-test#Wrong kind=DO alps=NONE source=http://example.org/sisi-test#Send target=http://example.org/sisi-test#X condition=- message=- partner=- timeout=-

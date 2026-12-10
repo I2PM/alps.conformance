@@ -1,0 +1,8 @@
+snapshot http://example.org/sisi-vsm#Model size=9 start=[]
+  subject http://example.org/sisi-vsm#Clerk___Co kind=FULLY_SPECIFIED base=http://example.org/sisi-vsm#SBD behaviors=[http://example.org/sisi-vsm#SBD] in=[] out=[] refs=-
+    behavior http://example.org/sisi-vsm#SBD initial=http://example.org/sisi-vsm#Main ends=[http://example.org/sisi-vsm#Waiting] states=3 transitions=2
+      state http://example.org/sisi-vsm#Main containing=- inner=[] initialInner=- out=[http://example.org/sisi-vsm#T1] in=[]
+      state http://example.org/sisi-vsm#Secondary containing=- inner=[] initialInner=- out=[http://example.org/sisi-vsm#T2] in=[http://example.org/sisi-vsm#T1]
+      state http://example.org/sisi-vsm#Waiting containing=- inner=[] initialInner=- out=[] in=[http://example.org/sisi-vsm#T2]
+      transition http://example.org/sisi-vsm#T1 source=http://example.org/sisi-vsm#Main target=http://example.org/sisi-vsm#Secondary message=- partner=- exchange=- duration=-
+      transition http://example.org/sisi-vsm#T2 source=http://example.org/sisi-vsm#Secondary target=http://example.org/sisi-vsm#Waiting message=- partner=- exchange=- duration=-

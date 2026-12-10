@@ -1,0 +1,24 @@
+snapshot http://example.org/sisi-alps#Model size=24 start=[]
+  subject http://example.org/sisi-alps#Customer kind=FULLY_SPECIFIED base=http://example.org/sisi-alps#SBD_Customer behaviors=[http://example.org/sisi-alps#SBD_Customer] in=[http://example.org/sisi-alps#Info_from_ServiceExtension_to_Customer,http://example.org/sisi-alps#Info_from_Service_to_Customer] out=[http://example.org/sisi-alps#Request_from_Customer_to_Service] refs=-
+    behavior http://example.org/sisi-alps#SBD_Customer initial=http://example.org/sisi-alps#SendRequest ends=[http://example.org/sisi-alps#Done] states=3 transitions=2
+      state http://example.org/sisi-alps#Done containing=- inner=[] initialInner=- out=[] in=[http://example.org/sisi-alps#GotInfo]
+      state http://example.org/sisi-alps#SendRequest containing=- inner=[] initialInner=- out=[http://example.org/sisi-alps#Sent] in=[]
+      state http://example.org/sisi-alps#WaitForInfo containing=- inner=[] initialInner=- out=[http://example.org/sisi-alps#GotInfo] in=[http://example.org/sisi-alps#Sent]
+      transition http://example.org/sisi-alps#GotInfo source=http://example.org/sisi-alps#WaitForInfo target=http://example.org/sisi-alps#Done message=http://example.org/sisi-alps#Info partner=http://example.org/sisi-alps#Service exchange=http://example.org/sisi-alps#Info_from_Service_to_Customer duration=-
+        sends=[]
+      transition http://example.org/sisi-alps#Sent source=http://example.org/sisi-alps#SendRequest target=http://example.org/sisi-alps#WaitForInfo message=http://example.org/sisi-alps#Request partner=http://example.org/sisi-alps#Service exchange=http://example.org/sisi-alps#Request_from_Customer_to_Service duration=-
+        receives=[http://example.org/sisi-alps#GotRequest]
+  subject http://example.org/sisi-alps#Service kind=FULLY_SPECIFIED base=http://example.org/sisi-alps#SBD_Service behaviors=[http://example.org/sisi-alps#SBD_Service] in=[http://example.org/sisi-alps#Request_from_Customer_to_Service] out=[http://example.org/sisi-alps#Info_from_Service_to_Customer] refs=-
+    behavior http://example.org/sisi-alps#SBD_Service initial=http://example.org/sisi-alps#ReceiveRequest ends=[http://example.org/sisi-alps#Process] states=2 transitions=1
+      state http://example.org/sisi-alps#Process containing=- inner=[] initialInner=- out=[] in=[http://example.org/sisi-alps#GotRequest]
+      state http://example.org/sisi-alps#ReceiveRequest containing=- inner=[] initialInner=- out=[http://example.org/sisi-alps#GotRequest] in=[]
+      transition http://example.org/sisi-alps#GotRequest source=http://example.org/sisi-alps#ReceiveRequest target=http://example.org/sisi-alps#Process message=http://example.org/sisi-alps#Request partner=http://example.org/sisi-alps#Customer exchange=http://example.org/sisi-alps#Request_from_Customer_to_Service duration=-
+        sends=[http://example.org/sisi-alps#Sent]
+  subject http://example.org/sisi-alps#ServiceExtension kind=EXTENSION base=- behaviors=[http://example.org/sisi-alps#SBD_Extension] in=[] out=[http://example.org/sisi-alps#Info_from_ServiceExtension_to_Customer] refs=http://example.org/sisi-alps#Service
+    behavior http://example.org/sisi-alps#SBD_Extension initial=http://example.org/sisi-alps#SendInfo ends=[] states=3 transitions=2
+      state http://example.org/sisi-alps#AtProcess containing=- inner=[] initialInner=- out=[http://example.org/sisi-alps#Extend] in=[]
+      state http://example.org/sisi-alps#BackToProcess containing=- inner=[] initialInner=- out=[] in=[http://example.org/sisi-alps#InfoSent]
+      state http://example.org/sisi-alps#SendInfo containing=- inner=[] initialInner=- out=[http://example.org/sisi-alps#InfoSent] in=[http://example.org/sisi-alps#Extend]
+      transition http://example.org/sisi-alps#Extend source=http://example.org/sisi-alps#AtProcess target=http://example.org/sisi-alps#SendInfo message=- partner=- exchange=- duration=-
+      transition http://example.org/sisi-alps#InfoSent source=http://example.org/sisi-alps#SendInfo target=http://example.org/sisi-alps#BackToProcess message=http://example.org/sisi-alps#Info partner=http://example.org/sisi-alps#Customer exchange=http://example.org/sisi-alps#Info_from_ServiceExtension_to_Customer duration=-
+        receives=[http://example.org/sisi-alps#GotInfo]

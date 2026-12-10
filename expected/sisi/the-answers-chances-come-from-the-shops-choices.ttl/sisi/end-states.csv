@@ -1,0 +1,5 @@
+subject;endState;chance
+Customer;Ok;0.6000
+Customer;Rejected;0.4000
+Shop;End1;0.6000
+Shop;End2;0.4000

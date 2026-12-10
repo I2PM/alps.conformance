@@ -1,0 +1,5 @@
+WARNING layer-priority http://example.org/sisi-test#Layer | ModelLayer 'Layer': A model layer should have exactly one priority number
+WARNING send-state-transition http://example.org/sisi-test#Wrong | Transition 'Wrong': leaves a send state but is a DO transition
+WARNING state-unreachable http://example.org/sisi-test#Unreachable | State 'Unreachable': cannot be reached from the initial state of its behavior
+INFO behavior-priority http://example.org/sisi-test#SBD_Clerk | SubjectBehavior 'SBD_Clerk': A behavior should have exactly one priority number
+INFO model-without-start-subject http://example.org/sisi-test#Model | ProcessModel 'Model': has no start subject

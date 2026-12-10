@@ -1,0 +1,4 @@
+model http://example.org/sisi-test#Model
+  layer http://example.org/sisi-test#Layer kind=BASE priority=- extends=[]
+  subject http://example.org/sisi-test#Clerk kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/sisi-test#SBD_Clerk kind=BASE initial=- ends=[]

@@ -1,0 +1,30 @@
+model http://example.org/sisi-communication#Model
+  layer http://example.org/sisi-communication#Layer kind=BASE priority=- extends=[]
+  subject http://example.org/sisi-communication#Customer kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/sisi-communication#SBD_Customer kind=BASE initial=http://example.org/sisi-communication#SendOrder ends=[http://example.org/sisi-communication#Ok,http://example.org/sisi-communication#Rejected]
+      state http://example.org/sisi-communication#Ok kind=DO initial=false end=true out=[]
+      state http://example.org/sisi-communication#Rejected kind=DO initial=false end=true out=[]
+      state http://example.org/sisi-communication#SendOrder kind=SEND initial=true end=false out=[http://example.org/sisi-communication#OrderSent]
+      state http://example.org/sisi-communication#Wait kind=RECEIVE initial=false end=false out=[http://example.org/sisi-communication#GotAnswer,http://example.org/sisi-communication#GotReject]
+      transition http://example.org/sisi-communication#GotAnswer kind=RECEIVE alps=NONE source=http://example.org/sisi-communication#Wait target=http://example.org/sisi-communication#Ok condition=RECEIVE message=http://example.org/sisi-communication#Answer partner=http://example.org/sisi-communication#Shop timeout=-
+      transition http://example.org/sisi-communication#GotReject kind=RECEIVE alps=NONE source=http://example.org/sisi-communication#Wait target=http://example.org/sisi-communication#Rejected condition=RECEIVE message=http://example.org/sisi-communication#Reject partner=http://example.org/sisi-communication#Shop timeout=-
+      transition http://example.org/sisi-communication#OrderSent kind=SEND alps=NONE source=http://example.org/sisi-communication#SendOrder target=http://example.org/sisi-communication#Wait condition=SEND message=http://example.org/sisi-communication#Order partner=http://example.org/sisi-communication#Shop timeout=-
+  subject http://example.org/sisi-communication#Shop kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/sisi-communication#SBD_Shop kind=BASE initial=http://example.org/sisi-communication#ReceiveOrder ends=[http://example.org/sisi-communication#End1,http://example.org/sisi-communication#End2]
+      state http://example.org/sisi-communication#Decide kind=DO initial=false end=false out=[http://example.org/sisi-communication#No,http://example.org/sisi-communication#Yes]
+      state http://example.org/sisi-communication#End1 kind=DO initial=false end=true out=[]
+      state http://example.org/sisi-communication#End2 kind=DO initial=false end=true out=[]
+      state http://example.org/sisi-communication#ReceiveOrder kind=RECEIVE initial=true end=false out=[http://example.org/sisi-communication#OrderReceived]
+      state http://example.org/sisi-communication#SendAnswer kind=SEND initial=false end=false out=[http://example.org/sisi-communication#AnswerSent]
+      state http://example.org/sisi-communication#SendReject kind=SEND initial=false end=false out=[http://example.org/sisi-communication#RejectSent]
+      transition http://example.org/sisi-communication#AnswerSent kind=SEND alps=NONE source=http://example.org/sisi-communication#SendAnswer target=http://example.org/sisi-communication#End1 condition=SEND message=http://example.org/sisi-communication#Answer partner=http://example.org/sisi-communication#Customer timeout=-
+      transition http://example.org/sisi-communication#No kind=DO alps=NONE source=http://example.org/sisi-communication#Decide target=http://example.org/sisi-communication#SendReject condition=- message=- partner=- timeout=-
+      transition http://example.org/sisi-communication#OrderReceived kind=RECEIVE alps=NONE source=http://example.org/sisi-communication#ReceiveOrder target=http://example.org/sisi-communication#Decide condition=RECEIVE message=http://example.org/sisi-communication#Order partner=http://example.org/sisi-communication#Customer timeout=-
+      transition http://example.org/sisi-communication#RejectSent kind=SEND alps=NONE source=http://example.org/sisi-communication#SendReject target=http://example.org/sisi-communication#End2 condition=SEND message=http://example.org/sisi-communication#Reject partner=http://example.org/sisi-communication#Customer timeout=-
+      transition http://example.org/sisi-communication#Yes kind=DO alps=NONE source=http://example.org/sisi-communication#Decide target=http://example.org/sisi-communication#SendAnswer condition=- message=- partner=- timeout=-
+  message http://example.org/sisi-communication#Answer
+  message http://example.org/sisi-communication#Order
+  message http://example.org/sisi-communication#Reject
+  exchange http://example.org/sisi-communication#Answer_from_Shop_to_Customer sender=http://example.org/sisi-communication#Shop receiver=http://example.org/sisi-communication#Customer message=http://example.org/sisi-communication#Answer
+  exchange http://example.org/sisi-communication#Order_from_Customer_to_Shop sender=http://example.org/sisi-communication#Customer receiver=http://example.org/sisi-communication#Shop message=http://example.org/sisi-communication#Order
+  exchange http://example.org/sisi-communication#Reject_from_Shop_to_Customer sender=http://example.org/sisi-communication#Shop receiver=http://example.org/sisi-communication#Customer message=http://example.org/sisi-communication#Reject

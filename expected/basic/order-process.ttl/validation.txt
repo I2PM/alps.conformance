@@ -1,0 +1,4 @@
+INFO behavior-priority http://example.org/alps-test/order-process#SBD_Shop | SubjectBehavior 'SBD_Shop': A behavior should have exactly one priority number
+INFO condition-message-exchange http://example.org/alps-test/order-process#C_T1_Condition | TransitionCondition 'C_T1_Condition': A send or receive condition should refer to exactly one message exchange
+INFO condition-message-exchange http://example.org/alps-test/order-process#S_T1_Condition | TransitionCondition 'S_T1_Condition': A send or receive condition should refer to exactly one message exchange
+INFO link-target-unknown-type http://example.org/alps-test/order-process#GuardLayer | ModelLayer 'GuardLayer': contains points to <http://example.org/alps-test/order-process#Shop_Audit>, which has no Standard PASS or ALPS type

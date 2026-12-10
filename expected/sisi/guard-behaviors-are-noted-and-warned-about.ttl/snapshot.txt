@@ -1,0 +1,7 @@
+snapshot http://example.org/sisi-alps#Model size=6 start=[]
+  subject http://example.org/sisi-alps#Interrupt kind=GUARD_EXTENSION base=- behaviors=[http://example.org/sisi-alps#SBD_Guard] in=[] out=[] refs=http://example.org/sisi-alps#Service
+    behavior http://example.org/sisi-alps#SBD_Guard initial=http://example.org/sisi-alps#Handle ends=[http://example.org/sisi-alps#Handle] states=1 transitions=0
+      state http://example.org/sisi-alps#Handle containing=- inner=[] initialInner=- out=[] in=[]
+  subject http://example.org/sisi-alps#Service kind=FULLY_SPECIFIED base=http://example.org/sisi-alps#SBD_Service behaviors=[http://example.org/sisi-alps#SBD_Service] in=[] out=[] refs=-
+    behavior http://example.org/sisi-alps#SBD_Service initial=http://example.org/sisi-alps#Work ends=[http://example.org/sisi-alps#Work] states=1 transitions=0
+      state http://example.org/sisi-alps#Work containing=- inner=[] initialInner=- out=[] in=[]

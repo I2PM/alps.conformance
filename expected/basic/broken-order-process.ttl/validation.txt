@@ -1,0 +1,10 @@
+ERROR disjoint-types http://example.org/alps-test/order-process#C_Done | State 'C_Done': is both DoState and SendState, which the ontology declares disjoint
+ERROR disjoint-types http://example.org/alps-test/order-process#C_Done | State 'C_Done': is both EndState and SendState, which the ontology declares disjoint
+ERROR receive-transition-source http://example.org/alps-test/order-process#S_T1 | Transition 'S_T1': A receive transition must start at a receive state (found State 'S_Receive')
+ERROR transition-source http://example.org/alps-test/order-process#C_T1 | Transition 'C_T1': A transition needs exactly one source state
+WARNING state-dead-end http://example.org/alps-test/order-process#C_SendOrder | State 'C_SendOrder': has no outgoing transition and is not an end state
+WARNING state-unreachable http://example.org/alps-test/order-process#C_Done | State 'C_Done': cannot be reached from the initial state of its behavior
+INFO behavior-priority http://example.org/alps-test/order-process#SBD_Shop | SubjectBehavior 'SBD_Shop': A behavior should have exactly one priority number
+INFO condition-message-exchange http://example.org/alps-test/order-process#C_T1_Condition | TransitionCondition 'C_T1_Condition': A send or receive condition should refer to exactly one message exchange
+INFO condition-message-exchange http://example.org/alps-test/order-process#S_T1_Condition | TransitionCondition 'S_T1_Condition': A send or receive condition should refer to exactly one message exchange
+INFO link-target-unknown-type http://example.org/alps-test/order-process#GuardLayer | ModelLayer 'GuardLayer': contains points to <http://example.org/alps-test/order-process#Shop_Audit>, which has no Standard PASS or ALPS type

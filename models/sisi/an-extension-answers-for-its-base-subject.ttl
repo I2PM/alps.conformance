@@ -1,0 +1,223 @@
+@prefix : <http://example.org/sisi-alps#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/sisi-alps> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel,
+        owl:NamedIndividual ;
+    pass:contains :Customer,
+        :Info,
+        :Info_from_ServiceExtension_to_Customer,
+        :Info_from_Service_to_Customer,
+        :Layer,
+        :Request,
+        :Request_from_Customer_to_Service,
+        :SBD_Customer,
+        :SBD_Extension,
+        :SBD_Service,
+        :Service,
+        :ServiceExtension ;
+    pass:hasModelComponentID "Model" .
+
+:Extend a pass:DoTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Extend" ;
+    pass:hasSourceState :AtProcess ;
+    pass:hasTargetState :SendInfo .
+
+:GotInfo a pass:ReceiveTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "GotInfo" ;
+    pass:hasSourceState :WaitForInfo ;
+    pass:hasTargetState :Done ;
+    pass:hasTransitionCondition :GotInfo_condition .
+
+:GotRequest a pass:ReceiveTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "GotRequest" ;
+    pass:hasSourceState :ReceiveRequest ;
+    pass:hasTargetState :Process ;
+    pass:hasTransitionCondition :GotRequest_condition .
+
+:InfoSent a pass:SendTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "InfoSent" ;
+    pass:hasSourceState :SendInfo ;
+    pass:hasTargetState :BackToProcess ;
+    pass:hasTransitionCondition :InfoSent_condition .
+
+:Layer a alps:BaseLayer,
+        owl:NamedIndividual ;
+    pass:contains :Customer,
+        :Info,
+        :Info_from_ServiceExtension_to_Customer,
+        :Info_from_Service_to_Customer,
+        :Request,
+        :Request_from_Customer_to_Service,
+        :SBD_Customer,
+        :SBD_Extension,
+        :SBD_Service,
+        :Service,
+        :ServiceExtension ;
+    pass:hasModelComponentID "Layer" .
+
+:Sent a pass:SendTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Sent" ;
+    pass:hasSourceState :SendRequest ;
+    pass:hasTargetState :WaitForInfo ;
+    pass:hasTransitionCondition :Sent_condition .
+
+:AtProcess a pass:StateReference,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "AtProcess" .
+
+:BackToProcess a pass:StateReference,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "BackToProcess" .
+
+:GotInfo_condition a pass:ReceiveTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "GotInfo_condition" ;
+    pass:requiresMessageSentFrom :Service ;
+    pass:requiresPerformedMessageExchange :Info_from_Service_to_Customer ;
+    pass:requiresReceptionOfMessage :Info .
+
+:GotRequest_condition a pass:ReceiveTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "GotRequest_condition" ;
+    pass:requiresMessageSentFrom :Customer ;
+    pass:requiresPerformedMessageExchange :Request_from_Customer_to_Service ;
+    pass:requiresReceptionOfMessage :Request .
+
+:InfoSent_condition a pass:SendTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "InfoSent_condition" ;
+    pass:requiresMessageSentTo :Customer ;
+    pass:requiresPerformedMessageExchange :Info_from_ServiceExtension_to_Customer ;
+    pass:requiresSendingOfMessage :Info .
+
+:ReceiveRequest a pass:InitialStateOfBehavior,
+        pass:ReceiveState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "ReceiveRequest" ;
+    pass:isInitialStateOf :SBD_Service .
+
+:SendRequest a pass:InitialStateOfBehavior,
+        pass:SendState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "SendRequest" ;
+    pass:isInitialStateOf :SBD_Customer .
+
+:Sent_condition a pass:SendTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Sent_condition" ;
+    pass:requiresMessageSentTo :Service ;
+    pass:requiresPerformedMessageExchange :Request_from_Customer_to_Service ;
+    pass:requiresSendingOfMessage :Request .
+
+:Done a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Done" .
+
+:Info_from_ServiceExtension_to_Customer a pass:MessageExchange,
+        owl:NamedIndividual ;
+    pass:hasMessageType :Info ;
+    pass:hasModelComponentID "Info_from_ServiceExtension_to_Customer" ;
+    pass:hasReceiver :Customer ;
+    pass:hasSender :ServiceExtension .
+
+:Info_from_Service_to_Customer a pass:MessageExchange,
+        owl:NamedIndividual ;
+    pass:hasMessageType :Info ;
+    pass:hasModelComponentID "Info_from_Service_to_Customer" ;
+    pass:hasReceiver :Customer ;
+    pass:hasSender :Service .
+
+:Process a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Process" ;
+    alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+
+:SendInfo a pass:InitialStateOfBehavior,
+        pass:SendState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "SendInfo" ;
+    pass:isInitialStateOf :SBD_Extension ;
+    alps:hasSimpleSimDurationMeanValue "PT2H"^^xsd:dayTimeDuration .
+
+:ServiceExtension a alps:SubjectExtension,
+        owl:NamedIndividual ;
+    pass:containsBehavior :SBD_Extension ;
+    pass:hasModelComponentID "ServiceExtension" ;
+    alps:extends :Service .
+
+:WaitForInfo a pass:ReceiveState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "WaitForInfo" .
+
+:Request_from_Customer_to_Service a pass:MessageExchange,
+        owl:NamedIndividual ;
+    pass:hasMessageType :Request ;
+    pass:hasModelComponentID "Request_from_Customer_to_Service" ;
+    pass:hasReceiver :Service ;
+    pass:hasSender :Customer .
+
+:SBD_Extension a alps:ExtensionBehavior,
+        owl:NamedIndividual ;
+    pass:contains :AtProcess,
+        :BackToProcess,
+        :Extend,
+        :InfoSent,
+        :InfoSent_condition,
+        :SendInfo ;
+    pass:hasModelComponentID "SBD_Extension" .
+
+:Request a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Request" .
+
+:SBD_Customer a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :Done,
+        :GotInfo,
+        :GotInfo_condition,
+        :SendRequest,
+        :Sent,
+        :Sent_condition,
+        :WaitForInfo ;
+    pass:hasEndState :Done ;
+    pass:hasModelComponentID "SBD_Customer" .
+
+:SBD_Service a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :GotRequest,
+        :GotRequest_condition,
+        :Process,
+        :ReceiveRequest ;
+    pass:hasEndState :Process ;
+    pass:hasModelComponentID "SBD_Service" .
+
+:Info a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Info" .
+
+:Customer a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD_Customer ;
+    pass:containsBehavior :SBD_Customer ;
+    pass:hasModelComponentID "Customer" .
+
+:Service a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD_Service ;
+    pass:containsBehavior :SBD_Service ;
+    pass:hasModelComponentID "Service" .
+

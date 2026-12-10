@@ -1,0 +1,5 @@
+severity;subject;element;message
+WARNING;Service;http://example.org/sisi-alps#Service;The message > Info < is defined to be send in the SID but never send in SBD
+NOTE;ServiceExtension;http://example.org/sisi-alps#ServiceExtension;Note: ServiceExtension is an extension behavior. It is checked from all its entry points (state extensions with outgoing transitions), but its runtime is not meaningful. For a simulation, change the base behavior instead.
+WARNING;ServiceExtension;http://example.org/sisi-alps#AtProcess;shape: AtProcess not in a valid path 
+WARNING;ServiceExtension;http://example.org/sisi-alps#Extend;shape: Extend not in a valid path 

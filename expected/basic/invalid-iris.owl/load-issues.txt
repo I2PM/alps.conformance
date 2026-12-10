@@ -1,0 +1,5 @@
+IRI_REPAIRED 11 2 | line 11: invalid IRI <http://example.org/models/SID 18#> repaired to <http://example.org/models/SID%2018#> (2 occurrences)
+IRI_REPAIRED 14 2 | line 14: invalid IRI <http://example.org/models/SID 18> repaired to <http://example.org/models/SID%2018> (2 occurrences)
+IRI_REPAIRED 22 1 | line 22: invalid IRI <http://example.org/models/SID 18#[Test]_Model> repaired to <http://example.org/models/SID%2018#%5BTest%5D_Model>
+IRI_REPAIRED 25 1 | line 25: invalid IRI <http://example.org/models/SID 18#[Test]_Subject> repaired to <http://example.org/models/SID%2018#%5BTest%5D_Subject>
+IRI_REPAIRED 28 1 | line 28: invalid IRI <&sid;[Test]_Subject> repaired to <&sid;%5BTest%5D_Subject>

@@ -1,0 +1,2 @@
+severity;subject;element;message
+WARNING;Shop;http://example.org/sisi-communication#Decide;Do-State: state: Decide - multiple outgoing Do-Transitions with the same label found ()

@@ -1,0 +1,14 @@
+snapshot http://example.org/sisi-test#Model size=15 start=[]
+  subject http://example.org/sisi-test#A kind=FULLY_SPECIFIED base=- behaviors=[] in=[] out=[http://example.org/sisi-test#M1_from_A_to_Clerk] refs=-
+  subject http://example.org/sisi-test#B kind=FULLY_SPECIFIED base=- behaviors=[] in=[] out=[http://example.org/sisi-test#M2_from_B_to_Clerk] refs=-
+  subject http://example.org/sisi-test#Clerk kind=FULLY_SPECIFIED base=http://example.org/sisi-test#SBD_Clerk behaviors=[http://example.org/sisi-test#SBD_Clerk] in=[http://example.org/sisi-test#M1_from_A_to_Clerk,http://example.org/sisi-test#M2_from_B_to_Clerk] out=[] refs=-
+    behavior http://example.org/sisi-test#SBD_Clerk initial=http://example.org/sisi-test#Wait ends=[http://example.org/sisi-test#X,http://example.org/sisi-test#Y] states=4 transitions=3
+      state http://example.org/sisi-test#Receive containing=- inner=[] initialInner=- out=[http://example.org/sisi-test#GotM1,http://example.org/sisi-test#GotM2] in=[http://example.org/sisi-test#ToReceive]
+      state http://example.org/sisi-test#Wait containing=- inner=[] initialInner=- out=[http://example.org/sisi-test#ToReceive] in=[]
+      state http://example.org/sisi-test#X containing=- inner=[] initialInner=- out=[] in=[http://example.org/sisi-test#GotM1]
+      state http://example.org/sisi-test#Y containing=- inner=[] initialInner=- out=[] in=[http://example.org/sisi-test#GotM2]
+      transition http://example.org/sisi-test#GotM1 source=http://example.org/sisi-test#Receive target=http://example.org/sisi-test#X message=http://example.org/sisi-test#M1 partner=http://example.org/sisi-test#A exchange=http://example.org/sisi-test#M1_from_A_to_Clerk duration=-
+        sends=[]
+      transition http://example.org/sisi-test#GotM2 source=http://example.org/sisi-test#Receive target=http://example.org/sisi-test#Y message=http://example.org/sisi-test#M2 partner=http://example.org/sisi-test#B exchange=http://example.org/sisi-test#M2_from_B_to_Clerk duration=-
+        sends=[]
+      transition http://example.org/sisi-test#ToReceive source=http://example.org/sisi-test#Wait target=http://example.org/sisi-test#Receive message=- partner=- exchange=- duration=-

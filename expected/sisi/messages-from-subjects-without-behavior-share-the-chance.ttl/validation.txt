@@ -1,0 +1,5 @@
+WARNING layer-priority http://example.org/sisi-test#Layer | ModelLayer 'Layer': A model layer should have exactly one priority number
+WARNING subject-without-behavior http://example.org/sisi-test#A | Subject 'A': is fully specified but has no behavior
+WARNING subject-without-behavior http://example.org/sisi-test#B | Subject 'B': is fully specified but has no behavior
+INFO behavior-priority http://example.org/sisi-test#SBD_Clerk | SubjectBehavior 'SBD_Clerk': A behavior should have exactly one priority number
+INFO model-without-start-subject http://example.org/sisi-test#Model | ProcessModel 'Model': has no start subject

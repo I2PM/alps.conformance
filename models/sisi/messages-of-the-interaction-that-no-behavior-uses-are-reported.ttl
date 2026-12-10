@@ -1,0 +1,209 @@
+@prefix : <http://example.org/sisi-communication#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/sisi-communication> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel,
+        owl:NamedIndividual ;
+    pass:contains :Answer,
+        :Answer_from_Shop_to_Customer,
+        :Complaint,
+        :Customer,
+        :CustomerComplains,
+        :Layer,
+        :Order,
+        :Order_from_Customer_to_Shop,
+        :SBD_Customer,
+        :SBD_Shop,
+        :Shop ;
+    pass:hasModelComponentID "Model" .
+
+:AnswerReceived a pass:ReceiveTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "AnswerReceived" ;
+    pass:hasSourceState :WaitForAnswer ;
+    pass:hasTargetState :Done ;
+    pass:hasTransitionCondition :AnswerReceived_condition .
+
+:AnswerSent a pass:SendTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "AnswerSent" ;
+    pass:hasSourceState :SendAnswer ;
+    pass:hasTargetState :End ;
+    pass:hasTransitionCondition :AnswerSent_condition .
+
+:Layer a alps:BaseLayer,
+        owl:NamedIndividual ;
+    pass:contains :Answer,
+        :Answer_from_Shop_to_Customer,
+        :Complaint,
+        :Customer,
+        :CustomerComplains,
+        :Order,
+        :Order_from_Customer_to_Shop,
+        :SBD_Customer,
+        :SBD_Shop,
+        :Shop ;
+    pass:hasModelComponentID "Layer" .
+
+:OrderReceived a pass:ReceiveTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "OrderReceived" ;
+    pass:hasSourceState :ReceiveOrder ;
+    pass:hasTargetState :Process ;
+    pass:hasTransitionCondition :OrderReceived_condition .
+
+:OrderSent a pass:SendTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "OrderSent" ;
+    pass:hasSourceState :SendOrder ;
+    pass:hasTargetState :WaitForAnswer ;
+    pass:hasTransitionCondition :OrderSent_condition .
+
+:Processed a pass:DoTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Processed" ;
+    pass:hasSourceState :Process ;
+    pass:hasTargetState :SendAnswer .
+
+:AnswerReceived_condition a pass:ReceiveTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "AnswerReceived_condition" ;
+    pass:requiresMessageSentFrom :Shop ;
+    pass:requiresPerformedMessageExchange :Answer_from_Shop_to_Customer ;
+    pass:requiresReceptionOfMessage :Answer .
+
+:AnswerSent_condition a pass:SendTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "AnswerSent_condition" ;
+    pass:requiresMessageSentTo :Customer ;
+    pass:requiresPerformedMessageExchange :Answer_from_Shop_to_Customer ;
+    pass:requiresSendingOfMessage :Answer .
+
+:CustomerComplains a pass:MessageExchange,
+        owl:NamedIndividual ;
+    pass:hasMessageType :Complaint ;
+    pass:hasModelComponentID "CustomerComplains" ;
+    pass:hasReceiver :Shop ;
+    pass:hasSender :Customer .
+
+:OrderReceived_condition a pass:ReceiveTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "OrderReceived_condition" ;
+    pass:requiresMessageSentFrom :Customer ;
+    pass:requiresPerformedMessageExchange :Order_from_Customer_to_Shop ;
+    pass:requiresReceptionOfMessage :Order .
+
+:OrderSent_condition a pass:SendTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "OrderSent_condition" ;
+    pass:requiresMessageSentTo :Shop ;
+    pass:requiresPerformedMessageExchange :Order_from_Customer_to_Shop ;
+    pass:requiresSendingOfMessage :Order .
+
+:ReceiveOrder a pass:InitialStateOfBehavior,
+        pass:ReceiveState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "ReceiveOrder" ;
+    pass:isInitialStateOf :SBD_Shop .
+
+:SendOrder a pass:InitialStateOfBehavior,
+        pass:SendState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "SendOrder" ;
+    pass:isInitialStateOf :SBD_Customer ;
+    alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+
+:Complaint a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Complaint" .
+
+:Done a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Done" .
+
+:End a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "End" .
+
+:Process a pass:DoState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Process" ;
+    alps:hasSimpleSimDurationMeanValue "PT2H"^^xsd:dayTimeDuration .
+
+:SendAnswer a pass:SendState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "SendAnswer" ;
+    alps:hasSimpleSimDurationMeanValue "PT30M"^^xsd:dayTimeDuration .
+
+:WaitForAnswer a pass:ReceiveState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "WaitForAnswer" .
+
+:Answer_from_Shop_to_Customer a pass:MessageExchange,
+        owl:NamedIndividual ;
+    pass:hasMessageType :Answer ;
+    pass:hasModelComponentID "Answer_from_Shop_to_Customer" ;
+    pass:hasReceiver :Customer ;
+    pass:hasSender :Shop .
+
+:Order_from_Customer_to_Shop a pass:MessageExchange,
+        owl:NamedIndividual ;
+    pass:hasMessageType :Order ;
+    pass:hasModelComponentID "Order_from_Customer_to_Shop" ;
+    pass:hasReceiver :Shop ;
+    pass:hasSender :Customer .
+
+:Answer a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Answer" .
+
+:Order a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Order" .
+
+:SBD_Customer a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :AnswerReceived,
+        :AnswerReceived_condition,
+        :Done,
+        :OrderSent,
+        :OrderSent_condition,
+        :SendOrder,
+        :WaitForAnswer ;
+    pass:hasEndState :Done ;
+    pass:hasModelComponentID "SBD_Customer" .
+
+:SBD_Shop a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :AnswerSent,
+        :AnswerSent_condition,
+        :End,
+        :OrderReceived,
+        :OrderReceived_condition,
+        :Process,
+        :Processed,
+        :ReceiveOrder,
+        :SendAnswer ;
+    pass:hasEndState :End ;
+    pass:hasModelComponentID "SBD_Shop" .
+
+:Customer a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD_Customer ;
+    pass:containsBehavior :SBD_Customer ;
+    pass:hasModelComponentID "Customer" .
+
+:Shop a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD_Shop ;
+    pass:containsBehavior :SBD_Shop ;
+    pass:hasModelComponentID "Shop" .
+

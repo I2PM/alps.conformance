@@ -1,0 +1,4 @@
+subject;endState;chance
+Customer;Done;1.0000
+Service;Process;1.0000
+ServiceExtension;BackToProcess;1.0000

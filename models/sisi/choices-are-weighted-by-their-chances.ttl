@@ -1,0 +1,73 @@
+@prefix : <http://example.org/sisi-test#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/sisi-test> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel,
+        owl:NamedIndividual ;
+    pass:contains :Clerk,
+        :Layer,
+        :SBD_Clerk ;
+    pass:hasModelComponentID "Model" .
+
+:AB a pass:DoTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "AB" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    alps:hasSimpleSimChoiceChance 2.5e-01 .
+
+:AC a pass:DoTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "AC" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :C ;
+    alps:hasSimpleSimChoiceChance 7.5e-01 .
+
+:Layer a alps:BaseLayer,
+        owl:NamedIndividual ;
+    pass:contains :Clerk,
+        :SBD_Clerk ;
+    pass:hasModelComponentID "Layer" .
+
+:Clerk a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD_Clerk ;
+    pass:containsBehavior :SBD_Clerk ;
+    pass:hasModelComponentID "Clerk" .
+
+:A a pass:DoState,
+        pass:InitialStateOfBehavior,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "A" ;
+    pass:isInitialStateOf :SBD_Clerk ;
+    alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+
+:B a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "B" ;
+    alps:hasSimpleSimDurationMeanValue "PT2H"^^xsd:dayTimeDuration .
+
+:C a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "C" ;
+    alps:hasSimpleSimDurationMeanValue "PT4H"^^xsd:dayTimeDuration .
+
+:SBD_Clerk a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :A,
+        :AB,
+        :AC,
+        :B,
+        :C ;
+    pass:hasEndState :B,
+        :C ;
+    pass:hasModelComponentID "SBD_Clerk" .
+

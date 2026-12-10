@@ -1,0 +1,8 @@
+snapshot http://example.org/sisi-test#Model size=7 start=[]
+  subject http://example.org/sisi-test#Clerk kind=FULLY_SPECIFIED base=http://example.org/sisi-test#SBD_Clerk behaviors=[http://example.org/sisi-test#SBD_Clerk] in=[] out=[] refs=-
+    behavior http://example.org/sisi-test#SBD_Clerk initial=http://example.org/sisi-test#A ends=[http://example.org/sisi-test#Late,http://example.org/sisi-test#Ok] states=3 transitions=2
+      state http://example.org/sisi-test#A containing=- inner=[] initialInner=- out=[http://example.org/sisi-test#Done,http://example.org/sisi-test#TooLong] in=[]
+      state http://example.org/sisi-test#Late containing=- inner=[] initialInner=- out=[] in=[http://example.org/sisi-test#TooLong]
+      state http://example.org/sisi-test#Ok containing=- inner=[] initialInner=- out=[] in=[http://example.org/sisi-test#Done]
+      transition http://example.org/sisi-test#Done source=http://example.org/sisi-test#A target=http://example.org/sisi-test#Ok message=- partner=- exchange=- duration=-
+      transition http://example.org/sisi-test#TooLong source=http://example.org/sisi-test#A target=http://example.org/sisi-test#Late message=- partner=- exchange=- duration=PT2H

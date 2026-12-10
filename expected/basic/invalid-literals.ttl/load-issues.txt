@@ -1,0 +1,3 @@
+LITERAL_INVALID 14 2 | line 14: invalid value "P1DT" for xsd:dayTimeDuration in hasSimpleSimDurationMeanValue of <http://example.org/alps-test/literals#S1> (2 occurrences)
+LITERAL_INVALID 15 1 | line 15: invalid value "many" for xsd:nonNegativeInteger in hasMaximumSubjectInstanceRestriction of <http://example.org/alps-test/literals#S1>
+LITERAL_INVALID 20 1 | line 20: invalid value "PT2H24M1,27897692436818E-12S" for xsd:dayTimeDuration in hasSimpleSimDurationMinValue of <http://example.org/alps-test/literals#S2>

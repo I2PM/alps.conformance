@@ -1,0 +1,77 @@
+@prefix : <http://example.org/sisi-test#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/sisi-test> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel,
+        owl:NamedIndividual ;
+    pass:contains :Clerk,
+        :Layer,
+        :SBD_Clerk ;
+    pass:hasModelComponentID "Model" .
+
+:Done a pass:DoTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Done" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :Ok .
+
+:Layer a alps:BaseLayer,
+        owl:NamedIndividual ;
+    pass:contains :Clerk,
+        :SBD_Clerk ;
+    pass:hasModelComponentID "Layer" .
+
+:TooLong a pass:DayTimeTimerTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "TooLong" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :Late ;
+    pass:hasTransitionCondition :TooLong_condition .
+
+:Clerk a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD_Clerk ;
+    pass:containsBehavior :SBD_Clerk ;
+    pass:hasModelComponentID "Clerk" .
+
+:TooLong_condition a pass:DayTimeTimerTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasDayTimeDurationTimeOutTime "PT2H"^^xsd:dayTimeDuration ;
+    pass:hasModelComponentID "TooLong_condition" .
+
+:A a pass:DoState,
+        pass:InitialStateOfBehavior,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "A" ;
+    pass:isInitialStateOf :SBD_Clerk ;
+    alps:hasSimpleSimDurationDeviation "PT30M"^^xsd:dayTimeDuration ;
+    alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+
+:Late a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Late" .
+
+:Ok a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Ok" .
+
+:SBD_Clerk a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :A,
+        :Done,
+        :Late,
+        :Ok,
+        :TooLong,
+        :TooLong_condition ;
+    pass:hasEndState :Late,
+        :Ok ;
+    pass:hasModelComponentID "SBD_Clerk" .
+

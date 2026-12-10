@@ -1,0 +1,14 @@
+snapshot http://example.org/alps-test/order-process#OrderProcess size=13 start=[http://example.org/alps-test/order-process#Customer]
+  subject http://example.org/alps-test/order-process#Customer kind=FULLY_SPECIFIED base=http://example.org/alps-test/order-process#SBD_Customer behaviors=[http://example.org/alps-test/order-process#SBD_Customer] in=[] out=[http://example.org/alps-test/order-process#OrderExchange] refs=-
+    behavior http://example.org/alps-test/order-process#SBD_Customer initial=http://example.org/alps-test/order-process#C_SendOrder ends=[http://example.org/alps-test/order-process#C_Done] states=2 transitions=1
+      state http://example.org/alps-test/order-process#C_Done containing=- inner=[] initialInner=- out=[] in=[http://example.org/alps-test/order-process#C_T1]
+      state http://example.org/alps-test/order-process#C_SendOrder containing=- inner=[] initialInner=- out=[] in=[]
+      transition http://example.org/alps-test/order-process#C_T1 source=- target=http://example.org/alps-test/order-process#C_Done message=http://example.org/alps-test/order-process#OrderMessage partner=http://example.org/alps-test/order-process#Shop exchange=- duration=-
+        receives=[http://example.org/alps-test/order-process#S_T1]
+  subject http://example.org/alps-test/order-process#Shop kind=FULLY_SPECIFIED base=http://example.org/alps-test/order-process#SBD_Shop behaviors=[http://example.org/alps-test/order-process#SBD_Shop] in=[http://example.org/alps-test/order-process#OrderExchange] out=[] refs=-
+    behavior http://example.org/alps-test/order-process#SBD_Shop initial=http://example.org/alps-test/order-process#S_Receive ends=[http://example.org/alps-test/order-process#S_Handle] states=2 transitions=1
+      state http://example.org/alps-test/order-process#S_Handle containing=- inner=[] initialInner=- out=[] in=[http://example.org/alps-test/order-process#S_T1]
+      state http://example.org/alps-test/order-process#S_Receive containing=- inner=[] initialInner=- out=[http://example.org/alps-test/order-process#S_T1] in=[]
+      transition http://example.org/alps-test/order-process#S_T1 source=http://example.org/alps-test/order-process#S_Receive target=http://example.org/alps-test/order-process#S_Handle message=http://example.org/alps-test/order-process#OrderMessage partner=http://example.org/alps-test/order-process#Customer exchange=- duration=-
+        sends=[http://example.org/alps-test/order-process#C_T1]
+  subject http://example.org/alps-test/order-process#Shop_Guard kind=GUARD_EXTENSION base=- behaviors=[] in=[] out=[] refs=http://example.org/alps-test/order-process#Shop

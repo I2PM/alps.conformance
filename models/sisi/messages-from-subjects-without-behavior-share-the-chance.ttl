@@ -1,0 +1,142 @@
+@prefix : <http://example.org/sisi-test#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/sisi-test> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel,
+        owl:NamedIndividual ;
+    pass:contains :A,
+        :B,
+        :Clerk,
+        :Layer,
+        :M1,
+        :M1_from_A_to_Clerk,
+        :M2,
+        :M2_from_B_to_Clerk,
+        :SBD_Clerk ;
+    pass:hasModelComponentID "Model" .
+
+:GotM1 a pass:ReceiveTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "GotM1" ;
+    pass:hasSourceState :Receive ;
+    pass:hasTargetState :X ;
+    pass:hasTransitionCondition :GotM1_condition .
+
+:GotM2 a pass:ReceiveTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "GotM2" ;
+    pass:hasSourceState :Receive ;
+    pass:hasTargetState :Y ;
+    pass:hasTransitionCondition :GotM2_condition .
+
+:Layer a alps:BaseLayer,
+        owl:NamedIndividual ;
+    pass:contains :A,
+        :B,
+        :Clerk,
+        :M1,
+        :M1_from_A_to_Clerk,
+        :M2,
+        :M2_from_B_to_Clerk,
+        :SBD_Clerk ;
+    pass:hasModelComponentID "Layer" .
+
+:ToReceive a pass:DoTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "ToReceive" ;
+    pass:hasSourceState :Wait ;
+    pass:hasTargetState :Receive .
+
+:GotM1_condition a pass:ReceiveTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "GotM1_condition" ;
+    pass:requiresMessageSentFrom :A ;
+    pass:requiresPerformedMessageExchange :M1_from_A_to_Clerk ;
+    pass:requiresReceptionOfMessage :M1 .
+
+:GotM2_condition a pass:ReceiveTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "GotM2_condition" ;
+    pass:requiresMessageSentFrom :B ;
+    pass:requiresPerformedMessageExchange :M2_from_B_to_Clerk ;
+    pass:requiresReceptionOfMessage :M2 .
+
+:Wait a pass:DoState,
+        pass:InitialStateOfBehavior,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Wait" ;
+    pass:isInitialStateOf :SBD_Clerk .
+
+:M1_from_A_to_Clerk a pass:MessageExchange,
+        owl:NamedIndividual ;
+    pass:hasMessageType :M1 ;
+    pass:hasModelComponentID "M1_from_A_to_Clerk" ;
+    pass:hasReceiver :Clerk ;
+    pass:hasSender :A .
+
+:M2_from_B_to_Clerk a pass:MessageExchange,
+        owl:NamedIndividual ;
+    pass:hasMessageType :M2 ;
+    pass:hasModelComponentID "M2_from_B_to_Clerk" ;
+    pass:hasReceiver :Clerk ;
+    pass:hasSender :B .
+
+:X a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "X" ;
+    alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+
+:Y a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Y" ;
+    alps:hasSimpleSimDurationMeanValue "PT3H"^^xsd:dayTimeDuration .
+
+:A a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "A" .
+
+:B a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "B" .
+
+:Clerk a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD_Clerk ;
+    pass:containsBehavior :SBD_Clerk ;
+    pass:hasModelComponentID "Clerk" .
+
+:M1 a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "M1" .
+
+:M2 a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "M2" .
+
+:Receive a pass:ReceiveState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Receive" .
+
+:SBD_Clerk a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :GotM1,
+        :GotM1_condition,
+        :GotM2,
+        :GotM2_condition,
+        :Receive,
+        :ToReceive,
+        :Wait,
+        :X,
+        :Y ;
+    pass:hasEndState :X,
+        :Y ;
+    pass:hasModelComponentID "SBD_Clerk" .
+

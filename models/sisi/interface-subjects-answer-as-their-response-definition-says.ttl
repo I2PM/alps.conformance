@@ -1,0 +1,137 @@
+@prefix : <http://example.org/sisi-communication#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+
+<http://example.org/sisi-communication> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel,
+        owl:NamedIndividual ;
+    pass:contains :Answer,
+        :Customer,
+        :External,
+        :Layer,
+        :Order,
+        :Reply,
+        :Reply_from_External_to_Customer,
+        :Request,
+        :Request_from_Customer_to_External,
+        :SBD_Customer ;
+    pass:hasModelComponentID "Model" .
+
+:Layer a alps:BaseLayer,
+        owl:NamedIndividual ;
+    pass:contains :Answer,
+        :Customer,
+        :External,
+        :Order,
+        :Reply,
+        :Reply_from_External_to_Customer,
+        :Request,
+        :Request_from_Customer_to_External,
+        :SBD_Customer ;
+    pass:hasModelComponentID "Layer" .
+
+:Replied a pass:ReceiveTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Replied" ;
+    pass:hasSourceState :Wait ;
+    pass:hasTargetState :Done ;
+    pass:hasTransitionCondition :Replied_condition .
+
+:Sent a pass:SendTransition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Sent" ;
+    pass:hasSourceState :SendRequest ;
+    pass:hasTargetState :Wait ;
+    pass:hasTransitionCondition :Sent_condition .
+
+:Answer a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Answer" .
+
+:Order a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Order" .
+
+:Replied_condition a pass:ReceiveTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Replied_condition" ;
+    pass:requiresMessageSentFrom :External ;
+    pass:requiresPerformedMessageExchange :Reply_from_External_to_Customer ;
+    pass:requiresReceptionOfMessage :Reply .
+
+:SendRequest a pass:InitialStateOfBehavior,
+        pass:SendState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "SendRequest" ;
+    pass:isInitialStateOf :SBD_Customer .
+
+:Sent_condition a pass:SendTransitionCondition,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Sent_condition" ;
+    pass:requiresMessageSentTo :External ;
+    pass:requiresPerformedMessageExchange :Request_from_Customer_to_External ;
+    pass:requiresSendingOfMessage :Request .
+
+:Done a pass:DoState,
+        pass:EndState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Done" .
+
+:Reply_from_External_to_Customer a pass:MessageExchange,
+        owl:NamedIndividual ;
+    pass:hasMessageType :Reply ;
+    pass:hasModelComponentID "Reply_from_External_to_Customer" ;
+    pass:hasReceiver :Customer ;
+    pass:hasSender :External .
+
+:Request_from_Customer_to_External a pass:MessageExchange,
+        owl:NamedIndividual ;
+    pass:hasMessageType :Request ;
+    pass:hasModelComponentID "Request_from_Customer_to_External" ;
+    pass:hasReceiver :External ;
+    pass:hasSender :Customer .
+
+:Wait a pass:ReceiveState,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Wait" .
+
+:Customer a pass:FullySpecifiedSubject,
+        owl:NamedIndividual ;
+    pass:containsBaseBehavior :SBD_Customer ;
+    pass:containsBehavior :SBD_Customer ;
+    pass:hasModelComponentID "Customer" .
+
+:Reply a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Reply" .
+
+:Request a pass:MessageSpecification,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "Request" .
+
+:SBD_Customer a pass:SubjectBaseBehavior,
+        owl:NamedIndividual ;
+    pass:contains :Done,
+        :Replied,
+        :Replied_condition,
+        :SendRequest,
+        :Sent,
+        :Sent_condition,
+        :Wait ;
+    pass:hasEndState :Done ;
+    pass:hasModelComponentID "SBD_Customer" .
+
+:External a pass:InterfaceSubject,
+        owl:NamedIndividual ;
+    pass:hasModelComponentID "External" ;
+    alps:hasSimpleSimInterfaceSubjectResponseDefinition """<responseObjects xmlns=""><responseObject>
+  <inquierySubject>Customer</inquierySubject><inquieryMessage>Request</inquieryMessage>
+  <responseMessage>Reply</responseMessage><responseTimeMean>0.1</responseTimeMean>
+  <responseTimeDeviation>0</responseTimeDeviation><responseTimeMin></responseTimeMin>
+  <responseTimeMax></responseTimeMax><responseChanceValue>1</responseChanceValue>
+</responseObject></responseObjects>""" .
+

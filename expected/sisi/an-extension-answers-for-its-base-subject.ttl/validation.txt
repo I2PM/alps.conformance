@@ -1,0 +1,10 @@
+ERROR state-reference-target http://example.org/sisi-alps#AtProcess | State 'AtProcess': A state reference needs exactly one referenced state
+ERROR state-reference-target http://example.org/sisi-alps#BackToProcess | State 'BackToProcess': A state reference needs exactly one referenced state
+WARNING layer-priority http://example.org/sisi-alps#Layer | ModelLayer 'Layer': A model layer should have exactly one priority number
+WARNING state-dead-end http://example.org/sisi-alps#BackToProcess | State 'BackToProcess': has no outgoing transition and is not an end state
+WARNING state-unreachable http://example.org/sisi-alps#AtProcess | State 'AtProcess': cannot be reached from the initial state of its behavior
+INFO behavior-priority http://example.org/sisi-alps#SBD_Customer | SubjectBehavior 'SBD_Customer': A behavior should have exactly one priority number
+INFO behavior-priority http://example.org/sisi-alps#SBD_Extension | SubjectBehavior 'SBD_Extension': A behavior should have exactly one priority number
+INFO behavior-priority http://example.org/sisi-alps#SBD_Service | SubjectBehavior 'SBD_Service': A behavior should have exactly one priority number
+INFO behavior-without-end-state http://example.org/sisi-alps#SBD_Extension | SubjectBehavior 'SBD_Extension': has no end state
+INFO model-without-start-subject http://example.org/sisi-alps#Model | ProcessModel 'Model': has no start subject

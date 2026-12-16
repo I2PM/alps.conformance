@@ -30,6 +30,11 @@ Java's charset (ISO-8859-1 maps every byte to the same code point; unassigned by
 windows-1250 or windows-1252 become U+FFFD; UTF-16 without a byte order mark is big-endian), else UTF-8
 (`models/basic/latin1-labels.owl`, `latin9-labels.owl`, `cp1250-labels.owl`). Turtle, N-Triples and JSON-LD are UTF-8.
 
+Language tags are kept as Jena reads them: any tag, also one that is not well-formed BCP 47 (`x`, `en_US`, `123`),
+in Jena's case (`EN-us` becomes `en-US`, `zh-hant-tw` `zh-Hant-TW`, `DE-A-XYZ` `de-a-xyz`); a document with such
+tags is readable (`models/basic/language-tags.*`). Jena reads `--` in a tag as the start of an RDF 1.2 base
+direction and refuses a document with another direction than `ltr` or `rtl`; the suite leaves that out.
+
 The line of an invalid literal (`LITERAL_INVALID`) is the one Jena's parser names for the first literal with that
 value: in Turtle where the literal starts, in RDF/XML where the element holding it is closed. N-Triples and JSON-LD
 get no line from Jena: the first occurrence of the value as written in the original text, else 0

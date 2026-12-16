@@ -1,0 +1,3 @@
+snapshot http://example.org/alps-test/langs#Model size=2 start=[]
+  subject http://example.org/alps-test/langs#Case1 kind=FULLY_SPECIFIED base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/alps-test/langs#Case2 kind=FULLY_SPECIFIED base=- behaviors=[] in=[] out=[] refs=-

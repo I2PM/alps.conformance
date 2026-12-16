@@ -1,0 +1,62 @@
+{
+  "@context": {
+    "pass": "http://www.i2pm.net/standard-pass-ont#"
+  },
+  "@graph": [
+    {
+      "@id": "http://example.org/alps-test/langs-json#Model",
+      "@type": "pass:PASSProcessModel",
+      "pass:hasModelComponentID": "Model",
+      "pass:hasModelComponentLabel": [
+        {
+          "@value": "label 0",
+          "@language": "x"
+        },
+        {
+          "@value": "label 1",
+          "@language": "en_US"
+        },
+        {
+          "@value": "label 2",
+          "@language": "123"
+        },
+        {
+          "@value": "label 3",
+          "@language": "EN-us"
+        },
+        {
+          "@value": "label 4",
+          "@language": "de-DE-1996"
+        },
+        {
+          "@value": "label 5",
+          "@language": "zh-hant-tw"
+        },
+        {
+          "@value": "label 6",
+          "@language": "x-private"
+        },
+        {
+          "@value": "label 7",
+          "@language": "i-klingon"
+        },
+        {
+          "@value": "label 8",
+          "@language": "toolongprimarysubtag"
+        },
+        {
+          "@value": "label 9",
+          "@language": "en-a-bbb-x-a-ccc"
+        },
+        {
+          "@value": "label 10",
+          "@language": "EN-latn-US"
+        },
+        {
+          "@value": "label 11",
+          "@language": "sgn-BE-FR"
+        }
+      ]
+    }
+  ]
+}

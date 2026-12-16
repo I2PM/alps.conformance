@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Test fixture: language tags that are not well-formed BCP 47 (or only in odd case) are read as written by Jena,
+     with Jena's case; a document with them is readable. -->
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:pass="http://www.i2pm.net/standard-pass-ont#">
+  <pass:PASSProcessModel rdf:about="http://example.org/alps-test/langs#Model">
+    <pass:hasModelComponentID>Model</pass:hasModelComponentID>
+    <pass:contains rdf:resource="http://example.org/alps-test/langs#Case1"/>
+    <pass:contains rdf:resource="http://example.org/alps-test/langs#Case2"/>
+    <pass:hasModelComponentLabel xml:lang="x">label 0</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="en_US">label 1</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="123">label 2</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="EN-us">label 3</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="de-DE-1996">label 4</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="zh-hant-tw">label 5</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="x-private">label 6</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="i-klingon">label 7</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="toolongprimarysubtag">label 8</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="en-a-bbb-x-a-ccc">label 9</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="EN-latn-US">label 10</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="sgn-BE-FR">label 11</pass:hasModelComponentLabel>
+  </pass:PASSProcessModel>
+  <pass:FullySpecifiedSubject rdf:about="http://example.org/alps-test/langs#S">
+    <pass:hasModelComponentID>S</pass:hasModelComponentID>
+    <pass:hasModelComponentLabel xml:lang="x">only an odd tag</pass:hasModelComponentLabel>
+  </pass:FullySpecifiedSubject>
+  <!-- without an English label, the rule of PassElement.label() picks one by language tag, in Jena's case -->
+  <pass:FullySpecifiedSubject rdf:about="http://example.org/alps-test/langs#Case1">
+    <pass:hasModelComponentID>Case1</pass:hasModelComponentID>
+    <pass:hasModelComponentLabel xml:lang="ZZ">tagged ZZ</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="de">tagged de</pass:hasModelComponentLabel>
+  </pass:FullySpecifiedSubject>
+  <pass:FullySpecifiedSubject rdf:about="http://example.org/alps-test/langs#Case2">
+    <pass:hasModelComponentID>Case2</pass:hasModelComponentID>
+    <pass:hasModelComponentLabel xml:lang="de-at">tagged de-at</pass:hasModelComponentLabel>
+    <pass:hasModelComponentLabel xml:lang="DE-A-XYZ">tagged DE-A-XYZ</pass:hasModelComponentLabel>
+  </pass:FullySpecifiedSubject>
+</rdf:RDF>

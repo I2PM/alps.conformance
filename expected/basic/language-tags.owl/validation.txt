@@ -1,0 +1,4 @@
+WARNING subject-without-behavior http://example.org/alps-test/langs#Case1 | Subject 'Case1': is fully specified but has no behavior
+WARNING subject-without-behavior http://example.org/alps-test/langs#Case2 | Subject 'Case2': is fully specified but has no behavior
+WARNING subject-without-behavior http://example.org/alps-test/langs#S | Subject 'S': is fully specified but has no behavior
+INFO model-without-start-subject http://example.org/alps-test/langs#Model | ProcessModel 'Model': has no start subject

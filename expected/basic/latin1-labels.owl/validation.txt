@@ -1,0 +1,2 @@
+WARNING subject-without-behavior http://example.org/models/latin1#Kasse | Subject 'Kasse': is fully specified but has no behavior
+INFO model-without-start-subject http://example.org/models/latin1#Model | ProcessModel 'Model': has no start subject

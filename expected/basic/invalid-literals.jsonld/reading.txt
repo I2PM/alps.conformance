@@ -1,0 +1,3 @@
+model http://example.org/models/json%20literals#Model
+  subject http://example.org/models/json%20literals#S1 kind=FULLY_SPECIFIED start=false extends=- max=-
+  subject http://example.org/models/json%20literals#S2 kind=FULLY_SPECIFIED start=false extends=- max=-

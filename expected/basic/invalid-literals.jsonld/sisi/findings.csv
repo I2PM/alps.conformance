@@ -1,0 +1,3 @@
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;S1;http://example.org/models/json%20literals#S1;Warning! No SBD page found for subject: S1
+CONSTRUCTION;WARNING;S2;http://example.org/models/json%20literals#S2;Warning! No SBD page found for subject: S2

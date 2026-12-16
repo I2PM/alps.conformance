@@ -1,0 +1,2 @@
+model http://example.org/models/graphs#Model
+  subject http://example.org/models/graphs#InDefaultGraph kind=FULLY_SPECIFIED start=false extends=- max=-

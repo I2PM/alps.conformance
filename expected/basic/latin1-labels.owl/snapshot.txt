@@ -1,0 +1,2 @@
+snapshot http://example.org/models/latin1#Model size=1 start=[]
+  subject http://example.org/models/latin1#Kasse kind=FULLY_SPECIFIED base=- behaviors=[] in=[] out=[] refs=-

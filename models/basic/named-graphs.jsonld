@@ -1,0 +1,38 @@
+{
+  "@context": {
+    "pass": "http://www.i2pm.net/standard-pass-ont#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "ex": "http://example.org/models/graphs#"
+  },
+  "@graph": [
+    {
+      "@id": "http://example.org/models/graphs",
+      "@type": "owl:Ontology"
+    },
+    {
+      "@id": "ex:Model",
+      "@type": "pass:PASSProcessModel",
+      "pass:hasModelComponentID": "Model",
+      "pass:contains": { "@id": "ex:InDefaultGraph" }
+    },
+    {
+      "@id": "ex:InDefaultGraph",
+      "@type": "pass:FullySpecifiedSubject",
+      "pass:hasModelComponentID": "InDefaultGraph"
+    },
+    {
+      "@id": "ex:Other",
+      "@graph": [
+        {
+          "@id": "ex:Model",
+          "pass:contains": { "@id": "ex:InNamedGraph" }
+        },
+        {
+          "@id": "ex:InNamedGraph",
+          "@type": "pass:FullySpecifiedSubject",
+          "pass:hasModelComponentID": "InNamedGraph"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;Kasse  5  Straße;http://example.org/models/latin1#Kasse;Warning! No SBD page found for subject: Kasse  5  Straße

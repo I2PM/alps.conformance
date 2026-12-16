@@ -1,0 +1,2 @@
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;InDefaultGraph;http://example.org/models/graphs#InDefaultGraph;Warning! No SBD page found for subject: InDefaultGraph

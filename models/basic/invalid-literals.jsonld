@@ -1,0 +1,28 @@
+{
+  "@context": {
+    "pass": "http://www.i2pm.net/standard-pass-ont#",
+    "alps": "http://www.imi.kit.edu/abstract-pass-ont#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "ex": "http://example.org/models/json literals#"
+  },
+  "@graph": [
+    {
+      "@id": "ex:Model",
+      "@type": "pass:PASSProcessModel",
+      "pass:hasModelComponentID": "Model",
+      "pass:contains": [ { "@id": "ex:S1" }, { "@id": "ex:S2" } ]
+    },
+    {
+      "@id": "ex:S1",
+      "@type": "pass:FullySpecifiedSubject",
+      "pass:hasModelComponentID": "S1",
+      "alps:hasSimpleSimDurationMeanValue": { "@value": "P1DT", "@type": "xsd:dayTimeDuration" }
+    },
+    {
+      "@id": "ex:S2",
+      "@type": "pass:FullySpecifiedSubject",
+      "pass:hasModelComponentID": "S2",
+      "pass:hasMaximumSubjectInstanceRestriction": { "@value": "many", "@type": "xsd:nonNegativeInteger" }
+    }
+  ]
+}

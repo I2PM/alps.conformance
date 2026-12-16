@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- Test fixture: a file declared as ISO-8859-1. Bytes 0x80-0x9F are control characters in ISO-8859-1,
+     not the printable characters of windows-1252, and must be read as such. -->
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xmlns:pass="http://www.i2pm.net/standard-pass-ont#">
+  <owl:Ontology rdf:about="http://example.org/models/latin1"/>
+  <pass:PASSProcessModel rdf:about="http://example.org/models/latin1#Model">
+    <pass:hasModelComponentID>Model</pass:hasModelComponentID>
+    <pass:hasModelComponentLabel xml:lang="de">Grüße aus Köln</pass:hasModelComponentLabel>
+    <pass:contains rdf:resource="http://example.org/models/latin1#Kasse"/>
+  </pass:PASSProcessModel>
+  <pass:FullySpecifiedSubject rdf:about="http://example.org/models/latin1#Kasse">
+    <pass:hasModelComponentID>Kasse</pass:hasModelComponentID>
+    <pass:hasModelComponentLabel xml:lang="de">Kasse € 5 – Straße</pass:hasModelComponentLabel>
+  </pass:FullySpecifiedSubject>
+</rdf:RDF>

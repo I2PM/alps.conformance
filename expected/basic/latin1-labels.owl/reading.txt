@@ -1,0 +1,2 @@
+model http://example.org/models/latin1#Model "Grüße aus Köln"
+  subject http://example.org/models/latin1#Kasse "Kasse  5  Straße" kind=FULLY_SPECIFIED start=false extends=- max=-

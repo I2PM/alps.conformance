@@ -1,0 +1,3 @@
+WARNING subject-without-behavior http://example.org/models/json%20literals#S1 | Subject 'S1': is fully specified but has no behavior
+WARNING subject-without-behavior http://example.org/models/json%20literals#S2 | Subject 'S2': is fully specified but has no behavior
+INFO model-without-start-subject http://example.org/models/json%20literals#Model | ProcessModel 'Model': has no start subject

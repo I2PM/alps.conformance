@@ -1,0 +1,2 @@
+WARNING subject-without-behavior http://example.org/models/graphs#InDefaultGraph | Subject 'InDefaultGraph': is fully specified but has no behavior
+INFO model-without-start-subject http://example.org/models/graphs#Model | ProcessModel 'Model': has no start subject

@@ -1,0 +1,3 @@
+snapshot http://example.org/models/json%20literals#Model size=2 start=[]
+  subject http://example.org/models/json%20literals#S1 kind=FULLY_SPECIFIED base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/models/json%20literals#S2 kind=FULLY_SPECIFIED base=- behaviors=[] in=[] out=[] refs=-

@@ -3,7 +3,7 @@
 A shared conformance suite for the PASS libraries: [alps.java.api](https://github.com/I2PM/alps.java.api) (the
 reference), [alps.python.api](https://github.com/I2PM/alps.python.api),
 [alps.typescript.api](https://github.com/I2PM/alps.typescript.api),
-[alps.net.api](https://github.com/I2PM/alps.net.api) (the new library on branch `v2`) and
+[alps.net.api](https://github.com/I2PM/alps.net.api) (.NET; folder `v2`) and
 [alps.rust.api](https://github.com/I2PM/alps.rust.api). Version 1.0.0, matching the libraries' 1.1.1. It holds
 test models, editing scenarios, and what the reference gives for them. A library conforms when it gives exactly the
 same results, so a model reads, validates and simulates the same in every language.

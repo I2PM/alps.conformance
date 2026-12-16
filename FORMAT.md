@@ -25,6 +25,11 @@ One line per load issue, in the order the library reports them:
 `KIND` is `IRI_REPAIRED`, `IRI_INVALID` or `LITERAL_INVALID`; `line` is 0 when unknown. The message is the issue's
 `message` (as in alps.java.api's `LoadIssue.message()`).
 
+The line of an invalid literal (`LITERAL_INVALID`) is the one Jena's parser names for the first literal with that
+value: in Turtle where the literal starts, in RDF/XML where the element holding it is closed. N-Triples and JSON-LD
+get no line from Jena: the first occurrence of the value as written in the original text, else 0
+(`models/basic/literal-lines.*`).
+
 A duration literal (`xsd:duration`, `xsd:dayTimeDuration`, `xsd:yearMonthDuration`) is valid when its text, without
 spaces, tabs, line feeds and carriage returns at either end, has the XML Schema form (ASCII digits only) of its type and its years, months, days, hours and minutes are at
 most 2,147,483,647 each, counted by value (`PT00000000002147483648H` is too large). The seconds have no limit. This is

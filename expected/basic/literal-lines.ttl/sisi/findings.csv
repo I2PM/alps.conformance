@@ -1,0 +1,4 @@
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;P7X;http://example.org/alps-test/lines#P7X;Warning! No SBD page found for subject: P7X
+CONSTRUCTION;WARNING;S1;http://example.org/alps-test/lines#S1;Warning! No SBD page found for subject: S1
+CONSTRUCTION;WARNING;S2;http://example.org/alps-test/lines#S2;Warning! No SBD page found for subject: S2

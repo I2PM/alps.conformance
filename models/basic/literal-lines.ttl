@@ -1,0 +1,29 @@
+# Test fixture: the line of an invalid literal is where the literal starts, as the parser reads it, not where its
+# text first appears in the file. P9X appears in this comment, P8X inside a longer string, P7X as part of an IRI.
+@prefix :     <http://example.org/alps-test/lines#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+:Model a pass:PASSProcessModel ;
+    pass:hasModelComponentID "Model" ;
+    pass:contains :S1 , :S2 , :P7X .
+
+:P7X a pass:FullySpecifiedSubject ;
+    pass:hasModelComponentID "P7X" ;
+    pass:hasModelComponentComment "an aP8Xb comment" .
+
+:S1 a pass:FullySpecifiedSubject ;
+    pass:hasModelComponentID "S1" ;
+    alps:hasSimpleSimDurationMeanValue "P9X"^^xsd:dayTimeDuration ;
+    alps:hasSimpleSimDurationMinValue "P8X"^^xsd:dayTimeDuration ;
+    alps:hasSimpleSimDurationMaxValue "P7X"^^xsd:dayTimeDuration ;
+    pass:hasMaximumSubjectInstanceRestriction "\u0074wo"^^xsd:nonNegativeInteger .
+
+:S2 a pass:FullySpecifiedSubject ;
+    pass:hasModelComponentID "S2" ;
+    alps:hasSimpleSimDurationMeanValue
+        """P6X
+"""^^xsd:dayTimeDuration ;
+    alps:hasSimpleSimDurationMinValue 'P5X'^^xsd:dayTimeDuration ;
+    alps:hasSimpleSimDurationMaxValue "P9X"^^xsd:dayTimeDuration .

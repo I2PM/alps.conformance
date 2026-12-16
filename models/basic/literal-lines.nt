@@ -1,0 +1,6 @@
+<http://example.org/alps-test/lines-nt#Model> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.i2pm.net/standard-pass-ont#PASSProcessModel> .
+<http://example.org/alps-test/lines-nt#Model> <http://www.i2pm.net/standard-pass-ont#hasModelComponentComment> "mentions P4X and fiv\u0065" .
+<http://example.org/alps-test/lines-nt#Model> <http://www.i2pm.net/standard-pass-ont#contains> <http://example.org/alps-test/lines-nt#S> .
+<http://example.org/alps-test/lines-nt#S> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.i2pm.net/standard-pass-ont#FullySpecifiedSubject> .
+<http://example.org/alps-test/lines-nt#S> <http://www.imi.kit.edu/abstract-pass-ont#hasSimpleSimDurationMeanValue> "P4X"^^<http://www.w3.org/2001/XMLSchema#dayTimeDuration> .
+<http://example.org/alps-test/lines-nt#S> <http://www.i2pm.net/standard-pass-ont#hasMaximumSubjectInstanceRestriction> "fiv\u0065"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .

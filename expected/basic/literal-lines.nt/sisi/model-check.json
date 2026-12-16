@@ -1,0 +1,11 @@
+{
+  "model": "http://example.org/alps-test/lines-nt#Model",
+  "depth": 2,
+  "validation": null,
+  "simulated": true,
+  "counts": {"construction": 1, "additional": 0, "runtimeChance": 0},
+  "advice": "Fix the construction problems first (structure: messages of the SID that a behavior never sends or receives, missing start states, transitions without partner or message), then check again. The other findings are often consequences of them: ignore them until there are no construction problems.",
+  "findings": [
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "S", "element": "http://example.org/alps-test/lines-nt#S", "message": "Warning! No SBD page found for subject: S"}
+  ]
+}

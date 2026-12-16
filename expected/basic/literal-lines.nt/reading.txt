@@ -1,0 +1,2 @@
+model http://example.org/alps-test/lines-nt#Model
+  subject http://example.org/alps-test/lines-nt#S kind=FULLY_SPECIFIED start=false extends=- max=-

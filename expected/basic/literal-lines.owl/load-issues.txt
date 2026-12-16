@@ -1,0 +1,5 @@
+LITERAL_INVALID 17 1 | line 17: invalid value "P1X" for xsd:dayTimeDuration in hasSimpleSimDurationMeanValue of <http://example.org/alps-test/lines-xml#S>
+LITERAL_INVALID 19 1 | line 19: invalid value "P2X" for xsd:dayTimeDuration in hasSimpleSimDurationMinValue of <http://example.org/alps-test/lines-xml#S>
+LITERAL_INVALID 20 1 | line 20: invalid value "P3X" for xsd:dayTimeDuration in hasSimpleSimDurationMaxValue of <http://example.org/alps-test/lines-xml#S>
+LITERAL_INVALID 22 1 | line 22: invalid value "six     " for xsd:nonNegativeInteger in hasMaximumSubjectInstanceRestriction of <http://example.org/alps-test/lines-xml#S>
+LITERAL_INVALID 23 1 | line 23: invalid value "seven" for xsd:positiveInteger in hasPriorityNumber of <http://example.org/alps-test/lines-xml#S>

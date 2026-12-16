@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rdf:RDF [
+  <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#">
+  <!ENTITY bad "P3X">
+]>
+<!-- Test fixture: the line of an invalid literal in RDF/XML is where its element is closed. P1X appears in this
+     comment, P2X in an attribute, P3X only through an entity. -->
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:pass="http://www.i2pm.net/standard-pass-ont#"
+         xmlns:alps="http://www.imi.kit.edu/abstract-pass-ont#">
+  <pass:PASSProcessModel rdf:about="http://example.org/alps-test/lines-xml#Model">
+    <pass:hasModelComponentID>Model</pass:hasModelComponentID>
+    <pass:hasModelComponentComment xml:lang="en">see P2X</pass:hasModelComponentComment>
+    <pass:contains rdf:resource="http://example.org/alps-test/lines-xml#S"/>
+  </pass:PASSProcessModel>
+  <pass:FullySpecifiedSubject rdf:about="http://example.org/alps-test/lines-xml#S" pass:hasModelComponentID="S">
+    <alps:hasSimpleSimDurationMeanValue rdf:datatype="&xsd;dayTimeDuration">P1X</alps:hasSimpleSimDurationMeanValue>
+    <alps:hasSimpleSimDurationMinValue rdf:datatype="&xsd;dayTimeDuration"
+        >P2X</alps:hasSimpleSimDurationMinValue>
+    <alps:hasSimpleSimDurationMaxValue rdf:datatype="&xsd;dayTimeDuration">&bad;</alps:hasSimpleSimDurationMaxValue>
+    <pass:hasMaximumSubjectInstanceRestriction rdf:datatype="&xsd;nonNegativeInteger">&#x73;ix
+    </pass:hasMaximumSubjectInstanceRestriction>
+    <pass:hasPriorityNumber rdf:datatype="&xsd;positiveInteger"><![CDATA[seven]]></pass:hasPriorityNumber>
+  </pass:FullySpecifiedSubject>
+</rdf:RDF>

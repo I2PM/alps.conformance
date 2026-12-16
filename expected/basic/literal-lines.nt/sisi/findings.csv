@@ -1,0 +1,2 @@
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;S;http://example.org/alps-test/lines-nt#S;Warning! No SBD page found for subject: S

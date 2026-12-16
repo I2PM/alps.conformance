@@ -1,0 +1,17 @@
+# Test fixture: the property in an invalid-literal message is named by its local name as Jena splits IRIs (the
+# longest XML name at the end that starts with a letter or _).
+@prefix :     <http://example.org/alps-test/names#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+:Model a pass:PASSProcessModel ;
+    pass:hasModelComponentID "Model" ;
+    pass:contains :S .
+
+:S a pass:FullySpecifiedSubject ;
+    pass:hasModelComponentID "S" ;
+    <http://example.org/props#1value> "one"^^xsd:integer ;
+    <http://example.org/props#max%20count> "two"^^xsd:integer ;
+    <http://example.org/props/weight.v2> "three"^^xsd:integer ;
+    <http://example.org/props/9> "four"^^xsd:integer ;
+    <urn:x-props:limit-5> "five"^^xsd:integer .

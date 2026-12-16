@@ -1,0 +1,2 @@
+snapshot http://example.org/alps-test/names#Model size=1 start=[]
+  subject http://example.org/alps-test/names#S kind=FULLY_SPECIFIED base=- behaviors=[] in=[] out=[] refs=-

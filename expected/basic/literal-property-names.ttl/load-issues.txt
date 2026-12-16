@@ -1,0 +1,5 @@
+LITERAL_INVALID 13 1 | line 13: invalid value "one" for xsd:integer in value of <http://example.org/alps-test/names#S>
+LITERAL_INVALID 14 1 | line 14: invalid value "two" for xsd:integer in count of <http://example.org/alps-test/names#S>
+LITERAL_INVALID 15 1 | line 15: invalid value "three" for xsd:integer in weight.v2 of <http://example.org/alps-test/names#S>
+LITERAL_INVALID 16 1 | line 16: invalid value "four" for xsd:integer in  of <http://example.org/alps-test/names#S>
+LITERAL_INVALID 17 1 | line 17: invalid value "five" for xsd:integer in limit-5 of <http://example.org/alps-test/names#S>

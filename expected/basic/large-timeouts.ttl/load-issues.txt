@@ -1,0 +1,6 @@
+LITERAL_INVALID 46 1 | line 46: invalid value "PT99999999999999999999H" for xsd:dayTimeDuration in hasDayTimeDurationTimeOutTime of <http://example.org/alps-test/timeouts#TooManyDigits_condition>
+LITERAL_INVALID 57 1 | line 57: invalid value "PT2562047788015216H" for xsd:dayTimeDuration in hasDayTimeDurationTimeOutTime of <http://example.org/alps-test/timeouts#HoursOverflow_condition>
+LITERAL_INVALID 68 1 | line 68: invalid value "PT2562047788015215H30M8S" for xsd:dayTimeDuration in hasDayTimeDurationTimeOutTime of <http://example.org/alps-test/timeouts#SumOverflow_condition>
+LITERAL_INVALID 79 1 | line 79: invalid value "PT-9223372036854775808.5S" for xsd:dayTimeDuration in hasDayTimeDurationTimeOutTime of <http://example.org/alps-test/timeouts#FractionOverflow_condition>
+LITERAL_INVALID 90 1 | line 90: invalid value "-PT-2562047788015215H-30M-8S" for xsd:dayTimeDuration in hasDayTimeDurationTimeOutTime of <http://example.org/alps-test/timeouts#NegationOverflow_condition>
+LITERAL_INVALID 101 1 | line 101: invalid value "-PT1H-30M0.25S" for xsd:dayTimeDuration in hasDayTimeDurationTimeOutTime of <http://example.org/alps-test/timeouts#Fine_condition>

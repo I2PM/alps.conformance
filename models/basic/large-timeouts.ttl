@@ -1,0 +1,134 @@
+# Test fixture: timeouts read like Java's Duration.parse, which gives no duration when a value exceeds a Java long
+# of seconds (about 292 billion years). The texts are kept as written; only the snapshot's duration is affected.
+@prefix :     <http://example.org/alps-test/timeouts#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+:Model a pass:PASSProcessModel ;
+    pass:hasModelComponentID "Model" ;
+    pass:contains :Clerk , :SBD_Clerk , :A , :B , :Days , :Days_condition , :TooManyDigits , :TooManyDigits_condition , :HoursOverflow , :HoursOverflow_condition , :SumOverflow , :SumOverflow_condition , :FractionOverflow , :FractionOverflow_condition , :NegationOverflow , :NegationOverflow_condition , :Fine , :Fine_condition , :Negative , :Negative_condition , :PartsOverflow , :PartsOverflow_condition , :SecondsOverflow , :SecondsOverflow_condition .
+
+:Clerk a pass:FullySpecifiedSubject ;
+    pass:hasModelComponentID "Clerk" ;
+    pass:containsBaseBehavior :SBD_Clerk .
+
+:SBD_Clerk a pass:SubjectBehavior ;
+    pass:hasModelComponentID "SBD_Clerk" ;
+    pass:contains :A , :B , :Days , :Days_condition , :TooManyDigits , :TooManyDigits_condition , :HoursOverflow , :HoursOverflow_condition , :SumOverflow , :SumOverflow_condition , :FractionOverflow , :FractionOverflow_condition , :NegationOverflow , :NegationOverflow_condition , :Fine , :Fine_condition , :Negative , :Negative_condition , :PartsOverflow , :PartsOverflow_condition , :SecondsOverflow , :SecondsOverflow_condition .
+
+:A a pass:DoState , pass:InitialStateOfBehavior ;
+    pass:hasModelComponentID "A" .
+
+:B a pass:DoState , pass:EndState ;
+    pass:hasModelComponentID "B" .
+
+# largest day count a Python timedelta holds; Java reads it
+:Days a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "Days" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    pass:hasTransitionCondition :Days_condition .
+
+:Days_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "Days_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "P999999999D"^^xsd:dayTimeDuration .
+
+# more than a Java long
+:TooManyDigits a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "TooManyDigits" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    pass:hasTransitionCondition :TooManyDigits_condition .
+
+:TooManyDigits_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "TooManyDigits_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "PT99999999999999999999H"^^xsd:dayTimeDuration .
+
+# hours times 3600 overflows
+:HoursOverflow a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "HoursOverflow" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    pass:hasTransitionCondition :HoursOverflow_condition .
+
+:HoursOverflow_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "HoursOverflow_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "PT2562047788015216H"^^xsd:dayTimeDuration .
+
+# the sum of the parts overflows by one second
+:SumOverflow a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "SumOverflow" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    pass:hasTransitionCondition :SumOverflow_condition .
+
+:SumOverflow_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "SumOverflow_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "PT2562047788015215H30M8S"^^xsd:dayTimeDuration .
+
+# the smallest long seconds minus half a second
+:FractionOverflow a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "FractionOverflow" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    pass:hasTransitionCondition :FractionOverflow_condition .
+
+:FractionOverflow_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "FractionOverflow_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "PT-9223372036854775808.5S"^^xsd:dayTimeDuration .
+
+# negating the smallest duration
+:NegationOverflow a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "NegationOverflow" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    pass:hasTransitionCondition :NegationOverflow_condition .
+
+:NegationOverflow_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "NegationOverflow_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "-PT-2562047788015215H-30M-8S"^^xsd:dayTimeDuration .
+
+# signs on the parts, a fraction
+:Fine a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "Fine" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    pass:hasTransitionCondition :Fine_condition .
+
+:Fine_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "Fine_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "-PT1H-30M0.25S"^^xsd:dayTimeDuration .
+
+# a valid literal (seconds have no limit there), one second beyond a Java long
+:SecondsOverflow a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "SecondsOverflow" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    pass:hasTransitionCondition :SecondsOverflow_condition .
+
+:SecondsOverflow_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "SecondsOverflow_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "PT9223372036854775808S"^^xsd:dayTimeDuration .
+
+# a valid literal whose parts add up beyond a Java long
+:PartsOverflow a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "PartsOverflow" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    pass:hasTransitionCondition :PartsOverflow_condition .
+
+:PartsOverflow_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "PartsOverflow_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "P2147483647DT2147483647H2147483647M9223372036854775807S"^^xsd:dayTimeDuration .
+
+# a valid negative duration with a fraction
+:Negative a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "Negative" ;
+    pass:hasSourceState :A ;
+    pass:hasTargetState :B ;
+    pass:hasTransitionCondition :Negative_condition .
+
+:Negative_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "Negative_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "-PT1H30M0.25S"^^xsd:dayTimeDuration .

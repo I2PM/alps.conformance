@@ -1,0 +1,2 @@
+INFO behavior-priority http://example.org/alps-test/timeouts#SBD_Clerk | SubjectBehavior 'SBD_Clerk': A behavior should have exactly one priority number
+INFO model-without-start-subject http://example.org/alps-test/timeouts#Model | ProcessModel 'Model': has no start subject

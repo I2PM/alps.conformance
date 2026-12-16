@@ -1,0 +1,15 @@
+LITERAL_INVALID 24 1 | line 24: invalid value "P2147483648Y" for xsd:duration in value04 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 27 1 | line 27: invalid value "P0Y2147483648M" for xsd:duration in value05 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 33 1 | line 33: invalid value "P2147483648D" for xsd:dayTimeDuration in value07 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 36 1 | line 36: invalid value "PT2147483648H" for xsd:dayTimeDuration in value08 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 39 1 | line 39: invalid value "PT2147483648M" for xsd:dayTimeDuration in value09 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 45 1 | line 45: invalid value "PT00000000002147483648H" for xsd:dayTimeDuration in value11 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 57 1 | line 57: invalid value "P1Y" for xsd:dayTimeDuration in value15 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 60 1 | line 60: invalid value "+P1D" for xsd:dayTimeDuration in value16 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 63 1 | line 63: invalid value "PT1,5S" for xsd:dayTimeDuration in value17 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 66 1 | line 66: invalid value "PT1.S" for xsd:dayTimeDuration in value18 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 72 1 | line 72: invalid value "P2147483648M" for xsd:yearMonthDuration in value20 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 75 1 | line 75: invalid value "P2D" for xsd:yearMonthDuration in value21 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 81 1 | line 81: invalid value " PT1H" for xsd:dayTimeDuration in value23 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 84 1 | line 84: invalid value "PT1H" for xsd:duration in value24 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 87 1 | line 87: invalid value "PT١H" for xsd:dayTimeDuration in value25 of <http://example.org/alps-test/durations#Values>

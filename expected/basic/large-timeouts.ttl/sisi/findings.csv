@@ -1,0 +1,4 @@
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;Clerk;http://example.org/alps-test/timeouts#A;state: A - Note: for usefull simulation only duration based timeOut Transition possible 
+RUNTIME_CHANCE;WARNING;Clerk;http://example.org/alps-test/timeouts#B;Warning: 0% chance to reach end state: B(ID: B). -> Possible errors in process model!
+RUNTIME_CHANCE;NOTE;Clerk;http://example.org/alps-test/timeouts#Clerk;Note: Sum of chances to reach an end states in subject Clerk is: 0.0 . -> This could be an indicator for errors if the behavior is linear (should be close to 1,0) . However, if your behavior is cyclic, this is relatively normal.

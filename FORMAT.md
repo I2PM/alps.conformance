@@ -25,6 +25,12 @@ One line per load issue, in the order the library reports them:
 `KIND` is `IRI_REPAIRED`, `IRI_INVALID` or `LITERAL_INVALID`; `line` is 0 when unknown. The message is the issue's
 `message` (as in alps.java.api's `LoadIssue.message()`).
 
+A duration literal (`xsd:duration`, `xsd:dayTimeDuration`, `xsd:yearMonthDuration`) is valid when its text, without
+spaces, tabs, line feeds and carriage returns at either end, has the XML Schema form (ASCII digits only) of its type and its years, months, days, hours and minutes are at
+most 2,147,483,647 each, counted by value (`PT00000000002147483648H` is too large). The seconds have no limit. This is
+Jena's decision, which alps.java.api follows also for the `xsd:duration` values Jena itself fails on
+(`models/basic/duration-literals.ttl`).
+
 ### `reading.txt`
 
 How the model reads through the typed views:
@@ -56,7 +62,10 @@ The model's snapshot (`model.snapshot()`):
             sends=[<transitions>]         (after a receive transition: matching sends)
 
 `duration` is the timeout as a duration read like Java's `Duration.parse` and written like Java's
-`Duration.toString` (`PT2H30M`, `PT48H`, `PT1.5S`), or `-`.
+`Duration.toString` (`PT2H30M`, `PT48H`, `PT1.5S`), or `-`. `Duration.parse` gives no duration when a number or a
+step of its arithmetic leaves the range of a Java `long` of seconds: each part as written, each part in seconds, the
+sums of minutes and seconds, of hours and that, of days and that, the seconds with a negative fraction, and the
+negation of the whole (`models/basic/large-timeouts.ttl`).
 
 ### `validation.txt`
 

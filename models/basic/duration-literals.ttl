@@ -1,0 +1,87 @@
+# Test fixture: when duration literals are valid. The text must match the XML Schema form of its type, and years,
+# months, days, hours and minutes must be at most 2,147,483,647 (Jena's limit); seconds have no limit.
+@prefix :     <http://example.org/alps-test/durations#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+:Model a pass:PASSProcessModel ;
+    pass:hasModelComponentID "Model" ;
+    pass:contains :Values .
+
+:Values a pass:FullySpecifiedSubject ;
+    pass:hasModelComponentID "Values" .
+
+# seconds have no limit (Jena threw here)
+:Values :value01 "PT2147483648S"^^xsd:duration .
+
+# a long fraction (Jena threw here)
+:Values :value02 "PT0.1234567891234S"^^xsd:duration .
+
+# every limit reached
+:Values :value03 "P2147483647Y2147483647M2147483647DT2147483647H2147483647M99999999999999999999.5S"^^xsd:duration .
+
+# years above the limit
+:Values :value04 "P2147483648Y"^^xsd:duration .
+
+# months above the limit
+:Values :value05 "P0Y2147483648M"^^xsd:duration .
+
+# a year-month duration is a duration
+:Values :value06 "P1M"^^xsd:duration .
+
+# days above the limit
+:Values :value07 "P2147483648D"^^xsd:dayTimeDuration .
+
+# hours above the limit
+:Values :value08 "PT2147483648H"^^xsd:dayTimeDuration .
+
+# minutes above the limit
+:Values :value09 "PT2147483648M"^^xsd:dayTimeDuration .
+
+# leading zeros count by value: at the limit
+:Values :value10 "PT00000000002147483647H"^^xsd:dayTimeDuration .
+
+# leading zeros count by value: above the limit
+:Values :value11 "PT00000000002147483648H"^^xsd:dayTimeDuration .
+
+# seconds have no limit
+:Values :value12 "PT9999999999S"^^xsd:dayTimeDuration .
+
+# white space at either end
+:Values :value13 " PT1H "^^xsd:dayTimeDuration .
+
+# a negative zero
+:Values :value14 "-P0D"^^xsd:dayTimeDuration .
+
+# years are no day-time duration
+:Values :value15 "P1Y"^^xsd:dayTimeDuration .
+
+# no plus sign
+:Values :value16 "+P1D"^^xsd:dayTimeDuration .
+
+# no decimal comma
+:Values :value17 "PT1,5S"^^xsd:dayTimeDuration .
+
+# no fraction without digits
+:Values :value18 "PT1.S"^^xsd:dayTimeDuration .
+
+# at the limits
+:Values :value19 "P2147483647Y2147483647M"^^xsd:yearMonthDuration .
+
+# months above the limit
+:Values :value20 "P2147483648M"^^xsd:yearMonthDuration .
+
+# days are no year-month duration
+:Values :value21 "P2D"^^xsd:yearMonthDuration .
+
+# white space at either end: only spaces, tabs, line feeds and carriage returns
+:Values :value22 "\t PT1H\r\n"^^xsd:dayTimeDuration .
+
+# an em space (written as it is) is no white space here
+:Values :value23 " PT1H"^^xsd:dayTimeDuration .
+
+# a vertical tab (written as it is) neither
+:Values :value24 "PT1H"^^xsd:duration .
+
+# ASCII digits only (an Arabic-Indic one, written as it is)
+:Values :value25 "PT١H"^^xsd:dayTimeDuration .

@@ -1,0 +1,5 @@
+model http://example.org/alps-test/ties#Model
+  subject http://example.org/alps-test/ties#Clerk kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/alps-test/ties#SBD kind=BASE initial=http://example.org/alps-test/ties#Mixed ends=[http://example.org/alps-test/ties#Done]
+      state http://example.org/alps-test/ties#Done kind=DO initial=false end=true out=[]
+      state http://example.org/alps-test/ties#Mixed kind=DO initial=true end=false out=[]

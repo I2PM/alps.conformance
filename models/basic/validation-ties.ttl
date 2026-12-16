@@ -1,0 +1,41 @@
+# Test fixture: findings that tie in severity, rule and element are ordered by message; and IRIs are split into
+# namespace and local name as Jena does (XML names: a local name cannot start with a digit or contain %).
+@prefix :     <http://example.org/alps-test/ties#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+
+:Model a pass:PASSProcessModel ;
+    pass:hasModelComponentID "Model" ;
+    pass:contains :Clerk , :SBD , :Mixed , :Done , :Other1 , :Other2 , :Other3 , :Odd1 , :Odd2 , :Odd3 , :Odd4 .
+
+:Clerk a pass:FullySpecifiedSubject ;
+    pass:hasModelComponentID "Clerk" ;
+    pass:containsBaseBehavior :SBD ;
+    pass:hasStartSubject :Other3 , :Other1 , :Other2 .
+
+:SBD a pass:SubjectBehavior ;
+    pass:hasModelComponentID "SBD" ;
+    pass:contains :Mixed , :Done .
+
+# one state, three disjoint pairs: three findings of the same rule on the same element
+:Mixed a pass:DoState , pass:SendState , pass:ReceiveState , pass:InitialStateOfBehavior ;
+    pass:hasModelComponentID "Mixed" .
+
+:Done a pass:DoState , pass:EndState ;
+    pass:hasModelComponentID "Done" .
+
+# targets without a PASS type, linked from one element
+:Other1 pass:hasModelComponentID "Other1" .
+:Other2 pass:hasModelComponentID "Other2" .
+:Other3 pass:hasModelComponentID "Other3" .
+
+# types whose local name is not an XML name: Jena splits them elsewhere
+:Odd1 a <http://www.i2pm.net/standard-pass-ont#1Subject> ;
+    pass:hasModelComponentID "Odd1" .
+:Odd2 a <http://www.i2pm.net/standard-pass-ont#Fully%20Specified> ;
+    pass:hasModelComponentID "Odd2" .
+:Odd3 a <http://www.imi.kit.edu/abstract-pass-ont#ÜberSubject> ;
+    pass:hasModelComponentID "Odd3" .
+:Odd4 a <http://www.i2pm.net/standard-pass-ont#Sub-ject.v2> , <http://www.i2pm.net/standard-pass-ont#_9> ;
+    pass:hasModelComponentID "Odd4" .

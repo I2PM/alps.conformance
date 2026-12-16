@@ -25,6 +25,11 @@ One line per load issue, in the order the library reports them:
 `KIND` is `IRI_REPAIRED`, `IRI_INVALID` or `LITERAL_INVALID`; `line` is 0 when unknown. The message is the issue's
 `message` (as in alps.java.api's `LoadIssue.message()`).
 
+RDF/XML files are decoded as Java decodes them: a byte order mark, else the encoding of the XML declaration with
+Java's charset (ISO-8859-1 maps every byte to the same code point; unassigned bytes of single-byte charsets such as
+windows-1250 or windows-1252 become U+FFFD; UTF-16 without a byte order mark is big-endian), else UTF-8
+(`models/basic/latin1-labels.owl`, `latin9-labels.owl`, `cp1250-labels.owl`). Turtle, N-Triples and JSON-LD are UTF-8.
+
 The line of an invalid literal (`LITERAL_INVALID`) is the one Jena's parser names for the first literal with that
 value: in Turtle where the literal starts, in RDF/XML where the element holding it is closed. N-Triples and JSON-LD
 get no line from Jena: the first occurrence of the value as written in the original text, else 0
@@ -74,7 +79,12 @@ negation of the whole (`models/basic/large-timeouts.ttl`).
 
 ### `validation.txt`
 
-The findings of `validate()` with default options, in the libraries' order (errors first, then by rule and IRI):
+The findings of `validate()` with default options, in the libraries' order: errors first, then by rule, element IRI
+and message (strings compare by UTF-16 code units, as Java's `String.compareTo`). Namespace and local name of an IRI
+are split as Jena does (`Util.splitNamespaceXML`): the local name is the longest XML name at the end that starts with
+a letter or `_`, so `...#1Subject` and `...#Fully%20Specified` are not in the Standard PASS namespace
+(`models/basic/validation-ties.ttl`). An element counts as part of the document when it appears in its own
+statements in any position (subject, predicate or object).
 
     <SEVERITY> <rule> <element iri> | <message>
 

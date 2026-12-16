@@ -1,0 +1,9 @@
+{
+  "model": "http://example.org/models/latin9#Model",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 0, "warnings": 0, "issues": []},
+  "simulated": true,
+  "counts": {"construction": 0, "additional": 0, "runtimeChance": 0},
+  "advice": "The simulation found no problems.",
+  "findings": []
+}

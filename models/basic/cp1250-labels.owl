@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="windows-1250"?>
+<!-- Test fixture: a file declared as windows-1250, read as Java decodes it (unassigned bytes become U+FFFD). -->
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:pass="http://www.i2pm.net/standard-pass-ont#">
+  <pass:PASSProcessModel rdf:about="http://example.org/models/cp1250#Model">
+    <pass:hasModelComponentID>Model</pass:hasModelComponentID>
+    <pass:hasModelComponentLabel xml:lang="de">PŠšĄąčř  €–</pass:hasModelComponentLabel>
+  </pass:PASSProcessModel>
+</rdf:RDF>

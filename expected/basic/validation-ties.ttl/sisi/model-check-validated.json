@@ -1,0 +1,28 @@
+{
+  "model": "http://example.org/alps-test/ties#Model",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 3, "warnings": 5, "issues": [
+    {"severity": "ERROR", "rule": "disjoint-types", "check": "CONTRADICTIONS", "element": "http://example.org/alps-test/ties#Mixed", "message": "State 'Mixed': is both DoState and ReceiveState, which the ontology declares disjoint"},
+    {"severity": "ERROR", "rule": "disjoint-types", "check": "CONTRADICTIONS", "element": "http://example.org/alps-test/ties#Mixed", "message": "State 'Mixed': is both DoState and SendState, which the ontology declares disjoint"},
+    {"severity": "ERROR", "rule": "disjoint-types", "check": "CONTRADICTIONS", "element": "http://example.org/alps-test/ties#Mixed", "message": "State 'Mixed': is both ReceiveState and SendState, which the ontology declares disjoint"},
+    {"severity": "WARNING", "rule": "state-dead-end", "check": "BEHAVIOR", "element": "http://example.org/alps-test/ties#Mixed", "message": "State 'Mixed': has no outgoing transition and is not an end state"},
+    {"severity": "WARNING", "rule": "state-unreachable", "check": "BEHAVIOR", "element": "http://example.org/alps-test/ties#Done", "message": "State 'Done': cannot be reached from the initial state of its behavior"},
+    {"severity": "WARNING", "rule": "unknown-class", "check": "STRUCTURE", "element": "http://example.org/alps-test/ties#Odd3", "message": "<http://example.org/alps-test/ties#Odd3>: is typed ÜberSubject, which Standard PASS 1.1.0 and ALPS 0.9.0 do not define (in the namespace <http://www.imi.kit.edu/abstract-pass-ont#>)"},
+    {"severity": "WARNING", "rule": "unknown-class", "check": "STRUCTURE", "element": "http://example.org/alps-test/ties#Odd4", "message": "<http://example.org/alps-test/ties#Odd4>: is typed Sub-ject.v2, which Standard PASS 1.1.0 and ALPS 0.9.0 do not define (in the namespace <http://www.i2pm.net/standard-pass-ont#>)"},
+    {"severity": "WARNING", "rule": "unknown-class", "check": "STRUCTURE", "element": "http://example.org/alps-test/ties#Odd4", "message": "<http://example.org/alps-test/ties#Odd4>: is typed _9, which Standard PASS 1.1.0 and ALPS 0.9.0 do not define (in the namespace <http://www.i2pm.net/standard-pass-ont#>)"},
+    {"severity": "INFO", "rule": "behavior-priority", "check": "STRUCTURE", "element": "http://example.org/alps-test/ties#SBD", "message": "SubjectBehavior 'SBD': A behavior should have exactly one priority number"},
+    {"severity": "INFO", "rule": "link-target-unknown-type", "check": "LINK_TYPES", "element": "http://example.org/alps-test/ties#Clerk", "message": "Subject 'Clerk': hasStartSubject points to <http://example.org/alps-test/ties#Other1>, which has no Standard PASS or ALPS type"},
+    {"severity": "INFO", "rule": "link-target-unknown-type", "check": "LINK_TYPES", "element": "http://example.org/alps-test/ties#Clerk", "message": "Subject 'Clerk': hasStartSubject points to <http://example.org/alps-test/ties#Other2>, which has no Standard PASS or ALPS type"},
+    {"severity": "INFO", "rule": "link-target-unknown-type", "check": "LINK_TYPES", "element": "http://example.org/alps-test/ties#Clerk", "message": "Subject 'Clerk': hasStartSubject points to <http://example.org/alps-test/ties#Other3>, which has no Standard PASS or ALPS type"},
+    {"severity": "INFO", "rule": "link-target-unknown-type", "check": "LINK_TYPES", "element": "http://example.org/alps-test/ties#Model", "message": "ProcessModel 'Model': contains points to <http://example.org/alps-test/ties#Odd1>, which has no Standard PASS or ALPS type"},
+    {"severity": "INFO", "rule": "link-target-unknown-type", "check": "LINK_TYPES", "element": "http://example.org/alps-test/ties#Model", "message": "ProcessModel 'Model': contains points to <http://example.org/alps-test/ties#Odd2>, which has no Standard PASS or ALPS type"},
+    {"severity": "INFO", "rule": "link-target-unknown-type", "check": "LINK_TYPES", "element": "http://example.org/alps-test/ties#Model", "message": "ProcessModel 'Model': contains points to <http://example.org/alps-test/ties#Other1>, which has no Standard PASS or ALPS type"},
+    {"severity": "INFO", "rule": "link-target-unknown-type", "check": "LINK_TYPES", "element": "http://example.org/alps-test/ties#Model", "message": "ProcessModel 'Model': contains points to <http://example.org/alps-test/ties#Other2>, which has no Standard PASS or ALPS type"},
+    {"severity": "INFO", "rule": "link-target-unknown-type", "check": "LINK_TYPES", "element": "http://example.org/alps-test/ties#Model", "message": "ProcessModel 'Model': contains points to <http://example.org/alps-test/ties#Other3>, which has no Standard PASS or ALPS type"},
+    {"severity": "INFO", "rule": "model-without-start-subject", "check": "INTERACTION", "element": "http://example.org/alps-test/ties#Model", "message": "ProcessModel 'Model': has no start subject"}
+  ]},
+  "simulated": false,
+  "counts": {"construction": 0, "additional": 0, "runtimeChance": 0},
+  "advice": "The ontology validation found 3 error(s), so SiSi did not run: its results would not be meaningful. Fix the validation errors first, then check again.",
+  "findings": []
+}

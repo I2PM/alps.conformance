@@ -1,0 +1,13 @@
+{
+  "model": "http://example.org/alps-test/ties#Model",
+  "depth": 2,
+  "validation": null,
+  "simulated": true,
+  "counts": {"construction": 1, "additional": 2, "runtimeChance": 0},
+  "advice": "Fix the construction problems first (structure: messages of the SID that a behavior never sends or receives, missing start states, transitions without partner or message), then check again. The other findings are often consequences of them: ignore them until there are no construction problems.",
+  "findings": [
+    {"section": "CONSTRUCTION", "severity": "ERROR", "subject": "Clerk", "element": "http://example.org/alps-test/ties#Clerk", "message": "Could not find a route to an end state in SBD of: Clerk"},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "Clerk", "element": "http://example.org/alps-test/ties#Done", "message": "shape: Done not in a valid path "},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "Clerk", "element": "http://example.org/alps-test/ties#Mixed", "message": "shape: Mixed not in a valid path "}
+  ]
+}

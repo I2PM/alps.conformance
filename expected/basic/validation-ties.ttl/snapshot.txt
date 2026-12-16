@@ -1,0 +1,5 @@
+snapshot http://example.org/alps-test/ties#Model size=4 start=[]
+  subject http://example.org/alps-test/ties#Clerk kind=FULLY_SPECIFIED base=http://example.org/alps-test/ties#SBD behaviors=[http://example.org/alps-test/ties#SBD] in=[] out=[] refs=-
+    behavior http://example.org/alps-test/ties#SBD initial=http://example.org/alps-test/ties#Mixed ends=[http://example.org/alps-test/ties#Done] states=2 transitions=0
+      state http://example.org/alps-test/ties#Done containing=- inner=[] initialInner=- out=[] in=[]
+      state http://example.org/alps-test/ties#Mixed containing=- inner=[] initialInner=- out=[] in=[]

@@ -1,0 +1,4 @@
+section;severity;subject;element;message
+CONSTRUCTION;ERROR;Clerk;http://example.org/alps-test/ties#Clerk;Could not find a route to an end state in SBD of: Clerk
+ADDITIONAL;WARNING;Clerk;http://example.org/alps-test/ties#Done;shape: Done not in a valid path 
+ADDITIONAL;WARNING;Clerk;http://example.org/alps-test/ties#Mixed;shape: Mixed not in a valid path 

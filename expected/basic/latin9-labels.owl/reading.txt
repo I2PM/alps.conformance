@@ -1,0 +1,1 @@
+model http://example.org/models/latin9#Model "Preis € ŠšŽžŒœŸ äöüß"

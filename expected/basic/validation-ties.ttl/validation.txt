@@ -1,0 +1,18 @@
+ERROR disjoint-types http://example.org/alps-test/ties#Mixed | State 'Mixed': is both DoState and ReceiveState, which the ontology declares disjoint
+ERROR disjoint-types http://example.org/alps-test/ties#Mixed | State 'Mixed': is both DoState and SendState, which the ontology declares disjoint
+ERROR disjoint-types http://example.org/alps-test/ties#Mixed | State 'Mixed': is both ReceiveState and SendState, which the ontology declares disjoint
+WARNING state-dead-end http://example.org/alps-test/ties#Mixed | State 'Mixed': has no outgoing transition and is not an end state
+WARNING state-unreachable http://example.org/alps-test/ties#Done | State 'Done': cannot be reached from the initial state of its behavior
+WARNING unknown-class http://example.org/alps-test/ties#Odd3 | <http://example.org/alps-test/ties#Odd3>: is typed ÜberSubject, which Standard PASS 1.1.0 and ALPS 0.9.0 do not define (in the namespace <http://www.imi.kit.edu/abstract-pass-ont#>)
+WARNING unknown-class http://example.org/alps-test/ties#Odd4 | <http://example.org/alps-test/ties#Odd4>: is typed Sub-ject.v2, which Standard PASS 1.1.0 and ALPS 0.9.0 do not define (in the namespace <http://www.i2pm.net/standard-pass-ont#>)
+WARNING unknown-class http://example.org/alps-test/ties#Odd4 | <http://example.org/alps-test/ties#Odd4>: is typed _9, which Standard PASS 1.1.0 and ALPS 0.9.0 do not define (in the namespace <http://www.i2pm.net/standard-pass-ont#>)
+INFO behavior-priority http://example.org/alps-test/ties#SBD | SubjectBehavior 'SBD': A behavior should have exactly one priority number
+INFO link-target-unknown-type http://example.org/alps-test/ties#Clerk | Subject 'Clerk': hasStartSubject points to <http://example.org/alps-test/ties#Other1>, which has no Standard PASS or ALPS type
+INFO link-target-unknown-type http://example.org/alps-test/ties#Clerk | Subject 'Clerk': hasStartSubject points to <http://example.org/alps-test/ties#Other2>, which has no Standard PASS or ALPS type
+INFO link-target-unknown-type http://example.org/alps-test/ties#Clerk | Subject 'Clerk': hasStartSubject points to <http://example.org/alps-test/ties#Other3>, which has no Standard PASS or ALPS type
+INFO link-target-unknown-type http://example.org/alps-test/ties#Model | ProcessModel 'Model': contains points to <http://example.org/alps-test/ties#Odd1>, which has no Standard PASS or ALPS type
+INFO link-target-unknown-type http://example.org/alps-test/ties#Model | ProcessModel 'Model': contains points to <http://example.org/alps-test/ties#Odd2>, which has no Standard PASS or ALPS type
+INFO link-target-unknown-type http://example.org/alps-test/ties#Model | ProcessModel 'Model': contains points to <http://example.org/alps-test/ties#Other1>, which has no Standard PASS or ALPS type
+INFO link-target-unknown-type http://example.org/alps-test/ties#Model | ProcessModel 'Model': contains points to <http://example.org/alps-test/ties#Other2>, which has no Standard PASS or ALPS type
+INFO link-target-unknown-type http://example.org/alps-test/ties#Model | ProcessModel 'Model': contains points to <http://example.org/alps-test/ties#Other3>, which has no Standard PASS or ALPS type
+INFO model-without-start-subject http://example.org/alps-test/ties#Model | ProcessModel 'Model': has no start subject

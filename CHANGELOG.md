@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## 1.0.0 (2026-12-16)
 
 The first release, for alps.java.api and alps-sisi 1.1.1 and the libraries in Python, TypeScript, .NET and Rust of
 the same version.

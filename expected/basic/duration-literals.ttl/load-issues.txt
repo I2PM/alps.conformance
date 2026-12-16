@@ -11,5 +11,5 @@ LITERAL_INVALID 66 1 | line 66: invalid value "PT1.S" for xsd:dayTimeDuration in
 LITERAL_INVALID 72 1 | line 72: invalid value "P2147483648M" for xsd:yearMonthDuration in value20 of <http://example.org/alps-test/durations#Values>
 LITERAL_INVALID 75 1 | line 75: invalid value "P2D" for xsd:yearMonthDuration in value21 of <http://example.org/alps-test/durations#Values>
 LITERAL_INVALID 81 1 | line 81: invalid value " PT1H" for xsd:dayTimeDuration in value23 of <http://example.org/alps-test/durations#Values>
-LITERAL_INVALID 84 1 | line 84: invalid value "PT1H" for xsd:duration in value24 of <http://example.org/alps-test/durations#Values>
+LITERAL_INVALID 84 1 | line 84: invalid value "PT1H " for xsd:duration in value24 of <http://example.org/alps-test/durations#Values>
 LITERAL_INVALID 87 1 | line 87: invalid value "PT١H" for xsd:dayTimeDuration in value25 of <http://example.org/alps-test/durations#Values>

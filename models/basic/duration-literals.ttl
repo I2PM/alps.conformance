@@ -80,8 +80,8 @@
 # an em space (written as it is) is no white space here
 :Values :value23 " PT1H"^^xsd:dayTimeDuration .
 
-# a vertical tab (written as it is) neither
-:Values :value24 "PT1H"^^xsd:duration .
+# a no-break space (written as it is) neither
+:Values :value24 "PT1H "^^xsd:duration .
 
 # ASCII digits only (an Arabic-Indic one, written as it is)
 :Values :value25 "PT١H"^^xsd:dayTimeDuration .

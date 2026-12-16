@@ -1,0 +1,38 @@
+# The expected results must be what the reference gives: build alps.java.api and alps-sisi, run the generator, and
+# check that nothing in expected/ changes.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: alps.conformance
+      - uses: actions/checkout@v4
+        with:
+          repository: I2PM/alps.java.api
+          path: alps.java.api
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Build alps.java.api and alps-sisi
+        working-directory: alps.java.api
+        run: |
+          ./mvnw -B -q -N install -DskipTests
+          cd sisi && ../mvnw -B -q install -DskipTests
+      - name: Generate the expected results
+        working-directory: alps.conformance
+        run: |
+          API=$(ls ../alps.java.api/target/alps-java-api-*-all.jar)
+          SISI=$(ls ../alps.java.api/sisi/target/alps-sisi-*.jar | grep -v -- -cli)
+          java -cp "$API:$SISI" generator/Generate.java .
+      - name: No change
+        working-directory: alps.conformance
+        run: git status --porcelain && test -z "$(git status --porcelain)"

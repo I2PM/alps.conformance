@@ -1,3 +1,3 @@
 section;severity;subject;element;message
-CONSTRUCTION;WARNING;tagged ZZ;http://example.org/alps-test/langs#Case1;Warning! No SBD page found for subject: tagged ZZ
+CONSTRUCTION;WARNING;tagged de;http://example.org/alps-test/langs#Case1;Warning! No SBD page found for subject: tagged de
 CONSTRUCTION;WARNING;tagged de-at;http://example.org/alps-test/langs#Case2;Warning! No SBD page found for subject: tagged de-at

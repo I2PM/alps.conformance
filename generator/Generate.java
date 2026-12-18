@@ -236,7 +236,13 @@ public class Generate {
                         b.createTransition(str(step, "id"), source, target);
                     }
                 }
-                case "set_priority" -> ((ModelLayer) el.apply("element")).setPriority(step.get("value").getAsInt());
+                case "set_priority" -> {
+                    PassElement e = el.apply("element");
+                    int value = step.get("value").getAsInt();
+                    if (e instanceof ModelLayer l) l.setPriority(value);
+                    else if (e instanceof SubjectBehavior b) b.setPriority(value);
+                    else ((Transition) e).setPriority(value);
+                }
                 case "set_start_subject" -> ((Subject) el.apply("element")).setStartSubject(bool(step));
                 case "set_maximum_instances" ->
                         ((Subject) el.apply("element")).setMaximumInstances(step.get("value").getAsInt());

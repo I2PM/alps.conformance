@@ -5,6 +5,8 @@
 - The expected files check the order of lists: lists of elements are written in the order the library returns them,
   which FORMAT.md now specifies (sorted by IRI, comparing UTF-16 code units, in every library). alps.java.api used to
   return them in Jena's storage order.
+- New layers and behaviors get priority numbers (FORMAT.md, `create_layer` and `create_behavior`); `set_priority` also
+  applies to behaviors and transitions. The scenario build-order-process checks both.
 
 ## 1.0.0 (2026-12-16)
 

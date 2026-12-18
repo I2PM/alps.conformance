@@ -158,15 +158,15 @@ Elements are named by their model component ID (`element_by_id`); every element 
 | `create_document` | `base` | starts a new, empty document |
 | `load` | `file` | starts with a loaded document |
 | `create_process_model` | `id` | |
-| `create_layer` | `in` (model), `id`, `kind`? | default `STANDARD` |
+| `create_layer` | `in` (model), `id`, `kind`? | default `STANDARD`; priority: the model's highest layer priority + 1, or 1 |
 | `create_subject` | `in` (model or layer), `id`, `kind`? | default `FULLY_SPECIFIED` |
 | `create_message_specification` | `in`, `id` | |
 | `create_message_exchange` | `in`, `id`, `sender`, `receiver`, `message` | |
-| `create_base_behavior` | `subject`, `id` | |
-| `create_behavior` | `subject`, `id`, `kind` | |
+| `create_base_behavior` | `subject`, `id` | priority 1 |
+| `create_behavior` | `subject`, `id`, `kind` | priority 1 |
 | `create_state` | `behavior`, `id`, `kind` | |
 | `create_transition` | `behavior`, `id`, `source`, `target`, `kind`? | without `kind`: from the source state |
-| `set_priority` | `element` (layer), `value` | |
+| `set_priority` | `element` (layer, behavior or transition), `value` | |
 | `set_start_subject` | `element`, `value` (bool) | |
 | `set_maximum_instances` | `element`, `value` | |
 | `set_extended_subject`, `set_referenced_subject` | `element`, `target` | |

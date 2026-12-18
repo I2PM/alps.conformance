@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- The expected files check the order of lists: lists of elements are written in the order the library returns them,
+  which FORMAT.md now specifies (sorted by IRI, comparing UTF-16 code units, in every library). alps.java.api used to
+  return them in Jena's storage order.
+
 ## 1.0.0 (2026-12-16)
 
 The first release, for alps.java.api and alps-sisi 1.1.1 and the libraries in Python, TypeScript, .NET and Rust of

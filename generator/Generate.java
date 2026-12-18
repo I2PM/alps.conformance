@@ -99,7 +99,7 @@ public class Generate {
         write(out.resolve("reading.txt"), reading(doc));
         write(out.resolve("validation.txt"), validation(doc));
         List<String> snapshots = new ArrayList<>();
-        List<PassProcessModel> models = sorted(doc.processModels());
+        List<PassProcessModel> models = doc.processModels();
         for (PassProcessModel m : models) snapshots.addAll(snapshot(m));
         write(out.resolve("snapshot.txt"), snapshots);
         for (PassProcessModel m : models) {
@@ -118,24 +118,24 @@ public class Generate {
 
     static List<String> reading(PassDocument doc) {
         List<String> out = new ArrayList<>();
-        for (PassProcessModel m : sorted(doc.processModels())) {
+        for (PassProcessModel m : doc.processModels()) {
             out.add("model " + m.iri() + label(m));
-            for (ModelLayer l : sorted(m.layers())) {
+            for (ModelLayer l : m.layers()) {
                 out.add("  layer " + l.iri() + " kind=" + l.kind() + " priority=" + num(l.priority())
                         + " extends=" + iris(l.extendedLayers()));
             }
-            for (Subject s : sorted(m.subjects())) {
+            for (Subject s : m.subjects()) {
                 out.add("  subject " + s.iri() + label(s) + " kind=" + s.kind() + " start=" + s.isStartSubject()
                         + " extends=" + iri(s.extendedSubject()) + " max=" + num(s.maximumInstances()));
-                for (SubjectBehavior b : sorted(s.behaviors())) {
+                for (SubjectBehavior b : s.behaviors()) {
                     out.add("    behavior " + b.iri() + " kind=" + b.kind() + " initial=" + iri(b.initialState())
                             + " ends=" + iris(b.endStates()));
-                    for (State st : sorted(b.states())) {
+                    for (State st : b.states()) {
                         out.add("      state " + st.iri() + label(st) + " kind=" + st.kind() + " initial="
                                 + st.isInitialState() + " end=" + st.isEndState() + " out="
                                 + iris(st.outgoingTransitions()));
                     }
-                    for (Transition t : sorted(b.transitions())) {
+                    for (Transition t : b.transitions()) {
                         out.add("      transition " + t.iri() + " kind=" + t.kind() + " alps=" + t.alpsType()
                                 + " source=" + iri(t.source()) + " target=" + iri(t.target()) + " condition="
                                 + t.condition().map(c -> c.kind().toString()).orElse("-") + " message="
@@ -144,8 +144,8 @@ public class Generate {
                     }
                 }
             }
-            for (MessageSpecification ms : sorted(m.messageSpecifications())) out.add("  message " + ms.iri() + label(ms));
-            for (MessageExchange x : sorted(m.messageExchanges())) {
+            for (MessageSpecification ms : m.messageSpecifications()) out.add("  message " + ms.iri() + label(ms));
+            for (MessageExchange x : m.messageExchanges()) {
                 out.add("  exchange " + x.iri() + " sender=" + iri(x.sender()) + " receiver=" + iri(x.receiver())
                         + " message=" + iri(x.messageType()));
             }
@@ -312,10 +312,6 @@ public class Generate {
         return text;
     }
 
-    static <T extends PassElement> List<T> sorted(List<T> list) {
-        return list.stream().sorted(Comparator.comparing(PassElement::iri)).toList();
-    }
-
     static String label(PassElement e) {
         return e.label().map(l -> " \"" + oneLine(l) + "\"").orElse("");
     }
@@ -325,7 +321,7 @@ public class Generate {
     }
 
     static String iris(List<? extends PassElement> list) {
-        return "[" + String.join(",", list.stream().map(PassElement::iri).sorted().toList()) + "]";
+        return "[" + String.join(",", list.stream().map(PassElement::iri).toList()) + "]";
     }
 
     static String snap(Optional<? extends ElementSnapshot> e) {
@@ -333,7 +329,7 @@ public class Generate {
     }
 
     static String snaps(List<? extends ElementSnapshot> list) {
-        return "[" + String.join(",", list.stream().map(ElementSnapshot::iri).sorted().toList()) + "]";
+        return "[" + String.join(",", list.stream().map(ElementSnapshot::iri).toList()) + "]";
     }
 
     static String num(OptionalInt n) {

@@ -1,13 +1,17 @@
 # Format of the expected results
 
 All text files are UTF-8 with LF line endings and a final line break; an empty file means "nothing". IRIs are
-written in full. Lists of IRIs are written `[iri1,iri2]`, sorted by plain string comparison, without spaces; an
-absent value is `-`. Booleans are `true`/`false`. Kinds are the names of the libraries' enums (`FULLY_SPECIFIED`,
+written in full. Lists of elements are written `[iri1,iri2]`, without spaces, in the order the library returns them;
+an absent value is `-`. Booleans are `true`/`false`. Kinds are the names of the libraries' enums (`FULLY_SPECIFIED`,
 `SEND`, `BASE`, ...), which are the same in every language. A label is written after the IRI as ` "label"` (a space,
 then the label in double quotes, line breaks replaced by spaces) and left out when the element has none; the label
 is the one the libraries' `label` returns (English, else untagged, else any; from `hasModelComponentLabel`).
 
-Elements are always visited sorted by IRI.
+Elements are visited in the order the library's lists give them. In every library, a list of elements (the states of
+a behavior, the outgoing transitions of a state, the subjects of a model, ...) is sorted by IRI, comparing UTF-16 code
+units (Java's `String.compareTo`), and has no duplicates; where one element is asked for (a transition's source, a
+behavior's initial state) and the document states several, it is the first of that order. The expected files check
+this order.
 
 ## `expected/<model path>/` — one folder per file in `models/`
 

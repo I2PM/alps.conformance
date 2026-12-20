@@ -1,0 +1,125 @@
+@prefix : <http://example.org/alps-test/order-process#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:BaseLayer pass:belongsTo :OrderProcess .
+:BaseLayer pass:contains :Customer .
+:BaseLayer pass:contains :OrderMessage .
+:BaseLayer pass:contains :SBD_Customer .
+:BaseLayer pass:hasModelComponentID "BaseLayer" .
+:BaseLayer pass:hasModelComponentLabel "Base layer"@en .
+:BaseLayer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:BaseLayer pass:isReferencedBy :GuardLayer .
+:BaseLayer alps:isExtendedBy :GuardLayer .
+:BaseLayer a alps:ModelLayer .
+:BaseLayer a owl:NamedIndividual .
+
+:C_Done pass:belongsTo :SBD_Customer .
+:C_Done pass:hasIncomingTransition :C_T1 .
+:C_Done pass:hasModelComponentID "C_Done" .
+:C_Done pass:hasModelComponentLabel "Done"@en .
+:C_Done a pass:DoState .
+:C_Done a pass:EndState .
+:C_Done a owl:NamedIndividual .
+
+:C_SendOrder pass:belongsTo :SBD_Customer .
+:C_SendOrder pass:hasModelComponentID "C_SendOrder" .
+:C_SendOrder pass:hasModelComponentLabel "Send order"@en .
+:C_SendOrder pass:hasOutgoingTransition :C_T1 .
+:C_SendOrder pass:isInitialStateOf :SBD_Customer .
+:C_SendOrder a pass:InitialStateOfBehavior .
+:C_SendOrder a pass:SendState .
+:C_SendOrder a owl:NamedIndividual .
+
+:C_T1 pass:belongsTo :SBD_Customer .
+:C_T1 pass:hasModelComponentID "C_T1" .
+:C_T1 pass:hasSourceState :C_SendOrder .
+:C_T1 pass:hasTargetState :C_Done .
+:C_T1 pass:hasTransitionCondition :C_T1_Condition .
+:C_T1 a pass:SendTransition .
+:C_T1 a owl:NamedIndividual .
+
+:C_T1_Condition pass:belongsTo :SBD_Customer .
+:C_T1_Condition pass:hasModelComponentID "C_T1_Condition" .
+:C_T1_Condition pass:requiresSendingOfMessage :OrderMessage .
+:C_T1_Condition a pass:SendTransitionCondition .
+:C_T1_Condition a owl:NamedIndividual .
+
+:Customer pass:belongsTo :BaseLayer .
+:Customer pass:contains :SBD_Customer .
+:Customer pass:containsBaseBehavior :SBD_Customer .
+:Customer pass:containsBehavior :SBD_Customer .
+:Customer pass:hasMaximumSubjectInstanceRestriction "1"^^xsd:nonNegativeInteger .
+:Customer pass:hasModelComponentID "Customer" .
+:Customer pass:hasModelComponentLabel "Customer"@en .
+:Customer a pass:FullySpecifiedSubject .
+:Customer a pass:StartSubject .
+:Customer a owl:NamedIndividual .
+
+:GuardLayer pass:belongsTo :OrderProcess .
+:GuardLayer pass:contains :Shop_Audit .
+:GuardLayer pass:contains :Shop_Guard .
+:GuardLayer pass:hasModelComponentID "GuardLayer" .
+:GuardLayer pass:hasModelComponentLabel "Guard layer"@en .
+:GuardLayer pass:hasPriorityNumber "2"^^xsd:positiveInteger .
+:GuardLayer pass:references :BaseLayer .
+:GuardLayer alps:extends :BaseLayer .
+:GuardLayer a alps:ModelLayer .
+:GuardLayer a owl:NamedIndividual .
+
+:OrderMessage pass:belongsTo :BaseLayer .
+:OrderMessage pass:contains :OrderPayload .
+:OrderMessage pass:containsPayloadDescription :OrderPayload .
+:OrderMessage pass:hasModelComponentID "OrderMessage" .
+:OrderMessage pass:hasModelComponentLabel "Order"@en .
+:OrderMessage a pass:MessageSpecification .
+:OrderMessage a owl:NamedIndividual .
+
+:OrderPayload pass:belongsTo :OrderMessage .
+:OrderPayload pass:hasModelComponentID "OrderPayload" .
+:OrderPayload a :OrderPayloadDefinition .
+:OrderPayload a owl:NamedIndividual .
+
+:OrderPayloadDefinition a owl:Class .
+:OrderPayloadDefinition rdfs:subClassOf pass:PayloadDataObjectDefinition .
+
+:OrderProcess pass:contains :BaseLayer .
+:OrderProcess pass:contains :GuardLayer .
+:OrderProcess pass:hasModelComponentID "OrderProcess" .
+:OrderProcess pass:hasModelComponentLabel "Bestellprozess"@de .
+:OrderProcess pass:hasModelComponentLabel "Order process"@en .
+:OrderProcess pass:hasStartSubject :Customer .
+:OrderProcess a pass:PASSProcessModel .
+:OrderProcess a owl:NamedIndividual .
+
+:SBD_Customer pass:belongsTo :BaseLayer .
+:SBD_Customer pass:belongsTo :Customer .
+:SBD_Customer pass:contains :C_Done .
+:SBD_Customer pass:contains :C_SendOrder .
+:SBD_Customer pass:contains :C_T1 .
+:SBD_Customer pass:contains :C_T1_Condition .
+:SBD_Customer pass:hasInitialState :C_SendOrder .
+:SBD_Customer pass:hasModelComponentID "SBD_Customer" .
+:SBD_Customer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Customer pass:isBaseBehaviorOf :Customer .
+:SBD_Customer a pass:SubjectBehavior .
+:SBD_Customer a owl:NamedIndividual .
+
+:Shop_Audit pass:belongsTo :GuardLayer .
+:Shop_Audit pass:hasModelComponentID "Shop_Audit" .
+:Shop_Audit a <http://example.org/other-tool#AuditNote> .
+:Shop_Audit a owl:NamedIndividual .
+:Shop_Audit rdfs:comment "Produced by another tool; the library must keep it untouched." .
+
+:Shop_Guard pass:belongsTo :GuardLayer .
+:Shop_Guard pass:hasModelComponentID "Shop_Guard" .
+:Shop_Guard a alps:GuardExtension .
+:Shop_Guard a owl:NamedIndividual .
+
+<http://example.org/alps-test/order-process> a owl:Ontology .
+<http://example.org/alps-test/order-process> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/alps-test/order-process> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

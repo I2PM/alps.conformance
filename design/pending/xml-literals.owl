@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<!DOCTYPE rdf:RDF [ <!ENTITY e "ent&amp;ity"> ]>
+<!-- XML literals (rdf:parseType="Literal") in the form Jena gives them: declarations where used, no empty default
+     namespace, sorted attributes, escaping, comments, processing instructions, CDATA, entities. Collected while
+     porting the canonical form to C# (Jena 6.3). The canonical.ttl of this model shows the exact values. -->
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:x="http://x/#" xmlns:y="http://y/#" xmlns:a="http://z/#" xmlns:z="http://a/#" xmlns="http://d/#">
+ <rdf:Description rdf:about="http://s">
+  <x:p01 rdf:parseType="Literal">
+			<responseObjects xmlns="">
+				<a/>
+			</responseObjects>
+		</x:p01>
+  <x:p02 rdf:parseType="Literal"><b z="1" a="2" y:c="3" x:d="4">t &amp; &lt; &gt; " ' &#13; &#9; &e; <![CDATA[<cd>&]]></b></x:p02>
+  <x:p03 rdf:parseType="Literal"><!-- comment --><?pi data?>text<y:q/></x:p03>
+  <x:p04 rdf:parseType="Literal"><c attr="a&quot;b&lt;c&#9;d&#10;e&gt;"/></x:p04>
+  <x:p05 rdf:parseType="Literal">plain only</x:p05>
+  <x:p06 rdf:parseType="Literal"><d xmlns:u="http://u/#" xmlns:v="http://v/#" u:a="1"><v:e/></d></x:p06>
+  <x:p07 rdf:parseType="Literal"></x:p07>
+  <x:p08 rdf:parseType="Literal"><e xml:lang="en">x</e></x:p08>
+  <x:p09 rdf:parseType="Literal"/>
+  <x:q01 rdf:parseType="Literal"><b z:k="1" a:k="2" m="3" a:b="4"/></x:q01>
+  <x:q02 rdf:parseType="Literal"><p><c xmlns=""><d/></c><e/></p></x:q02>
+  <x:q03 rdf:parseType="Literal"><p xmlns:y="http://y/#" y:z="1" xml:space="preserve" a:w="1"><y:c xml:lang="en"/></p></x:q03>
+  <x:q04 rdf:parseType="Literal"><?pi?><?pj   data  x ?><f>&#x1F600;é&#xA0;&#x85;&#x7F;]]&gt;</f></x:q04>
+  <x:q05 rdf:parseType="Literal"><a:g><a:h a:i="1"/><z:j/></a:g></x:q05>
+  <x:q06 rdf:parseType="Literal"><g xmlns="http://d/#"><h xmlns="http://e/#"/></g></x:q06>
+  <x:q07 rdf:parseType="Literal">  <h xmlns="" a="x	y
+z"/>   </x:q07>
+  <x:q08 rdf:parseType="Literal"><x:own/></x:q08>
+  <x:s01 rdf:parseType="Literal"><f a="&#13;&amp;'&#x85;é&gt;" b='"'/><!--  c &amp; < --></x:s01>
+  <x:s02 rdf:parseType="Literal"><x:f x:a="1" xmlns:x="http://other/#"/></x:s02>
+  <x:s03 rdf:parseType="Literal"><e xmlns:k="http://k/#"><k:f xmlns:k="http://k2/#"><k:g/></k:f></e></x:s03>
+  <x:u01 rdf:parseType="Literal"><p xmlns="http://d/#"><c xmlns=""><d xmlns="http://d/#"/></c></p></x:u01>
+  <x:u02 rdf:parseType="Literal"><x:p x:a="1" a="&lt;&#9;"/></x:u02>
+  <x:u03 rdf:parseType="Literal"><a xmlns="http://a&amp;&quot;b/#"/></x:u03>
+  <x:u04 rdf:parseType="Literal"><n><x:m rdf:parseType="Literal"><o/></x:m></n></x:u04>
+  <x:u05 rdf:datatype="http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral">&lt;not parsed/&gt;</x:u05>
+ </rdf:Description>
+</rdf:RDF>

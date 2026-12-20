@@ -1,0 +1,99 @@
+@prefix : <http://example.org/sisi-test#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:A pass:belongsTo :SBD_Clerk .
+:A pass:hasModelComponentID "A" .
+:A pass:hasOutgoingTransition :Done .
+:A pass:hasOutgoingTransition :TooLong .
+:A pass:isInitialStateOf :SBD_Clerk .
+:A alps:hasSimpleSimDurationDeviation "PT30M"^^xsd:dayTimeDuration .
+:A alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+:A a pass:DoState .
+:A a pass:InitialStateOfBehavior .
+:A a owl:NamedIndividual .
+
+:Clerk pass:belongsTo :Layer .
+:Clerk pass:belongsTo :Model .
+:Clerk pass:contains :SBD_Clerk .
+:Clerk pass:containsBaseBehavior :SBD_Clerk .
+:Clerk pass:containsBehavior :SBD_Clerk .
+:Clerk pass:hasModelComponentID "Clerk" .
+:Clerk a pass:FullySpecifiedSubject .
+:Clerk a owl:NamedIndividual .
+
+:Done pass:belongsTo :SBD_Clerk .
+:Done pass:hasModelComponentID "Done" .
+:Done pass:hasSourceState :A .
+:Done pass:hasTargetState :Ok .
+:Done a pass:DoTransition .
+:Done a owl:NamedIndividual .
+
+:Late pass:belongsTo :SBD_Clerk .
+:Late pass:hasIncomingTransition :TooLong .
+:Late pass:hasModelComponentID "Late" .
+:Late pass:isEndStateOf :SBD_Clerk .
+:Late a pass:DoState .
+:Late a pass:EndState .
+:Late a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Clerk .
+:Layer pass:contains :SBD_Clerk .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:Model pass:contains :Clerk .
+:Model pass:contains :Layer .
+:Model pass:contains :SBD_Clerk .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:Ok pass:belongsTo :SBD_Clerk .
+:Ok pass:hasIncomingTransition :Done .
+:Ok pass:hasModelComponentID "Ok" .
+:Ok pass:isEndStateOf :SBD_Clerk .
+:Ok a pass:DoState .
+:Ok a pass:EndState .
+:Ok a owl:NamedIndividual .
+
+:SBD_Clerk pass:belongsTo :Clerk .
+:SBD_Clerk pass:belongsTo :Layer .
+:SBD_Clerk pass:belongsTo :Model .
+:SBD_Clerk pass:contains :A .
+:SBD_Clerk pass:contains :Done .
+:SBD_Clerk pass:contains :Late .
+:SBD_Clerk pass:contains :Ok .
+:SBD_Clerk pass:contains :TooLong .
+:SBD_Clerk pass:contains :TooLong_condition .
+:SBD_Clerk pass:hasEndState :Late .
+:SBD_Clerk pass:hasEndState :Ok .
+:SBD_Clerk pass:hasInitialState :A .
+:SBD_Clerk pass:hasModelComponentID "SBD_Clerk" .
+:SBD_Clerk pass:isBaseBehaviorOf :Clerk .
+:SBD_Clerk a pass:SubjectBaseBehavior .
+:SBD_Clerk a owl:NamedIndividual .
+
+:TooLong pass:belongsTo :SBD_Clerk .
+:TooLong pass:hasModelComponentID "TooLong" .
+:TooLong pass:hasSourceState :A .
+:TooLong pass:hasTargetState :Late .
+:TooLong pass:hasTransitionCondition :TooLong_condition .
+:TooLong a pass:DayTimeTimerTransition .
+:TooLong a owl:NamedIndividual .
+
+:TooLong_condition pass:belongsTo :SBD_Clerk .
+:TooLong_condition pass:hasDayTimeDurationTimeOutTime "PT2H"^^xsd:dayTimeDuration .
+:TooLong_condition pass:hasModelComponentID "TooLong_condition" .
+:TooLong_condition a pass:DayTimeTimerTransitionCondition .
+:TooLong_condition a owl:NamedIndividual .
+
+<http://example.org/sisi-test> a owl:Ontology .
+<http://example.org/sisi-test> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-test> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

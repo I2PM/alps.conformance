@@ -1,0 +1,19 @@
+@prefix : <http://example.org/models/latin1#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Kasse pass:belongsTo :Model .
+:Kasse pass:hasModelComponentID "Kasse" .
+:Kasse pass:hasModelComponentLabel "Kasse  5  Straße"@de .
+:Kasse a pass:FullySpecifiedSubject .
+
+:Model pass:contains :Kasse .
+:Model pass:hasModelComponentID "Model" .
+:Model pass:hasModelComponentLabel "Grüße aus Köln"@de .
+:Model a pass:PASSProcessModel .
+
+<http://example.org/models/latin1> a owl:Ontology .

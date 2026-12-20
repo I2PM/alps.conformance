@@ -1,0 +1,261 @@
+@prefix : <http://example.org/sisi-communication#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Answer pass:belongsTo :Layer .
+:Answer pass:belongsTo :Model .
+:Answer pass:hasModelComponentID "Answer" .
+:Answer alps:hasSimpleSimTransmissionDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+:Answer a pass:MessageSpecification .
+:Answer a owl:NamedIndividual .
+
+:AnswerReceived pass:belongsTo :SBD_Customer .
+:AnswerReceived pass:hasModelComponentID "AnswerReceived" .
+:AnswerReceived pass:hasSourceState :WaitForAnswer .
+:AnswerReceived pass:hasTargetState :Done .
+:AnswerReceived pass:hasTransitionCondition :AnswerReceived_condition .
+:AnswerReceived a pass:ReceiveTransition .
+:AnswerReceived a owl:NamedIndividual .
+
+:AnswerReceived_condition pass:belongsTo :SBD_Customer .
+:AnswerReceived_condition pass:hasModelComponentID "AnswerReceived_condition" .
+:AnswerReceived_condition pass:requiresMessageSentFrom :Shop .
+:AnswerReceived_condition pass:requiresPerformedMessageExchange :Answer_from_Shop_to_Customer .
+:AnswerReceived_condition pass:requiresReceptionOfMessage :Answer .
+:AnswerReceived_condition a pass:ReceiveTransitionCondition .
+:AnswerReceived_condition a owl:NamedIndividual .
+
+:AnswerSent pass:belongsTo :SBD_Shop .
+:AnswerSent pass:hasModelComponentID "AnswerSent" .
+:AnswerSent pass:hasSourceState :SendAnswer .
+:AnswerSent pass:hasTargetState :End .
+:AnswerSent pass:hasTransitionCondition :AnswerSent_condition .
+:AnswerSent a pass:SendTransition .
+:AnswerSent a owl:NamedIndividual .
+
+:AnswerSent_condition pass:belongsTo :SBD_Shop .
+:AnswerSent_condition pass:hasModelComponentID "AnswerSent_condition" .
+:AnswerSent_condition pass:requiresMessageSentTo :Customer .
+:AnswerSent_condition pass:requiresPerformedMessageExchange :Answer_from_Shop_to_Customer .
+:AnswerSent_condition pass:requiresSendingOfMessage :Answer .
+:AnswerSent_condition a pass:SendTransitionCondition .
+:AnswerSent_condition a owl:NamedIndividual .
+
+:Answer_from_Shop_to_Customer pass:belongsTo :Layer .
+:Answer_from_Shop_to_Customer pass:belongsTo :Model .
+:Answer_from_Shop_to_Customer pass:hasCorrespondent :Customer .
+:Answer_from_Shop_to_Customer pass:hasCorrespondent :Shop .
+:Answer_from_Shop_to_Customer pass:hasMessageType :Answer .
+:Answer_from_Shop_to_Customer pass:hasModelComponentID "Answer_from_Shop_to_Customer" .
+:Answer_from_Shop_to_Customer pass:hasReceiver :Customer .
+:Answer_from_Shop_to_Customer pass:hasSender :Shop .
+:Answer_from_Shop_to_Customer a pass:MessageExchange .
+:Answer_from_Shop_to_Customer a owl:NamedIndividual .
+
+:Customer pass:belongsTo :Layer .
+:Customer pass:belongsTo :Model .
+:Customer pass:contains :SBD_Customer .
+:Customer pass:containsBaseBehavior :SBD_Customer .
+:Customer pass:containsBehavior :SBD_Customer .
+:Customer pass:hasIncomingMessageExchange :Answer_from_Shop_to_Customer .
+:Customer pass:hasMessageExchange :Answer_from_Shop_to_Customer .
+:Customer pass:hasMessageExchange :Order_from_Customer_to_Shop .
+:Customer pass:hasModelComponentID "Customer" .
+:Customer pass:hasOutgoingMessageExchange :Order_from_Customer_to_Shop .
+:Customer a pass:FullySpecifiedSubject .
+:Customer a owl:NamedIndividual .
+
+:Done pass:belongsTo :SBD_Customer .
+:Done pass:hasIncomingTransition :AnswerReceived .
+:Done pass:hasModelComponentID "Done" .
+:Done pass:isEndStateOf :SBD_Customer .
+:Done a pass:DoState .
+:Done a pass:EndState .
+:Done a owl:NamedIndividual .
+
+:End pass:belongsTo :SBD_Shop .
+:End pass:hasIncomingTransition :AnswerSent .
+:End pass:hasModelComponentID "End" .
+:End pass:isEndStateOf :SBD_Shop .
+:End a pass:DoState .
+:End a pass:EndState .
+:End a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Answer .
+:Layer pass:contains :Answer_from_Shop_to_Customer .
+:Layer pass:contains :Customer .
+:Layer pass:contains :Order .
+:Layer pass:contains :Order_from_Customer_to_Shop .
+:Layer pass:contains :SBD_Customer .
+:Layer pass:contains :SBD_Shop .
+:Layer pass:contains :Shop .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:Model pass:contains :Answer .
+:Model pass:contains :Answer_from_Shop_to_Customer .
+:Model pass:contains :Customer .
+:Model pass:contains :Layer .
+:Model pass:contains :Order .
+:Model pass:contains :Order_from_Customer_to_Shop .
+:Model pass:contains :SBD_Customer .
+:Model pass:contains :SBD_Shop .
+:Model pass:contains :Shop .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:Order pass:belongsTo :Layer .
+:Order pass:belongsTo :Model .
+:Order pass:hasModelComponentID "Order" .
+:Order a pass:MessageSpecification .
+:Order a owl:NamedIndividual .
+
+:OrderReceived pass:belongsTo :SBD_Shop .
+:OrderReceived pass:hasModelComponentID "OrderReceived" .
+:OrderReceived pass:hasSourceState :ReceiveOrder .
+:OrderReceived pass:hasTargetState :Process .
+:OrderReceived pass:hasTransitionCondition :OrderReceived_condition .
+:OrderReceived a pass:ReceiveTransition .
+:OrderReceived a owl:NamedIndividual .
+
+:OrderReceived_condition pass:belongsTo :SBD_Shop .
+:OrderReceived_condition pass:hasModelComponentID "OrderReceived_condition" .
+:OrderReceived_condition pass:requiresMessageSentFrom :Customer .
+:OrderReceived_condition pass:requiresPerformedMessageExchange :Order_from_Customer_to_Shop .
+:OrderReceived_condition pass:requiresReceptionOfMessage :Order .
+:OrderReceived_condition a pass:ReceiveTransitionCondition .
+:OrderReceived_condition a owl:NamedIndividual .
+
+:OrderSent pass:belongsTo :SBD_Customer .
+:OrderSent pass:hasModelComponentID "OrderSent" .
+:OrderSent pass:hasSourceState :SendOrder .
+:OrderSent pass:hasTargetState :WaitForAnswer .
+:OrderSent pass:hasTransitionCondition :OrderSent_condition .
+:OrderSent a pass:SendTransition .
+:OrderSent a owl:NamedIndividual .
+
+:OrderSent_condition pass:belongsTo :SBD_Customer .
+:OrderSent_condition pass:hasModelComponentID "OrderSent_condition" .
+:OrderSent_condition pass:requiresMessageSentTo :Shop .
+:OrderSent_condition pass:requiresPerformedMessageExchange :Order_from_Customer_to_Shop .
+:OrderSent_condition pass:requiresSendingOfMessage :Order .
+:OrderSent_condition a pass:SendTransitionCondition .
+:OrderSent_condition a owl:NamedIndividual .
+
+:Order_from_Customer_to_Shop pass:belongsTo :Layer .
+:Order_from_Customer_to_Shop pass:belongsTo :Model .
+:Order_from_Customer_to_Shop pass:hasCorrespondent :Customer .
+:Order_from_Customer_to_Shop pass:hasCorrespondent :Shop .
+:Order_from_Customer_to_Shop pass:hasMessageType :Order .
+:Order_from_Customer_to_Shop pass:hasModelComponentID "Order_from_Customer_to_Shop" .
+:Order_from_Customer_to_Shop pass:hasReceiver :Shop .
+:Order_from_Customer_to_Shop pass:hasSender :Customer .
+:Order_from_Customer_to_Shop a pass:MessageExchange .
+:Order_from_Customer_to_Shop a owl:NamedIndividual .
+
+:Process pass:belongsTo :SBD_Shop .
+:Process pass:hasIncomingTransition :OrderReceived .
+:Process pass:hasModelComponentID "Process" .
+:Process pass:hasOutgoingTransition :Processed .
+:Process alps:hasSimpleSimDurationMeanValue "PT2H"^^xsd:dayTimeDuration .
+:Process a pass:DoState .
+:Process a owl:NamedIndividual .
+
+:Processed pass:belongsTo :SBD_Shop .
+:Processed pass:hasModelComponentID "Processed" .
+:Processed pass:hasSourceState :Process .
+:Processed pass:hasTargetState :SendAnswer .
+:Processed a pass:DoTransition .
+:Processed a owl:NamedIndividual .
+
+:ReceiveOrder pass:belongsTo :SBD_Shop .
+:ReceiveOrder pass:hasModelComponentID "ReceiveOrder" .
+:ReceiveOrder pass:hasOutgoingTransition :OrderReceived .
+:ReceiveOrder pass:isInitialStateOf :SBD_Shop .
+:ReceiveOrder a pass:InitialStateOfBehavior .
+:ReceiveOrder a pass:ReceiveState .
+:ReceiveOrder a owl:NamedIndividual .
+
+:SBD_Customer pass:belongsTo :Customer .
+:SBD_Customer pass:belongsTo :Layer .
+:SBD_Customer pass:belongsTo :Model .
+:SBD_Customer pass:contains :AnswerReceived .
+:SBD_Customer pass:contains :AnswerReceived_condition .
+:SBD_Customer pass:contains :Done .
+:SBD_Customer pass:contains :OrderSent .
+:SBD_Customer pass:contains :OrderSent_condition .
+:SBD_Customer pass:contains :SendOrder .
+:SBD_Customer pass:contains :WaitForAnswer .
+:SBD_Customer pass:hasEndState :Done .
+:SBD_Customer pass:hasInitialState :SendOrder .
+:SBD_Customer pass:hasModelComponentID "SBD_Customer" .
+:SBD_Customer pass:isBaseBehaviorOf :Customer .
+:SBD_Customer a pass:SubjectBaseBehavior .
+:SBD_Customer a owl:NamedIndividual .
+
+:SBD_Shop pass:belongsTo :Layer .
+:SBD_Shop pass:belongsTo :Model .
+:SBD_Shop pass:belongsTo :Shop .
+:SBD_Shop pass:contains :AnswerSent .
+:SBD_Shop pass:contains :AnswerSent_condition .
+:SBD_Shop pass:contains :End .
+:SBD_Shop pass:contains :OrderReceived .
+:SBD_Shop pass:contains :OrderReceived_condition .
+:SBD_Shop pass:contains :Process .
+:SBD_Shop pass:contains :Processed .
+:SBD_Shop pass:contains :ReceiveOrder .
+:SBD_Shop pass:contains :SendAnswer .
+:SBD_Shop pass:hasEndState :End .
+:SBD_Shop pass:hasInitialState :ReceiveOrder .
+:SBD_Shop pass:hasModelComponentID "SBD_Shop" .
+:SBD_Shop pass:isBaseBehaviorOf :Shop .
+:SBD_Shop a pass:SubjectBaseBehavior .
+:SBD_Shop a owl:NamedIndividual .
+
+:SendAnswer pass:belongsTo :SBD_Shop .
+:SendAnswer pass:hasIncomingTransition :Processed .
+:SendAnswer pass:hasModelComponentID "SendAnswer" .
+:SendAnswer pass:hasOutgoingTransition :AnswerSent .
+:SendAnswer alps:hasSimpleSimDurationMeanValue "PT30M"^^xsd:dayTimeDuration .
+:SendAnswer a pass:SendState .
+:SendAnswer a owl:NamedIndividual .
+
+:SendOrder pass:belongsTo :SBD_Customer .
+:SendOrder pass:hasModelComponentID "SendOrder" .
+:SendOrder pass:hasOutgoingTransition :OrderSent .
+:SendOrder pass:isInitialStateOf :SBD_Customer .
+:SendOrder alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+:SendOrder a pass:InitialStateOfBehavior .
+:SendOrder a pass:SendState .
+:SendOrder a owl:NamedIndividual .
+
+:Shop pass:belongsTo :Layer .
+:Shop pass:belongsTo :Model .
+:Shop pass:contains :SBD_Shop .
+:Shop pass:containsBaseBehavior :SBD_Shop .
+:Shop pass:containsBehavior :SBD_Shop .
+:Shop pass:hasIncomingMessageExchange :Order_from_Customer_to_Shop .
+:Shop pass:hasMessageExchange :Answer_from_Shop_to_Customer .
+:Shop pass:hasMessageExchange :Order_from_Customer_to_Shop .
+:Shop pass:hasModelComponentID "Shop" .
+:Shop pass:hasOutgoingMessageExchange :Answer_from_Shop_to_Customer .
+:Shop a pass:FullySpecifiedSubject .
+:Shop a owl:NamedIndividual .
+
+:WaitForAnswer pass:belongsTo :SBD_Customer .
+:WaitForAnswer pass:hasIncomingTransition :OrderSent .
+:WaitForAnswer pass:hasModelComponentID "WaitForAnswer" .
+:WaitForAnswer pass:hasOutgoingTransition :AnswerReceived .
+:WaitForAnswer a pass:ReceiveState .
+:WaitForAnswer a owl:NamedIndividual .
+
+<http://example.org/sisi-communication> a owl:Ontology .
+<http://example.org/sisi-communication> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-communication> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

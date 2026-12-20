@@ -1,0 +1,16 @@
+@prefix : <http://example.org/alps-test/lines-nt#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Model pass:contains :S .
+:Model pass:hasModelComponentComment "mentions P4X and five" .
+:Model a pass:PASSProcessModel .
+
+:S pass:belongsTo :Model .
+:S pass:hasMaximumSubjectInstanceRestriction "five"^^xsd:nonNegativeInteger .
+:S alps:hasSimpleSimDurationMeanValue "P4X"^^xsd:dayTimeDuration .
+:S a pass:FullySpecifiedSubject .

@@ -141,13 +141,89 @@ The JSON is written, not serialized, so that it is the same text in every librar
 - `advice` is the library's advice for what to do next; its wording is part of the format (see `ModelCheckReport.advice()`
   in alps.java.api).
 
+### `canonical.ttl`, `content-hash.txt`
+
+The document in the **canonical Turtle** form (`RdfFormat.CANONICAL_TURTLE` or the libraries' equivalent, with the
+default save options) and its **content hash**, the lowercase hexadecimal SHA-256 of that file's bytes, on one line.
+Unlike the other save checks, `canonical.ttl` is compared byte for byte: every library writes exactly this text. The
+form is ordinary Turtle, so any RDF tool reads it; it is made for git: one statement per line, sorted, so that a
+change to a model is a change of single lines, and merges rarely conflict for no reason.
+
+**Statements.** Those that saving with the default options writes: the document's own statements plus the reverse
+direction of links (see *scenarios* below). A file in this form that is loaded and saved again in this form is
+unchanged.
+
+**Terms**, written the same way in the sort key and in the file, except for prefixes:
+
+- **IRIs**: `<...>`. Characters U+0000–U+0020 and `<`, `>`, `"`, `{`, `}`, `|`, `^`, `` ` ``, `\` are written as
+  `\u` and four uppercase hexadecimal digits; all others as they are.
+- **Literals**: `"..."`, then `@` and the language tag as the library reads it (Jena's case, e.g. `en-US`), or `^^`
+  and the datatype IRI; a literal of type `xsd:string` has neither. In the text, `\b`, `\t`, `\n`, `\f`, `\r`, `"`
+  and `\` are written `\b`, `\t`, `\n`, `\f`, `\r`, `\"`, `\\`; the other characters U+0000–U+001F and U+007F as
+  `\u00` and two uppercase hexadecimal digits; all others as they are. The lexical form is never changed (`"01"`
+  stays `"01"`, an invalid value stays as it is).
+- In IRIs and literals, an unpaired UTF-16 surrogate (possible in text from JSON-LD) is written as U+FFFD.
+- **Blank nodes**: `_:b` and a name computed from what the blank node describes, so that the same model always gets
+  the same names, in every library. The canonical form requires the blank nodes to form trees: each blank node is the
+  object of at most one statement, and no blank node can reach itself. All models seen so far meet this (their blank
+  nodes are OWL restrictions, data ranges and lists); a document that does not is refused with an error. For such a
+  document there is no `canonical.ttl`, and `content-hash.txt` holds the single line `refused`. The same holds for a
+  document with a language tag that Turtle cannot write (one that does not match `[a-zA-Z]+(-[a-zA-Z0-9]+)*`, such as
+  `en_US`, which RDF/XML allows): the canonical form is always Turtle that can be read back.
+  1. The **content** `C(b)` of a blank node `b`, computed from the leaves up: write one line for each statement
+     with subject `b`: the predicate term (`<...>`), a space, the object term, where an object that is a blank node `c` is
+     written `_:` followed by `C(c)`, and a line feed. Sort the lines (UTF-16 code units), join them, and take the
+     lowercase hexadecimal SHA-256 of the UTF-8 bytes.
+  2. Names are given from the roots down: first to the blank nodes that are the object of no statement, then to
+     the blank nodes whose subject (the one statement `s p b` with object `b`) is an IRI or an already named blank
+     node, and so on. The **key** `K(b)` is `C(b)` for a blank node that is the object of no statement; otherwise the
+     lowercase hexadecimal SHA-256 of the UTF-8 bytes of the subject term (an IRI as above, a blank node as `_:` and
+     its name), a space, the predicate term, a space, and `C(b)`.
+  3. The **name** is `b` followed by the first 16 characters of `K(b)`. Blank nodes with equal keys describe the same
+     thing in the same place and are interchangeable: taken in any order, they get `_2`, `_3`, ... appended to the
+     name from the second on. (Their descendants' keys contain these names, so they stay distinct.)
+
+**Order.** Each statement has a sort key, its N-Triples line: subject, predicate and object terms as above with full
+IRIs, separated by single spaces, followed by ` .`. The statements are sorted by this key (UTF-16 code units).
+
+**Prefixes.** The file starts with these lines, in this order:
+
+```
+@prefix : <namespace of the process models> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+```
+
+The first line is written only if the document has process models and all of them share one namespace: a process model's IRI
+up to and including its last `#`, or, without `#`, its last `/` (without either, the model has no namespace and the
+line is left out). An IRI is written with a prefix, `prefix:local`, if it starts with the prefix's namespace and the
+rest matches `[A-Za-z_][A-Za-z0-9_-]*`; otherwise it is written in full. With several matching prefixes the longest
+namespace wins; of equally long ones, the one written first. These rules apply to subjects, predicates, objects and datatypes; the predicate `rdf:type` is
+written `a`.
+
+**Layout.** After the prefix lines, the statements follow in their order, one per line: subject, predicate and
+object separated by single spaces, followed by ` .`. A blank line comes before the first statement and before each
+statement whose subject differs from the previous one. Lines end with a line feed (U+000A), the last one too. The
+file is UTF-8 without a byte order mark.
+
+### Saving in RDF/XML: characters XML does not allow
+
+Saving in RDF/XML is refused (an error; nothing is written), as by Jena, if an IRI or a literal contains a character
+that XML 1.0 does not allow: U+0000–U+0008, U+000B, U+000C, U+000E–U+001F, U+FFFE or U+FFFF (tab, line feed and
+carriage return are allowed). `canonical-edge-cases.ttl` has such a literal. Saving in the other formats writes it.
+
 ## `scenarios/<name>.json` and `expected/scenarios/`
 
 A scenario is a list of steps that edit a document. A library runs the steps in order and saves the document twice:
 with links as stated and with links in both directions. The results must equal
 `expected/scenarios/<name>.as-stated.nt` and `<name>.both-directions.nt` **as sets of statements** (compare parsed
 graphs, not text: libraries may escape or order N-Triples differently). The expected files are sorted for
-readability. Scenarios create no blank nodes.
+readability. Scenarios create no blank nodes. The document in canonical Turtle must equal
+`expected/scenarios/<name>.canonical.ttl` byte for byte (see `canonical.ttl` above).
 
 Elements are named by their model component ID (`element_by_id`); every element a step creates gets the step's
 `id`. Property and type IRIs may use the prefixes `pass:`, `alps:`, `xsd:`, `rdf:`, `rdfs:` and `owl:`; a

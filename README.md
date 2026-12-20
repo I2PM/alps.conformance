@@ -20,9 +20,11 @@ For every file in `models/`, the expected results in `expected/<path of the mode
 | `validation.txt` | Every validation finding: severity, rule, element and message |
 | `sisi/*.csv` | SiSi's tables: times, chances and costs per subject, end-state chances, model-check findings |
 | `sisi/model-check*.json` | The model check's report, without and with the validation first |
+| `canonical.ttl`, `content-hash.txt` | The model in canonical Turtle, byte for byte, and its SHA-256 (or `refused`) |
 
 For every editing scenario in `scenarios/` (steps as JSON), the statements the document must contain afterwards,
-saved as stated and with links in both directions: `expected/scenarios/<name>.*.nt`.
+saved as stated and with links in both directions: `expected/scenarios/<name>.*.nt`, and the result in canonical
+Turtle: `<name>.canonical.ttl`.
 
 [FORMAT.md](FORMAT.md) specifies every file exactly, and the operations of the scenarios, so that a library can be
 checked without reading the reference's code.
@@ -30,7 +32,7 @@ checked without reading the reference's code.
 The models: `models/basic/` (an order process, a broken variant, Example5 from the SimpleSim examples, and the
 corners where libraries went wrong: invalid IRIs in RDF/XML and JSON-LD, invalid literals and their lines, duration
 literals and timeouts at Java's limits, encodings, JSON-LD named graphs, ties in validation and Jena's namespace
-split) and `models/sisi/` (22 small models for SiSi: sequences, choices,
+split, the canonical Turtle form) and `models/sisi/` (22 small models for SiSi: sequences, choices,
 loops, timeouts, communication, interface subjects, choice segments, extensions, guards, value stream and
 categories).
 

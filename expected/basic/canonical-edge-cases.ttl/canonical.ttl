@@ -1,0 +1,87 @@
+@prefix : <http://example.org/alps-test/canonical#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Model pass:hasModelComponentID "Model" .
+:Model pass:hasModelComponentLabel "Canonical edge cases"@en .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:Names :link <http://example.org/alps-test/canonical#%5Bpercent%5D> .
+:Names :link <http://example.org/alps-test/canonical#1digit> .
+:Names :link <http://example.org/alps-test/canonical#> .
+:Names :link <http://example.org/alps-test/canonical#has.dot> .
+:Names :link :with-dash_and_underscore .
+:Names :link pass:SubjectBehavior .
+
+:Numbers :value "01"^^xsd:integer .
+:Numbers :value "1.0E0"^^xsd:double .
+:Numbers :value "1.50"^^xsd:decimal .
+:Numbers :value "PT5M"^^xsd:dayTimeDuration .
+:Numbers :value "true"^^xsd:boolean .
+:Numbers :value "x"^^<http://example.org/alps-test/datatypes#custom> .
+
+:Payload rdfs:subClassOf _:b90e93b68a27c999a .
+:Payload rdfs:subClassOf _:b90e93b68a27c999a_2 .
+:Payload rdfs:subClassOf _:bfa18692239f0e0b1 .
+
+:Texts pass:hasModelComponentComment ""@en .
+:Texts pass:hasModelComponentComment "backspace \b and form feed \f" .
+:Texts pass:hasModelComponentComment "control \u0001 and \u001F and delete \u007F" .
+:Texts pass:hasModelComponentComment "line\nbreak and \r return" .
+:Texts pass:hasModelComponentComment "no-break space, umlaut ü, euro €, emoji 😀" .
+:Texts pass:hasModelComponentComment "quote \" and backslash \\" .
+:Texts pass:hasModelComponentComment "tab\there" .
+:Texts pass:hasModelComponentComment "typed string" .
+
+_:b08845d45148e71d4 a owl:Class .
+_:b08845d45148e71d4 owl:oneOf _:b374f8430ddbd3744 .
+
+_:b1b85a79459400fb3 a owl:Class .
+_:b1b85a79459400fb3 owl:oneOf _:b5b141a1263522180 .
+
+_:b374f8430ddbd3744 rdf:first "a" .
+_:b374f8430ddbd3744 rdf:rest _:b82cac866008c952d .
+
+_:b3b9eec2c2de89634 rdf:first "b" .
+_:b3b9eec2c2de89634 rdf:rest _:becbb3f16bb42952b .
+
+_:b48438b3a3139ec29 a owl:AllDisjointClasses .
+_:b48438b3a3139ec29 owl:members _:b7b5e32892c20a4f4 .
+
+_:b5b141a1263522180 rdf:first "a" .
+_:b5b141a1263522180 rdf:rest _:bfd09cb95eb57de2d .
+
+_:b63dd6c9f090f953f rdf:first :Names .
+_:b63dd6c9f090f953f rdf:rest rdf:nil .
+
+_:b7b5e32892c20a4f4 rdf:first :Payload .
+_:b7b5e32892c20a4f4 rdf:rest _:b63dd6c9f090f953f .
+
+_:b82cac866008c952d rdf:first "b" .
+_:b82cac866008c952d rdf:rest rdf:nil .
+
+_:b90e93b68a27c999a a owl:Restriction .
+_:b90e93b68a27c999a owl:onProperty :data .
+_:b90e93b68a27c999a owl:someValuesFrom _:b08845d45148e71d4 .
+
+_:b90e93b68a27c999a_2 a owl:Restriction .
+_:b90e93b68a27c999a_2 owl:onProperty :data .
+_:b90e93b68a27c999a_2 owl:someValuesFrom _:b1b85a79459400fb3 .
+
+_:bd0607dbc02f93932 a owl:Class .
+_:bd0607dbc02f93932 owl:oneOf _:b3b9eec2c2de89634 .
+
+_:becbb3f16bb42952b rdf:first "a" .
+_:becbb3f16bb42952b rdf:rest rdf:nil .
+
+_:bfa18692239f0e0b1 a owl:Restriction .
+_:bfa18692239f0e0b1 owl:onProperty :data .
+_:bfa18692239f0e0b1 owl:someValuesFrom _:bd0607dbc02f93932 .
+
+_:bfd09cb95eb57de2d rdf:first "b" .
+_:bfd09cb95eb57de2d rdf:rest rdf:nil .

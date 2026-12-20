@@ -1,0 +1,91 @@
+@prefix : <http://example.org/sisi-alps#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Handle pass:belongsTo :SBD_Guard .
+:Handle pass:hasModelComponentID "Handle" .
+:Handle pass:isEndStateOf :SBD_Guard .
+:Handle pass:isInitialStateOf :SBD_Guard .
+:Handle alps:hasSimpleSimDurationMeanValue "PT10M"^^xsd:dayTimeDuration .
+:Handle a pass:DoState .
+:Handle a pass:EndState .
+:Handle a pass:InitialStateOfBehavior .
+:Handle a owl:NamedIndividual .
+
+:Interrupt pass:belongsTo :Layer .
+:Interrupt pass:belongsTo :Model .
+:Interrupt pass:contains :SBD_Guard .
+:Interrupt pass:containsBehavior :SBD_Guard .
+:Interrupt pass:hasModelComponentID "Interrupt" .
+:Interrupt pass:references :Service .
+:Interrupt alps:extends :Service .
+:Interrupt a alps:GuardExtension .
+:Interrupt a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Interrupt .
+:Layer pass:contains :SBD_Guard .
+:Layer pass:contains :SBD_Service .
+:Layer pass:contains :Service .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:Model pass:contains :Interrupt .
+:Model pass:contains :Layer .
+:Model pass:contains :SBD_Guard .
+:Model pass:contains :SBD_Service .
+:Model pass:contains :Service .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:SBD_Guard pass:belongsTo :Interrupt .
+:SBD_Guard pass:belongsTo :Layer .
+:SBD_Guard pass:belongsTo :Model .
+:SBD_Guard pass:contains :Handle .
+:SBD_Guard pass:hasEndState :Handle .
+:SBD_Guard pass:hasInitialState :Handle .
+:SBD_Guard pass:hasModelComponentID "SBD_Guard" .
+:SBD_Guard a pass:GuardBehavior .
+:SBD_Guard a owl:NamedIndividual .
+
+:SBD_Service pass:belongsTo :Layer .
+:SBD_Service pass:belongsTo :Model .
+:SBD_Service pass:belongsTo :Service .
+:SBD_Service pass:contains :Work .
+:SBD_Service pass:hasEndState :Work .
+:SBD_Service pass:hasInitialState :Work .
+:SBD_Service pass:hasModelComponentID "SBD_Service" .
+:SBD_Service pass:isBaseBehaviorOf :Service .
+:SBD_Service a pass:SubjectBaseBehavior .
+:SBD_Service a owl:NamedIndividual .
+
+:Service pass:belongsTo :Layer .
+:Service pass:belongsTo :Model .
+:Service pass:contains :SBD_Service .
+:Service pass:containsBaseBehavior :SBD_Service .
+:Service pass:containsBehavior :SBD_Service .
+:Service pass:hasModelComponentID "Service" .
+:Service pass:isReferencedBy :Interrupt .
+:Service alps:isExtendedBy :Interrupt .
+:Service a pass:FullySpecifiedSubject .
+:Service a owl:NamedIndividual .
+
+:Work pass:belongsTo :SBD_Service .
+:Work pass:hasModelComponentID "Work" .
+:Work pass:isEndStateOf :SBD_Service .
+:Work pass:isInitialStateOf :SBD_Service .
+:Work alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+:Work a pass:DoState .
+:Work a pass:EndState .
+:Work a pass:InitialStateOfBehavior .
+:Work a owl:NamedIndividual .
+
+<http://example.org/sisi-alps> a owl:Ontology .
+<http://example.org/sisi-alps> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-alps> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

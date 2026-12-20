@@ -1,0 +1,16 @@
+@prefix : <http://example.org/alps-test/langs-json#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Model pass:hasModelComponentID "Model" .
+:Model pass:hasModelComponentLabel "label 10"@en-Latn-US .
+:Model pass:hasModelComponentLabel "label 3"@en-US .
+:Model pass:hasModelComponentLabel "label 4"@de-DE-1996 .
+:Model pass:hasModelComponentLabel "label 5"@zh-Hant-TW .
+:Model pass:hasModelComponentLabel "label 6"@x-private .
+:Model pass:hasModelComponentLabel "label 9"@en-a-bbb-x-a-ccc .
+:Model a pass:PASSProcessModel .

@@ -1,0 +1,55 @@
+@prefix : <http://example.org/sisi-test#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:A pass:belongsTo :SBD_Clerk .
+:A pass:hasModelComponentID "A" .
+:A pass:isEndStateOf :SBD_Clerk .
+:A pass:isInitialStateOf :SBD_Clerk .
+:A alps:hasSimpleSimDurationMaxValue "PT4H"^^xsd:dayTimeDuration .
+:A a pass:DoState .
+:A a pass:EndState .
+:A a pass:InitialStateOfBehavior .
+:A a owl:NamedIndividual .
+
+:Clerk pass:belongsTo :Layer .
+:Clerk pass:belongsTo :Model .
+:Clerk pass:contains :SBD_Clerk .
+:Clerk pass:containsBaseBehavior :SBD_Clerk .
+:Clerk pass:containsBehavior :SBD_Clerk .
+:Clerk pass:hasModelComponentID "Clerk" .
+:Clerk a pass:FullySpecifiedSubject .
+:Clerk a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Clerk .
+:Layer pass:contains :SBD_Clerk .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:Model pass:contains :Clerk .
+:Model pass:contains :Layer .
+:Model pass:contains :SBD_Clerk .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:SBD_Clerk pass:belongsTo :Clerk .
+:SBD_Clerk pass:belongsTo :Layer .
+:SBD_Clerk pass:belongsTo :Model .
+:SBD_Clerk pass:contains :A .
+:SBD_Clerk pass:hasEndState :A .
+:SBD_Clerk pass:hasInitialState :A .
+:SBD_Clerk pass:hasModelComponentID "SBD_Clerk" .
+:SBD_Clerk pass:isBaseBehaviorOf :Clerk .
+:SBD_Clerk a pass:SubjectBaseBehavior .
+:SBD_Clerk a owl:NamedIndividual .
+
+<http://example.org/sisi-test> a owl:Ontology .
+<http://example.org/sisi-test> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-test> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

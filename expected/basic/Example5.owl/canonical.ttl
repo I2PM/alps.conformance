@@ -1,0 +1,1114 @@
+@prefix : <http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:DataElement_SID_1_6_DE15 a owl:DatatypeProperty .
+:DataElement_SID_1_6_DE15 rdfs:label "DataElement_SID_1_6_DE15"@en .
+:DataElement_SID_1_6_DE15 rdfs:range xsd:string .
+:DataElement_SID_1_6_DE15 rdfs:subPropertyOf :ModelInternalDataProperty .
+
+:DataElement_SID_1_6_DE21 a owl:DatatypeProperty .
+:DataElement_SID_1_6_DE21 rdfs:label "DataElement_SID_1_6_DE21"@en .
+:DataElement_SID_1_6_DE21 rdfs:range xsd:string .
+:DataElement_SID_1_6_DE21 rdfs:subPropertyOf :ModelInternalDataProperty .
+
+:DataElement_SID_1_6_DE27 a owl:DatatypeProperty .
+:DataElement_SID_1_6_DE27 rdfs:label "DataElement_SID_1_6_DE27"@en .
+:DataElement_SID_1_6_DE27 rdfs:range xsd:string .
+:DataElement_SID_1_6_DE27 rdfs:subPropertyOf :ModelInternalDataProperty .
+
+:DataElement_SID_1_6_DE33 a owl:DatatypeProperty .
+:DataElement_SID_1_6_DE33 rdfs:label "DataElement_SID_1_6_DE33"@en .
+:DataElement_SID_1_6_DE33 rdfs:range xsd:string .
+:DataElement_SID_1_6_DE33 rdfs:subPropertyOf :ModelInternalDataProperty .
+
+:DataElement_SID_1_6_DE3 a owl:DatatypeProperty .
+:DataElement_SID_1_6_DE3 rdfs:label "DataElement_SID_1_6_DE3"@en .
+:DataElement_SID_1_6_DE3 rdfs:range xsd:string .
+:DataElement_SID_1_6_DE3 rdfs:subPropertyOf :ModelInternalDataProperty .
+
+:DataElement_SID_1_6_DE9 a owl:DatatypeProperty .
+:DataElement_SID_1_6_DE9 rdfs:label "DataElement_SID_1_6_DE9"@en .
+:DataElement_SID_1_6_DE9 rdfs:range xsd:string .
+:DataElement_SID_1_6_DE9 rdfs:subPropertyOf :ModelInternalDataProperty .
+
+:Example5 pass:contains :MessageExchangeList_on_SID_1_StandardMessageConnector_147 .
+:Example5 pass:contains :MessageExchangeList_on_SID_1_StandardMessageConnector_157 .
+:Example5 pass:contains :MessageExchangeList_on_SID_1_StandardMessageConnector_167 .
+:Example5 pass:contains :MessageExchangeList_on_SID_1_StandardMessageConnector_174 .
+:Example5 pass:contains :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:Example5 pass:contains :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:Example5 pass:contains :SID_1 .
+:Example5 pass:contains :SID_1_FullySpecifiedSubject_2 .
+:Example5 pass:contains :SID_1_FullySpecifiedSubject_52 .
+:Example5 pass:contains :SID_1_InterfaceSubject_102 .
+:Example5 pass:contains :SID_1_StandardMessageConnector_147_message_31 .
+:Example5 pass:contains :SID_1_StandardMessageConnector_147_message_40 .
+:Example5 pass:contains :SID_1_StandardMessageConnector_157_message_38 .
+:Example5 pass:contains :SID_1_StandardMessageConnector_157_message_42 .
+:Example5 pass:contains :SID_1_StandardMessageConnector_167_message_58 .
+:Example5 pass:contains :SID_1_StandardMessageConnector_174_message_66 .
+:Example5 pass:contains :message_31 .
+:Example5 pass:contains :message_38 .
+:Example5 pass:contains :message_40 .
+:Example5 pass:contains :message_42 .
+:Example5 pass:contains :message_58 .
+:Example5 pass:contains :message_66 .
+:Example5 pass:hasModelComponentID "http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1#Model" .
+:Example5 pass:hasModelComponentLabel "Example5"@en .
+:Example5 a pass:PASSProcessModel .
+:Example5 a owl:NamedIndividual .
+
+:MessageExchangeList_on_SID_1_StandardMessageConnector_147 pass:belongsTo :Example5 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_147 pass:belongsTo :SID_1 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_147 pass:contains :SID_1_StandardMessageConnector_147_message_31 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_147 pass:contains :SID_1_StandardMessageConnector_147_message_40 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_147 pass:hasModelComponentID "MessageExchangeList_on_SID_1_StandardMessageConnector_147" .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_147 pass:hasModelComponentLabel "SID_1_StandardMessageConnector_147"@en .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_147 a pass:MessageExchangeList .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_147 a owl:NamedIndividual .
+
+:MessageExchangeList_on_SID_1_StandardMessageConnector_157 pass:belongsTo :Example5 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_157 pass:belongsTo :SID_1 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_157 pass:contains :SID_1_StandardMessageConnector_157_message_38 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_157 pass:contains :SID_1_StandardMessageConnector_157_message_42 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_157 pass:hasModelComponentID "MessageExchangeList_on_SID_1_StandardMessageConnector_157" .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_157 pass:hasModelComponentLabel "SID_1_StandardMessageConnector_157"@en .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_157 a pass:MessageExchangeList .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_157 a owl:NamedIndividual .
+
+:MessageExchangeList_on_SID_1_StandardMessageConnector_167 pass:belongsTo :Example5 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_167 pass:belongsTo :SID_1 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_167 pass:contains :SID_1_StandardMessageConnector_167_message_58 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_167 pass:hasModelComponentID "MessageExchangeList_on_SID_1_StandardMessageConnector_167" .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_167 pass:hasModelComponentLabel "SID_1_StandardMessageConnector_167"@en .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_167 a pass:MessageExchangeList .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_167 a owl:NamedIndividual .
+
+:MessageExchangeList_on_SID_1_StandardMessageConnector_174 pass:belongsTo :Example5 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_174 pass:belongsTo :SID_1 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_174 pass:contains :SID_1_StandardMessageConnector_174_message_66 .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_174 pass:hasModelComponentID "MessageExchangeList_on_SID_1_StandardMessageConnector_174" .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_174 pass:hasModelComponentLabel "SID_1_StandardMessageConnector_174"@en .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_174 a pass:MessageExchangeList .
+:MessageExchangeList_on_SID_1_StandardMessageConnector_174 a owl:NamedIndividual .
+
+:PayloadDefinition_of_message_31 pass:belongsTo :message_31 .
+:PayloadDefinition_of_message_31 a :PayloadDefinition_of_message_31 .
+:PayloadDefinition_of_message_31 a owl:Class .
+:PayloadDefinition_of_message_31 a owl:NamedIndividual .
+:PayloadDefinition_of_message_31 rdfs:subClassOf pass:PayloadDataObjectDefinition .
+:PayloadDefinition_of_message_31 rdfs:subClassOf _:bc71ec59ade344de6 .
+:PayloadDefinition_of_message_31 owl:equivalentClass _:b7fb18647dd84ac05 .
+
+:PayloadDefinition_of_message_38 pass:belongsTo :message_38 .
+:PayloadDefinition_of_message_38 a :PayloadDefinition_of_message_38 .
+:PayloadDefinition_of_message_38 a owl:Class .
+:PayloadDefinition_of_message_38 a owl:NamedIndividual .
+:PayloadDefinition_of_message_38 rdfs:subClassOf pass:PayloadDataObjectDefinition .
+:PayloadDefinition_of_message_38 rdfs:subClassOf _:bbfd8fc1271c7d6ed .
+:PayloadDefinition_of_message_38 owl:equivalentClass _:b4c1fc0ecb3f11ba9 .
+
+:PayloadDefinition_of_message_40 pass:belongsTo :message_40 .
+:PayloadDefinition_of_message_40 a :PayloadDefinition_of_message_40 .
+:PayloadDefinition_of_message_40 a owl:Class .
+:PayloadDefinition_of_message_40 a owl:NamedIndividual .
+:PayloadDefinition_of_message_40 rdfs:subClassOf pass:PayloadDataObjectDefinition .
+:PayloadDefinition_of_message_40 rdfs:subClassOf _:bab9c43fabb983acd .
+:PayloadDefinition_of_message_40 owl:equivalentClass _:b8ca73540ce7169c7 .
+
+:PayloadDefinition_of_message_42 pass:belongsTo :message_42 .
+:PayloadDefinition_of_message_42 a :PayloadDefinition_of_message_42 .
+:PayloadDefinition_of_message_42 a owl:Class .
+:PayloadDefinition_of_message_42 a owl:NamedIndividual .
+:PayloadDefinition_of_message_42 rdfs:subClassOf pass:PayloadDataObjectDefinition .
+:PayloadDefinition_of_message_42 rdfs:subClassOf _:b58dec3b007710e3f .
+:PayloadDefinition_of_message_42 owl:equivalentClass _:b3a0c072f8dd9ece7 .
+
+:PayloadDefinition_of_message_58 pass:belongsTo :message_58 .
+:PayloadDefinition_of_message_58 a :PayloadDefinition_of_message_58 .
+:PayloadDefinition_of_message_58 a owl:Class .
+:PayloadDefinition_of_message_58 a owl:NamedIndividual .
+:PayloadDefinition_of_message_58 rdfs:subClassOf pass:PayloadDataObjectDefinition .
+:PayloadDefinition_of_message_58 rdfs:subClassOf _:bf4f8efd1fd3c454b .
+:PayloadDefinition_of_message_58 owl:equivalentClass _:bf09662b8bdabf9f7 .
+
+:PayloadDefinition_of_message_66 pass:belongsTo :message_66 .
+:PayloadDefinition_of_message_66 a :PayloadDefinition_of_message_66 .
+:PayloadDefinition_of_message_66 a owl:Class .
+:PayloadDefinition_of_message_66 a owl:NamedIndividual .
+:PayloadDefinition_of_message_66 rdfs:subClassOf pass:PayloadDataObjectDefinition .
+:PayloadDefinition_of_message_66 rdfs:subClassOf _:ba043bb635dcc618e .
+:PayloadDefinition_of_message_66 owl:equivalentClass _:b8ff97afbc656881f .
+
+:SBD_4_DoState_120 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_DoState_120 pass:belongsTo :action_of_SBD_4_DoState_120 .
+:SBD_4_DoState_120 pass:hasFunctionSpecification pass:DefaultFunctionDo1_EnvironmentChoice .
+:SBD_4_DoState_120 pass:hasIncomingTransition :SBD_4_ReceiveTransition_115 .
+:SBD_4_DoState_120 pass:hasModelComponentID "SBD_4_DoState_120" .
+:SBD_4_DoState_120 pass:hasModelComponentLabel "Do State"@en .
+:SBD_4_DoState_120 pass:isEndStateOf :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_DoState_120 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_4_DoState_120 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_120 alps:hasSimpleSimDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_120 alps:hasSimpleSimDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_120 alps:hasSimpleSimDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_120 alps:hasSimpleSimEndStayChance "1"^^xsd:double .
+:SBD_4_DoState_120 a pass:DoState .
+:SBD_4_DoState_120 a pass:EndState .
+:SBD_4_DoState_120 a owl:NamedIndividual .
+
+:SBD_4_DoState_136 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_DoState_136 pass:belongsTo :action_of_SBD_4_DoState_136 .
+:SBD_4_DoState_136 pass:hasFunctionSpecification pass:DefaultFunctionDo1_EnvironmentChoice .
+:SBD_4_DoState_136 pass:hasIncomingTransition :SBD_4_DoTransition_153 .
+:SBD_4_DoState_136 pass:hasModelComponentID "SBD_4_DoState_136" .
+:SBD_4_DoState_136 pass:hasModelComponentLabel "test gleichverteilung"@en .
+:SBD_4_DoState_136 pass:hasOutgoingTransition :SBD_4_DoTransition_157 .
+:SBD_4_DoState_136 alps:hasSimpleSimCostPerExecution "20"^^xsd:double .
+:SBD_4_DoState_136 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_136 alps:hasSimpleSimDurationMaxValue "PT12H"^^xsd:dayTimeDuration .
+:SBD_4_DoState_136 alps:hasSimpleSimDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_136 alps:hasSimpleSimDurationMinValue "PT6H"^^xsd:dayTimeDuration .
+:SBD_4_DoState_136 a pass:DoState .
+:SBD_4_DoState_136 a owl:NamedIndividual .
+
+:SBD_4_DoState_2 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_DoState_2 pass:belongsTo :action_of_SBD_4_DoState_2 .
+:SBD_4_DoState_2 pass:hasFunctionSpecification pass:DefaultFunctionDo1_EnvironmentChoice .
+:SBD_4_DoState_2 pass:hasModelComponentID "SBD_4_DoState_2" .
+:SBD_4_DoState_2 pass:hasModelComponentLabel "Do State"@en .
+:SBD_4_DoState_2 pass:hasOutgoingTransition :SBD_4_DoTransition_18 .
+:SBD_4_DoState_2 pass:isInitialStateOf :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_DoState_2 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_4_DoState_2 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_2 alps:hasSimpleSimDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_2 alps:hasSimpleSimDurationMeanValue "PT5M0.24S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_2 alps:hasSimpleSimDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_2 a pass:DoState .
+:SBD_4_DoState_2 a pass:InitialStateOfBehavior .
+:SBD_4_DoState_2 a owl:NamedIndividual .
+
+:SBD_4_DoState_61 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_DoState_61 pass:belongsTo :action_of_SBD_4_DoState_61 .
+:SBD_4_DoState_61 pass:hasFunctionSpecification pass:DefaultFunctionDo1_EnvironmentChoice .
+:SBD_4_DoState_61 pass:hasIncomingTransition :SBD_4_DoTransition_157 .
+:SBD_4_DoState_61 pass:hasIncomingTransition :SBD_4_ReceiveTransition_56 .
+:SBD_4_DoState_61 pass:hasModelComponentID "SBD_4_DoState_61" .
+:SBD_4_DoState_61 pass:hasModelComponentLabel "Do State"@en .
+:SBD_4_DoState_61 pass:hasOutgoingTransition :SBD_4_DoTransition_153 .
+:SBD_4_DoState_61 pass:hasOutgoingTransition :SBD_4_DoTransition_77 .
+:SBD_4_DoState_61 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_4_DoState_61 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_61 alps:hasSimpleSimDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_61 alps:hasSimpleSimDurationMeanValue "PT5M0.24S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_61 alps:hasSimpleSimDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_DoState_61 a pass:DoState .
+:SBD_4_DoState_61 a owl:NamedIndividual .
+
+:SBD_4_DoTransition_153 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_DoTransition_153 pass:belongsTo :action_of_SBD_4_DoState_61 .
+:SBD_4_DoTransition_153 pass:hasModelComponentID "SBD_4_DoTransition_153" .
+:SBD_4_DoTransition_153 pass:hasModelComponentLabel "Do Transition"@en .
+:SBD_4_DoTransition_153 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_4_DoTransition_153 pass:hasSourceState :SBD_4_DoState_61 .
+:SBD_4_DoTransition_153 pass:hasTargetState :SBD_4_DoState_136 .
+:SBD_4_DoTransition_153 alps:hasSimpleSimChoiceChance "1"^^xsd:double .
+:SBD_4_DoTransition_153 a pass:DoTransition .
+:SBD_4_DoTransition_153 a owl:NamedIndividual .
+
+:SBD_4_DoTransition_157 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_DoTransition_157 pass:belongsTo :action_of_SBD_4_DoState_136 .
+:SBD_4_DoTransition_157 pass:hasModelComponentID "SBD_4_DoTransition_157" .
+:SBD_4_DoTransition_157 pass:hasModelComponentLabel "Do Transition"@en .
+:SBD_4_DoTransition_157 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_4_DoTransition_157 pass:hasSourceState :SBD_4_DoState_136 .
+:SBD_4_DoTransition_157 pass:hasTargetState :SBD_4_DoState_61 .
+:SBD_4_DoTransition_157 alps:hasSimpleSimChoiceChance "1"^^xsd:double .
+:SBD_4_DoTransition_157 a pass:DoTransition .
+:SBD_4_DoTransition_157 a owl:NamedIndividual .
+
+:SBD_4_DoTransition_18 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_DoTransition_18 pass:belongsTo :action_of_SBD_4_DoState_2 .
+:SBD_4_DoTransition_18 pass:hasModelComponentID "SBD_4_DoTransition_18" .
+:SBD_4_DoTransition_18 pass:hasModelComponentLabel "Do Transition"@en .
+:SBD_4_DoTransition_18 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_4_DoTransition_18 pass:hasSourceState :SBD_4_DoState_2 .
+:SBD_4_DoTransition_18 pass:hasTargetState :SBD_4_SendState_21 .
+:SBD_4_DoTransition_18 alps:hasSimpleSimChoiceChance "1"^^xsd:double .
+:SBD_4_DoTransition_18 a pass:DoTransition .
+:SBD_4_DoTransition_18 a owl:NamedIndividual .
+
+:SBD_4_DoTransition_77 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_DoTransition_77 pass:belongsTo :action_of_SBD_4_DoState_61 .
+:SBD_4_DoTransition_77 pass:hasModelComponentID "SBD_4_DoTransition_77" .
+:SBD_4_DoTransition_77 pass:hasModelComponentLabel "Do Transition"@en .
+:SBD_4_DoTransition_77 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_4_DoTransition_77 pass:hasSourceState :SBD_4_DoState_61 .
+:SBD_4_DoTransition_77 pass:hasTargetState :SBD_4_SendState_80 .
+:SBD_4_DoTransition_77 alps:hasSimpleSimChoiceChance "1"^^xsd:double .
+:SBD_4_DoTransition_77 a pass:DoTransition .
+:SBD_4_DoTransition_77 a owl:NamedIndividual .
+
+:SBD_4_ReceiveState_100 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_ReceiveState_100 pass:belongsTo :action_of_SBD_4_ReceiveState_100 .
+:SBD_4_ReceiveState_100 pass:hasFunctionSpecification pass:DefaultFunctionReceive1_EnvironmentChoice .
+:SBD_4_ReceiveState_100 pass:hasIncomingTransition :SBD_4_SendTransition_95 .
+:SBD_4_ReceiveState_100 pass:hasModelComponentID "SBD_4_ReceiveState_100" .
+:SBD_4_ReceiveState_100 pass:hasModelComponentLabel "Receive State"@en .
+:SBD_4_ReceiveState_100 pass:hasOutgoingTransition :SBD_4_ReceiveTransition_115 .
+:SBD_4_ReceiveState_100 alps:hasSimpleSimBilledWaitingTime "0"^^xsd:double .
+:SBD_4_ReceiveState_100 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_4_ReceiveState_100 a pass:ReceiveState .
+:SBD_4_ReceiveState_100 a owl:NamedIndividual .
+
+:SBD_4_ReceiveState_41 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_ReceiveState_41 pass:belongsTo :action_of_SBD_4_ReceiveState_41 .
+:SBD_4_ReceiveState_41 pass:hasFunctionSpecification pass:DefaultFunctionReceive1_EnvironmentChoice .
+:SBD_4_ReceiveState_41 pass:hasIncomingTransition :SBD_4_SendTransition_36 .
+:SBD_4_ReceiveState_41 pass:hasModelComponentID "SBD_4_ReceiveState_41" .
+:SBD_4_ReceiveState_41 pass:hasModelComponentLabel "Receive State"@en .
+:SBD_4_ReceiveState_41 pass:hasOutgoingTransition :SBD_4_ReceiveTransition_56 .
+:SBD_4_ReceiveState_41 alps:hasSimpleSimBilledWaitingTime "0"^^xsd:double .
+:SBD_4_ReceiveState_41 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_4_ReceiveState_41 a pass:ReceiveState .
+:SBD_4_ReceiveState_41 a owl:NamedIndividual .
+
+:SBD_4_ReceiveTransition_115 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_ReceiveTransition_115 pass:belongsTo :action_of_SBD_4_ReceiveState_100 .
+:SBD_4_ReceiveTransition_115 pass:hasModelComponentID "SBD_4_ReceiveTransition_115" .
+:SBD_4_ReceiveTransition_115 pass:hasModelComponentLabel "From: Subject 2\nMsg: Answer B"@en .
+:SBD_4_ReceiveTransition_115 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_4_ReceiveTransition_115 pass:hasSourceState :SBD_4_ReceiveState_100 .
+:SBD_4_ReceiveTransition_115 pass:hasTargetState :SBD_4_DoState_120 .
+:SBD_4_ReceiveTransition_115 pass:hasTransitionCondition :SBD_4_ReceiveTransition_115_receiveTransitionCondition .
+:SBD_4_ReceiveTransition_115 a pass:ReceiveTransition .
+:SBD_4_ReceiveTransition_115 a owl:NamedIndividual .
+
+:SBD_4_ReceiveTransition_115_receiveTransitionCondition pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_ReceiveTransition_115_receiveTransitionCondition pass:hasModelComponentID "SBD_4_ReceiveTransition_115_receiveTransitionCondition" .
+:SBD_4_ReceiveTransition_115_receiveTransitionCondition pass:hasModelComponentLabel "SBD_4_ReceiveTransition_115_receiveTransitionCondition"@en .
+:SBD_4_ReceiveTransition_115_receiveTransitionCondition pass:hasReceiveType pass:ReceiveTypeStandard .
+:SBD_4_ReceiveTransition_115_receiveTransitionCondition pass:requiresMessageSentFrom :SID_1_FullySpecifiedSubject_52 .
+:SBD_4_ReceiveTransition_115_receiveTransitionCondition pass:requiresPerformedMessageExchange :SID_1_StandardMessageConnector_157_message_42 .
+:SBD_4_ReceiveTransition_115_receiveTransitionCondition pass:requiresReceptionOfMessage :message_42 .
+:SBD_4_ReceiveTransition_115_receiveTransitionCondition a pass:ReceiveTransitionCondition .
+:SBD_4_ReceiveTransition_115_receiveTransitionCondition a owl:NamedIndividual .
+
+:SBD_4_ReceiveTransition_56 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_ReceiveTransition_56 pass:belongsTo :action_of_SBD_4_ReceiveState_41 .
+:SBD_4_ReceiveTransition_56 pass:hasModelComponentID "SBD_4_ReceiveTransition_56" .
+:SBD_4_ReceiveTransition_56 pass:hasModelComponentLabel "From: Subject 2\nMsg: Answer A"@en .
+:SBD_4_ReceiveTransition_56 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_4_ReceiveTransition_56 pass:hasSourceState :SBD_4_ReceiveState_41 .
+:SBD_4_ReceiveTransition_56 pass:hasTargetState :SBD_4_DoState_61 .
+:SBD_4_ReceiveTransition_56 pass:hasTransitionCondition :SBD_4_ReceiveTransition_56_receiveTransitionCondition .
+:SBD_4_ReceiveTransition_56 a pass:ReceiveTransition .
+:SBD_4_ReceiveTransition_56 a owl:NamedIndividual .
+
+:SBD_4_ReceiveTransition_56_receiveTransitionCondition pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_ReceiveTransition_56_receiveTransitionCondition pass:hasModelComponentID "SBD_4_ReceiveTransition_56_receiveTransitionCondition" .
+:SBD_4_ReceiveTransition_56_receiveTransitionCondition pass:hasModelComponentLabel "SBD_4_ReceiveTransition_56_receiveTransitionCondition"@en .
+:SBD_4_ReceiveTransition_56_receiveTransitionCondition pass:hasReceiveType pass:ReceiveTypeStandard .
+:SBD_4_ReceiveTransition_56_receiveTransitionCondition pass:requiresMessageSentFrom :SID_1_FullySpecifiedSubject_52 .
+:SBD_4_ReceiveTransition_56_receiveTransitionCondition pass:requiresPerformedMessageExchange :SID_1_StandardMessageConnector_157_message_38 .
+:SBD_4_ReceiveTransition_56_receiveTransitionCondition pass:requiresReceptionOfMessage :message_38 .
+:SBD_4_ReceiveTransition_56_receiveTransitionCondition a pass:ReceiveTransitionCondition .
+:SBD_4_ReceiveTransition_56_receiveTransitionCondition a owl:NamedIndividual .
+
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:belongsTo :Example5 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:belongsTo :SID_1 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:belongsTo :SID_1_FullySpecifiedSubject_2 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_DoState_120 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_DoState_136 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_DoState_2 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_DoState_61 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_DoTransition_153 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_DoTransition_157 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_DoTransition_18 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_DoTransition_77 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_ReceiveState_100 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_ReceiveState_41 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_ReceiveTransition_115 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_ReceiveTransition_115_receiveTransitionCondition .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_ReceiveTransition_56 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_ReceiveTransition_56_receiveTransitionCondition .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_SendState_21 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_SendState_80 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_SendTransition_36 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_SendTransition_36_sendTransitionCondition .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_SendTransition_95 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_SendTransition_95_sendTransitionCondition .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :action_of_SBD_4_DoState_120 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :action_of_SBD_4_DoState_136 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :action_of_SBD_4_DoState_2 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :action_of_SBD_4_DoState_61 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :action_of_SBD_4_ReceiveState_100 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :action_of_SBD_4_ReceiveState_41 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :action_of_SBD_4_SendState_21 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:contains :action_of_SBD_4_SendState_80 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:hasEndState :SBD_4_DoState_120 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:hasInitialState :SBD_4_DoState_2 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:hasModelComponentID "SBD_4_SID_1_FullySpecifiedSubject_2" .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:hasModelComponentLabel "SBD: Subject 1-4"@en .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_4_SID_1_FullySpecifiedSubject_2 pass:isBaseBehaviorOf :SID_1_FullySpecifiedSubject_2 .
+:SBD_4_SID_1_FullySpecifiedSubject_2 a pass:SubjectBehavior .
+:SBD_4_SID_1_FullySpecifiedSubject_2 a owl:NamedIndividual .
+
+:SBD_4_SendState_21 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_SendState_21 pass:belongsTo :action_of_SBD_4_SendState_21 .
+:SBD_4_SendState_21 pass:hasFunctionSpecification pass:DefaultFunctionSend .
+:SBD_4_SendState_21 pass:hasIncomingTransition :SBD_4_DoTransition_18 .
+:SBD_4_SendState_21 pass:hasModelComponentID "SBD_4_SendState_21" .
+:SBD_4_SendState_21 pass:hasModelComponentLabel "Send State"@en .
+:SBD_4_SendState_21 pass:hasOutgoingTransition :SBD_4_SendTransition_36 .
+:SBD_4_SendState_21 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_4_SendState_21 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_SendState_21 alps:hasSimpleSimDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_SendState_21 alps:hasSimpleSimDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_SendState_21 alps:hasSimpleSimDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_SendState_21 a pass:SendState .
+:SBD_4_SendState_21 a owl:NamedIndividual .
+
+:SBD_4_SendState_80 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_SendState_80 pass:belongsTo :action_of_SBD_4_SendState_80 .
+:SBD_4_SendState_80 pass:hasFunctionSpecification pass:DefaultFunctionSend .
+:SBD_4_SendState_80 pass:hasIncomingTransition :SBD_4_DoTransition_77 .
+:SBD_4_SendState_80 pass:hasModelComponentID "SBD_4_SendState_80" .
+:SBD_4_SendState_80 pass:hasModelComponentLabel "Send State"@en .
+:SBD_4_SendState_80 pass:hasOutgoingTransition :SBD_4_SendTransition_95 .
+:SBD_4_SendState_80 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_4_SendState_80 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_SendState_80 alps:hasSimpleSimDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_SendState_80 alps:hasSimpleSimDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_SendState_80 alps:hasSimpleSimDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_4_SendState_80 a pass:SendState .
+:SBD_4_SendState_80 a owl:NamedIndividual .
+
+:SBD_4_SendTransition_36 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_SendTransition_36 pass:belongsTo :action_of_SBD_4_SendState_21 .
+:SBD_4_SendTransition_36 pass:hasModelComponentID "SBD_4_SendTransition_36" .
+:SBD_4_SendTransition_36 pass:hasModelComponentLabel "To: Subject 2\nMsg: Request A"@en .
+:SBD_4_SendTransition_36 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_4_SendTransition_36 pass:hasSourceState :SBD_4_SendState_21 .
+:SBD_4_SendTransition_36 pass:hasTargetState :SBD_4_ReceiveState_41 .
+:SBD_4_SendTransition_36 pass:hasTransitionCondition :SBD_4_SendTransition_36_sendTransitionCondition .
+:SBD_4_SendTransition_36 a pass:SendTransition .
+:SBD_4_SendTransition_36 a owl:NamedIndividual .
+
+:SBD_4_SendTransition_36_sendTransitionCondition pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_SendTransition_36_sendTransitionCondition pass:hasModelComponentID "SBD_4_SendTransition_36_sendTransitionCondition" .
+:SBD_4_SendTransition_36_sendTransitionCondition pass:hasModelComponentLabel "SBD_4_SendTransition_36_sendTransitionCondition"@en .
+:SBD_4_SendTransition_36_sendTransitionCondition pass:hasSendType pass:SendTypeStandard .
+:SBD_4_SendTransition_36_sendTransitionCondition pass:requiresMessageSentTo :SID_1_FullySpecifiedSubject_52 .
+:SBD_4_SendTransition_36_sendTransitionCondition pass:requiresPerformedMessageExchange :SID_1_StandardMessageConnector_147_message_31 .
+:SBD_4_SendTransition_36_sendTransitionCondition pass:requiresSendingOfMessage :message_31 .
+:SBD_4_SendTransition_36_sendTransitionCondition a pass:SendTransitionCondition .
+:SBD_4_SendTransition_36_sendTransitionCondition a owl:NamedIndividual .
+
+:SBD_4_SendTransition_95 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_SendTransition_95 pass:belongsTo :action_of_SBD_4_SendState_80 .
+:SBD_4_SendTransition_95 pass:hasModelComponentID "SBD_4_SendTransition_95" .
+:SBD_4_SendTransition_95 pass:hasModelComponentLabel "To: Subject 2\nMsg: Request B"@en .
+:SBD_4_SendTransition_95 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_4_SendTransition_95 pass:hasSourceState :SBD_4_SendState_80 .
+:SBD_4_SendTransition_95 pass:hasTargetState :SBD_4_ReceiveState_100 .
+:SBD_4_SendTransition_95 pass:hasTransitionCondition :SBD_4_SendTransition_95_sendTransitionCondition .
+:SBD_4_SendTransition_95 a pass:SendTransition .
+:SBD_4_SendTransition_95 a owl:NamedIndividual .
+
+:SBD_4_SendTransition_95_sendTransitionCondition pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SBD_4_SendTransition_95_sendTransitionCondition pass:hasModelComponentID "SBD_4_SendTransition_95_sendTransitionCondition" .
+:SBD_4_SendTransition_95_sendTransitionCondition pass:hasModelComponentLabel "SBD_4_SendTransition_95_sendTransitionCondition"@en .
+:SBD_4_SendTransition_95_sendTransitionCondition pass:hasSendType pass:SendTypeStandard .
+:SBD_4_SendTransition_95_sendTransitionCondition pass:requiresMessageSentTo :SID_1_FullySpecifiedSubject_52 .
+:SBD_4_SendTransition_95_sendTransitionCondition pass:requiresPerformedMessageExchange :SID_1_StandardMessageConnector_147_message_40 .
+:SBD_4_SendTransition_95_sendTransitionCondition pass:requiresSendingOfMessage :message_40 .
+:SBD_4_SendTransition_95_sendTransitionCondition a pass:SendTransitionCondition .
+:SBD_4_SendTransition_95_sendTransitionCondition a owl:NamedIndividual .
+
+:SBD_5_DoState_120 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_DoState_120 pass:belongsTo :action_of_SBD_5_DoState_120 .
+:SBD_5_DoState_120 pass:hasFunctionSpecification pass:DefaultFunctionDo1_EnvironmentChoice .
+:SBD_5_DoState_120 pass:hasIncomingTransition :SBD_5_SendTransition_115 .
+:SBD_5_DoState_120 pass:hasModelComponentID "SBD_5_DoState_120" .
+:SBD_5_DoState_120 pass:hasModelComponentLabel "Do State"@en .
+:SBD_5_DoState_120 pass:isEndStateOf :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_DoState_120 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_5_DoState_120 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_120 alps:hasSimpleSimDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_120 alps:hasSimpleSimDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_120 alps:hasSimpleSimDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_120 alps:hasSimpleSimEndStayChance "1"^^xsd:double .
+:SBD_5_DoState_120 a pass:DoState .
+:SBD_5_DoState_120 a pass:EndState .
+:SBD_5_DoState_120 a owl:NamedIndividual .
+
+:SBD_5_DoState_22 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_DoState_22 pass:belongsTo :action_of_SBD_5_DoState_22 .
+:SBD_5_DoState_22 pass:hasFunctionSpecification pass:DefaultFunctionDo1_EnvironmentChoice .
+:SBD_5_DoState_22 pass:hasIncomingTransition :SBD_5_ReceiveTransition_17 .
+:SBD_5_DoState_22 pass:hasModelComponentID "SBD_5_DoState_22" .
+:SBD_5_DoState_22 pass:hasModelComponentLabel "Do State"@en .
+:SBD_5_DoState_22 pass:hasOutgoingTransition :SBD_5_DoTransition_38 .
+:SBD_5_DoState_22 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_5_DoState_22 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_22 alps:hasSimpleSimDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_22 alps:hasSimpleSimDurationMeanValue "PT5M0.24S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_22 alps:hasSimpleSimDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_22 a pass:DoState .
+:SBD_5_DoState_22 a owl:NamedIndividual .
+
+:SBD_5_DoState_96 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_DoState_96 pass:belongsTo :action_of_SBD_5_DoState_96 .
+:SBD_5_DoState_96 pass:hasFunctionSpecification pass:DefaultFunctionDo1_EnvironmentChoice .
+:SBD_5_DoState_96 pass:hasIncomingTransition :SBD_5_ReceiveTransition_76 .
+:SBD_5_DoState_96 pass:hasModelComponentID "SBD_5_DoState_96" .
+:SBD_5_DoState_96 pass:hasModelComponentLabel "Do State"@en .
+:SBD_5_DoState_96 pass:hasOutgoingTransition :SBD_5_DoTransition_112 .
+:SBD_5_DoState_96 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_5_DoState_96 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_96 alps:hasSimpleSimDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_96 alps:hasSimpleSimDurationMeanValue "PT5M0.24S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_96 alps:hasSimpleSimDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_DoState_96 a pass:DoState .
+:SBD_5_DoState_96 a owl:NamedIndividual .
+
+:SBD_5_DoTransition_112 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_DoTransition_112 pass:belongsTo :action_of_SBD_5_DoState_96 .
+:SBD_5_DoTransition_112 pass:hasModelComponentID "SBD_5_DoTransition_112" .
+:SBD_5_DoTransition_112 pass:hasModelComponentLabel "Do Transition"@en .
+:SBD_5_DoTransition_112 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_5_DoTransition_112 pass:hasSourceState :SBD_5_DoState_96 .
+:SBD_5_DoTransition_112 pass:hasTargetState :SBD_5_SendState_81 .
+:SBD_5_DoTransition_112 alps:hasSimpleSimChoiceChance "1"^^xsd:double .
+:SBD_5_DoTransition_112 a pass:DoTransition .
+:SBD_5_DoTransition_112 a owl:NamedIndividual .
+
+:SBD_5_DoTransition_38 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_DoTransition_38 pass:belongsTo :action_of_SBD_5_DoState_22 .
+:SBD_5_DoTransition_38 pass:hasModelComponentID "SBD_5_DoTransition_38" .
+:SBD_5_DoTransition_38 pass:hasModelComponentLabel "Do Transition"@en .
+:SBD_5_DoTransition_38 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_5_DoTransition_38 pass:hasSourceState :SBD_5_DoState_22 .
+:SBD_5_DoTransition_38 pass:hasTargetState :SBD_5_SendState_41 .
+:SBD_5_DoTransition_38 alps:hasSimpleSimChoiceChance "1"^^xsd:double .
+:SBD_5_DoTransition_38 a pass:DoTransition .
+:SBD_5_DoTransition_38 a owl:NamedIndividual .
+
+:SBD_5_ReceiveState_2 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_ReceiveState_2 pass:belongsTo :action_of_SBD_5_ReceiveState_2 .
+:SBD_5_ReceiveState_2 pass:hasFunctionSpecification pass:DefaultFunctionReceive1_EnvironmentChoice .
+:SBD_5_ReceiveState_2 pass:hasModelComponentID "SBD_5_ReceiveState_2" .
+:SBD_5_ReceiveState_2 pass:hasModelComponentLabel "Receive State"@en .
+:SBD_5_ReceiveState_2 pass:hasOutgoingTransition :SBD_5_ReceiveTransition_17 .
+:SBD_5_ReceiveState_2 pass:isInitialStateOf :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_ReceiveState_2 alps:hasSimpleSimBilledWaitingTime "0"^^xsd:double .
+:SBD_5_ReceiveState_2 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_5_ReceiveState_2 a pass:InitialStateOfBehavior .
+:SBD_5_ReceiveState_2 a pass:ReceiveState .
+:SBD_5_ReceiveState_2 a owl:NamedIndividual .
+
+:SBD_5_ReceiveState_61 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_ReceiveState_61 pass:belongsTo :action_of_SBD_5_ReceiveState_61 .
+:SBD_5_ReceiveState_61 pass:hasFunctionSpecification pass:DefaultFunctionReceive1_EnvironmentChoice .
+:SBD_5_ReceiveState_61 pass:hasIncomingTransition :SBD_5_SendTransition_56 .
+:SBD_5_ReceiveState_61 pass:hasModelComponentID "SBD_5_ReceiveState_61" .
+:SBD_5_ReceiveState_61 pass:hasModelComponentLabel "Receive State"@en .
+:SBD_5_ReceiveState_61 pass:hasOutgoingTransition :SBD_5_ReceiveTransition_76 .
+:SBD_5_ReceiveState_61 alps:hasSimpleSimBilledWaitingTime "0"^^xsd:double .
+:SBD_5_ReceiveState_61 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_5_ReceiveState_61 a pass:ReceiveState .
+:SBD_5_ReceiveState_61 a owl:NamedIndividual .
+
+:SBD_5_ReceiveTransition_17 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_ReceiveTransition_17 pass:belongsTo :action_of_SBD_5_ReceiveState_2 .
+:SBD_5_ReceiveTransition_17 pass:hasModelComponentID "SBD_5_ReceiveTransition_17" .
+:SBD_5_ReceiveTransition_17 pass:hasModelComponentLabel "From: Subject 1\nMsg: Request A"@en .
+:SBD_5_ReceiveTransition_17 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_5_ReceiveTransition_17 pass:hasSourceState :SBD_5_ReceiveState_2 .
+:SBD_5_ReceiveTransition_17 pass:hasTargetState :SBD_5_DoState_22 .
+:SBD_5_ReceiveTransition_17 pass:hasTransitionCondition :SBD_5_ReceiveTransition_17_receiveTransitionCondition .
+:SBD_5_ReceiveTransition_17 a pass:ReceiveTransition .
+:SBD_5_ReceiveTransition_17 a owl:NamedIndividual .
+
+:SBD_5_ReceiveTransition_17_receiveTransitionCondition pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_ReceiveTransition_17_receiveTransitionCondition pass:hasModelComponentID "SBD_5_ReceiveTransition_17_receiveTransitionCondition" .
+:SBD_5_ReceiveTransition_17_receiveTransitionCondition pass:hasModelComponentLabel "SBD_5_ReceiveTransition_17_receiveTransitionCondition"@en .
+:SBD_5_ReceiveTransition_17_receiveTransitionCondition pass:hasReceiveType pass:ReceiveTypeStandard .
+:SBD_5_ReceiveTransition_17_receiveTransitionCondition pass:requiresMessageSentFrom :SID_1_FullySpecifiedSubject_2 .
+:SBD_5_ReceiveTransition_17_receiveTransitionCondition pass:requiresPerformedMessageExchange :SID_1_StandardMessageConnector_147_message_31 .
+:SBD_5_ReceiveTransition_17_receiveTransitionCondition pass:requiresReceptionOfMessage :message_31 .
+:SBD_5_ReceiveTransition_17_receiveTransitionCondition a pass:ReceiveTransitionCondition .
+:SBD_5_ReceiveTransition_17_receiveTransitionCondition a owl:NamedIndividual .
+
+:SBD_5_ReceiveTransition_76 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_ReceiveTransition_76 pass:belongsTo :action_of_SBD_5_ReceiveState_61 .
+:SBD_5_ReceiveTransition_76 pass:hasModelComponentID "SBD_5_ReceiveTransition_76" .
+:SBD_5_ReceiveTransition_76 pass:hasModelComponentLabel "From: Interface Subject 3\nMsg: Answer C"@en .
+:SBD_5_ReceiveTransition_76 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_5_ReceiveTransition_76 pass:hasSourceState :SBD_5_ReceiveState_61 .
+:SBD_5_ReceiveTransition_76 pass:hasTargetState :SBD_5_DoState_96 .
+:SBD_5_ReceiveTransition_76 pass:hasTransitionCondition :SBD_5_ReceiveTransition_76_receiveTransitionCondition .
+:SBD_5_ReceiveTransition_76 a pass:ReceiveTransition .
+:SBD_5_ReceiveTransition_76 a owl:NamedIndividual .
+
+:SBD_5_ReceiveTransition_76_receiveTransitionCondition pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_ReceiveTransition_76_receiveTransitionCondition pass:hasModelComponentID "SBD_5_ReceiveTransition_76_receiveTransitionCondition" .
+:SBD_5_ReceiveTransition_76_receiveTransitionCondition pass:hasModelComponentLabel "SBD_5_ReceiveTransition_76_receiveTransitionCondition"@en .
+:SBD_5_ReceiveTransition_76_receiveTransitionCondition pass:hasReceiveType pass:ReceiveTypeStandard .
+:SBD_5_ReceiveTransition_76_receiveTransitionCondition pass:requiresMessageSentFrom :SID_1_InterfaceSubject_102 .
+:SBD_5_ReceiveTransition_76_receiveTransitionCondition pass:requiresPerformedMessageExchange :SID_1_StandardMessageConnector_174_message_66 .
+:SBD_5_ReceiveTransition_76_receiveTransitionCondition pass:requiresReceptionOfMessage :message_66 .
+:SBD_5_ReceiveTransition_76_receiveTransitionCondition a pass:ReceiveTransitionCondition .
+:SBD_5_ReceiveTransition_76_receiveTransitionCondition a owl:NamedIndividual .
+
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:belongsTo :Example5 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:belongsTo :SID_1 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:belongsTo :SID_1_FullySpecifiedSubject_52 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_DoState_120 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_DoState_22 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_DoState_96 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_DoTransition_112 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_DoTransition_38 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_ReceiveState_2 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_ReceiveState_61 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_ReceiveTransition_17 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_ReceiveTransition_17_receiveTransitionCondition .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_ReceiveTransition_76 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_ReceiveTransition_76_receiveTransitionCondition .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_SendState_41 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_SendState_81 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_SendTransition_115 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_SendTransition_115_sendTransitionCondition .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_SendTransition_56 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_SendTransition_56_sendTransitionCondition .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :action_of_SBD_5_DoState_120 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :action_of_SBD_5_DoState_22 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :action_of_SBD_5_DoState_96 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :action_of_SBD_5_ReceiveState_2 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :action_of_SBD_5_ReceiveState_61 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :action_of_SBD_5_SendState_41 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:contains :action_of_SBD_5_SendState_81 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:hasEndState :SBD_5_DoState_120 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:hasInitialState :SBD_5_ReceiveState_2 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:hasModelComponentID "SBD_5_SID_1_FullySpecifiedSubject_52" .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:hasModelComponentLabel "SBD: Subject 2-5"@en .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_5_SID_1_FullySpecifiedSubject_52 pass:isBaseBehaviorOf :SID_1_FullySpecifiedSubject_52 .
+:SBD_5_SID_1_FullySpecifiedSubject_52 a pass:SubjectBehavior .
+:SBD_5_SID_1_FullySpecifiedSubject_52 a owl:NamedIndividual .
+
+:SBD_5_SendState_41 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_SendState_41 pass:belongsTo :action_of_SBD_5_SendState_41 .
+:SBD_5_SendState_41 pass:hasFunctionSpecification pass:DefaultFunctionSend .
+:SBD_5_SendState_41 pass:hasIncomingTransition :SBD_5_DoTransition_38 .
+:SBD_5_SendState_41 pass:hasModelComponentID "SBD_5_SendState_41" .
+:SBD_5_SendState_41 pass:hasModelComponentLabel "Send State"@en .
+:SBD_5_SendState_41 pass:hasOutgoingTransition :SBD_5_SendTransition_56 .
+:SBD_5_SendState_41 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_5_SendState_41 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_SendState_41 alps:hasSimpleSimDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_SendState_41 alps:hasSimpleSimDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_SendState_41 alps:hasSimpleSimDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_SendState_41 a pass:SendState .
+:SBD_5_SendState_41 a owl:NamedIndividual .
+
+:SBD_5_SendState_81 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_SendState_81 pass:belongsTo :action_of_SBD_5_SendState_81 .
+:SBD_5_SendState_81 pass:hasFunctionSpecification pass:DefaultFunctionSend .
+:SBD_5_SendState_81 pass:hasIncomingTransition :SBD_5_DoTransition_112 .
+:SBD_5_SendState_81 pass:hasModelComponentID "SBD_5_SendState_81" .
+:SBD_5_SendState_81 pass:hasModelComponentLabel "Send State"@en .
+:SBD_5_SendState_81 pass:hasOutgoingTransition :SBD_5_SendTransition_115 .
+:SBD_5_SendState_81 alps:hasSimpleSimCostPerExecution "0"^^xsd:double .
+:SBD_5_SendState_81 alps:hasSimpleSimDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_SendState_81 alps:hasSimpleSimDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_SendState_81 alps:hasSimpleSimDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_SendState_81 alps:hasSimpleSimDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:SBD_5_SendState_81 a pass:SendState .
+:SBD_5_SendState_81 a owl:NamedIndividual .
+
+:SBD_5_SendTransition_115 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_SendTransition_115 pass:belongsTo :action_of_SBD_5_SendState_81 .
+:SBD_5_SendTransition_115 pass:hasModelComponentID "SBD_5_SendTransition_115" .
+:SBD_5_SendTransition_115 pass:hasModelComponentLabel "To: Subject 1\nMsg: Answer A"@en .
+:SBD_5_SendTransition_115 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_5_SendTransition_115 pass:hasSourceState :SBD_5_SendState_81 .
+:SBD_5_SendTransition_115 pass:hasTargetState :SBD_5_DoState_120 .
+:SBD_5_SendTransition_115 pass:hasTransitionCondition :SBD_5_SendTransition_115_sendTransitionCondition .
+:SBD_5_SendTransition_115 a pass:SendTransition .
+:SBD_5_SendTransition_115 a owl:NamedIndividual .
+
+:SBD_5_SendTransition_115_sendTransitionCondition pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_SendTransition_115_sendTransitionCondition pass:hasModelComponentID "SBD_5_SendTransition_115_sendTransitionCondition" .
+:SBD_5_SendTransition_115_sendTransitionCondition pass:hasModelComponentLabel "SBD_5_SendTransition_115_sendTransitionCondition"@en .
+:SBD_5_SendTransition_115_sendTransitionCondition pass:hasSendType pass:SendTypeStandard .
+:SBD_5_SendTransition_115_sendTransitionCondition pass:requiresMessageSentTo :SID_1_FullySpecifiedSubject_2 .
+:SBD_5_SendTransition_115_sendTransitionCondition pass:requiresPerformedMessageExchange :SID_1_StandardMessageConnector_157_message_38 .
+:SBD_5_SendTransition_115_sendTransitionCondition pass:requiresSendingOfMessage :message_38 .
+:SBD_5_SendTransition_115_sendTransitionCondition a pass:SendTransitionCondition .
+:SBD_5_SendTransition_115_sendTransitionCondition a owl:NamedIndividual .
+
+:SBD_5_SendTransition_56 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_SendTransition_56 pass:belongsTo :action_of_SBD_5_SendState_41 .
+:SBD_5_SendTransition_56 pass:hasModelComponentID "SBD_5_SendTransition_56" .
+:SBD_5_SendTransition_56 pass:hasModelComponentLabel "To: Interface Subject 3\nMsg: Request C"@en .
+:SBD_5_SendTransition_56 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_5_SendTransition_56 pass:hasSourceState :SBD_5_SendState_41 .
+:SBD_5_SendTransition_56 pass:hasTargetState :SBD_5_ReceiveState_61 .
+:SBD_5_SendTransition_56 pass:hasTransitionCondition :SBD_5_SendTransition_56_sendTransitionCondition .
+:SBD_5_SendTransition_56 a pass:SendTransition .
+:SBD_5_SendTransition_56 a owl:NamedIndividual .
+
+:SBD_5_SendTransition_56_sendTransitionCondition pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SBD_5_SendTransition_56_sendTransitionCondition pass:hasModelComponentID "SBD_5_SendTransition_56_sendTransitionCondition" .
+:SBD_5_SendTransition_56_sendTransitionCondition pass:hasModelComponentLabel "SBD_5_SendTransition_56_sendTransitionCondition"@en .
+:SBD_5_SendTransition_56_sendTransitionCondition pass:hasSendType pass:SendTypeStandard .
+:SBD_5_SendTransition_56_sendTransitionCondition pass:requiresMessageSentTo :SID_1_InterfaceSubject_102 .
+:SBD_5_SendTransition_56_sendTransitionCondition pass:requiresPerformedMessageExchange :SID_1_StandardMessageConnector_167_message_58 .
+:SBD_5_SendTransition_56_sendTransitionCondition pass:requiresSendingOfMessage :message_58 .
+:SBD_5_SendTransition_56_sendTransitionCondition a pass:SendTransitionCondition .
+:SBD_5_SendTransition_56_sendTransitionCondition a owl:NamedIndividual .
+
+:SID_1 pass:belongsTo :Example5 .
+:SID_1 pass:contains :MessageExchangeList_on_SID_1_StandardMessageConnector_147 .
+:SID_1 pass:contains :MessageExchangeList_on_SID_1_StandardMessageConnector_157 .
+:SID_1 pass:contains :MessageExchangeList_on_SID_1_StandardMessageConnector_167 .
+:SID_1 pass:contains :MessageExchangeList_on_SID_1_StandardMessageConnector_174 .
+:SID_1 pass:contains :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SID_1 pass:contains :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SID_1 pass:contains :SID_1_FullySpecifiedSubject_2 .
+:SID_1 pass:contains :SID_1_FullySpecifiedSubject_52 .
+:SID_1 pass:contains :SID_1_InterfaceSubject_102 .
+:SID_1 pass:contains :SID_1_StandardMessageConnector_147_message_31 .
+:SID_1 pass:contains :SID_1_StandardMessageConnector_147_message_40 .
+:SID_1 pass:contains :SID_1_StandardMessageConnector_157_message_38 .
+:SID_1 pass:contains :SID_1_StandardMessageConnector_157_message_42 .
+:SID_1 pass:contains :SID_1_StandardMessageConnector_167_message_58 .
+:SID_1 pass:contains :SID_1_StandardMessageConnector_174_message_66 .
+:SID_1 pass:contains :message_31 .
+:SID_1 pass:contains :message_38 .
+:SID_1 pass:contains :message_40 .
+:SID_1 pass:contains :message_42 .
+:SID_1 pass:contains :message_58 .
+:SID_1 pass:contains :message_66 .
+:SID_1 pass:hasModelComponentID "SID_1" .
+:SID_1 pass:hasModelComponentLabel "SID_1"@en .
+:SID_1 pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SID_1 a alps:ModelLayer .
+:SID_1 a owl:NamedIndividual .
+
+:SID_1_FullySpecifiedSubject_2 pass:belongsTo :Example5 .
+:SID_1_FullySpecifiedSubject_2 pass:belongsTo :SID_1 .
+:SID_1_FullySpecifiedSubject_2 pass:contains :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SID_1_FullySpecifiedSubject_2 pass:containsBaseBehavior :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SID_1_FullySpecifiedSubject_2 pass:containsBehavior :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:SID_1_FullySpecifiedSubject_2 pass:hasIncomingMessageExchange :SID_1_StandardMessageConnector_157_message_38 .
+:SID_1_FullySpecifiedSubject_2 pass:hasIncomingMessageExchange :SID_1_StandardMessageConnector_157_message_42 .
+:SID_1_FullySpecifiedSubject_2 pass:hasMaximumSubjectInstanceRestriction "1"^^xsd:integer .
+:SID_1_FullySpecifiedSubject_2 pass:hasMessageExchange :SID_1_StandardMessageConnector_147_message_31 .
+:SID_1_FullySpecifiedSubject_2 pass:hasMessageExchange :SID_1_StandardMessageConnector_147_message_40 .
+:SID_1_FullySpecifiedSubject_2 pass:hasMessageExchange :SID_1_StandardMessageConnector_157_message_38 .
+:SID_1_FullySpecifiedSubject_2 pass:hasMessageExchange :SID_1_StandardMessageConnector_157_message_42 .
+:SID_1_FullySpecifiedSubject_2 pass:hasModelComponentID "SID_1_FullySpecifiedSubject_2" .
+:SID_1_FullySpecifiedSubject_2 pass:hasModelComponentLabel "Subject 1"@en .
+:SID_1_FullySpecifiedSubject_2 pass:hasOutgoingMessageExchange :SID_1_StandardMessageConnector_147_message_31 .
+:SID_1_FullySpecifiedSubject_2 pass:hasOutgoingMessageExchange :SID_1_StandardMessageConnector_147_message_40 .
+:SID_1_FullySpecifiedSubject_2 alps:hasExecutionCostPerHour "20"^^xsd:double .
+:SID_1_FullySpecifiedSubject_2 a pass:FullySpecifiedSubject .
+:SID_1_FullySpecifiedSubject_2 a owl:NamedIndividual .
+:SID_1_FullySpecifiedSubject_2 rdfs:comment "a very import subject"@en .
+
+:SID_1_FullySpecifiedSubject_52 pass:belongsTo :Example5 .
+:SID_1_FullySpecifiedSubject_52 pass:belongsTo :SID_1 .
+:SID_1_FullySpecifiedSubject_52 pass:contains :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SID_1_FullySpecifiedSubject_52 pass:containsBaseBehavior :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SID_1_FullySpecifiedSubject_52 pass:containsBehavior :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:SID_1_FullySpecifiedSubject_52 pass:hasIncomingMessageExchange :SID_1_StandardMessageConnector_147_message_31 .
+:SID_1_FullySpecifiedSubject_52 pass:hasIncomingMessageExchange :SID_1_StandardMessageConnector_147_message_40 .
+:SID_1_FullySpecifiedSubject_52 pass:hasIncomingMessageExchange :SID_1_StandardMessageConnector_174_message_66 .
+:SID_1_FullySpecifiedSubject_52 pass:hasMaximumSubjectInstanceRestriction "1"^^xsd:integer .
+:SID_1_FullySpecifiedSubject_52 pass:hasMessageExchange :SID_1_StandardMessageConnector_147_message_31 .
+:SID_1_FullySpecifiedSubject_52 pass:hasMessageExchange :SID_1_StandardMessageConnector_147_message_40 .
+:SID_1_FullySpecifiedSubject_52 pass:hasMessageExchange :SID_1_StandardMessageConnector_157_message_38 .
+:SID_1_FullySpecifiedSubject_52 pass:hasMessageExchange :SID_1_StandardMessageConnector_157_message_42 .
+:SID_1_FullySpecifiedSubject_52 pass:hasMessageExchange :SID_1_StandardMessageConnector_167_message_58 .
+:SID_1_FullySpecifiedSubject_52 pass:hasMessageExchange :SID_1_StandardMessageConnector_174_message_66 .
+:SID_1_FullySpecifiedSubject_52 pass:hasModelComponentID "SID_1_FullySpecifiedSubject_52" .
+:SID_1_FullySpecifiedSubject_52 pass:hasModelComponentLabel "Subject 2"@en .
+:SID_1_FullySpecifiedSubject_52 pass:hasOutgoingMessageExchange :SID_1_StandardMessageConnector_157_message_38 .
+:SID_1_FullySpecifiedSubject_52 pass:hasOutgoingMessageExchange :SID_1_StandardMessageConnector_157_message_42 .
+:SID_1_FullySpecifiedSubject_52 pass:hasOutgoingMessageExchange :SID_1_StandardMessageConnector_167_message_58 .
+:SID_1_FullySpecifiedSubject_52 alps:hasExecutionCostPerHour "0"^^xsd:double .
+:SID_1_FullySpecifiedSubject_52 a pass:FullySpecifiedSubject .
+:SID_1_FullySpecifiedSubject_52 a owl:NamedIndividual .
+
+:SID_1_InterfaceSubject_102 pass:belongsTo :Example5 .
+:SID_1_InterfaceSubject_102 pass:belongsTo :SID_1 .
+:SID_1_InterfaceSubject_102 pass:hasIncomingMessageExchange :SID_1_StandardMessageConnector_167_message_58 .
+:SID_1_InterfaceSubject_102 pass:hasMaximumSubjectInstanceRestriction "1"^^xsd:integer .
+:SID_1_InterfaceSubject_102 pass:hasMessageExchange :SID_1_StandardMessageConnector_167_message_58 .
+:SID_1_InterfaceSubject_102 pass:hasMessageExchange :SID_1_StandardMessageConnector_174_message_66 .
+:SID_1_InterfaceSubject_102 pass:hasModelComponentID "SID_1_InterfaceSubject_102" .
+:SID_1_InterfaceSubject_102 pass:hasModelComponentLabel "Interface Subject 3"@en .
+:SID_1_InterfaceSubject_102 pass:hasOutgoingMessageExchange :SID_1_StandardMessageConnector_174_message_66 .
+:SID_1_InterfaceSubject_102 alps:hasSimpleSimInterfaceSubjectResponseDefinition "\n\t\t\t<responseObjects>\n\t\t\t\t<responseObject>\n\t\t\t\t\t<inquierySubject>Subject 2</inquierySubject>\n\t\t\t\t\t<inquieryMessage>Request C</inquieryMessage>\n\t\t\t\t\t<responseMessage>Answer C</responseMessage>\n\t\t\t\t\t<responseTimeMean>0.1</responseTimeMean>\n\t\t\t\t\t<responseTimeDeviation>0</responseTimeDeviation>\n\t\t\t\t\t<responseTimeMin></responseTimeMin>\n\t\t\t\t\t<responseTimeMax></responseTimeMax>\n\t\t\t\t\t<responseChanceValue>1</responseChanceValue>\n\t\t\t\t</responseObject>\n\t\t\t</responseObjects>\n\t\t"^^rdf:XMLLiteral .
+:SID_1_InterfaceSubject_102 a pass:InterfaceSubject .
+:SID_1_InterfaceSubject_102 a owl:NamedIndividual .
+
+:SID_1_StandardMessageConnector_147_message_31 pass:belongsTo :Example5 .
+:SID_1_StandardMessageConnector_147_message_31 pass:belongsTo :MessageExchangeList_on_SID_1_StandardMessageConnector_147 .
+:SID_1_StandardMessageConnector_147_message_31 pass:belongsTo :SID_1 .
+:SID_1_StandardMessageConnector_147_message_31 pass:hasCorrespondent :SID_1_FullySpecifiedSubject_2 .
+:SID_1_StandardMessageConnector_147_message_31 pass:hasCorrespondent :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_147_message_31 pass:hasMessageType :message_31 .
+:SID_1_StandardMessageConnector_147_message_31 pass:hasModelComponentID "SID_1_StandardMessageConnector_147_message_31" .
+:SID_1_StandardMessageConnector_147_message_31 pass:hasModelComponentLabel "Message: Request A From: Subject 1 To: Subject 2"@en .
+:SID_1_StandardMessageConnector_147_message_31 pass:hasReceiver :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_147_message_31 pass:hasSender :SID_1_FullySpecifiedSubject_2 .
+:SID_1_StandardMessageConnector_147_message_31 a pass:MessageExchange .
+:SID_1_StandardMessageConnector_147_message_31 a owl:NamedIndividual .
+
+:SID_1_StandardMessageConnector_147_message_40 pass:belongsTo :Example5 .
+:SID_1_StandardMessageConnector_147_message_40 pass:belongsTo :MessageExchangeList_on_SID_1_StandardMessageConnector_147 .
+:SID_1_StandardMessageConnector_147_message_40 pass:belongsTo :SID_1 .
+:SID_1_StandardMessageConnector_147_message_40 pass:hasCorrespondent :SID_1_FullySpecifiedSubject_2 .
+:SID_1_StandardMessageConnector_147_message_40 pass:hasCorrespondent :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_147_message_40 pass:hasMessageType :message_40 .
+:SID_1_StandardMessageConnector_147_message_40 pass:hasModelComponentID "SID_1_StandardMessageConnector_147_message_40" .
+:SID_1_StandardMessageConnector_147_message_40 pass:hasModelComponentLabel "Message: Request B From: Subject 1 To: Subject 2"@en .
+:SID_1_StandardMessageConnector_147_message_40 pass:hasReceiver :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_147_message_40 pass:hasSender :SID_1_FullySpecifiedSubject_2 .
+:SID_1_StandardMessageConnector_147_message_40 a pass:MessageExchange .
+:SID_1_StandardMessageConnector_147_message_40 a owl:NamedIndividual .
+
+:SID_1_StandardMessageConnector_157_message_38 pass:belongsTo :Example5 .
+:SID_1_StandardMessageConnector_157_message_38 pass:belongsTo :MessageExchangeList_on_SID_1_StandardMessageConnector_157 .
+:SID_1_StandardMessageConnector_157_message_38 pass:belongsTo :SID_1 .
+:SID_1_StandardMessageConnector_157_message_38 pass:hasCorrespondent :SID_1_FullySpecifiedSubject_2 .
+:SID_1_StandardMessageConnector_157_message_38 pass:hasCorrespondent :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_157_message_38 pass:hasMessageType :message_38 .
+:SID_1_StandardMessageConnector_157_message_38 pass:hasModelComponentID "SID_1_StandardMessageConnector_157_message_38" .
+:SID_1_StandardMessageConnector_157_message_38 pass:hasModelComponentLabel "Message: Answer A From: Subject 2 To: Subject 1"@en .
+:SID_1_StandardMessageConnector_157_message_38 pass:hasReceiver :SID_1_FullySpecifiedSubject_2 .
+:SID_1_StandardMessageConnector_157_message_38 pass:hasSender :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_157_message_38 a pass:MessageExchange .
+:SID_1_StandardMessageConnector_157_message_38 a owl:NamedIndividual .
+
+:SID_1_StandardMessageConnector_157_message_42 pass:belongsTo :Example5 .
+:SID_1_StandardMessageConnector_157_message_42 pass:belongsTo :MessageExchangeList_on_SID_1_StandardMessageConnector_157 .
+:SID_1_StandardMessageConnector_157_message_42 pass:belongsTo :SID_1 .
+:SID_1_StandardMessageConnector_157_message_42 pass:hasCorrespondent :SID_1_FullySpecifiedSubject_2 .
+:SID_1_StandardMessageConnector_157_message_42 pass:hasCorrespondent :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_157_message_42 pass:hasMessageType :message_42 .
+:SID_1_StandardMessageConnector_157_message_42 pass:hasModelComponentID "SID_1_StandardMessageConnector_157_message_42" .
+:SID_1_StandardMessageConnector_157_message_42 pass:hasModelComponentLabel "Message: Answer B From: Subject 2 To: Subject 1"@en .
+:SID_1_StandardMessageConnector_157_message_42 pass:hasReceiver :SID_1_FullySpecifiedSubject_2 .
+:SID_1_StandardMessageConnector_157_message_42 pass:hasSender :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_157_message_42 a pass:MessageExchange .
+:SID_1_StandardMessageConnector_157_message_42 a owl:NamedIndividual .
+
+:SID_1_StandardMessageConnector_167_message_58 pass:belongsTo :Example5 .
+:SID_1_StandardMessageConnector_167_message_58 pass:belongsTo :MessageExchangeList_on_SID_1_StandardMessageConnector_167 .
+:SID_1_StandardMessageConnector_167_message_58 pass:belongsTo :SID_1 .
+:SID_1_StandardMessageConnector_167_message_58 pass:hasCorrespondent :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_167_message_58 pass:hasCorrespondent :SID_1_InterfaceSubject_102 .
+:SID_1_StandardMessageConnector_167_message_58 pass:hasMessageType :message_58 .
+:SID_1_StandardMessageConnector_167_message_58 pass:hasModelComponentID "SID_1_StandardMessageConnector_167_message_58" .
+:SID_1_StandardMessageConnector_167_message_58 pass:hasModelComponentLabel "Message: Request C From: Subject 2 To: Interface Subject 3"@en .
+:SID_1_StandardMessageConnector_167_message_58 pass:hasReceiver :SID_1_InterfaceSubject_102 .
+:SID_1_StandardMessageConnector_167_message_58 pass:hasSender :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_167_message_58 a pass:MessageExchange .
+:SID_1_StandardMessageConnector_167_message_58 a owl:NamedIndividual .
+
+:SID_1_StandardMessageConnector_174_message_66 pass:belongsTo :Example5 .
+:SID_1_StandardMessageConnector_174_message_66 pass:belongsTo :MessageExchangeList_on_SID_1_StandardMessageConnector_174 .
+:SID_1_StandardMessageConnector_174_message_66 pass:belongsTo :SID_1 .
+:SID_1_StandardMessageConnector_174_message_66 pass:hasCorrespondent :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_174_message_66 pass:hasCorrespondent :SID_1_InterfaceSubject_102 .
+:SID_1_StandardMessageConnector_174_message_66 pass:hasMessageType :message_66 .
+:SID_1_StandardMessageConnector_174_message_66 pass:hasModelComponentID "SID_1_StandardMessageConnector_174_message_66" .
+:SID_1_StandardMessageConnector_174_message_66 pass:hasModelComponentLabel "Message: Answer C From: Interface Subject 3 To: Subject 2"@en .
+:SID_1_StandardMessageConnector_174_message_66 pass:hasReceiver :SID_1_FullySpecifiedSubject_52 .
+:SID_1_StandardMessageConnector_174_message_66 pass:hasSender :SID_1_InterfaceSubject_102 .
+:SID_1_StandardMessageConnector_174_message_66 a pass:MessageExchange .
+:SID_1_StandardMessageConnector_174_message_66 a owl:NamedIndividual .
+
+:VisioShapesInternalDataMappingFunction a owl:Class .
+:VisioShapesInternalDataMappingFunction rdfs:subClassOf pass:DataMappingFunction .
+
+:action_of_SBD_4_DoState_120 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:action_of_SBD_4_DoState_120 pass:contains :SBD_4_DoState_120 .
+:action_of_SBD_4_DoState_120 pass:hasModelComponentID "action_of_SBD_4_DoState_120" .
+:action_of_SBD_4_DoState_120 pass:hasModelComponentLabel "action_of_SBD_4_DoState_120"@en .
+:action_of_SBD_4_DoState_120 a pass:Action .
+:action_of_SBD_4_DoState_120 a owl:NamedIndividual .
+
+:action_of_SBD_4_DoState_136 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:action_of_SBD_4_DoState_136 pass:contains :SBD_4_DoState_136 .
+:action_of_SBD_4_DoState_136 pass:contains :SBD_4_DoTransition_157 .
+:action_of_SBD_4_DoState_136 pass:hasModelComponentID "action_of_SBD_4_DoState_136" .
+:action_of_SBD_4_DoState_136 pass:hasModelComponentLabel "action_of_SBD_4_DoState_136"@en .
+:action_of_SBD_4_DoState_136 a pass:Action .
+:action_of_SBD_4_DoState_136 a owl:NamedIndividual .
+
+:action_of_SBD_4_DoState_2 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:action_of_SBD_4_DoState_2 pass:contains :SBD_4_DoState_2 .
+:action_of_SBD_4_DoState_2 pass:contains :SBD_4_DoTransition_18 .
+:action_of_SBD_4_DoState_2 pass:hasModelComponentID "action_of_SBD_4_DoState_2" .
+:action_of_SBD_4_DoState_2 pass:hasModelComponentLabel "action_of_SBD_4_DoState_2"@en .
+:action_of_SBD_4_DoState_2 a pass:Action .
+:action_of_SBD_4_DoState_2 a owl:NamedIndividual .
+
+:action_of_SBD_4_DoState_61 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:action_of_SBD_4_DoState_61 pass:contains :SBD_4_DoState_61 .
+:action_of_SBD_4_DoState_61 pass:contains :SBD_4_DoTransition_153 .
+:action_of_SBD_4_DoState_61 pass:contains :SBD_4_DoTransition_77 .
+:action_of_SBD_4_DoState_61 pass:hasModelComponentID "action_of_SBD_4_DoState_61" .
+:action_of_SBD_4_DoState_61 pass:hasModelComponentLabel "action_of_SBD_4_DoState_61"@en .
+:action_of_SBD_4_DoState_61 a pass:Action .
+:action_of_SBD_4_DoState_61 a owl:NamedIndividual .
+
+:action_of_SBD_4_ReceiveState_100 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:action_of_SBD_4_ReceiveState_100 pass:contains :SBD_4_ReceiveState_100 .
+:action_of_SBD_4_ReceiveState_100 pass:contains :SBD_4_ReceiveTransition_115 .
+:action_of_SBD_4_ReceiveState_100 pass:hasModelComponentID "action_of_SBD_4_ReceiveState_100" .
+:action_of_SBD_4_ReceiveState_100 pass:hasModelComponentLabel "action_of_SBD_4_ReceiveState_100"@en .
+:action_of_SBD_4_ReceiveState_100 a pass:Action .
+:action_of_SBD_4_ReceiveState_100 a owl:NamedIndividual .
+
+:action_of_SBD_4_ReceiveState_41 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:action_of_SBD_4_ReceiveState_41 pass:contains :SBD_4_ReceiveState_41 .
+:action_of_SBD_4_ReceiveState_41 pass:contains :SBD_4_ReceiveTransition_56 .
+:action_of_SBD_4_ReceiveState_41 pass:hasModelComponentID "action_of_SBD_4_ReceiveState_41" .
+:action_of_SBD_4_ReceiveState_41 pass:hasModelComponentLabel "action_of_SBD_4_ReceiveState_41"@en .
+:action_of_SBD_4_ReceiveState_41 a pass:Action .
+:action_of_SBD_4_ReceiveState_41 a owl:NamedIndividual .
+
+:action_of_SBD_4_SendState_21 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:action_of_SBD_4_SendState_21 pass:contains :SBD_4_SendState_21 .
+:action_of_SBD_4_SendState_21 pass:contains :SBD_4_SendTransition_36 .
+:action_of_SBD_4_SendState_21 pass:hasModelComponentID "action_of_SBD_4_SendState_21" .
+:action_of_SBD_4_SendState_21 pass:hasModelComponentLabel "action_of_SBD_4_SendState_21"@en .
+:action_of_SBD_4_SendState_21 a pass:Action .
+:action_of_SBD_4_SendState_21 a owl:NamedIndividual .
+
+:action_of_SBD_4_SendState_80 pass:belongsTo :SBD_4_SID_1_FullySpecifiedSubject_2 .
+:action_of_SBD_4_SendState_80 pass:contains :SBD_4_SendState_80 .
+:action_of_SBD_4_SendState_80 pass:contains :SBD_4_SendTransition_95 .
+:action_of_SBD_4_SendState_80 pass:hasModelComponentID "action_of_SBD_4_SendState_80" .
+:action_of_SBD_4_SendState_80 pass:hasModelComponentLabel "action_of_SBD_4_SendState_80"@en .
+:action_of_SBD_4_SendState_80 a pass:Action .
+:action_of_SBD_4_SendState_80 a owl:NamedIndividual .
+
+:action_of_SBD_5_DoState_120 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:action_of_SBD_5_DoState_120 pass:contains :SBD_5_DoState_120 .
+:action_of_SBD_5_DoState_120 pass:hasModelComponentID "action_of_SBD_5_DoState_120" .
+:action_of_SBD_5_DoState_120 pass:hasModelComponentLabel "action_of_SBD_5_DoState_120"@en .
+:action_of_SBD_5_DoState_120 a pass:Action .
+:action_of_SBD_5_DoState_120 a owl:NamedIndividual .
+
+:action_of_SBD_5_DoState_22 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:action_of_SBD_5_DoState_22 pass:contains :SBD_5_DoState_22 .
+:action_of_SBD_5_DoState_22 pass:contains :SBD_5_DoTransition_38 .
+:action_of_SBD_5_DoState_22 pass:hasModelComponentID "action_of_SBD_5_DoState_22" .
+:action_of_SBD_5_DoState_22 pass:hasModelComponentLabel "action_of_SBD_5_DoState_22"@en .
+:action_of_SBD_5_DoState_22 a pass:Action .
+:action_of_SBD_5_DoState_22 a owl:NamedIndividual .
+
+:action_of_SBD_5_DoState_96 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:action_of_SBD_5_DoState_96 pass:contains :SBD_5_DoState_96 .
+:action_of_SBD_5_DoState_96 pass:contains :SBD_5_DoTransition_112 .
+:action_of_SBD_5_DoState_96 pass:hasModelComponentID "action_of_SBD_5_DoState_96" .
+:action_of_SBD_5_DoState_96 pass:hasModelComponentLabel "action_of_SBD_5_DoState_96"@en .
+:action_of_SBD_5_DoState_96 a pass:Action .
+:action_of_SBD_5_DoState_96 a owl:NamedIndividual .
+
+:action_of_SBD_5_ReceiveState_2 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:action_of_SBD_5_ReceiveState_2 pass:contains :SBD_5_ReceiveState_2 .
+:action_of_SBD_5_ReceiveState_2 pass:contains :SBD_5_ReceiveTransition_17 .
+:action_of_SBD_5_ReceiveState_2 pass:hasModelComponentID "action_of_SBD_5_ReceiveState_2" .
+:action_of_SBD_5_ReceiveState_2 pass:hasModelComponentLabel "action_of_SBD_5_ReceiveState_2"@en .
+:action_of_SBD_5_ReceiveState_2 a pass:Action .
+:action_of_SBD_5_ReceiveState_2 a owl:NamedIndividual .
+
+:action_of_SBD_5_ReceiveState_61 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:action_of_SBD_5_ReceiveState_61 pass:contains :SBD_5_ReceiveState_61 .
+:action_of_SBD_5_ReceiveState_61 pass:contains :SBD_5_ReceiveTransition_76 .
+:action_of_SBD_5_ReceiveState_61 pass:hasModelComponentID "action_of_SBD_5_ReceiveState_61" .
+:action_of_SBD_5_ReceiveState_61 pass:hasModelComponentLabel "action_of_SBD_5_ReceiveState_61"@en .
+:action_of_SBD_5_ReceiveState_61 a pass:Action .
+:action_of_SBD_5_ReceiveState_61 a owl:NamedIndividual .
+
+:action_of_SBD_5_SendState_41 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:action_of_SBD_5_SendState_41 pass:contains :SBD_5_SendState_41 .
+:action_of_SBD_5_SendState_41 pass:contains :SBD_5_SendTransition_56 .
+:action_of_SBD_5_SendState_41 pass:hasModelComponentID "action_of_SBD_5_SendState_41" .
+:action_of_SBD_5_SendState_41 pass:hasModelComponentLabel "action_of_SBD_5_SendState_41"@en .
+:action_of_SBD_5_SendState_41 a pass:Action .
+:action_of_SBD_5_SendState_41 a owl:NamedIndividual .
+
+:action_of_SBD_5_SendState_81 pass:belongsTo :SBD_5_SID_1_FullySpecifiedSubject_52 .
+:action_of_SBD_5_SendState_81 pass:contains :SBD_5_SendState_81 .
+:action_of_SBD_5_SendState_81 pass:contains :SBD_5_SendTransition_115 .
+:action_of_SBD_5_SendState_81 pass:hasModelComponentID "action_of_SBD_5_SendState_81" .
+:action_of_SBD_5_SendState_81 pass:hasModelComponentLabel "action_of_SBD_5_SendState_81"@en .
+:action_of_SBD_5_SendState_81 a pass:Action .
+:action_of_SBD_5_SendState_81 a owl:NamedIndividual .
+
+:message_31 pass:belongsTo :Example5 .
+:message_31 pass:belongsTo :SID_1 .
+:message_31 pass:contains :PayloadDefinition_of_message_31 .
+:message_31 pass:containsPayloadDescription :PayloadDefinition_of_message_31 .
+:message_31 pass:hasModelComponentID "message_31" .
+:message_31 pass:hasModelComponentLabel "Request A"@en .
+:message_31 alps:hasSimpleSimTransmissionDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_31 alps:hasSimpleSimTransmissionDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_31 alps:hasSimpleSimTransmissionDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_31 alps:hasSimpleSimTransmissionDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_31 a pass:MessageSpecification .
+:message_31 a owl:NamedIndividual .
+
+:message_38 pass:belongsTo :Example5 .
+:message_38 pass:belongsTo :SID_1 .
+:message_38 pass:contains :PayloadDefinition_of_message_38 .
+:message_38 pass:containsPayloadDescription :PayloadDefinition_of_message_38 .
+:message_38 pass:hasModelComponentID "message_38" .
+:message_38 pass:hasModelComponentLabel "Answer A"@en .
+:message_38 alps:hasSimpleSimTransmissionDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_38 alps:hasSimpleSimTransmissionDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_38 alps:hasSimpleSimTransmissionDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_38 alps:hasSimpleSimTransmissionDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_38 a pass:MessageSpecification .
+:message_38 a owl:NamedIndividual .
+
+:message_40 pass:belongsTo :Example5 .
+:message_40 pass:belongsTo :SID_1 .
+:message_40 pass:contains :PayloadDefinition_of_message_40 .
+:message_40 pass:containsPayloadDescription :PayloadDefinition_of_message_40 .
+:message_40 pass:hasModelComponentID "message_40" .
+:message_40 pass:hasModelComponentLabel "Request B"@en .
+:message_40 alps:hasSimpleSimTransmissionDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_40 alps:hasSimpleSimTransmissionDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_40 alps:hasSimpleSimTransmissionDurationMeanValue "PT10M0.48S"^^xsd:dayTimeDuration .
+:message_40 alps:hasSimpleSimTransmissionDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_40 a pass:MessageSpecification .
+:message_40 a owl:NamedIndividual .
+
+:message_42 pass:belongsTo :Example5 .
+:message_42 pass:belongsTo :SID_1 .
+:message_42 pass:contains :PayloadDefinition_of_message_42 .
+:message_42 pass:containsPayloadDescription :PayloadDefinition_of_message_42 .
+:message_42 pass:hasModelComponentID "message_42" .
+:message_42 pass:hasModelComponentLabel "Answer B"@en .
+:message_42 alps:hasSimpleSimTransmissionDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_42 alps:hasSimpleSimTransmissionDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_42 alps:hasSimpleSimTransmissionDurationMeanValue "PT10M0.48S"^^xsd:dayTimeDuration .
+:message_42 alps:hasSimpleSimTransmissionDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_42 a pass:MessageSpecification .
+:message_42 a owl:NamedIndividual .
+
+:message_58 pass:belongsTo :Example5 .
+:message_58 pass:belongsTo :SID_1 .
+:message_58 pass:contains :PayloadDefinition_of_message_58 .
+:message_58 pass:containsPayloadDescription :PayloadDefinition_of_message_58 .
+:message_58 pass:hasModelComponentID "message_58" .
+:message_58 pass:hasModelComponentLabel "Request C"@en .
+:message_58 alps:hasSimpleSimTransmissionDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_58 alps:hasSimpleSimTransmissionDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_58 alps:hasSimpleSimTransmissionDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_58 alps:hasSimpleSimTransmissionDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_58 a pass:MessageSpecification .
+:message_58 a owl:NamedIndividual .
+
+:message_66 pass:belongsTo :Example5 .
+:message_66 pass:belongsTo :SID_1 .
+:message_66 pass:contains :PayloadDefinition_of_message_66 .
+:message_66 pass:containsPayloadDescription :PayloadDefinition_of_message_66 .
+:message_66 pass:hasModelComponentID "message_66" .
+:message_66 pass:hasModelComponentLabel "Answer C"@en .
+:message_66 alps:hasSimpleSimTransmissionDurationDeviation "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_66 alps:hasSimpleSimTransmissionDurationMaxValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_66 alps:hasSimpleSimTransmissionDurationMeanValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_66 alps:hasSimpleSimTransmissionDurationMinValue "P0DT0H0M0S"^^xsd:dayTimeDuration .
+:message_66 a pass:MessageSpecification .
+:message_66 a owl:NamedIndividual .
+
+<http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1> a owl:Ontology .
+<http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1> owl:imports <http://www.i2pm.net/standard-pass-ont/1.1.0> .
+<http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1> owl:imports <http://www.imi.kit.edu/abstract-pass-ont/0.9.0> .
+<http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .
+<http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1> owl:versionIRI <http://subjective-me.jimdo.com/s-bpm/processmodels/2026-12-03/Zeichenblatt-1/2026-12-03> .
+
+_:b1088b2fc242f4394 rdf:first :PayloadDefinition_of_message_38 .
+_:b1088b2fc242f4394 rdf:rest rdf:nil .
+
+_:b352f7f5347bd39e4 rdf:first :PayloadDefinition_of_message_66 .
+_:b352f7f5347bd39e4 rdf:rest rdf:nil .
+
+_:b3a0c072f8dd9ece7 a owl:Class .
+_:b3a0c072f8dd9ece7 owl:oneOf _:bb413667b1426f36d .
+
+_:b4c1fc0ecb3f11ba9 a owl:Class .
+_:b4c1fc0ecb3f11ba9 owl:oneOf _:b1088b2fc242f4394 .
+
+_:b58dec3b007710e3f a owl:Restriction .
+_:b58dec3b007710e3f owl:onDataRange xsd:string .
+_:b58dec3b007710e3f owl:onProperty :DataElement_SID_1_6_DE21 .
+_:b58dec3b007710e3f owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
+
+_:b7fb18647dd84ac05 a owl:Class .
+_:b7fb18647dd84ac05 owl:oneOf _:be20b8a624ef1133b .
+
+_:b8ca73540ce7169c7 a owl:Class .
+_:b8ca73540ce7169c7 owl:oneOf _:b93ff8d5e71aa15d0 .
+
+_:b8ff97afbc656881f a owl:Class .
+_:b8ff97afbc656881f owl:oneOf _:b352f7f5347bd39e4 .
+
+_:b93ff8d5e71aa15d0 rdf:first :PayloadDefinition_of_message_40 .
+_:b93ff8d5e71aa15d0 rdf:rest rdf:nil .
+
+_:ba043bb635dcc618e a owl:Restriction .
+_:ba043bb635dcc618e owl:onDataRange xsd:string .
+_:ba043bb635dcc618e owl:onProperty :DataElement_SID_1_6_DE33 .
+_:ba043bb635dcc618e owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
+
+_:bab9c43fabb983acd a owl:Restriction .
+_:bab9c43fabb983acd owl:onDataRange xsd:string .
+_:bab9c43fabb983acd owl:onProperty :DataElement_SID_1_6_DE3 .
+_:bab9c43fabb983acd owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
+
+_:bb413667b1426f36d rdf:first :PayloadDefinition_of_message_42 .
+_:bb413667b1426f36d rdf:rest rdf:nil .
+
+_:bbfd8fc1271c7d6ed a owl:Restriction .
+_:bbfd8fc1271c7d6ed owl:onDataRange xsd:string .
+_:bbfd8fc1271c7d6ed owl:onProperty :DataElement_SID_1_6_DE15 .
+_:bbfd8fc1271c7d6ed owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
+
+_:bc71ec59ade344de6 a owl:Restriction .
+_:bc71ec59ade344de6 owl:onDataRange xsd:string .
+_:bc71ec59ade344de6 owl:onProperty :DataElement_SID_1_6_DE9 .
+_:bc71ec59ade344de6 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
+
+_:be20b8a624ef1133b rdf:first :PayloadDefinition_of_message_31 .
+_:be20b8a624ef1133b rdf:rest rdf:nil .
+
+_:bf09662b8bdabf9f7 a owl:Class .
+_:bf09662b8bdabf9f7 owl:oneOf _:bf7bf123470c8b6e4 .
+
+_:bf4f8efd1fd3c454b a owl:Restriction .
+_:bf4f8efd1fd3c454b owl:onDataRange xsd:string .
+_:bf4f8efd1fd3c454b owl:onProperty :DataElement_SID_1_6_DE27 .
+_:bf4f8efd1fd3c454b owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
+
+_:bf7bf123470c8b6e4 rdf:first :PayloadDefinition_of_message_58 .
+_:bf7bf123470c8b6e4 rdf:rest rdf:nil .

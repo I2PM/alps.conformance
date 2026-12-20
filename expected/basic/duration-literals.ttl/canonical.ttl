@@ -1,0 +1,40 @@
+@prefix : <http://example.org/alps-test/durations#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Model pass:contains :Values .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+
+:Values :value01 "PT2147483648S"^^xsd:duration .
+:Values :value02 "PT0.1234567891234S"^^xsd:duration .
+:Values :value03 "P2147483647Y2147483647M2147483647DT2147483647H2147483647M99999999999999999999.5S"^^xsd:duration .
+:Values :value04 "P2147483648Y"^^xsd:duration .
+:Values :value05 "P0Y2147483648M"^^xsd:duration .
+:Values :value06 "P1M"^^xsd:duration .
+:Values :value07 "P2147483648D"^^xsd:dayTimeDuration .
+:Values :value08 "PT2147483648H"^^xsd:dayTimeDuration .
+:Values :value09 "PT2147483648M"^^xsd:dayTimeDuration .
+:Values :value10 "PT00000000002147483647H"^^xsd:dayTimeDuration .
+:Values :value11 "PT00000000002147483648H"^^xsd:dayTimeDuration .
+:Values :value12 "PT9999999999S"^^xsd:dayTimeDuration .
+:Values :value13 " PT1H "^^xsd:dayTimeDuration .
+:Values :value14 "-P0D"^^xsd:dayTimeDuration .
+:Values :value15 "P1Y"^^xsd:dayTimeDuration .
+:Values :value16 "+P1D"^^xsd:dayTimeDuration .
+:Values :value17 "PT1,5S"^^xsd:dayTimeDuration .
+:Values :value18 "PT1.S"^^xsd:dayTimeDuration .
+:Values :value19 "P2147483647Y2147483647M"^^xsd:yearMonthDuration .
+:Values :value20 "P2147483648M"^^xsd:yearMonthDuration .
+:Values :value21 "P2D"^^xsd:yearMonthDuration .
+:Values :value22 "\t PT1H\r\n"^^xsd:dayTimeDuration .
+:Values :value23 " PT1H"^^xsd:dayTimeDuration .
+:Values :value24 "PT1H "^^xsd:duration .
+:Values :value25 "PT١H"^^xsd:dayTimeDuration .
+:Values pass:belongsTo :Model .
+:Values pass:hasModelComponentID "Values" .
+:Values a pass:FullySpecifiedSubject .

@@ -1,0 +1,308 @@
+@prefix : <http://example.org/sisi-alps#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:AtProcess pass:belongsTo :SBD_Extension .
+:AtProcess pass:hasModelComponentID "AtProcess" .
+:AtProcess pass:hasOutgoingTransition :Extend .
+:AtProcess a pass:StateReference .
+:AtProcess a owl:NamedIndividual .
+
+:BackToProcess pass:belongsTo :SBD_Extension .
+:BackToProcess pass:hasIncomingTransition :InfoSent .
+:BackToProcess pass:hasModelComponentID "BackToProcess" .
+:BackToProcess a pass:StateReference .
+:BackToProcess a owl:NamedIndividual .
+
+:Customer pass:belongsTo :Layer .
+:Customer pass:belongsTo :Model .
+:Customer pass:contains :SBD_Customer .
+:Customer pass:containsBaseBehavior :SBD_Customer .
+:Customer pass:containsBehavior :SBD_Customer .
+:Customer pass:hasIncomingMessageExchange :Info_from_ServiceExtension_to_Customer .
+:Customer pass:hasIncomingMessageExchange :Info_from_Service_to_Customer .
+:Customer pass:hasMessageExchange :Info_from_ServiceExtension_to_Customer .
+:Customer pass:hasMessageExchange :Info_from_Service_to_Customer .
+:Customer pass:hasMessageExchange :Request_from_Customer_to_Service .
+:Customer pass:hasModelComponentID "Customer" .
+:Customer pass:hasOutgoingMessageExchange :Request_from_Customer_to_Service .
+:Customer a pass:FullySpecifiedSubject .
+:Customer a owl:NamedIndividual .
+
+:Done pass:belongsTo :SBD_Customer .
+:Done pass:hasIncomingTransition :GotInfo .
+:Done pass:hasModelComponentID "Done" .
+:Done pass:isEndStateOf :SBD_Customer .
+:Done a pass:DoState .
+:Done a pass:EndState .
+:Done a owl:NamedIndividual .
+
+:Extend pass:belongsTo :SBD_Extension .
+:Extend pass:hasModelComponentID "Extend" .
+:Extend pass:hasSourceState :AtProcess .
+:Extend pass:hasTargetState :SendInfo .
+:Extend a pass:DoTransition .
+:Extend a owl:NamedIndividual .
+
+:GotInfo pass:belongsTo :SBD_Customer .
+:GotInfo pass:hasModelComponentID "GotInfo" .
+:GotInfo pass:hasSourceState :WaitForInfo .
+:GotInfo pass:hasTargetState :Done .
+:GotInfo pass:hasTransitionCondition :GotInfo_condition .
+:GotInfo a pass:ReceiveTransition .
+:GotInfo a owl:NamedIndividual .
+
+:GotInfo_condition pass:belongsTo :SBD_Customer .
+:GotInfo_condition pass:hasModelComponentID "GotInfo_condition" .
+:GotInfo_condition pass:requiresMessageSentFrom :Service .
+:GotInfo_condition pass:requiresPerformedMessageExchange :Info_from_Service_to_Customer .
+:GotInfo_condition pass:requiresReceptionOfMessage :Info .
+:GotInfo_condition a pass:ReceiveTransitionCondition .
+:GotInfo_condition a owl:NamedIndividual .
+
+:GotRequest pass:belongsTo :SBD_Service .
+:GotRequest pass:hasModelComponentID "GotRequest" .
+:GotRequest pass:hasSourceState :ReceiveRequest .
+:GotRequest pass:hasTargetState :Process .
+:GotRequest pass:hasTransitionCondition :GotRequest_condition .
+:GotRequest a pass:ReceiveTransition .
+:GotRequest a owl:NamedIndividual .
+
+:GotRequest_condition pass:belongsTo :SBD_Service .
+:GotRequest_condition pass:hasModelComponentID "GotRequest_condition" .
+:GotRequest_condition pass:requiresMessageSentFrom :Customer .
+:GotRequest_condition pass:requiresPerformedMessageExchange :Request_from_Customer_to_Service .
+:GotRequest_condition pass:requiresReceptionOfMessage :Request .
+:GotRequest_condition a pass:ReceiveTransitionCondition .
+:GotRequest_condition a owl:NamedIndividual .
+
+:Info pass:belongsTo :Layer .
+:Info pass:belongsTo :Model .
+:Info pass:hasModelComponentID "Info" .
+:Info a pass:MessageSpecification .
+:Info a owl:NamedIndividual .
+
+:InfoSent pass:belongsTo :SBD_Extension .
+:InfoSent pass:hasModelComponentID "InfoSent" .
+:InfoSent pass:hasSourceState :SendInfo .
+:InfoSent pass:hasTargetState :BackToProcess .
+:InfoSent pass:hasTransitionCondition :InfoSent_condition .
+:InfoSent a pass:SendTransition .
+:InfoSent a owl:NamedIndividual .
+
+:InfoSent_condition pass:belongsTo :SBD_Extension .
+:InfoSent_condition pass:hasModelComponentID "InfoSent_condition" .
+:InfoSent_condition pass:requiresMessageSentTo :Customer .
+:InfoSent_condition pass:requiresPerformedMessageExchange :Info_from_ServiceExtension_to_Customer .
+:InfoSent_condition pass:requiresSendingOfMessage :Info .
+:InfoSent_condition a pass:SendTransitionCondition .
+:InfoSent_condition a owl:NamedIndividual .
+
+:Info_from_ServiceExtension_to_Customer pass:belongsTo :Layer .
+:Info_from_ServiceExtension_to_Customer pass:belongsTo :Model .
+:Info_from_ServiceExtension_to_Customer pass:hasCorrespondent :Customer .
+:Info_from_ServiceExtension_to_Customer pass:hasCorrespondent :ServiceExtension .
+:Info_from_ServiceExtension_to_Customer pass:hasMessageType :Info .
+:Info_from_ServiceExtension_to_Customer pass:hasModelComponentID "Info_from_ServiceExtension_to_Customer" .
+:Info_from_ServiceExtension_to_Customer pass:hasReceiver :Customer .
+:Info_from_ServiceExtension_to_Customer pass:hasSender :ServiceExtension .
+:Info_from_ServiceExtension_to_Customer a pass:MessageExchange .
+:Info_from_ServiceExtension_to_Customer a owl:NamedIndividual .
+
+:Info_from_Service_to_Customer pass:belongsTo :Layer .
+:Info_from_Service_to_Customer pass:belongsTo :Model .
+:Info_from_Service_to_Customer pass:hasCorrespondent :Customer .
+:Info_from_Service_to_Customer pass:hasCorrespondent :Service .
+:Info_from_Service_to_Customer pass:hasMessageType :Info .
+:Info_from_Service_to_Customer pass:hasModelComponentID "Info_from_Service_to_Customer" .
+:Info_from_Service_to_Customer pass:hasReceiver :Customer .
+:Info_from_Service_to_Customer pass:hasSender :Service .
+:Info_from_Service_to_Customer a pass:MessageExchange .
+:Info_from_Service_to_Customer a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Customer .
+:Layer pass:contains :Info .
+:Layer pass:contains :Info_from_ServiceExtension_to_Customer .
+:Layer pass:contains :Info_from_Service_to_Customer .
+:Layer pass:contains :Request .
+:Layer pass:contains :Request_from_Customer_to_Service .
+:Layer pass:contains :SBD_Customer .
+:Layer pass:contains :SBD_Extension .
+:Layer pass:contains :SBD_Service .
+:Layer pass:contains :Service .
+:Layer pass:contains :ServiceExtension .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:Model pass:contains :Customer .
+:Model pass:contains :Info .
+:Model pass:contains :Info_from_ServiceExtension_to_Customer .
+:Model pass:contains :Info_from_Service_to_Customer .
+:Model pass:contains :Layer .
+:Model pass:contains :Request .
+:Model pass:contains :Request_from_Customer_to_Service .
+:Model pass:contains :SBD_Customer .
+:Model pass:contains :SBD_Extension .
+:Model pass:contains :SBD_Service .
+:Model pass:contains :Service .
+:Model pass:contains :ServiceExtension .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:Process pass:belongsTo :SBD_Service .
+:Process pass:hasIncomingTransition :GotRequest .
+:Process pass:hasModelComponentID "Process" .
+:Process pass:isEndStateOf :SBD_Service .
+:Process alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+:Process a pass:DoState .
+:Process a pass:EndState .
+:Process a owl:NamedIndividual .
+
+:ReceiveRequest pass:belongsTo :SBD_Service .
+:ReceiveRequest pass:hasModelComponentID "ReceiveRequest" .
+:ReceiveRequest pass:hasOutgoingTransition :GotRequest .
+:ReceiveRequest pass:isInitialStateOf :SBD_Service .
+:ReceiveRequest a pass:InitialStateOfBehavior .
+:ReceiveRequest a pass:ReceiveState .
+:ReceiveRequest a owl:NamedIndividual .
+
+:Request pass:belongsTo :Layer .
+:Request pass:belongsTo :Model .
+:Request pass:hasModelComponentID "Request" .
+:Request a pass:MessageSpecification .
+:Request a owl:NamedIndividual .
+
+:Request_from_Customer_to_Service pass:belongsTo :Layer .
+:Request_from_Customer_to_Service pass:belongsTo :Model .
+:Request_from_Customer_to_Service pass:hasCorrespondent :Customer .
+:Request_from_Customer_to_Service pass:hasCorrespondent :Service .
+:Request_from_Customer_to_Service pass:hasMessageType :Request .
+:Request_from_Customer_to_Service pass:hasModelComponentID "Request_from_Customer_to_Service" .
+:Request_from_Customer_to_Service pass:hasReceiver :Service .
+:Request_from_Customer_to_Service pass:hasSender :Customer .
+:Request_from_Customer_to_Service a pass:MessageExchange .
+:Request_from_Customer_to_Service a owl:NamedIndividual .
+
+:SBD_Customer pass:belongsTo :Customer .
+:SBD_Customer pass:belongsTo :Layer .
+:SBD_Customer pass:belongsTo :Model .
+:SBD_Customer pass:contains :Done .
+:SBD_Customer pass:contains :GotInfo .
+:SBD_Customer pass:contains :GotInfo_condition .
+:SBD_Customer pass:contains :SendRequest .
+:SBD_Customer pass:contains :Sent .
+:SBD_Customer pass:contains :Sent_condition .
+:SBD_Customer pass:contains :WaitForInfo .
+:SBD_Customer pass:hasEndState :Done .
+:SBD_Customer pass:hasInitialState :SendRequest .
+:SBD_Customer pass:hasModelComponentID "SBD_Customer" .
+:SBD_Customer pass:isBaseBehaviorOf :Customer .
+:SBD_Customer a pass:SubjectBaseBehavior .
+:SBD_Customer a owl:NamedIndividual .
+
+:SBD_Extension pass:belongsTo :Layer .
+:SBD_Extension pass:belongsTo :Model .
+:SBD_Extension pass:belongsTo :ServiceExtension .
+:SBD_Extension pass:contains :AtProcess .
+:SBD_Extension pass:contains :BackToProcess .
+:SBD_Extension pass:contains :Extend .
+:SBD_Extension pass:contains :InfoSent .
+:SBD_Extension pass:contains :InfoSent_condition .
+:SBD_Extension pass:contains :SendInfo .
+:SBD_Extension pass:hasInitialState :SendInfo .
+:SBD_Extension pass:hasModelComponentID "SBD_Extension" .
+:SBD_Extension a alps:ExtensionBehavior .
+:SBD_Extension a owl:NamedIndividual .
+
+:SBD_Service pass:belongsTo :Layer .
+:SBD_Service pass:belongsTo :Model .
+:SBD_Service pass:belongsTo :Service .
+:SBD_Service pass:contains :GotRequest .
+:SBD_Service pass:contains :GotRequest_condition .
+:SBD_Service pass:contains :Process .
+:SBD_Service pass:contains :ReceiveRequest .
+:SBD_Service pass:hasEndState :Process .
+:SBD_Service pass:hasInitialState :ReceiveRequest .
+:SBD_Service pass:hasModelComponentID "SBD_Service" .
+:SBD_Service pass:isBaseBehaviorOf :Service .
+:SBD_Service a pass:SubjectBaseBehavior .
+:SBD_Service a owl:NamedIndividual .
+
+:SendInfo pass:belongsTo :SBD_Extension .
+:SendInfo pass:hasIncomingTransition :Extend .
+:SendInfo pass:hasModelComponentID "SendInfo" .
+:SendInfo pass:hasOutgoingTransition :InfoSent .
+:SendInfo pass:isInitialStateOf :SBD_Extension .
+:SendInfo alps:hasSimpleSimDurationMeanValue "PT2H"^^xsd:dayTimeDuration .
+:SendInfo a pass:InitialStateOfBehavior .
+:SendInfo a pass:SendState .
+:SendInfo a owl:NamedIndividual .
+
+:SendRequest pass:belongsTo :SBD_Customer .
+:SendRequest pass:hasModelComponentID "SendRequest" .
+:SendRequest pass:hasOutgoingTransition :Sent .
+:SendRequest pass:isInitialStateOf :SBD_Customer .
+:SendRequest a pass:InitialStateOfBehavior .
+:SendRequest a pass:SendState .
+:SendRequest a owl:NamedIndividual .
+
+:Sent pass:belongsTo :SBD_Customer .
+:Sent pass:hasModelComponentID "Sent" .
+:Sent pass:hasSourceState :SendRequest .
+:Sent pass:hasTargetState :WaitForInfo .
+:Sent pass:hasTransitionCondition :Sent_condition .
+:Sent a pass:SendTransition .
+:Sent a owl:NamedIndividual .
+
+:Sent_condition pass:belongsTo :SBD_Customer .
+:Sent_condition pass:hasModelComponentID "Sent_condition" .
+:Sent_condition pass:requiresMessageSentTo :Service .
+:Sent_condition pass:requiresPerformedMessageExchange :Request_from_Customer_to_Service .
+:Sent_condition pass:requiresSendingOfMessage :Request .
+:Sent_condition a pass:SendTransitionCondition .
+:Sent_condition a owl:NamedIndividual .
+
+:Service pass:belongsTo :Layer .
+:Service pass:belongsTo :Model .
+:Service pass:contains :SBD_Service .
+:Service pass:containsBaseBehavior :SBD_Service .
+:Service pass:containsBehavior :SBD_Service .
+:Service pass:hasIncomingMessageExchange :Request_from_Customer_to_Service .
+:Service pass:hasMessageExchange :Info_from_Service_to_Customer .
+:Service pass:hasMessageExchange :Request_from_Customer_to_Service .
+:Service pass:hasModelComponentID "Service" .
+:Service pass:hasOutgoingMessageExchange :Info_from_Service_to_Customer .
+:Service pass:isReferencedBy :ServiceExtension .
+:Service alps:isExtendedBy :ServiceExtension .
+:Service a pass:FullySpecifiedSubject .
+:Service a owl:NamedIndividual .
+
+:ServiceExtension pass:belongsTo :Layer .
+:ServiceExtension pass:belongsTo :Model .
+:ServiceExtension pass:contains :SBD_Extension .
+:ServiceExtension pass:containsBehavior :SBD_Extension .
+:ServiceExtension pass:hasMessageExchange :Info_from_ServiceExtension_to_Customer .
+:ServiceExtension pass:hasModelComponentID "ServiceExtension" .
+:ServiceExtension pass:hasOutgoingMessageExchange :Info_from_ServiceExtension_to_Customer .
+:ServiceExtension pass:references :Service .
+:ServiceExtension alps:extends :Service .
+:ServiceExtension a alps:SubjectExtension .
+:ServiceExtension a owl:NamedIndividual .
+
+:WaitForInfo pass:belongsTo :SBD_Customer .
+:WaitForInfo pass:hasIncomingTransition :Sent .
+:WaitForInfo pass:hasModelComponentID "WaitForInfo" .
+:WaitForInfo pass:hasOutgoingTransition :GotInfo .
+:WaitForInfo a pass:ReceiveState .
+:WaitForInfo a owl:NamedIndividual .
+
+<http://example.org/sisi-alps> a owl:Ontology .
+<http://example.org/sisi-alps> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-alps> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

@@ -76,6 +76,7 @@ public class Generate {
             Files.createDirectories(dir);
             writeSortedNTriples(doc, dir.resolve(name + ".as-stated.nt"), SaveOptions.defaults().linksAsStated());
             writeSortedNTriples(doc, dir.resolve(name + ".both-directions.nt"), SaveOptions.defaults());
+            writeCanonical(doc, dir.resolve(name + ".canonical.ttl"));
             System.out.println("expected for scenario " + name);
         }
     }
@@ -98,6 +99,14 @@ public class Generate {
         write(out.resolve("load-issues.txt"), issues);
         write(out.resolve("reading.txt"), reading(doc));
         write(out.resolve("validation.txt"), validation(doc));
+        String hash;
+        try {
+            hash = doc.contentHash();
+        } catch (IllegalArgumentException refused) {
+            hash = "refused";   // blank nodes that are not trees: no canonical form
+        }
+        if (!hash.equals("refused")) writeCanonical(doc, out.resolve("canonical.ttl"));
+        write(out.resolve("content-hash.txt"), List.of(hash));
         List<String> snapshots = new ArrayList<>();
         List<PassProcessModel> models = doc.processModels();
         for (PassProcessModel m : models) snapshots.addAll(snapshot(m));
@@ -316,6 +325,13 @@ public class Generate {
             if (text.startsWith(e.getKey())) return e.getValue() + text.substring(e.getKey().length());
         }
         return text;
+    }
+
+    /** The document in canonical Turtle, byte for byte as the library writes it. */
+    static void writeCanonical(PassDocument doc, Path file) throws IOException {
+        java.io.ByteArrayOutputStream bytes = new java.io.ByteArrayOutputStream();
+        doc.save(bytes, RdfFormat.CANONICAL_TURTLE);
+        Files.write(file, bytes.toByteArray());
     }
 
     static String label(PassElement e) {

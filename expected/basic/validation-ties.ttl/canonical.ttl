@@ -1,0 +1,78 @@
+@prefix : <http://example.org/alps-test/ties#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Clerk pass:belongsTo :Model .
+:Clerk pass:contains :SBD .
+:Clerk pass:containsBaseBehavior :SBD .
+:Clerk pass:hasModelComponentID "Clerk" .
+:Clerk pass:hasStartSubject :Other1 .
+:Clerk pass:hasStartSubject :Other2 .
+:Clerk pass:hasStartSubject :Other3 .
+:Clerk a pass:FullySpecifiedSubject .
+
+:Done pass:belongsTo :Model .
+:Done pass:belongsTo :SBD .
+:Done pass:hasModelComponentID "Done" .
+:Done a pass:DoState .
+:Done a pass:EndState .
+
+:Mixed pass:belongsTo :Model .
+:Mixed pass:belongsTo :SBD .
+:Mixed pass:hasModelComponentID "Mixed" .
+:Mixed a pass:DoState .
+:Mixed a pass:InitialStateOfBehavior .
+:Mixed a pass:ReceiveState .
+:Mixed a pass:SendState .
+
+:Model pass:contains :Clerk .
+:Model pass:contains :Done .
+:Model pass:contains :Mixed .
+:Model pass:contains :Odd1 .
+:Model pass:contains :Odd2 .
+:Model pass:contains :Odd3 .
+:Model pass:contains :Odd4 .
+:Model pass:contains :Other1 .
+:Model pass:contains :Other2 .
+:Model pass:contains :Other3 .
+:Model pass:contains :SBD .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+
+:Odd1 pass:belongsTo :Model .
+:Odd1 pass:hasModelComponentID "Odd1" .
+:Odd1 a <http://www.i2pm.net/standard-pass-ont#1Subject> .
+
+:Odd2 pass:belongsTo :Model .
+:Odd2 pass:hasModelComponentID "Odd2" .
+:Odd2 a <http://www.i2pm.net/standard-pass-ont#Fully%20Specified> .
+
+:Odd3 pass:belongsTo :Model .
+:Odd3 pass:hasModelComponentID "Odd3" .
+:Odd3 a <http://www.imi.kit.edu/abstract-pass-ont#ÜberSubject> .
+
+:Odd4 pass:belongsTo :Model .
+:Odd4 pass:hasModelComponentID "Odd4" .
+:Odd4 a <http://www.i2pm.net/standard-pass-ont#Sub-ject.v2> .
+:Odd4 a pass:_9 .
+
+:Other1 pass:belongsTo :Model .
+:Other1 pass:hasModelComponentID "Other1" .
+
+:Other2 pass:belongsTo :Model .
+:Other2 pass:hasModelComponentID "Other2" .
+
+:Other3 pass:belongsTo :Model .
+:Other3 pass:hasModelComponentID "Other3" .
+
+:SBD pass:belongsTo :Clerk .
+:SBD pass:belongsTo :Model .
+:SBD pass:contains :Done .
+:SBD pass:contains :Mixed .
+:SBD pass:hasModelComponentID "SBD" .
+:SBD pass:isBaseBehaviorOf :Clerk .
+:SBD a pass:SubjectBehavior .

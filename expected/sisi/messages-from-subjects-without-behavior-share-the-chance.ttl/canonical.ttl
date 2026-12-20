@@ -1,0 +1,193 @@
+@prefix : <http://example.org/sisi-test#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:A pass:belongsTo :Layer .
+:A pass:belongsTo :Model .
+:A pass:hasMessageExchange :M1_from_A_to_Clerk .
+:A pass:hasModelComponentID "A" .
+:A pass:hasOutgoingMessageExchange :M1_from_A_to_Clerk .
+:A a pass:FullySpecifiedSubject .
+:A a owl:NamedIndividual .
+
+:B pass:belongsTo :Layer .
+:B pass:belongsTo :Model .
+:B pass:hasMessageExchange :M2_from_B_to_Clerk .
+:B pass:hasModelComponentID "B" .
+:B pass:hasOutgoingMessageExchange :M2_from_B_to_Clerk .
+:B a pass:FullySpecifiedSubject .
+:B a owl:NamedIndividual .
+
+:Clerk pass:belongsTo :Layer .
+:Clerk pass:belongsTo :Model .
+:Clerk pass:contains :SBD_Clerk .
+:Clerk pass:containsBaseBehavior :SBD_Clerk .
+:Clerk pass:containsBehavior :SBD_Clerk .
+:Clerk pass:hasIncomingMessageExchange :M1_from_A_to_Clerk .
+:Clerk pass:hasIncomingMessageExchange :M2_from_B_to_Clerk .
+:Clerk pass:hasMessageExchange :M1_from_A_to_Clerk .
+:Clerk pass:hasMessageExchange :M2_from_B_to_Clerk .
+:Clerk pass:hasModelComponentID "Clerk" .
+:Clerk a pass:FullySpecifiedSubject .
+:Clerk a owl:NamedIndividual .
+
+:GotM1 pass:belongsTo :SBD_Clerk .
+:GotM1 pass:hasModelComponentID "GotM1" .
+:GotM1 pass:hasSourceState :Receive .
+:GotM1 pass:hasTargetState :X .
+:GotM1 pass:hasTransitionCondition :GotM1_condition .
+:GotM1 a pass:ReceiveTransition .
+:GotM1 a owl:NamedIndividual .
+
+:GotM1_condition pass:belongsTo :SBD_Clerk .
+:GotM1_condition pass:hasModelComponentID "GotM1_condition" .
+:GotM1_condition pass:requiresMessageSentFrom :A .
+:GotM1_condition pass:requiresPerformedMessageExchange :M1_from_A_to_Clerk .
+:GotM1_condition pass:requiresReceptionOfMessage :M1 .
+:GotM1_condition a pass:ReceiveTransitionCondition .
+:GotM1_condition a owl:NamedIndividual .
+
+:GotM2 pass:belongsTo :SBD_Clerk .
+:GotM2 pass:hasModelComponentID "GotM2" .
+:GotM2 pass:hasSourceState :Receive .
+:GotM2 pass:hasTargetState :Y .
+:GotM2 pass:hasTransitionCondition :GotM2_condition .
+:GotM2 a pass:ReceiveTransition .
+:GotM2 a owl:NamedIndividual .
+
+:GotM2_condition pass:belongsTo :SBD_Clerk .
+:GotM2_condition pass:hasModelComponentID "GotM2_condition" .
+:GotM2_condition pass:requiresMessageSentFrom :B .
+:GotM2_condition pass:requiresPerformedMessageExchange :M2_from_B_to_Clerk .
+:GotM2_condition pass:requiresReceptionOfMessage :M2 .
+:GotM2_condition a pass:ReceiveTransitionCondition .
+:GotM2_condition a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :A .
+:Layer pass:contains :B .
+:Layer pass:contains :Clerk .
+:Layer pass:contains :M1 .
+:Layer pass:contains :M1_from_A_to_Clerk .
+:Layer pass:contains :M2 .
+:Layer pass:contains :M2_from_B_to_Clerk .
+:Layer pass:contains :SBD_Clerk .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:M1 pass:belongsTo :Layer .
+:M1 pass:belongsTo :Model .
+:M1 pass:hasModelComponentID "M1" .
+:M1 a pass:MessageSpecification .
+:M1 a owl:NamedIndividual .
+
+:M1_from_A_to_Clerk pass:belongsTo :Layer .
+:M1_from_A_to_Clerk pass:belongsTo :Model .
+:M1_from_A_to_Clerk pass:hasCorrespondent :A .
+:M1_from_A_to_Clerk pass:hasCorrespondent :Clerk .
+:M1_from_A_to_Clerk pass:hasMessageType :M1 .
+:M1_from_A_to_Clerk pass:hasModelComponentID "M1_from_A_to_Clerk" .
+:M1_from_A_to_Clerk pass:hasReceiver :Clerk .
+:M1_from_A_to_Clerk pass:hasSender :A .
+:M1_from_A_to_Clerk a pass:MessageExchange .
+:M1_from_A_to_Clerk a owl:NamedIndividual .
+
+:M2 pass:belongsTo :Layer .
+:M2 pass:belongsTo :Model .
+:M2 pass:hasModelComponentID "M2" .
+:M2 a pass:MessageSpecification .
+:M2 a owl:NamedIndividual .
+
+:M2_from_B_to_Clerk pass:belongsTo :Layer .
+:M2_from_B_to_Clerk pass:belongsTo :Model .
+:M2_from_B_to_Clerk pass:hasCorrespondent :B .
+:M2_from_B_to_Clerk pass:hasCorrespondent :Clerk .
+:M2_from_B_to_Clerk pass:hasMessageType :M2 .
+:M2_from_B_to_Clerk pass:hasModelComponentID "M2_from_B_to_Clerk" .
+:M2_from_B_to_Clerk pass:hasReceiver :Clerk .
+:M2_from_B_to_Clerk pass:hasSender :B .
+:M2_from_B_to_Clerk a pass:MessageExchange .
+:M2_from_B_to_Clerk a owl:NamedIndividual .
+
+:Model pass:contains :A .
+:Model pass:contains :B .
+:Model pass:contains :Clerk .
+:Model pass:contains :Layer .
+:Model pass:contains :M1 .
+:Model pass:contains :M1_from_A_to_Clerk .
+:Model pass:contains :M2 .
+:Model pass:contains :M2_from_B_to_Clerk .
+:Model pass:contains :SBD_Clerk .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:Receive pass:belongsTo :SBD_Clerk .
+:Receive pass:hasIncomingTransition :ToReceive .
+:Receive pass:hasModelComponentID "Receive" .
+:Receive pass:hasOutgoingTransition :GotM1 .
+:Receive pass:hasOutgoingTransition :GotM2 .
+:Receive a pass:ReceiveState .
+:Receive a owl:NamedIndividual .
+
+:SBD_Clerk pass:belongsTo :Clerk .
+:SBD_Clerk pass:belongsTo :Layer .
+:SBD_Clerk pass:belongsTo :Model .
+:SBD_Clerk pass:contains :GotM1 .
+:SBD_Clerk pass:contains :GotM1_condition .
+:SBD_Clerk pass:contains :GotM2 .
+:SBD_Clerk pass:contains :GotM2_condition .
+:SBD_Clerk pass:contains :Receive .
+:SBD_Clerk pass:contains :ToReceive .
+:SBD_Clerk pass:contains :Wait .
+:SBD_Clerk pass:contains :X .
+:SBD_Clerk pass:contains :Y .
+:SBD_Clerk pass:hasEndState :X .
+:SBD_Clerk pass:hasEndState :Y .
+:SBD_Clerk pass:hasInitialState :Wait .
+:SBD_Clerk pass:hasModelComponentID "SBD_Clerk" .
+:SBD_Clerk pass:isBaseBehaviorOf :Clerk .
+:SBD_Clerk a pass:SubjectBaseBehavior .
+:SBD_Clerk a owl:NamedIndividual .
+
+:ToReceive pass:belongsTo :SBD_Clerk .
+:ToReceive pass:hasModelComponentID "ToReceive" .
+:ToReceive pass:hasSourceState :Wait .
+:ToReceive pass:hasTargetState :Receive .
+:ToReceive a pass:DoTransition .
+:ToReceive a owl:NamedIndividual .
+
+:Wait pass:belongsTo :SBD_Clerk .
+:Wait pass:hasModelComponentID "Wait" .
+:Wait pass:hasOutgoingTransition :ToReceive .
+:Wait pass:isInitialStateOf :SBD_Clerk .
+:Wait a pass:DoState .
+:Wait a pass:InitialStateOfBehavior .
+:Wait a owl:NamedIndividual .
+
+:X pass:belongsTo :SBD_Clerk .
+:X pass:hasIncomingTransition :GotM1 .
+:X pass:hasModelComponentID "X" .
+:X pass:isEndStateOf :SBD_Clerk .
+:X alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+:X a pass:DoState .
+:X a pass:EndState .
+:X a owl:NamedIndividual .
+
+:Y pass:belongsTo :SBD_Clerk .
+:Y pass:hasIncomingTransition :GotM2 .
+:Y pass:hasModelComponentID "Y" .
+:Y pass:isEndStateOf :SBD_Clerk .
+:Y alps:hasSimpleSimDurationMeanValue "PT3H"^^xsd:dayTimeDuration .
+:Y a pass:DoState .
+:Y a pass:EndState .
+:Y a owl:NamedIndividual .
+
+<http://example.org/sisi-test> a owl:Ontology .
+<http://example.org/sisi-test> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-test> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

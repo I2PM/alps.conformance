@@ -1,0 +1,79 @@
+@prefix : <http://example.org/sisi-test#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Clerk pass:belongsTo :Layer .
+:Clerk pass:belongsTo :Model .
+:Clerk pass:contains :SBD_Clerk .
+:Clerk pass:containsBaseBehavior :SBD_Clerk .
+:Clerk pass:containsBehavior :SBD_Clerk .
+:Clerk pass:hasModelComponentID "Clerk" .
+:Clerk a pass:FullySpecifiedSubject .
+:Clerk a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Clerk .
+:Layer pass:contains :SBD_Clerk .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:Model pass:contains :Clerk .
+:Model pass:contains :Layer .
+:Model pass:contains :SBD_Clerk .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:SBD_Clerk pass:belongsTo :Clerk .
+:SBD_Clerk pass:belongsTo :Layer .
+:SBD_Clerk pass:belongsTo :Model .
+:SBD_Clerk pass:contains :Send .
+:SBD_Clerk pass:contains :Unreachable .
+:SBD_Clerk pass:contains :Wrong .
+:SBD_Clerk pass:contains :X .
+:SBD_Clerk pass:hasEndState :Unreachable .
+:SBD_Clerk pass:hasEndState :X .
+:SBD_Clerk pass:hasInitialState :Send .
+:SBD_Clerk pass:hasModelComponentID "SBD_Clerk" .
+:SBD_Clerk pass:isBaseBehaviorOf :Clerk .
+:SBD_Clerk a pass:SubjectBaseBehavior .
+:SBD_Clerk a owl:NamedIndividual .
+
+:Send pass:belongsTo :SBD_Clerk .
+:Send pass:hasModelComponentID "Send" .
+:Send pass:hasOutgoingTransition :Wrong .
+:Send pass:isInitialStateOf :SBD_Clerk .
+:Send a pass:InitialStateOfBehavior .
+:Send a pass:SendState .
+:Send a owl:NamedIndividual .
+
+:Unreachable pass:belongsTo :SBD_Clerk .
+:Unreachable pass:hasModelComponentID "Unreachable" .
+:Unreachable pass:isEndStateOf :SBD_Clerk .
+:Unreachable a pass:DoState .
+:Unreachable a pass:EndState .
+:Unreachable a owl:NamedIndividual .
+
+:Wrong pass:belongsTo :SBD_Clerk .
+:Wrong pass:hasModelComponentID "Wrong" .
+:Wrong pass:hasSourceState :Send .
+:Wrong pass:hasTargetState :X .
+:Wrong a pass:DoTransition .
+:Wrong a owl:NamedIndividual .
+
+:X pass:belongsTo :SBD_Clerk .
+:X pass:hasIncomingTransition :Wrong .
+:X pass:hasModelComponentID "X" .
+:X pass:isEndStateOf :SBD_Clerk .
+:X a pass:DoState .
+:X a pass:EndState .
+:X a owl:NamedIndividual .
+
+<http://example.org/sisi-test> a owl:Ontology .
+<http://example.org/sisi-test> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-test> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

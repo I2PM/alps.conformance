@@ -1,0 +1,37 @@
+# Edge cases of the canonical Turtle form (FORMAT.md, canonical.ttl): escapes, datatypes, prefixes, blank nodes.
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix : <http://example.org/alps-test/canonical#> .
+
+:Model a pass:PASSProcessModel , owl:NamedIndividual ;
+    pass:hasModelComponentID "Model" ;
+    pass:hasModelComponentLabel "Canonical edge cases"@en .
+
+:Texts pass:hasModelComponentComment
+        "tab\there" ,
+        "line\nbreak and \r return" ,
+        "quote \" and backslash \\" ,
+        "control \u0001 and \u001F and delete \u007F" ,
+        "backspace \b and form feed \f" ,
+        "no-break\u00A0space, umlaut \u00FC, euro \u20AC, emoji \U0001F600" ,
+        "typed string"^^xsd:string ,
+        ""@en .
+
+:Numbers :value "01"^^xsd:integer , "1.0E0"^^xsd:double , "true"^^xsd:boolean , "1.50"^^xsd:decimal ,
+        "x"^^<http://example.org/alps-test/datatypes#custom> , "PT5M"^^xsd:dayTimeDuration .
+
+# Local names that cannot take a prefix, and one that is an ontology term.
+:Names :link <http://example.org/alps-test/canonical#has.dot> , <http://example.org/alps-test/canonical#1digit> ,
+        <http://example.org/alps-test/canonical#> , <http://example.org/alps-test/canonical#with-dash_and_underscore> ,
+        <http://www.i2pm.net/standard-pass-ont#SubjectBehavior> , <http://example.org/alps-test/canonical#%5Bpercent%5D> .
+
+# Identical blank nodes in the same place, with identical nested blank nodes and lists.
+:Payload rdfs:subClassOf
+        [ a owl:Restriction ; owl:onProperty :data ; owl:someValuesFrom [ a owl:Class ; owl:oneOf ( "a" "b" ) ] ] ,
+        [ a owl:Restriction ; owl:onProperty :data ; owl:someValuesFrom [ a owl:Class ; owl:oneOf ( "a" "b" ) ] ] ,
+        [ a owl:Restriction ; owl:onProperty :data ; owl:someValuesFrom [ a owl:Class ; owl:oneOf ( "b" "a" ) ] ] .
+
+# A blank node that hangs on nothing.
+[] a owl:AllDisjointClasses ; owl:members ( :Payload :Names ) .

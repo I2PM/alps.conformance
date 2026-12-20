@@ -1,0 +1,20 @@
+@prefix : <http://example.org/alps-test/names#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Model pass:contains :S .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+
+:S <http://example.org/props#1value> "one"^^xsd:integer .
+:S <http://example.org/props#max%20count> "two"^^xsd:integer .
+:S <http://example.org/props/9> "four"^^xsd:integer .
+:S <http://example.org/props/weight.v2> "three"^^xsd:integer .
+:S pass:belongsTo :Model .
+:S pass:hasModelComponentID "S" .
+:S a pass:FullySpecifiedSubject .
+:S <urn:x-props:limit-5> "five"^^xsd:integer .

@@ -1,0 +1,146 @@
+@prefix : <http://example.org/sisi-alps#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:A pass:belongsTo :SBD .
+:A pass:hasModelComponentID "A" .
+:A pass:hasOutgoingTransition :ToSegment .
+:A pass:isInitialStateOf :SBD .
+:A alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+:A a pass:DoState .
+:A a pass:InitialStateOfBehavior .
+:A a owl:NamedIndividual .
+
+:AfterSegment pass:belongsTo :SBD .
+:AfterSegment pass:hasModelComponentID "AfterSegment" .
+:AfterSegment pass:hasSourceState :Segment .
+:AfterSegment pass:hasTargetState :End .
+:AfterSegment a pass:DoTransition .
+:AfterSegment a owl:NamedIndividual .
+
+:Clerk pass:belongsTo :Layer .
+:Clerk pass:belongsTo :Model .
+:Clerk pass:contains :SBD .
+:Clerk pass:containsBaseBehavior :SBD .
+:Clerk pass:containsBehavior :SBD .
+:Clerk pass:hasModelComponentID "Clerk" .
+:Clerk a pass:FullySpecifiedSubject .
+:Clerk a owl:NamedIndividual .
+
+:End pass:belongsTo :SBD .
+:End pass:hasIncomingTransition :AfterSegment .
+:End pass:hasModelComponentID "End" .
+:End pass:isEndStateOf :SBD .
+:End a pass:DoState .
+:End a pass:EndState .
+:End a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Clerk .
+:Layer pass:contains :SBD .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:Model pass:contains :Clerk .
+:Model pass:contains :Layer .
+:Model pass:contains :SBD .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:P1 pass:belongsTo :Path1 .
+:P1 pass:belongsTo :SBD .
+:P1 pass:hasModelComponentID "P1" .
+:P1 pass:hasOutgoingTransition :P1Done .
+:P1 pass:isInitialStateOf :Path1 .
+:P1 alps:hasSimpleSimDurationMeanValue "PT2H"^^xsd:dayTimeDuration .
+:P1 a pass:DoState .
+:P1 a owl:NamedIndividual .
+
+:P1Done pass:belongsTo :SBD .
+:P1Done pass:hasModelComponentID "P1Done" .
+:P1Done pass:hasSourceState :P1 .
+:P1Done pass:hasTargetState :Path1 .
+:P1Done a pass:DoTransition .
+:P1Done a owl:NamedIndividual .
+
+:P2 pass:belongsTo :Path2 .
+:P2 pass:belongsTo :SBD .
+:P2 pass:hasModelComponentID "P2" .
+:P2 pass:hasOutgoingTransition :P2Done .
+:P2 pass:isInitialStateOf :Path2 .
+:P2 alps:hasSimpleSimDurationMeanValue "PT3H"^^xsd:dayTimeDuration .
+:P2 a pass:DoState .
+:P2 a owl:NamedIndividual .
+
+:P2Done pass:belongsTo :SBD .
+:P2Done pass:hasModelComponentID "P2Done" .
+:P2Done pass:hasSourceState :P2 .
+:P2Done pass:hasTargetState :Path2 .
+:P2Done a pass:DoTransition .
+:P2Done a owl:NamedIndividual .
+
+:Path1 pass:belongsTo :SBD .
+:Path1 pass:belongsTo :Segment .
+:Path1 pass:contains :P1 .
+:Path1 pass:hasIncomingTransition :P1Done .
+:Path1 pass:hasInitialState :P1 .
+:Path1 pass:hasModelComponentID "Path1" .
+:Path1 a pass:ChoiceSegmentPath .
+:Path1 a owl:NamedIndividual .
+
+:Path2 pass:belongsTo :SBD .
+:Path2 pass:belongsTo :Segment .
+:Path2 pass:contains :P2 .
+:Path2 pass:hasIncomingTransition :P2Done .
+:Path2 pass:hasInitialState :P2 .
+:Path2 pass:hasModelComponentID "Path2" .
+:Path2 pass:isOptionalToStartChoiceSegmentPath "true"^^xsd:boolean .
+:Path2 a pass:ChoiceSegmentPath .
+:Path2 a owl:NamedIndividual .
+
+:SBD pass:belongsTo :Clerk .
+:SBD pass:belongsTo :Layer .
+:SBD pass:belongsTo :Model .
+:SBD pass:contains :A .
+:SBD pass:contains :AfterSegment .
+:SBD pass:contains :End .
+:SBD pass:contains :P1 .
+:SBD pass:contains :P1Done .
+:SBD pass:contains :P2 .
+:SBD pass:contains :P2Done .
+:SBD pass:contains :Path1 .
+:SBD pass:contains :Path2 .
+:SBD pass:contains :Segment .
+:SBD pass:contains :ToSegment .
+:SBD pass:hasEndState :End .
+:SBD pass:hasInitialState :A .
+:SBD pass:hasModelComponentID "SBD" .
+:SBD pass:isBaseBehaviorOf :Clerk .
+:SBD a pass:SubjectBaseBehavior .
+:SBD a owl:NamedIndividual .
+
+:Segment pass:belongsTo :SBD .
+:Segment pass:contains :Path1 .
+:Segment pass:contains :Path2 .
+:Segment pass:hasIncomingTransition :ToSegment .
+:Segment pass:hasModelComponentID "Segment" .
+:Segment pass:hasOutgoingTransition :AfterSegment .
+:Segment a pass:ChoiceSegment .
+:Segment a owl:NamedIndividual .
+
+:ToSegment pass:belongsTo :SBD .
+:ToSegment pass:hasModelComponentID "ToSegment" .
+:ToSegment pass:hasSourceState :A .
+:ToSegment pass:hasTargetState :Segment .
+:ToSegment a pass:DoTransition .
+:ToSegment a owl:NamedIndividual .
+
+<http://example.org/sisi-alps> a owl:Ontology .
+<http://example.org/sisi-alps> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-alps> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

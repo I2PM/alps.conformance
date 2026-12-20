@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- New: every model's `canonical.ttl` and `content-hash.txt`, and each scenario's `<name>.canonical.ttl`: the
+  canonical Turtle form, compared byte for byte, and its SHA-256 (FORMAT.md). New models canonical-edge-cases.ttl
+  and canonical-refused.ttl.
 - The expected files check the order of lists: lists of elements are written in the order the library returns them,
   which FORMAT.md now specifies (sorted by IRI, comparing UTF-16 code units, in every library). alps.java.api used to
   return them in Jena's storage order.

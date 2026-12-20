@@ -1,0 +1,240 @@
+@prefix : <http://example.org/alps-test/timeouts#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:A pass:belongsTo :Model .
+:A pass:belongsTo :SBD_Clerk .
+:A pass:hasModelComponentID "A" .
+:A pass:hasOutgoingTransition :Days .
+:A pass:hasOutgoingTransition :Fine .
+:A pass:hasOutgoingTransition :FractionOverflow .
+:A pass:hasOutgoingTransition :HoursOverflow .
+:A pass:hasOutgoingTransition :NegationOverflow .
+:A pass:hasOutgoingTransition :Negative .
+:A pass:hasOutgoingTransition :PartsOverflow .
+:A pass:hasOutgoingTransition :SecondsOverflow .
+:A pass:hasOutgoingTransition :SumOverflow .
+:A pass:hasOutgoingTransition :TooManyDigits .
+:A a pass:DoState .
+:A a pass:InitialStateOfBehavior .
+
+:B pass:belongsTo :Model .
+:B pass:belongsTo :SBD_Clerk .
+:B pass:hasIncomingTransition :Days .
+:B pass:hasIncomingTransition :Fine .
+:B pass:hasIncomingTransition :FractionOverflow .
+:B pass:hasIncomingTransition :HoursOverflow .
+:B pass:hasIncomingTransition :NegationOverflow .
+:B pass:hasIncomingTransition :Negative .
+:B pass:hasIncomingTransition :PartsOverflow .
+:B pass:hasIncomingTransition :SecondsOverflow .
+:B pass:hasIncomingTransition :SumOverflow .
+:B pass:hasIncomingTransition :TooManyDigits .
+:B pass:hasModelComponentID "B" .
+:B a pass:DoState .
+:B a pass:EndState .
+
+:Clerk pass:belongsTo :Model .
+:Clerk pass:contains :SBD_Clerk .
+:Clerk pass:containsBaseBehavior :SBD_Clerk .
+:Clerk pass:hasModelComponentID "Clerk" .
+:Clerk a pass:FullySpecifiedSubject .
+
+:Days pass:belongsTo :Model .
+:Days pass:belongsTo :SBD_Clerk .
+:Days pass:hasModelComponentID "Days" .
+:Days pass:hasSourceState :A .
+:Days pass:hasTargetState :B .
+:Days pass:hasTransitionCondition :Days_condition .
+:Days a pass:DayTimeTimerTransition .
+
+:Days_condition pass:belongsTo :Model .
+:Days_condition pass:belongsTo :SBD_Clerk .
+:Days_condition pass:hasDayTimeDurationTimeOutTime "P999999999D"^^xsd:dayTimeDuration .
+:Days_condition pass:hasModelComponentID "Days_condition" .
+:Days_condition a pass:DayTimeTimerTransitionCondition .
+
+:Fine pass:belongsTo :Model .
+:Fine pass:belongsTo :SBD_Clerk .
+:Fine pass:hasModelComponentID "Fine" .
+:Fine pass:hasSourceState :A .
+:Fine pass:hasTargetState :B .
+:Fine pass:hasTransitionCondition :Fine_condition .
+:Fine a pass:DayTimeTimerTransition .
+
+:Fine_condition pass:belongsTo :Model .
+:Fine_condition pass:belongsTo :SBD_Clerk .
+:Fine_condition pass:hasDayTimeDurationTimeOutTime "-PT1H-30M0.25S"^^xsd:dayTimeDuration .
+:Fine_condition pass:hasModelComponentID "Fine_condition" .
+:Fine_condition a pass:DayTimeTimerTransitionCondition .
+
+:FractionOverflow pass:belongsTo :Model .
+:FractionOverflow pass:belongsTo :SBD_Clerk .
+:FractionOverflow pass:hasModelComponentID "FractionOverflow" .
+:FractionOverflow pass:hasSourceState :A .
+:FractionOverflow pass:hasTargetState :B .
+:FractionOverflow pass:hasTransitionCondition :FractionOverflow_condition .
+:FractionOverflow a pass:DayTimeTimerTransition .
+
+:FractionOverflow_condition pass:belongsTo :Model .
+:FractionOverflow_condition pass:belongsTo :SBD_Clerk .
+:FractionOverflow_condition pass:hasDayTimeDurationTimeOutTime "PT-9223372036854775808.5S"^^xsd:dayTimeDuration .
+:FractionOverflow_condition pass:hasModelComponentID "FractionOverflow_condition" .
+:FractionOverflow_condition a pass:DayTimeTimerTransitionCondition .
+
+:HoursOverflow pass:belongsTo :Model .
+:HoursOverflow pass:belongsTo :SBD_Clerk .
+:HoursOverflow pass:hasModelComponentID "HoursOverflow" .
+:HoursOverflow pass:hasSourceState :A .
+:HoursOverflow pass:hasTargetState :B .
+:HoursOverflow pass:hasTransitionCondition :HoursOverflow_condition .
+:HoursOverflow a pass:DayTimeTimerTransition .
+
+:HoursOverflow_condition pass:belongsTo :Model .
+:HoursOverflow_condition pass:belongsTo :SBD_Clerk .
+:HoursOverflow_condition pass:hasDayTimeDurationTimeOutTime "PT2562047788015216H"^^xsd:dayTimeDuration .
+:HoursOverflow_condition pass:hasModelComponentID "HoursOverflow_condition" .
+:HoursOverflow_condition a pass:DayTimeTimerTransitionCondition .
+
+:Model pass:contains :A .
+:Model pass:contains :B .
+:Model pass:contains :Clerk .
+:Model pass:contains :Days .
+:Model pass:contains :Days_condition .
+:Model pass:contains :Fine .
+:Model pass:contains :Fine_condition .
+:Model pass:contains :FractionOverflow .
+:Model pass:contains :FractionOverflow_condition .
+:Model pass:contains :HoursOverflow .
+:Model pass:contains :HoursOverflow_condition .
+:Model pass:contains :NegationOverflow .
+:Model pass:contains :NegationOverflow_condition .
+:Model pass:contains :Negative .
+:Model pass:contains :Negative_condition .
+:Model pass:contains :PartsOverflow .
+:Model pass:contains :PartsOverflow_condition .
+:Model pass:contains :SBD_Clerk .
+:Model pass:contains :SecondsOverflow .
+:Model pass:contains :SecondsOverflow_condition .
+:Model pass:contains :SumOverflow .
+:Model pass:contains :SumOverflow_condition .
+:Model pass:contains :TooManyDigits .
+:Model pass:contains :TooManyDigits_condition .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+
+:NegationOverflow pass:belongsTo :Model .
+:NegationOverflow pass:belongsTo :SBD_Clerk .
+:NegationOverflow pass:hasModelComponentID "NegationOverflow" .
+:NegationOverflow pass:hasSourceState :A .
+:NegationOverflow pass:hasTargetState :B .
+:NegationOverflow pass:hasTransitionCondition :NegationOverflow_condition .
+:NegationOverflow a pass:DayTimeTimerTransition .
+
+:NegationOverflow_condition pass:belongsTo :Model .
+:NegationOverflow_condition pass:belongsTo :SBD_Clerk .
+:NegationOverflow_condition pass:hasDayTimeDurationTimeOutTime "-PT-2562047788015215H-30M-8S"^^xsd:dayTimeDuration .
+:NegationOverflow_condition pass:hasModelComponentID "NegationOverflow_condition" .
+:NegationOverflow_condition a pass:DayTimeTimerTransitionCondition .
+
+:Negative pass:belongsTo :Model .
+:Negative pass:belongsTo :SBD_Clerk .
+:Negative pass:hasModelComponentID "Negative" .
+:Negative pass:hasSourceState :A .
+:Negative pass:hasTargetState :B .
+:Negative pass:hasTransitionCondition :Negative_condition .
+:Negative a pass:DayTimeTimerTransition .
+
+:Negative_condition pass:belongsTo :Model .
+:Negative_condition pass:belongsTo :SBD_Clerk .
+:Negative_condition pass:hasDayTimeDurationTimeOutTime "-PT1H30M0.25S"^^xsd:dayTimeDuration .
+:Negative_condition pass:hasModelComponentID "Negative_condition" .
+:Negative_condition a pass:DayTimeTimerTransitionCondition .
+
+:PartsOverflow pass:belongsTo :Model .
+:PartsOverflow pass:belongsTo :SBD_Clerk .
+:PartsOverflow pass:hasModelComponentID "PartsOverflow" .
+:PartsOverflow pass:hasSourceState :A .
+:PartsOverflow pass:hasTargetState :B .
+:PartsOverflow pass:hasTransitionCondition :PartsOverflow_condition .
+:PartsOverflow a pass:DayTimeTimerTransition .
+
+:PartsOverflow_condition pass:belongsTo :Model .
+:PartsOverflow_condition pass:belongsTo :SBD_Clerk .
+:PartsOverflow_condition pass:hasDayTimeDurationTimeOutTime "P2147483647DT2147483647H2147483647M9223372036854775807S"^^xsd:dayTimeDuration .
+:PartsOverflow_condition pass:hasModelComponentID "PartsOverflow_condition" .
+:PartsOverflow_condition a pass:DayTimeTimerTransitionCondition .
+
+:SBD_Clerk pass:belongsTo :Clerk .
+:SBD_Clerk pass:belongsTo :Model .
+:SBD_Clerk pass:contains :A .
+:SBD_Clerk pass:contains :B .
+:SBD_Clerk pass:contains :Days .
+:SBD_Clerk pass:contains :Days_condition .
+:SBD_Clerk pass:contains :Fine .
+:SBD_Clerk pass:contains :Fine_condition .
+:SBD_Clerk pass:contains :FractionOverflow .
+:SBD_Clerk pass:contains :FractionOverflow_condition .
+:SBD_Clerk pass:contains :HoursOverflow .
+:SBD_Clerk pass:contains :HoursOverflow_condition .
+:SBD_Clerk pass:contains :NegationOverflow .
+:SBD_Clerk pass:contains :NegationOverflow_condition .
+:SBD_Clerk pass:contains :Negative .
+:SBD_Clerk pass:contains :Negative_condition .
+:SBD_Clerk pass:contains :PartsOverflow .
+:SBD_Clerk pass:contains :PartsOverflow_condition .
+:SBD_Clerk pass:contains :SecondsOverflow .
+:SBD_Clerk pass:contains :SecondsOverflow_condition .
+:SBD_Clerk pass:contains :SumOverflow .
+:SBD_Clerk pass:contains :SumOverflow_condition .
+:SBD_Clerk pass:contains :TooManyDigits .
+:SBD_Clerk pass:contains :TooManyDigits_condition .
+:SBD_Clerk pass:hasModelComponentID "SBD_Clerk" .
+:SBD_Clerk pass:isBaseBehaviorOf :Clerk .
+:SBD_Clerk a pass:SubjectBehavior .
+
+:SecondsOverflow pass:belongsTo :Model .
+:SecondsOverflow pass:belongsTo :SBD_Clerk .
+:SecondsOverflow pass:hasModelComponentID "SecondsOverflow" .
+:SecondsOverflow pass:hasSourceState :A .
+:SecondsOverflow pass:hasTargetState :B .
+:SecondsOverflow pass:hasTransitionCondition :SecondsOverflow_condition .
+:SecondsOverflow a pass:DayTimeTimerTransition .
+
+:SecondsOverflow_condition pass:belongsTo :Model .
+:SecondsOverflow_condition pass:belongsTo :SBD_Clerk .
+:SecondsOverflow_condition pass:hasDayTimeDurationTimeOutTime "PT9223372036854775808S"^^xsd:dayTimeDuration .
+:SecondsOverflow_condition pass:hasModelComponentID "SecondsOverflow_condition" .
+:SecondsOverflow_condition a pass:DayTimeTimerTransitionCondition .
+
+:SumOverflow pass:belongsTo :Model .
+:SumOverflow pass:belongsTo :SBD_Clerk .
+:SumOverflow pass:hasModelComponentID "SumOverflow" .
+:SumOverflow pass:hasSourceState :A .
+:SumOverflow pass:hasTargetState :B .
+:SumOverflow pass:hasTransitionCondition :SumOverflow_condition .
+:SumOverflow a pass:DayTimeTimerTransition .
+
+:SumOverflow_condition pass:belongsTo :Model .
+:SumOverflow_condition pass:belongsTo :SBD_Clerk .
+:SumOverflow_condition pass:hasDayTimeDurationTimeOutTime "PT2562047788015215H30M8S"^^xsd:dayTimeDuration .
+:SumOverflow_condition pass:hasModelComponentID "SumOverflow_condition" .
+:SumOverflow_condition a pass:DayTimeTimerTransitionCondition .
+
+:TooManyDigits pass:belongsTo :Model .
+:TooManyDigits pass:belongsTo :SBD_Clerk .
+:TooManyDigits pass:hasModelComponentID "TooManyDigits" .
+:TooManyDigits pass:hasSourceState :A .
+:TooManyDigits pass:hasTargetState :B .
+:TooManyDigits pass:hasTransitionCondition :TooManyDigits_condition .
+:TooManyDigits a pass:DayTimeTimerTransition .
+
+:TooManyDigits_condition pass:belongsTo :Model .
+:TooManyDigits_condition pass:belongsTo :SBD_Clerk .
+:TooManyDigits_condition pass:hasDayTimeDurationTimeOutTime "PT99999999999999999999H"^^xsd:dayTimeDuration .
+:TooManyDigits_condition pass:hasModelComponentID "TooManyDigits_condition" .
+:TooManyDigits_condition a pass:DayTimeTimerTransitionCondition .

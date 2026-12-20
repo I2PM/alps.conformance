@@ -1,0 +1,11 @@
+@prefix : <http://example.org/models/cp1250#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Model pass:hasModelComponentID "Model" .
+:Model pass:hasModelComponentLabel "PŠšĄąčř �� €–"@de .
+:Model a pass:PASSProcessModel .

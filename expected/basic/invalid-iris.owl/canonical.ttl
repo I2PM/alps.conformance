@@ -1,0 +1,24 @@
+@prefix : <http://example.org/models/SID%2018#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/models/SID%2018#%5BTest%5D_Model> pass:contains <http://example.org/models/SID%2018#%5BTest%5D_Subject> .
+<http://example.org/models/SID%2018#%5BTest%5D_Model> pass:hasModelComponentID "[Test]_Model" .
+<http://example.org/models/SID%2018#%5BTest%5D_Model> a pass:PASSProcessModel .
+<http://example.org/models/SID%2018#%5BTest%5D_Model> a owl:NamedIndividual .
+
+<http://example.org/models/SID%2018#%5BTest%5D_Subject> <http://example.org/other#about> "a literal with spaces [kept]" .
+<http://example.org/models/SID%2018#%5BTest%5D_Subject> pass:belongsTo <http://example.org/models/SID%2018#%5BTest%5D_Model> .
+<http://example.org/models/SID%2018#%5BTest%5D_Subject> pass:hasModelComponentID "[Test]_Subject" .
+<http://example.org/models/SID%2018#%5BTest%5D_Subject> a pass:FullySpecifiedSubject .
+<http://example.org/models/SID%2018#%5BTest%5D_Subject> a owl:NamedIndividual .
+
+<http://example.org/models/SID%2018> a owl:Ontology .
+
+<http://example.org/models/valid#Untouched> pass:hasModelComponentID "Untouched" .
+<http://example.org/models/valid#Untouched> a pass:MessageSpecification .
+<http://example.org/models/valid#Untouched> a owl:NamedIndividual .

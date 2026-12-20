@@ -1,0 +1,22 @@
+@prefix : <http://example.org/models/json%20literals#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Model pass:contains :S1 .
+:Model pass:contains :S2 .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+
+:S1 pass:belongsTo :Model .
+:S1 pass:hasModelComponentID "S1" .
+:S1 alps:hasSimpleSimDurationMeanValue "P1DT"^^xsd:dayTimeDuration .
+:S1 a pass:FullySpecifiedSubject .
+
+:S2 pass:belongsTo :Model .
+:S2 pass:hasMaximumSubjectInstanceRestriction "many"^^xsd:nonNegativeInteger .
+:S2 pass:hasModelComponentID "S2" .
+:S2 a pass:FullySpecifiedSubject .

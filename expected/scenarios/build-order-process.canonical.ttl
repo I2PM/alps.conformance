@@ -1,0 +1,312 @@
+@prefix : <http://example.org/edit#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Answer pass:belongsTo :SBD_Shop .
+:Answer pass:hasIncomingTransition :S1 .
+:Answer pass:hasModelComponentID "Answer" .
+:Answer pass:hasOutgoingTransition :S2 .
+:Answer a pass:SendState .
+:Answer a owl:NamedIndividual .
+
+:Bank pass:belongsTo :Base .
+:Bank pass:belongsTo :Model .
+:Bank pass:hasModelComponentID "Bank" .
+:Bank pass:references :Shop .
+:Bank a pass:InterfaceSubject .
+:Bank a owl:NamedIndividual .
+
+:Base pass:belongsTo :Model .
+:Base pass:contains :Bank .
+:Base pass:contains :Customer .
+:Base pass:contains :Extra .
+:Base pass:contains :Guard_Customer .
+:Base pass:contains :Invoice .
+:Base pass:contains :Invoice_from_Shop_to_Customer .
+:Base pass:contains :Order .
+:Base pass:contains :Order_from_Customer_to_Shop .
+:Base pass:contains :SBD_Customer .
+:Base pass:contains :SBD_Shop .
+:Base pass:contains :Shop .
+:Base pass:hasModelComponentID "Base" .
+:Base pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:Base a alps:BaseLayer .
+:Base a owl:NamedIndividual .
+
+:Customer pass:belongsTo :Base .
+:Customer pass:belongsTo :Model .
+:Customer pass:contains :Guard_Customer .
+:Customer pass:contains :SBD_Customer .
+:Customer pass:containsBaseBehavior :SBD_Customer .
+:Customer pass:containsBehavior :Guard_Customer .
+:Customer pass:containsBehavior :SBD_Customer .
+:Customer pass:hasIncomingMessageExchange :Invoice_from_Shop_to_Customer .
+:Customer pass:hasMaximumSubjectInstanceRestriction "2"^^xsd:nonNegativeInteger .
+:Customer pass:hasMessageExchange :Extra .
+:Customer pass:hasMessageExchange :Invoice_from_Shop_to_Customer .
+:Customer pass:hasMessageExchange :Order_from_Customer_to_Shop .
+:Customer pass:hasModelComponentID "Customer" .
+:Customer pass:hasOutgoingMessageExchange :Extra .
+:Customer pass:hasOutgoingMessageExchange :Order_from_Customer_to_Shop .
+:Customer a pass:FullySpecifiedSubject .
+:Customer a pass:StartSubject .
+:Customer a owl:NamedIndividual .
+
+:Done pass:belongsTo :SBD_Customer .
+:Done pass:hasIncomingTransition :T2 .
+:Done pass:hasIncomingTransition :T3 .
+:Done pass:hasModelComponentID "Done" .
+:Done pass:isEndStateOf :SBD_Customer .
+:Done a pass:DoState .
+:Done a pass:EndState .
+:Done a owl:NamedIndividual .
+
+:End pass:belongsTo :SBD_Shop .
+:End pass:hasIncomingTransition :S2 .
+:End pass:hasModelComponentID "End" .
+:End pass:isEndStateOf :SBD_Shop .
+:End a pass:DoState .
+:End a pass:EndState .
+:End a owl:NamedIndividual .
+
+:Extension pass:belongsTo :Model .
+:Extension pass:hasModelComponentID "Extension" .
+:Extension pass:hasPriorityNumber "2"^^xsd:positiveInteger .
+:Extension a alps:ExtensionLayer .
+:Extension a owl:NamedIndividual .
+
+:Extra pass:belongsTo :Base .
+:Extra pass:belongsTo :Model .
+:Extra pass:hasCorrespondent :Customer .
+:Extra pass:hasCorrespondent :Shop .
+:Extra pass:hasMessageType :Order .
+:Extra pass:hasModelComponentID "Extra" .
+:Extra pass:hasReceiver :Shop .
+:Extra pass:hasSender :Customer .
+:Extra a pass:MessageExchange .
+:Extra a owl:NamedIndividual .
+
+:Guard_Customer pass:belongsTo :Base .
+:Guard_Customer pass:belongsTo :Customer .
+:Guard_Customer pass:belongsTo :Model .
+:Guard_Customer pass:hasModelComponentID "Guard_Customer" .
+:Guard_Customer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:Guard_Customer a pass:GuardBehavior .
+:Guard_Customer a owl:NamedIndividual .
+
+:Invoice pass:belongsTo :Base .
+:Invoice pass:belongsTo :Model .
+:Invoice pass:hasModelComponentID "Invoice" .
+:Invoice a pass:MessageSpecification .
+:Invoice a owl:NamedIndividual .
+
+:Invoice_from_Shop_to_Customer pass:belongsTo :Base .
+:Invoice_from_Shop_to_Customer pass:belongsTo :Model .
+:Invoice_from_Shop_to_Customer pass:hasCorrespondent :Customer .
+:Invoice_from_Shop_to_Customer pass:hasCorrespondent :Shop .
+:Invoice_from_Shop_to_Customer pass:hasMessageType :Invoice .
+:Invoice_from_Shop_to_Customer pass:hasModelComponentID "Invoice_from_Shop_to_Customer" .
+:Invoice_from_Shop_to_Customer pass:hasReceiver :Customer .
+:Invoice_from_Shop_to_Customer pass:hasSender :Shop .
+:Invoice_from_Shop_to_Customer a pass:MessageExchange .
+:Invoice_from_Shop_to_Customer a owl:NamedIndividual .
+
+:Model pass:contains :Bank .
+:Model pass:contains :Base .
+:Model pass:contains :Customer .
+:Model pass:contains :Extension .
+:Model pass:contains :Extra .
+:Model pass:contains :Guard_Customer .
+:Model pass:contains :Invoice .
+:Model pass:contains :Invoice_from_Shop_to_Customer .
+:Model pass:contains :Order .
+:Model pass:contains :Order_from_Customer_to_Shop .
+:Model pass:contains :SBD_Customer .
+:Model pass:contains :SBD_Shop .
+:Model pass:contains :Shop .
+:Model pass:hasModelComponentID "Model" .
+:Model pass:hasStartSubject :Customer .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:Order pass:belongsTo :Base .
+:Order pass:belongsTo :Model .
+:Order pass:hasModelComponentID "Order" .
+:Order a pass:MessageSpecification .
+:Order a owl:NamedIndividual .
+
+:Order_from_Customer_to_Shop pass:belongsTo :Base .
+:Order_from_Customer_to_Shop pass:belongsTo :Model .
+:Order_from_Customer_to_Shop pass:hasCorrespondent :Customer .
+:Order_from_Customer_to_Shop pass:hasCorrespondent :Shop .
+:Order_from_Customer_to_Shop pass:hasMessageType :Order .
+:Order_from_Customer_to_Shop pass:hasModelComponentID "Order_from_Customer_to_Shop" .
+:Order_from_Customer_to_Shop pass:hasReceiver :Shop .
+:Order_from_Customer_to_Shop pass:hasSender :Customer .
+:Order_from_Customer_to_Shop a pass:MessageExchange .
+:Order_from_Customer_to_Shop a owl:NamedIndividual .
+
+:Receive pass:belongsTo :SBD_Shop .
+:Receive pass:hasModelComponentID "Receive" .
+:Receive pass:hasOutgoingTransition :S1 .
+:Receive pass:isInitialStateOf :SBD_Shop .
+:Receive a pass:InitialStateOfBehavior .
+:Receive a pass:ReceiveState .
+:Receive a owl:NamedIndividual .
+
+:S1 pass:belongsTo :SBD_Shop .
+:S1 pass:hasModelComponentID "S1" .
+:S1 pass:hasSourceState :Receive .
+:S1 pass:hasTargetState :Answer .
+:S1 pass:hasTransitionCondition :S1_condition .
+:S1 a pass:ReceiveTransition .
+:S1 a owl:NamedIndividual .
+
+:S1_condition pass:belongsTo :SBD_Shop .
+:S1_condition pass:hasModelComponentID "S1_condition" .
+:S1_condition pass:requiresMessageSentFrom :Customer .
+:S1_condition pass:requiresPerformedMessageExchange :Order_from_Customer_to_Shop .
+:S1_condition pass:requiresReceptionOfMessage :Order .
+:S1_condition a pass:ReceiveTransitionCondition .
+:S1_condition a owl:NamedIndividual .
+
+:S2 pass:belongsTo :SBD_Shop .
+:S2 pass:hasModelComponentID "S2" .
+:S2 pass:hasSourceState :Answer .
+:S2 pass:hasTargetState :End .
+:S2 pass:hasTransitionCondition :S2_condition .
+:S2 a pass:SendTransition .
+:S2 a owl:NamedIndividual .
+
+:S2_condition pass:belongsTo :SBD_Shop .
+:S2_condition pass:hasModelComponentID "S2_condition" .
+:S2_condition pass:requiresMessageSentTo :Customer .
+:S2_condition pass:requiresPerformedMessageExchange :Invoice_from_Shop_to_Customer .
+:S2_condition pass:requiresSendingOfMessage :Invoice .
+:S2_condition a pass:SendTransitionCondition .
+:S2_condition a owl:NamedIndividual .
+
+:SBD_Customer pass:belongsTo :Base .
+:SBD_Customer pass:belongsTo :Customer .
+:SBD_Customer pass:belongsTo :Model .
+:SBD_Customer pass:contains :Done .
+:SBD_Customer pass:contains :SendOrder .
+:SBD_Customer pass:contains :T1 .
+:SBD_Customer pass:contains :T1_condition .
+:SBD_Customer pass:contains :T2 .
+:SBD_Customer pass:contains :T2_condition .
+:SBD_Customer pass:contains :T3 .
+:SBD_Customer pass:contains :T3_condition .
+:SBD_Customer pass:contains :WaitInvoice .
+:SBD_Customer pass:hasEndState :Done .
+:SBD_Customer pass:hasInitialState :SendOrder .
+:SBD_Customer pass:hasModelComponentID "SBD_Customer" .
+:SBD_Customer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Customer pass:isBaseBehaviorOf :Customer .
+:SBD_Customer a pass:SubjectBaseBehavior .
+:SBD_Customer a owl:NamedIndividual .
+
+:SBD_Shop pass:belongsTo :Base .
+:SBD_Shop pass:belongsTo :Model .
+:SBD_Shop pass:belongsTo :Shop .
+:SBD_Shop pass:contains :Answer .
+:SBD_Shop pass:contains :End .
+:SBD_Shop pass:contains :Receive .
+:SBD_Shop pass:contains :S1 .
+:SBD_Shop pass:contains :S1_condition .
+:SBD_Shop pass:contains :S2 .
+:SBD_Shop pass:contains :S2_condition .
+:SBD_Shop pass:hasEndState :End .
+:SBD_Shop pass:hasInitialState :Receive .
+:SBD_Shop pass:hasModelComponentID "SBD_Shop" .
+:SBD_Shop pass:hasPriorityNumber "2"^^xsd:positiveInteger .
+:SBD_Shop pass:isBaseBehaviorOf :Shop .
+:SBD_Shop a pass:SubjectBaseBehavior .
+:SBD_Shop a owl:NamedIndividual .
+
+:SendOrder pass:belongsTo :SBD_Customer .
+:SendOrder pass:hasModelComponentID "SendOrder" .
+:SendOrder pass:hasOutgoingTransition :T1 .
+:SendOrder pass:isInitialStateOf :SBD_Customer .
+:SendOrder a pass:InitialStateOfBehavior .
+:SendOrder a pass:SendState .
+:SendOrder a owl:NamedIndividual .
+
+:Shop pass:belongsTo :Base .
+:Shop pass:belongsTo :Model .
+:Shop pass:contains :SBD_Shop .
+:Shop pass:containsBaseBehavior :SBD_Shop .
+:Shop pass:containsBehavior :SBD_Shop .
+:Shop pass:hasIncomingMessageExchange :Extra .
+:Shop pass:hasIncomingMessageExchange :Order_from_Customer_to_Shop .
+:Shop pass:hasMessageExchange :Extra .
+:Shop pass:hasMessageExchange :Invoice_from_Shop_to_Customer .
+:Shop pass:hasMessageExchange :Order_from_Customer_to_Shop .
+:Shop pass:hasModelComponentID "Shop" .
+:Shop pass:hasOutgoingMessageExchange :Invoice_from_Shop_to_Customer .
+:Shop pass:isReferencedBy :Bank .
+:Shop a pass:FullySpecifiedSubject .
+:Shop a owl:NamedIndividual .
+
+:T1 pass:belongsTo :SBD_Customer .
+:T1 pass:hasModelComponentID "T1" .
+:T1 pass:hasSourceState :SendOrder .
+:T1 pass:hasTargetState :WaitInvoice .
+:T1 pass:hasTransitionCondition :T1_condition .
+:T1 a pass:SendTransition .
+:T1 a owl:NamedIndividual .
+
+:T1_condition pass:belongsTo :SBD_Customer .
+:T1_condition pass:hasModelComponentID "T1_condition" .
+:T1_condition pass:requiresMessageSentTo :Shop .
+:T1_condition pass:requiresPerformedMessageExchange :Order_from_Customer_to_Shop .
+:T1_condition pass:requiresSendingOfMessage :Order .
+:T1_condition a pass:SendTransitionCondition .
+:T1_condition a owl:NamedIndividual .
+
+:T2 pass:belongsTo :SBD_Customer .
+:T2 pass:hasModelComponentID "T2" .
+:T2 pass:hasPriorityNumber "2"^^xsd:positiveInteger .
+:T2 pass:hasSourceState :WaitInvoice .
+:T2 pass:hasTargetState :Done .
+:T2 pass:hasTransitionCondition :T2_condition .
+:T2 a pass:ReceiveTransition .
+:T2 a owl:NamedIndividual .
+
+:T2_condition pass:belongsTo :SBD_Customer .
+:T2_condition pass:hasModelComponentID "T2_condition" .
+:T2_condition pass:requiresMessageSentFrom :Shop .
+:T2_condition pass:requiresPerformedMessageExchange :Invoice_from_Shop_to_Customer .
+:T2_condition pass:requiresReceptionOfMessage :Invoice .
+:T2_condition a pass:ReceiveTransitionCondition .
+:T2_condition a owl:NamedIndividual .
+
+:T3 pass:belongsTo :SBD_Customer .
+:T3 pass:hasModelComponentID "T3" .
+:T3 pass:hasSourceState :WaitInvoice .
+:T3 pass:hasTargetState :Done .
+:T3 pass:hasTransitionCondition :T3_condition .
+:T3 a pass:DayTimeTimerTransition .
+:T3 a owl:NamedIndividual .
+
+:T3_condition pass:belongsTo :SBD_Customer .
+:T3_condition pass:hasDayTimeDurationTimeOutTime "PT2H30M"^^xsd:dayTimeDuration .
+:T3_condition pass:hasModelComponentID "T3_condition" .
+:T3_condition a pass:DayTimeTimerTransitionCondition .
+:T3_condition a owl:NamedIndividual .
+
+:WaitInvoice pass:belongsTo :SBD_Customer .
+:WaitInvoice pass:hasIncomingTransition :T1 .
+:WaitInvoice pass:hasModelComponentID "WaitInvoice" .
+:WaitInvoice pass:hasOutgoingTransition :T2 .
+:WaitInvoice pass:hasOutgoingTransition :T3 .
+:WaitInvoice a pass:ReceiveState .
+:WaitInvoice a owl:NamedIndividual .
+
+<http://example.org/edit> a owl:Ontology .
+<http://example.org/edit> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/edit> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

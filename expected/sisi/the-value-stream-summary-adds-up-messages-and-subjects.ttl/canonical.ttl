@@ -1,0 +1,115 @@
+@prefix : <http://example.org/sisi-vsm#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Clerk___Co pass:belongsTo :Layer .
+:Clerk___Co pass:belongsTo :Model .
+:Clerk___Co pass:contains :SBD .
+:Clerk___Co pass:containsBaseBehavior :SBD .
+:Clerk___Co pass:containsBehavior :SBD .
+:Clerk___Co pass:hasModelComponentID "Clerk & Co" .
+:Clerk___Co a pass:FullySpecifiedSubject .
+:Clerk___Co a owl:NamedIndividual .
+
+:DoState_Category_c1 rdfs:label "Approval" .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Clerk___Co .
+:Layer pass:contains :M1 .
+:Layer pass:contains :M2 .
+:Layer pass:contains :SBD .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:M1 pass:belongsTo :Layer .
+:M1 pass:belongsTo :Model .
+:M1 pass:hasModelComponentID "M1" .
+:M1 alps:hasSimpleSimTransmissionDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+:M1 alps:hasSimpleSimVSMMessageType "Conveyance Time (internal)" .
+:M1 a pass:MessageSpecification .
+:M1 a owl:NamedIndividual .
+
+:M2 pass:belongsTo :Layer .
+:M2 pass:belongsTo :Model .
+:M2 pass:hasModelComponentID "M2" .
+:M2 alps:hasSimpleSimTransmissionDurationMeanValue "PT2H"^^xsd:dayTimeDuration .
+:M2 alps:hasSimpleSimVSMMessageType "Information Flow (external)" .
+:M2 a pass:MessageSpecification .
+:M2 a owl:NamedIndividual .
+
+:Main pass:belongsTo :SBD .
+:Main pass:hasModelComponentID "Main" .
+:Main pass:hasOutgoingTransition :T1 .
+:Main pass:isInitialStateOf :SBD .
+:Main alps:hasSimpleSimDurationMeanValue "PT2H"^^xsd:dayTimeDuration .
+:Main alps:hasSimpleSimVSMTimeCategory "Main Processing Time" .
+:Main a :DoState_Category_c1 .
+:Main a pass:DoState .
+:Main a pass:InitialStateOfBehavior .
+:Main a owl:NamedIndividual .
+
+:Model pass:contains :Clerk___Co .
+:Model pass:contains :Layer .
+:Model pass:contains :M1 .
+:Model pass:contains :M2 .
+:Model pass:contains :SBD .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:SBD pass:belongsTo :Clerk___Co .
+:SBD pass:belongsTo :Layer .
+:SBD pass:belongsTo :Model .
+:SBD pass:contains :Main .
+:SBD pass:contains :Secondary .
+:SBD pass:contains :T1 .
+:SBD pass:contains :T2 .
+:SBD pass:contains :Waiting .
+:SBD pass:hasEndState :Waiting .
+:SBD pass:hasInitialState :Main .
+:SBD pass:hasModelComponentID "SBD" .
+:SBD pass:isBaseBehaviorOf :Clerk___Co .
+:SBD a pass:SubjectBaseBehavior .
+:SBD a owl:NamedIndividual .
+
+:Secondary pass:belongsTo :SBD .
+:Secondary pass:hasIncomingTransition :T1 .
+:Secondary pass:hasModelComponentID "Secondary" .
+:Secondary pass:hasOutgoingTransition :T2 .
+:Secondary alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+:Secondary alps:hasSimpleSimVSMTimeCategory "Secondary Processing Time" .
+:Secondary a pass:DoState .
+:Secondary a owl:NamedIndividual .
+
+:T1 pass:belongsTo :SBD .
+:T1 pass:hasModelComponentID "T1" .
+:T1 pass:hasSourceState :Main .
+:T1 pass:hasTargetState :Secondary .
+:T1 a pass:DoTransition .
+:T1 a owl:NamedIndividual .
+
+:T2 pass:belongsTo :SBD .
+:T2 pass:hasModelComponentID "T2" .
+:T2 pass:hasSourceState :Secondary .
+:T2 pass:hasTargetState :Waiting .
+:T2 a pass:DoTransition .
+:T2 a owl:NamedIndividual .
+
+:Waiting pass:belongsTo :SBD .
+:Waiting pass:hasIncomingTransition :T2 .
+:Waiting pass:hasModelComponentID "Waiting" .
+:Waiting pass:isEndStateOf :SBD .
+:Waiting alps:hasSimpleSimDurationMeanValue "PT30M"^^xsd:dayTimeDuration .
+:Waiting alps:hasSimpleSimVSMTimeCategory "Waiting Time" .
+:Waiting a pass:DoState .
+:Waiting a pass:EndState .
+:Waiting a owl:NamedIndividual .
+
+<http://example.org/sisi-vsm> a owl:Ontology .
+<http://example.org/sisi-vsm> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-vsm> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

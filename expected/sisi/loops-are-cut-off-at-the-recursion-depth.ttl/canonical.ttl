@@ -1,0 +1,83 @@
+@prefix : <http://example.org/sisi-test#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Again pass:belongsTo :SBD_Clerk .
+:Again pass:hasModelComponentID "Again" .
+:Again pass:hasSourceState :Work .
+:Again pass:hasTargetState :Work .
+:Again alps:hasSimpleSimChoiceChance "5e-01"^^xsd:double .
+:Again a pass:DoTransition .
+:Again a owl:NamedIndividual .
+
+:Clerk pass:belongsTo :Layer .
+:Clerk pass:belongsTo :Model .
+:Clerk pass:contains :SBD_Clerk .
+:Clerk pass:containsBaseBehavior :SBD_Clerk .
+:Clerk pass:containsBehavior :SBD_Clerk .
+:Clerk pass:hasModelComponentID "Clerk" .
+:Clerk a pass:FullySpecifiedSubject .
+:Clerk a owl:NamedIndividual .
+
+:Done pass:belongsTo :SBD_Clerk .
+:Done pass:hasIncomingTransition :Finish .
+:Done pass:hasModelComponentID "Done" .
+:Done pass:isEndStateOf :SBD_Clerk .
+:Done a pass:DoState .
+:Done a pass:EndState .
+:Done a owl:NamedIndividual .
+
+:Finish pass:belongsTo :SBD_Clerk .
+:Finish pass:hasModelComponentID "Finish" .
+:Finish pass:hasSourceState :Work .
+:Finish pass:hasTargetState :Done .
+:Finish alps:hasSimpleSimChoiceChance "5e-01"^^xsd:double .
+:Finish a pass:DoTransition .
+:Finish a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Clerk .
+:Layer pass:contains :SBD_Clerk .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:Model pass:contains :Clerk .
+:Model pass:contains :Layer .
+:Model pass:contains :SBD_Clerk .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:SBD_Clerk pass:belongsTo :Clerk .
+:SBD_Clerk pass:belongsTo :Layer .
+:SBD_Clerk pass:belongsTo :Model .
+:SBD_Clerk pass:contains :Again .
+:SBD_Clerk pass:contains :Done .
+:SBD_Clerk pass:contains :Finish .
+:SBD_Clerk pass:contains :Work .
+:SBD_Clerk pass:hasEndState :Done .
+:SBD_Clerk pass:hasInitialState :Work .
+:SBD_Clerk pass:hasModelComponentID "SBD_Clerk" .
+:SBD_Clerk pass:isBaseBehaviorOf :Clerk .
+:SBD_Clerk a pass:SubjectBaseBehavior .
+:SBD_Clerk a owl:NamedIndividual .
+
+:Work pass:belongsTo :SBD_Clerk .
+:Work pass:hasIncomingTransition :Again .
+:Work pass:hasModelComponentID "Work" .
+:Work pass:hasOutgoingTransition :Again .
+:Work pass:hasOutgoingTransition :Finish .
+:Work pass:isInitialStateOf :SBD_Clerk .
+:Work alps:hasSimpleSimDurationMeanValue "PT1H"^^xsd:dayTimeDuration .
+:Work a pass:DoState .
+:Work a pass:InitialStateOfBehavior .
+:Work a owl:NamedIndividual .
+
+<http://example.org/sisi-test> a owl:Ontology .
+<http://example.org/sisi-test> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-test> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

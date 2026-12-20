@@ -1,0 +1,12 @@
+# A blank node that is the object of two statements: the canonical form refuses the document (FORMAT.md,
+# canonical.ttl). The process model's IRI has neither '#' nor '/', so no default prefix would be written.
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<urn:alps-test:refused> a pass:PASSProcessModel ;
+    pass:hasModelComponentID "Refused" .
+
+_:shared a owl:Restriction ; owl:onProperty <urn:alps-test:p> .
+<urn:alps-test:A> rdfs:subClassOf _:shared .
+<urn:alps-test:B> rdfs:subClassOf _:shared .

@@ -1,0 +1,181 @@
+@prefix : <http://example.org/sisi-communication#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Answer pass:belongsTo :Layer .
+:Answer pass:belongsTo :Model .
+:Answer pass:hasModelComponentID "Answer" .
+:Answer a pass:MessageSpecification .
+:Answer a owl:NamedIndividual .
+
+:Customer pass:belongsTo :Layer .
+:Customer pass:belongsTo :Model .
+:Customer pass:contains :SBD_Customer .
+:Customer pass:containsBaseBehavior :SBD_Customer .
+:Customer pass:containsBehavior :SBD_Customer .
+:Customer pass:hasIncomingMessageExchange :Reply_from_External_to_Customer .
+:Customer pass:hasMessageExchange :Reply_from_External_to_Customer .
+:Customer pass:hasMessageExchange :Request_from_Customer_to_External .
+:Customer pass:hasModelComponentID "Customer" .
+:Customer pass:hasOutgoingMessageExchange :Request_from_Customer_to_External .
+:Customer a pass:FullySpecifiedSubject .
+:Customer a owl:NamedIndividual .
+
+:Done pass:belongsTo :SBD_Customer .
+:Done pass:hasIncomingTransition :Replied .
+:Done pass:hasModelComponentID "Done" .
+:Done pass:isEndStateOf :SBD_Customer .
+:Done a pass:DoState .
+:Done a pass:EndState .
+:Done a owl:NamedIndividual .
+
+:External pass:belongsTo :Layer .
+:External pass:belongsTo :Model .
+:External pass:hasIncomingMessageExchange :Request_from_Customer_to_External .
+:External pass:hasMessageExchange :Reply_from_External_to_Customer .
+:External pass:hasMessageExchange :Request_from_Customer_to_External .
+:External pass:hasModelComponentID "External" .
+:External pass:hasOutgoingMessageExchange :Reply_from_External_to_Customer .
+:External alps:hasSimpleSimInterfaceSubjectResponseDefinition "<responseObjects xmlns=\"\"><responseObject>\n  <inquierySubject>Customer</inquierySubject><inquieryMessage>Request</inquieryMessage>\n  <responseMessage>Reply</responseMessage><responseTimeMean>0.1</responseTimeMean>\n  <responseTimeDeviation>0</responseTimeDeviation><responseTimeMin></responseTimeMin>\n  <responseTimeMax></responseTimeMax><responseChanceValue>1</responseChanceValue>\n</responseObject></responseObjects>" .
+:External a pass:InterfaceSubject .
+:External a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Answer .
+:Layer pass:contains :Customer .
+:Layer pass:contains :External .
+:Layer pass:contains :Order .
+:Layer pass:contains :Reply .
+:Layer pass:contains :Reply_from_External_to_Customer .
+:Layer pass:contains :Request .
+:Layer pass:contains :Request_from_Customer_to_External .
+:Layer pass:contains :SBD_Customer .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer a alps:BaseLayer .
+:Layer a owl:NamedIndividual .
+
+:Model pass:contains :Answer .
+:Model pass:contains :Customer .
+:Model pass:contains :External .
+:Model pass:contains :Layer .
+:Model pass:contains :Order .
+:Model pass:contains :Reply .
+:Model pass:contains :Reply_from_External_to_Customer .
+:Model pass:contains :Request .
+:Model pass:contains :Request_from_Customer_to_External .
+:Model pass:contains :SBD_Customer .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:Order pass:belongsTo :Layer .
+:Order pass:belongsTo :Model .
+:Order pass:hasModelComponentID "Order" .
+:Order a pass:MessageSpecification .
+:Order a owl:NamedIndividual .
+
+:Replied pass:belongsTo :SBD_Customer .
+:Replied pass:hasModelComponentID "Replied" .
+:Replied pass:hasSourceState :Wait .
+:Replied pass:hasTargetState :Done .
+:Replied pass:hasTransitionCondition :Replied_condition .
+:Replied a pass:ReceiveTransition .
+:Replied a owl:NamedIndividual .
+
+:Replied_condition pass:belongsTo :SBD_Customer .
+:Replied_condition pass:hasModelComponentID "Replied_condition" .
+:Replied_condition pass:requiresMessageSentFrom :External .
+:Replied_condition pass:requiresPerformedMessageExchange :Reply_from_External_to_Customer .
+:Replied_condition pass:requiresReceptionOfMessage :Reply .
+:Replied_condition a pass:ReceiveTransitionCondition .
+:Replied_condition a owl:NamedIndividual .
+
+:Reply pass:belongsTo :Layer .
+:Reply pass:belongsTo :Model .
+:Reply pass:hasModelComponentID "Reply" .
+:Reply a pass:MessageSpecification .
+:Reply a owl:NamedIndividual .
+
+:Reply_from_External_to_Customer pass:belongsTo :Layer .
+:Reply_from_External_to_Customer pass:belongsTo :Model .
+:Reply_from_External_to_Customer pass:hasCorrespondent :Customer .
+:Reply_from_External_to_Customer pass:hasCorrespondent :External .
+:Reply_from_External_to_Customer pass:hasMessageType :Reply .
+:Reply_from_External_to_Customer pass:hasModelComponentID "Reply_from_External_to_Customer" .
+:Reply_from_External_to_Customer pass:hasReceiver :Customer .
+:Reply_from_External_to_Customer pass:hasSender :External .
+:Reply_from_External_to_Customer a pass:MessageExchange .
+:Reply_from_External_to_Customer a owl:NamedIndividual .
+
+:Request pass:belongsTo :Layer .
+:Request pass:belongsTo :Model .
+:Request pass:hasModelComponentID "Request" .
+:Request a pass:MessageSpecification .
+:Request a owl:NamedIndividual .
+
+:Request_from_Customer_to_External pass:belongsTo :Layer .
+:Request_from_Customer_to_External pass:belongsTo :Model .
+:Request_from_Customer_to_External pass:hasCorrespondent :Customer .
+:Request_from_Customer_to_External pass:hasCorrespondent :External .
+:Request_from_Customer_to_External pass:hasMessageType :Request .
+:Request_from_Customer_to_External pass:hasModelComponentID "Request_from_Customer_to_External" .
+:Request_from_Customer_to_External pass:hasReceiver :External .
+:Request_from_Customer_to_External pass:hasSender :Customer .
+:Request_from_Customer_to_External a pass:MessageExchange .
+:Request_from_Customer_to_External a owl:NamedIndividual .
+
+:SBD_Customer pass:belongsTo :Customer .
+:SBD_Customer pass:belongsTo :Layer .
+:SBD_Customer pass:belongsTo :Model .
+:SBD_Customer pass:contains :Done .
+:SBD_Customer pass:contains :Replied .
+:SBD_Customer pass:contains :Replied_condition .
+:SBD_Customer pass:contains :SendRequest .
+:SBD_Customer pass:contains :Sent .
+:SBD_Customer pass:contains :Sent_condition .
+:SBD_Customer pass:contains :Wait .
+:SBD_Customer pass:hasEndState :Done .
+:SBD_Customer pass:hasInitialState :SendRequest .
+:SBD_Customer pass:hasModelComponentID "SBD_Customer" .
+:SBD_Customer pass:isBaseBehaviorOf :Customer .
+:SBD_Customer a pass:SubjectBaseBehavior .
+:SBD_Customer a owl:NamedIndividual .
+
+:SendRequest pass:belongsTo :SBD_Customer .
+:SendRequest pass:hasModelComponentID "SendRequest" .
+:SendRequest pass:hasOutgoingTransition :Sent .
+:SendRequest pass:isInitialStateOf :SBD_Customer .
+:SendRequest a pass:InitialStateOfBehavior .
+:SendRequest a pass:SendState .
+:SendRequest a owl:NamedIndividual .
+
+:Sent pass:belongsTo :SBD_Customer .
+:Sent pass:hasModelComponentID "Sent" .
+:Sent pass:hasSourceState :SendRequest .
+:Sent pass:hasTargetState :Wait .
+:Sent pass:hasTransitionCondition :Sent_condition .
+:Sent a pass:SendTransition .
+:Sent a owl:NamedIndividual .
+
+:Sent_condition pass:belongsTo :SBD_Customer .
+:Sent_condition pass:hasModelComponentID "Sent_condition" .
+:Sent_condition pass:requiresMessageSentTo :External .
+:Sent_condition pass:requiresPerformedMessageExchange :Request_from_Customer_to_External .
+:Sent_condition pass:requiresSendingOfMessage :Request .
+:Sent_condition a pass:SendTransitionCondition .
+:Sent_condition a owl:NamedIndividual .
+
+:Wait pass:belongsTo :SBD_Customer .
+:Wait pass:hasIncomingTransition :Sent .
+:Wait pass:hasModelComponentID "Wait" .
+:Wait pass:hasOutgoingTransition :Replied .
+:Wait a pass:ReceiveState .
+:Wait a owl:NamedIndividual .
+
+<http://example.org/sisi-communication> a owl:Ontology .
+<http://example.org/sisi-communication> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/sisi-communication> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

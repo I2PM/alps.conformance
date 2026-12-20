@@ -1,0 +1,9 @@
+{
+  "model": "urn:alps-test:refused",
+  "depth": 2,
+  "validation": null,
+  "simulated": true,
+  "counts": {"construction": 0, "additional": 0, "runtimeChance": 0},
+  "advice": "The simulation found no problems.",
+  "findings": []
+}

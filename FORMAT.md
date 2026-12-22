@@ -216,6 +216,53 @@ Saving in RDF/XML is refused (an error; nothing is written), as by Jena, if an I
 that XML 1.0 does not allow: U+0000–U+0008, U+000B, U+000C, U+000E–U+001F, U+FFFE or U+FFFF (tab, line feed and
 carriage return are allowed). `canonical-edge-cases.ttl` has such a literal. Saving in the other formats writes it.
 
+## `merges/<name>/` and `expected/merges/<name>/` — three-way merge
+
+A merge case is a folder with three documents: `base` (the common earlier version), `ours` and `theirs` (two edits of
+it), each as `base.<ext>`, `ours.<ext>` and `theirs.<ext>` in any readable format; an empty file is an empty
+document, without any statement (git's merge of a file added on both sides; a rule for merge inputs, as in the libraries' `merge` commands,
+not for loading in general). The libraries merge them
+(`PassMerge.threeWay(base, ours, theirs)` in Java) and must produce `expected/merges/<name>/merged.ttl` (the merged
+document in canonical Turtle, byte for byte) and `conflicts.txt` (one line per conflict, sorted by UTF-16 code units;
+empty without conflicts).
+
+**Statements.** Each document is taken as the set of its canonical statements: the statements of its canonical
+Turtle form (the default save statements, with links in both directions), each written as its sort key (the
+N-Triples line with canonical blank node names, see `canonical.ttl`). A document the canonical form refuses cannot be
+merged. Because blank node names come from their content, an unchanged OWL restriction has the same name in all three
+documents, and a changed one is a removed and an added restriction.
+
+**Result.** With `B`, `O`, `T` the statement sets of base, ours and theirs: the merged set is
+`(B − ((B − O) ∪ (B − T))) ∪ (O − B) ∪ (T − B)`: what either side removed is removed, what either side added is added.
+The merged document is the document of these statements (loaded as N-Triples, with ours' base IRI).
+
+**Conflicts.** The merged document always exists; conflicts say where it needs a person's decision. Three kinds:
+
+1. `VALUE`: both sides changed a value that can only have one, differently. Statements are grouped by **key**:
+   subject, predicate and, for literals, the language tag (`""` without one). For a key, let `VB`, `VO`, `VT` be the
+   sets of objects in `B`, `O` and `T`. A key is single-valued if its predicate is one of the properties the
+   validation shapes allow at most once (`pass:hasModelComponentID`, `pass:hasPriorityNumber`,
+   `pass:hasInitialState`, `pass:hasSourceState`, `pass:hasTargetState`, `pass:hasTransitionCondition`,
+   `pass:hasMessageType`, `pass:hasSender`, `pass:hasReceiver`, `pass:containsPayloadDescription`,
+   `pass:hasFunctionSpecification`, `pass:hasMaximumSubjectInstanceRestriction`, `pass:references`,
+   `pass:referencesMacroBehavior`, `pass:requiresMessageSentFrom`, `pass:requiresMessageSentTo`,
+   `pass:requiresPerformedMessageExchange`, `pass:requiresReceptionOfMessage`, `pass:requiresSendingOfMessage`,
+   `alps:extends`), or if every object in `VB ∪ VO ∪ VT` is a literal (labels per language, comments, IDs, durations
+   and other values). A single-valued key conflicts if `VO ≠ VB`, `VT ≠ VB` and `VO ≠ VT`. Line:
+   `VALUE <subject> <predicate>` (then ` @` and the tag for a key with a language tag), then ` | base: `, the terms of
+   `VB`, ` | ours: `, the terms of `VO`, ` | theirs: `, the terms of `VT`; each set's terms sorted (UTF-16 code units)
+   and separated by single spaces, `-` for an empty set. Terms are written as in the sort keys.
+2. `DELETED`: one side deleted an element the other side changed. An IRI `s` that is the subject of a statement in
+   `B` is deleted on a side if that side has no statement with subject `s`; it is changed on the other side if that
+   side added (has, but `B` has not) a statement with `s` as subject or object. Line:
+   `DELETED <s> | deleted in ours, changed in theirs` (or `deleted in theirs, changed in ours`).
+3. `INVALID`: the merge produced a validation error neither side had. A finding of severity `ERROR` in the merged
+   document's validation (default options) is new if neither ours' nor theirs' validation has a finding with the same
+   rule, element IRI and message. Line: `INVALID <rule> <element IRI> | <message>` (line breaks in the message
+   replaced by spaces).
+
+A case's `expected/merges/<name>/merged.ttl` is absent and `conflicts.txt` holds `refused` if a document is refused.
+
 ## `scenarios/<name>.json` and `expected/scenarios/`
 
 A scenario is a list of steps that edit a document. A library runs the steps in order and saves the document twice:

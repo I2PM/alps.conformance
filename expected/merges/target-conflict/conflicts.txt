@@ -1,0 +1,2 @@
+INVALID transition-target http://example.org/merge#Sent | Transition 'Sent': A transition needs exactly one target state
+VALUE <http://example.org/merge#Sent> <http://www.i2pm.net/standard-pass-ont#hasTargetState> | base: <http://example.org/merge#Done> | ours: <http://example.org/merge#Wait> | theirs: <http://example.org/merge#Pay>

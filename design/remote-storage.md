@@ -188,7 +188,9 @@ The library sends them only over HTTPS, unless the server is on the same machine
    the test model for that is `design/pending/xml-literals.owl`.
 2. **Three-way merge** in all five libraries, plus a merge command usable as a git merge driver (one small program is
    enough, for example the Java CLI or the Rust binary, which needs no runtime). Suite tests: base, mine and theirs in,
-   merged model and conflicts out.
+   merged model and conflicts out. *Done 2026-12-20 (not released):* FORMAT.md specifies it (conflicts `VALUE`,
+   `DELETED`, `INVALID`); all five libraries give the same results on 8 merge cases; the `merge` command of Java,
+   Python, TypeScript and Rust works as git's merge driver and gives byte-identical files.
 3. **`ModelLocation` and `open`/`save`** with the file storage, so the API is in place.
 4. **Graph Store Protocol client** with version check, tested against Fuseki and Oxigraph. Running these locally means
    installing them, which I'll announce first.

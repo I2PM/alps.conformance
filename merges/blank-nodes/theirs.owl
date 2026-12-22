@@ -1,0 +1,200 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:pass="http://www.i2pm.net/standard-pass-ont#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:alps="http://www.imi.kit.edu/abstract-pass-ont#"
+    xmlns="http://example.org/merge#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="http://example.org/merge#Order">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#MessageSpecification"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#Layer"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#OrderProcess"/>
+    <pass:hasModelComponentID>Order</pass:hasModelComponentID>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#Receive">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#ReceiveState"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#InitialStateOfBehavior"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#SBD_Shop"/>
+    <pass:hasModelComponentID>Receive</pass:hasModelComponentID>
+    <pass:hasOutgoingTransition rdf:resource="http://example.org/merge#Received"/>
+    <pass:isInitialStateOf rdf:resource="http://example.org/merge#SBD_Shop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#OrderPayload">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Payload</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="A0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#Customer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <pass:containsBehavior rdf:resource="http://example.org/merge#SBD_Customer"/>
+    <pass:hasModelComponentID>Customer</pass:hasModelComponentID>
+    <pass:contains rdf:resource="http://example.org/merge#SBD_Customer"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#Layer"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#FullySpecifiedSubject"/>
+    <pass:hasModelComponentLabel xml:lang="en">Customer</pass:hasModelComponentLabel>
+    <pass:belongsTo rdf:resource="http://example.org/merge#OrderProcess"/>
+    <pass:hasMessageExchange rdf:resource="http://example.org/merge#Order_from_Customer_to_Shop"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#StartSubject"/>
+    <pass:hasOutgoingMessageExchange rdf:resource="http://example.org/merge#Order_from_Customer_to_Shop"/>
+    <pass:containsBaseBehavior rdf:resource="http://example.org/merge#SBD_Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#Order_from_Customer_to_Shop">
+    <pass:belongsTo rdf:resource="http://example.org/merge#OrderProcess"/>
+    <pass:hasModelComponentID>Order_from_Customer_to_Shop</pass:hasModelComponentID>
+    <pass:belongsTo rdf:resource="http://example.org/merge#Layer"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#MessageExchange"/>
+    <pass:hasSender rdf:resource="http://example.org/merge#Customer"/>
+    <pass:hasMessageType rdf:resource="http://example.org/merge#Order"/>
+    <pass:hasCorrespondent rdf:resource="http://example.org/merge#Customer"/>
+    <pass:hasCorrespondent rdf:resource="http://example.org/merge#Shop"/>
+    <pass:hasReceiver rdf:resource="http://example.org/merge#Shop"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#Sent_condition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#SendTransitionCondition"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#SBD_Customer"/>
+    <pass:hasModelComponentID>Sent_condition</pass:hasModelComponentID>
+    <pass:requiresMessageSentTo rdf:resource="http://example.org/merge#Shop"/>
+    <pass:requiresPerformedMessageExchange rdf:resource="http://example.org/merge#Order_from_Customer_to_Shop"/>
+    <pass:requiresSendingOfMessage rdf:resource="http://example.org/merge#Order"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#Done">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#DoState"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#EndState"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#SBD_Customer"/>
+    <pass:hasIncomingTransition rdf:resource="http://example.org/merge#Sent"/>
+    <pass:hasModelComponentID>Done</pass:hasModelComponentID>
+    <pass:isEndStateOf rdf:resource="http://example.org/merge#SBD_Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#Layer">
+    <pass:hasPriorityNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</pass:hasPriorityNumber>
+    <pass:hasModelComponentID>Layer</pass:hasModelComponentID>
+    <pass:contains rdf:resource="http://example.org/merge#Customer"/>
+    <pass:contains rdf:resource="http://example.org/merge#SBD_Customer"/>
+    <pass:contains rdf:resource="http://example.org/merge#Order_from_Customer_to_Shop"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#OrderProcess"/>
+    <pass:contains rdf:resource="http://example.org/merge#Order"/>
+    <rdf:type rdf:resource="http://www.imi.kit.edu/abstract-pass-ont#ModelLayer"/>
+    <pass:contains rdf:resource="http://example.org/merge#Shop"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <pass:contains rdf:resource="http://example.org/merge#SBD_Shop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.i2pm.net/standard-pass-ont"/>
+    <owl:imports rdf:resource="http://www.imi.kit.edu/abstract-pass-ont"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#Shop">
+    <pass:hasMessageExchange rdf:resource="http://example.org/merge#Order_from_Customer_to_Shop"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#OrderProcess"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#FullySpecifiedSubject"/>
+    <pass:contains rdf:resource="http://example.org/merge#SBD_Shop"/>
+    <pass:containsBaseBehavior rdf:resource="http://example.org/merge#SBD_Shop"/>
+    <pass:hasIncomingMessageExchange rdf:resource="http://example.org/merge#Order_from_Customer_to_Shop"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#Layer"/>
+    <pass:hasModelComponentID>Shop</pass:hasModelComponentID>
+    <pass:containsBehavior rdf:resource="http://example.org/merge#SBD_Shop"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#Sent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#SendTransition"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#SBD_Customer"/>
+    <pass:hasModelComponentID>Sent</pass:hasModelComponentID>
+    <pass:hasSourceState rdf:resource="http://example.org/merge#SendOrder"/>
+    <pass:hasTargetState rdf:resource="http://example.org/merge#Done"/>
+    <pass:hasTransitionCondition rdf:resource="http://example.org/merge#Sent_condition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#End">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#DoState"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#EndState"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#SBD_Shop"/>
+    <pass:hasIncomingTransition rdf:resource="http://example.org/merge#Received"/>
+    <pass:hasModelComponentID>End</pass:hasModelComponentID>
+    <pass:isEndStateOf rdf:resource="http://example.org/merge#SBD_Shop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#OrderProcess">
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#PASSProcessModel"/>
+    <pass:hasModelComponentID>OrderProcess</pass:hasModelComponentID>
+    <pass:contains rdf:resource="http://example.org/merge#Order_from_Customer_to_Shop"/>
+    <pass:contains rdf:resource="http://example.org/merge#SBD_Shop"/>
+    <pass:contains rdf:resource="http://example.org/merge#Layer"/>
+    <pass:contains rdf:resource="http://example.org/merge#Customer"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <pass:hasStartSubject rdf:resource="http://example.org/merge#Customer"/>
+    <pass:contains rdf:resource="http://example.org/merge#Order"/>
+    <pass:contains rdf:resource="http://example.org/merge#Shop"/>
+    <pass:contains rdf:resource="http://example.org/merge#SBD_Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/merge#amount"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#SBD_Customer">
+    <pass:belongsTo rdf:resource="http://example.org/merge#Customer"/>
+    <pass:contains rdf:resource="http://example.org/merge#Sent"/>
+    <pass:contains rdf:resource="http://example.org/merge#Sent_condition"/>
+    <pass:isBaseBehaviorOf rdf:resource="http://example.org/merge#Customer"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#Layer"/>
+    <pass:hasModelComponentID>SBD_Customer</pass:hasModelComponentID>
+    <pass:belongsTo rdf:resource="http://example.org/merge#OrderProcess"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#SubjectBaseBehavior"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <pass:hasEndState rdf:resource="http://example.org/merge#Done"/>
+    <pass:contains rdf:resource="http://example.org/merge#SendOrder"/>
+    <pass:hasInitialState rdf:resource="http://example.org/merge#SendOrder"/>
+    <pass:hasPriorityNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</pass:hasPriorityNumber>
+    <pass:contains rdf:resource="http://example.org/merge#Done"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#SBD_Shop">
+    <pass:contains rdf:resource="http://example.org/merge#End"/>
+    <pass:isBaseBehaviorOf rdf:resource="http://example.org/merge#Shop"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#Shop"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#OrderProcess"/>
+    <pass:hasEndState rdf:resource="http://example.org/merge#End"/>
+    <pass:hasPriorityNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</pass:hasPriorityNumber>
+    <pass:hasInitialState rdf:resource="http://example.org/merge#Receive"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <pass:contains rdf:resource="http://example.org/merge#Received"/>
+    <pass:contains rdf:resource="http://example.org/merge#Received_condition"/>
+    <pass:hasModelComponentID>SBD_Shop</pass:hasModelComponentID>
+    <pass:belongsTo rdf:resource="http://example.org/merge#Layer"/>
+    <pass:contains rdf:resource="http://example.org/merge#Receive"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#SubjectBaseBehavior"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#Received_condition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#ReceiveTransitionCondition"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#SBD_Shop"/>
+    <pass:hasModelComponentID>Received_condition</pass:hasModelComponentID>
+    <pass:requiresMessageSentFrom rdf:resource="http://example.org/merge#Customer"/>
+    <pass:requiresPerformedMessageExchange rdf:resource="http://example.org/merge#Order_from_Customer_to_Shop"/>
+    <pass:requiresReceptionOfMessage rdf:resource="http://example.org/merge#Order"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#Received">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#ReceiveTransition"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#SBD_Shop"/>
+    <pass:hasModelComponentID>Received</pass:hasModelComponentID>
+    <pass:hasSourceState rdf:resource="http://example.org/merge#Receive"/>
+    <pass:hasTargetState rdf:resource="http://example.org/merge#End"/>
+    <pass:hasTransitionCondition rdf:resource="http://example.org/merge#Received_condition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/merge#SendOrder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#SendState"/>
+    <rdf:type rdf:resource="http://www.i2pm.net/standard-pass-ont#InitialStateOfBehavior"/>
+    <pass:belongsTo rdf:resource="http://example.org/merge#SBD_Customer"/>
+    <pass:hasModelComponentID>SendOrder</pass:hasModelComponentID>
+    <pass:hasOutgoingTransition rdf:resource="http://example.org/merge#Sent"/>
+    <pass:isInitialStateOf rdf:resource="http://example.org/merge#SBD_Customer"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,179 @@
+@prefix : <http://example.org/merge#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Customer pass:belongsTo :Layer .
+:Customer pass:belongsTo :OrderProcess .
+:Customer pass:contains :SBD_Customer .
+:Customer pass:containsBaseBehavior :SBD_Customer .
+:Customer pass:containsBehavior :SBD_Customer .
+:Customer pass:hasMessageExchange :Order_from_Customer_to_Shop .
+:Customer pass:hasModelComponentID "Customer" .
+:Customer pass:hasModelComponentLabel "Customer"@en .
+:Customer pass:hasOutgoingMessageExchange :Order_from_Customer_to_Shop .
+:Customer a pass:FullySpecifiedSubject .
+:Customer a pass:StartSubject .
+:Customer a owl:NamedIndividual .
+
+:Done pass:belongsTo :SBD_Customer .
+:Done pass:hasIncomingTransition :Sent .
+:Done pass:hasModelComponentID "Done" .
+:Done pass:isEndStateOf :SBD_Customer .
+:Done a pass:DoState .
+:Done a pass:EndState .
+:Done a owl:NamedIndividual .
+
+:End pass:belongsTo :SBD_Shop .
+:End pass:hasIncomingTransition :Received .
+:End pass:hasModelComponentID "End" .
+:End pass:isEndStateOf :SBD_Shop .
+:End a pass:DoState .
+:End a pass:EndState .
+:End a owl:NamedIndividual .
+
+:Layer pass:belongsTo :OrderProcess .
+:Layer pass:contains :Customer .
+:Layer pass:contains :Order .
+:Layer pass:contains :Order_from_Customer_to_Shop .
+:Layer pass:contains :SBD_Customer .
+:Layer pass:contains :SBD_Shop .
+:Layer pass:contains :Shop .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:Layer a alps:ModelLayer .
+:Layer a owl:NamedIndividual .
+
+:Order pass:belongsTo :Layer .
+:Order pass:belongsTo :OrderProcess .
+:Order pass:hasModelComponentID "Order" .
+:Order a pass:MessageSpecification .
+:Order a owl:NamedIndividual .
+
+:OrderPayload a owl:Class .
+:OrderPayload rdfs:label "Order payload"@en .
+:OrderPayload rdfs:subClassOf _:ba20bacabb5369ceb .
+
+:OrderProcess pass:contains :Customer .
+:OrderProcess pass:contains :Layer .
+:OrderProcess pass:contains :Order .
+:OrderProcess pass:contains :Order_from_Customer_to_Shop .
+:OrderProcess pass:contains :SBD_Customer .
+:OrderProcess pass:contains :SBD_Shop .
+:OrderProcess pass:contains :Shop .
+:OrderProcess pass:hasModelComponentID "OrderProcess" .
+:OrderProcess pass:hasStartSubject :Customer .
+:OrderProcess a pass:PASSProcessModel .
+:OrderProcess a owl:NamedIndividual .
+
+:Order_from_Customer_to_Shop pass:belongsTo :Layer .
+:Order_from_Customer_to_Shop pass:belongsTo :OrderProcess .
+:Order_from_Customer_to_Shop pass:hasCorrespondent :Customer .
+:Order_from_Customer_to_Shop pass:hasCorrespondent :Shop .
+:Order_from_Customer_to_Shop pass:hasMessageType :Order .
+:Order_from_Customer_to_Shop pass:hasModelComponentID "Order_from_Customer_to_Shop" .
+:Order_from_Customer_to_Shop pass:hasReceiver :Shop .
+:Order_from_Customer_to_Shop pass:hasSender :Customer .
+:Order_from_Customer_to_Shop a pass:MessageExchange .
+:Order_from_Customer_to_Shop a owl:NamedIndividual .
+
+:Receive pass:belongsTo :SBD_Shop .
+:Receive pass:hasModelComponentID "Receive" .
+:Receive pass:hasOutgoingTransition :Received .
+:Receive pass:isInitialStateOf :SBD_Shop .
+:Receive a pass:InitialStateOfBehavior .
+:Receive a pass:ReceiveState .
+:Receive a owl:NamedIndividual .
+
+:Received pass:belongsTo :SBD_Shop .
+:Received pass:hasModelComponentID "Received" .
+:Received pass:hasSourceState :Receive .
+:Received pass:hasTargetState :End .
+:Received pass:hasTransitionCondition :Received_condition .
+:Received a pass:ReceiveTransition .
+:Received a owl:NamedIndividual .
+
+:Received_condition pass:belongsTo :SBD_Shop .
+:Received_condition pass:hasModelComponentID "Received_condition" .
+:Received_condition pass:requiresMessageSentFrom :Customer .
+:Received_condition pass:requiresPerformedMessageExchange :Order_from_Customer_to_Shop .
+:Received_condition pass:requiresReceptionOfMessage :Order .
+:Received_condition a pass:ReceiveTransitionCondition .
+:Received_condition a owl:NamedIndividual .
+
+:SBD_Customer pass:belongsTo :Customer .
+:SBD_Customer pass:belongsTo :Layer .
+:SBD_Customer pass:belongsTo :OrderProcess .
+:SBD_Customer pass:contains :Done .
+:SBD_Customer pass:contains :SendOrder .
+:SBD_Customer pass:contains :Sent .
+:SBD_Customer pass:contains :Sent_condition .
+:SBD_Customer pass:hasEndState :Done .
+:SBD_Customer pass:hasInitialState :SendOrder .
+:SBD_Customer pass:hasModelComponentID "SBD_Customer" .
+:SBD_Customer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Customer pass:isBaseBehaviorOf :Customer .
+:SBD_Customer a pass:SubjectBaseBehavior .
+:SBD_Customer a owl:NamedIndividual .
+
+:SBD_Shop pass:belongsTo :Layer .
+:SBD_Shop pass:belongsTo :OrderProcess .
+:SBD_Shop pass:belongsTo :Shop .
+:SBD_Shop pass:contains :End .
+:SBD_Shop pass:contains :Receive .
+:SBD_Shop pass:contains :Received .
+:SBD_Shop pass:contains :Received_condition .
+:SBD_Shop pass:hasEndState :End .
+:SBD_Shop pass:hasInitialState :Receive .
+:SBD_Shop pass:hasModelComponentID "SBD_Shop" .
+:SBD_Shop pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Shop pass:isBaseBehaviorOf :Shop .
+:SBD_Shop a pass:SubjectBaseBehavior .
+:SBD_Shop a owl:NamedIndividual .
+
+:SendOrder pass:belongsTo :SBD_Customer .
+:SendOrder pass:hasModelComponentID "SendOrder" .
+:SendOrder pass:hasOutgoingTransition :Sent .
+:SendOrder pass:isInitialStateOf :SBD_Customer .
+:SendOrder a pass:InitialStateOfBehavior .
+:SendOrder a pass:SendState .
+:SendOrder a owl:NamedIndividual .
+
+:Sent pass:belongsTo :SBD_Customer .
+:Sent pass:hasModelComponentID "Sent" .
+:Sent pass:hasSourceState :SendOrder .
+:Sent pass:hasTargetState :Done .
+:Sent pass:hasTransitionCondition :Sent_condition .
+:Sent a pass:SendTransition .
+:Sent a owl:NamedIndividual .
+
+:Sent_condition pass:belongsTo :SBD_Customer .
+:Sent_condition pass:hasModelComponentID "Sent_condition" .
+:Sent_condition pass:requiresMessageSentTo :Shop .
+:Sent_condition pass:requiresPerformedMessageExchange :Order_from_Customer_to_Shop .
+:Sent_condition pass:requiresSendingOfMessage :Order .
+:Sent_condition a pass:SendTransitionCondition .
+:Sent_condition a owl:NamedIndividual .
+
+:Shop pass:belongsTo :Layer .
+:Shop pass:belongsTo :OrderProcess .
+:Shop pass:contains :SBD_Shop .
+:Shop pass:containsBaseBehavior :SBD_Shop .
+:Shop pass:containsBehavior :SBD_Shop .
+:Shop pass:hasIncomingMessageExchange :Order_from_Customer_to_Shop .
+:Shop pass:hasMessageExchange :Order_from_Customer_to_Shop .
+:Shop pass:hasModelComponentID "Shop" .
+:Shop a pass:FullySpecifiedSubject .
+:Shop a owl:NamedIndividual .
+
+<http://example.org/merge> a owl:Ontology .
+<http://example.org/merge> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/merge> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .
+
+_:ba20bacabb5369ceb a owl:Restriction .
+_:ba20bacabb5369ceb owl:onDataRange xsd:integer .
+_:ba20bacabb5369ceb owl:onProperty :amount .
+_:ba20bacabb5369ceb owl:qualifiedCardinality "2"^^xsd:nonNegativeInteger .

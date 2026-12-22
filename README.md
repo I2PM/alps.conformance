@@ -22,6 +22,9 @@ For every file in `models/`, the expected results in `expected/<path of the mode
 | `sisi/model-check*.json` | The model check's report, without and with the validation first |
 | `canonical.ttl`, `content-hash.txt` | The model in canonical Turtle, byte for byte, and its SHA-256 (or `refused`) |
 
+For every merge case in `merges/` (a base and two edits of it, `ours` and `theirs`), the merged model in canonical
+Turtle and the conflicts: `expected/merges/<name>/merged.ttl` and `conflicts.txt`.
+
 For every editing scenario in `scenarios/` (steps as JSON), the statements the document must contain afterwards,
 saved as stated and with links in both directions: `expected/scenarios/<name>.*.nt`, and the result in canonical
 Turtle: `<name>.canonical.ttl`.

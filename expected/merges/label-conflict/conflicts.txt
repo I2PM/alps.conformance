@@ -1,0 +1,1 @@
+VALUE <http://example.org/merge#Customer> <http://www.i2pm.net/standard-pass-ont#hasModelComponentLabel> @en | base: "Customer"@en | ours: "Client"@en | theirs: "Buyer"@en

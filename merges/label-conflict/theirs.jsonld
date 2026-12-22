@@ -1,0 +1,459 @@
+{
+    "@graph": [
+        {
+            "@id": "http://example.org/merge#Received_condition",
+            "pass:belongsTo": {
+                "@id": "http://example.org/merge#SBD_Shop"
+            },
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:ReceiveTransitionCondition"
+            ],
+            "pass:hasModelComponentID": "Received_condition",
+            "pass:requiresReceptionOfMessage": {
+                "@id": "http://example.org/merge#Order"
+            },
+            "pass:requiresMessageSentFrom": {
+                "@id": "http://example.org/merge#Customer"
+            },
+            "pass:requiresPerformedMessageExchange": {
+                "@id": "http://example.org/merge#Order_from_Customer_to_Shop"
+            }
+        },
+        {
+            "@id": "http://example.org/merge#SBD_Shop",
+            "pass:contains": [
+                {
+                    "@id": "http://example.org/merge#End"
+                },
+                {
+                    "@id": "http://example.org/merge#Received"
+                },
+                {
+                    "@id": "http://example.org/merge#Received_condition"
+                },
+                {
+                    "@id": "http://example.org/merge#Receive"
+                }
+            ],
+            "pass:isBaseBehaviorOf": {
+                "@id": "http://example.org/merge#Shop"
+            },
+            "pass:belongsTo": [
+                {
+                    "@id": "http://example.org/merge#Shop"
+                },
+                {
+                    "@id": "http://example.org/merge#OrderProcess"
+                },
+                {
+                    "@id": "http://example.org/merge#Layer"
+                }
+            ],
+            "pass:hasEndState": {
+                "@id": "http://example.org/merge#End"
+            },
+            "pass:hasPriorityNumber": {
+                "@value": "1",
+                "@type": "xsd:positiveInteger"
+            },
+            "pass:hasInitialState": {
+                "@id": "http://example.org/merge#Receive"
+            },
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:SubjectBaseBehavior"
+            ],
+            "pass:hasModelComponentID": "SBD_Shop"
+        },
+        {
+            "@id": "http://example.org/merge#Order",
+            "pass:belongsTo": [
+                {
+                    "@id": "http://example.org/merge#Layer"
+                },
+                {
+                    "@id": "http://example.org/merge#OrderProcess"
+                }
+            ],
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:MessageSpecification"
+            ],
+            "pass:hasModelComponentID": "Order"
+        },
+        {
+            "@id": "http://example.org/merge#Customer",
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:FullySpecifiedSubject",
+                "pass:StartSubject"
+            ],
+            "pass:containsBehavior": {
+                "@id": "http://example.org/merge#SBD_Customer"
+            },
+            "pass:hasModelComponentID": "Customer",
+            "pass:contains": {
+                "@id": "http://example.org/merge#SBD_Customer"
+            },
+            "pass:belongsTo": [
+                {
+                    "@id": "http://example.org/merge#Layer"
+                },
+                {
+                    "@id": "http://example.org/merge#OrderProcess"
+                }
+            ],
+            "pass:hasMessageExchange": {
+                "@id": "http://example.org/merge#Order_from_Customer_to_Shop"
+            },
+            "pass:hasModelComponentLabel": [
+                {
+                    "@language": "en",
+                    "@value": "Buyer"
+                },
+                {
+                    "@language": "de",
+                    "@value": "Kunde"
+                }
+            ],
+            "pass:hasOutgoingMessageExchange": {
+                "@id": "http://example.org/merge#Order_from_Customer_to_Shop"
+            },
+            "pass:containsBaseBehavior": {
+                "@id": "http://example.org/merge#SBD_Customer"
+            }
+        },
+        {
+            "@id": "http://example.org/merge#Order_from_Customer_to_Shop",
+            "pass:belongsTo": [
+                {
+                    "@id": "http://example.org/merge#OrderProcess"
+                },
+                {
+                    "@id": "http://example.org/merge#Layer"
+                }
+            ],
+            "pass:hasModelComponentID": "Order_from_Customer_to_Shop",
+            "@type": [
+                "pass:MessageExchange",
+                "owl:NamedIndividual"
+            ],
+            "pass:hasSender": {
+                "@id": "http://example.org/merge#Customer"
+            },
+            "pass:hasMessageType": {
+                "@id": "http://example.org/merge#Order"
+            },
+            "pass:hasCorrespondent": [
+                {
+                    "@id": "http://example.org/merge#Customer"
+                },
+                {
+                    "@id": "http://example.org/merge#Shop"
+                }
+            ],
+            "pass:hasReceiver": {
+                "@id": "http://example.org/merge#Shop"
+            }
+        },
+        {
+            "@id": "http://example.org/merge#OrderProcess",
+            "@type": [
+                "pass:PASSProcessModel",
+                "owl:NamedIndividual"
+            ],
+            "pass:hasModelComponentID": "OrderProcess",
+            "pass:contains": [
+                {
+                    "@id": "http://example.org/merge#Order_from_Customer_to_Shop"
+                },
+                {
+                    "@id": "http://example.org/merge#SBD_Shop"
+                },
+                {
+                    "@id": "http://example.org/merge#Layer"
+                },
+                {
+                    "@id": "http://example.org/merge#Customer"
+                },
+                {
+                    "@id": "http://example.org/merge#Order"
+                },
+                {
+                    "@id": "http://example.org/merge#Shop"
+                },
+                {
+                    "@id": "http://example.org/merge#SBD_Customer"
+                }
+            ],
+            "pass:hasStartSubject": {
+                "@id": "http://example.org/merge#Customer"
+            }
+        },
+        {
+            "@id": "http://example.org/merge#Layer",
+            "pass:hasPriorityNumber": {
+                "@value": "1",
+                "@type": "xsd:positiveInteger"
+            },
+            "pass:hasModelComponentID": "Layer",
+            "pass:contains": [
+                {
+                    "@id": "http://example.org/merge#Customer"
+                },
+                {
+                    "@id": "http://example.org/merge#SBD_Customer"
+                },
+                {
+                    "@id": "http://example.org/merge#Order_from_Customer_to_Shop"
+                },
+                {
+                    "@id": "http://example.org/merge#Order"
+                },
+                {
+                    "@id": "http://example.org/merge#Shop"
+                },
+                {
+                    "@id": "http://example.org/merge#SBD_Shop"
+                }
+            ],
+            "pass:belongsTo": {
+                "@id": "http://example.org/merge#OrderProcess"
+            },
+            "@type": [
+                "alps:ModelLayer",
+                "owl:NamedIndividual"
+            ]
+        },
+        {
+            "@id": "http://example.org/merge#Shop",
+            "pass:hasMessageExchange": {
+                "@id": "http://example.org/merge#Order_from_Customer_to_Shop"
+            },
+            "pass:belongsTo": [
+                {
+                    "@id": "http://example.org/merge#OrderProcess"
+                },
+                {
+                    "@id": "http://example.org/merge#Layer"
+                }
+            ],
+            "@type": [
+                "pass:FullySpecifiedSubject",
+                "owl:NamedIndividual"
+            ],
+            "pass:contains": {
+                "@id": "http://example.org/merge#SBD_Shop"
+            },
+            "pass:containsBaseBehavior": {
+                "@id": "http://example.org/merge#SBD_Shop"
+            },
+            "pass:hasIncomingMessageExchange": {
+                "@id": "http://example.org/merge#Order_from_Customer_to_Shop"
+            },
+            "pass:hasModelComponentID": "Shop",
+            "pass:containsBehavior": {
+                "@id": "http://example.org/merge#SBD_Shop"
+            }
+        },
+        {
+            "@id": "http://example.org/merge#SBD_Customer",
+            "pass:belongsTo": [
+                {
+                    "@id": "http://example.org/merge#Customer"
+                },
+                {
+                    "@id": "http://example.org/merge#Layer"
+                },
+                {
+                    "@id": "http://example.org/merge#OrderProcess"
+                }
+            ],
+            "pass:contains": [
+                {
+                    "@id": "http://example.org/merge#Sent"
+                },
+                {
+                    "@id": "http://example.org/merge#Sent_condition"
+                },
+                {
+                    "@id": "http://example.org/merge#SendOrder"
+                },
+                {
+                    "@id": "http://example.org/merge#Done"
+                }
+            ],
+            "pass:isBaseBehaviorOf": {
+                "@id": "http://example.org/merge#Customer"
+            },
+            "pass:hasModelComponentID": "SBD_Customer",
+            "@type": [
+                "pass:SubjectBaseBehavior",
+                "owl:NamedIndividual"
+            ],
+            "pass:hasEndState": {
+                "@id": "http://example.org/merge#Done"
+            },
+            "pass:hasInitialState": {
+                "@id": "http://example.org/merge#SendOrder"
+            },
+            "pass:hasPriorityNumber": {
+                "@value": "1",
+                "@type": "xsd:positiveInteger"
+            }
+        },
+        {
+            "@id": "http://example.org/merge#End",
+            "pass:hasIncomingTransition": {
+                "@id": "http://example.org/merge#Received"
+            },
+            "pass:belongsTo": {
+                "@id": "http://example.org/merge#SBD_Shop"
+            },
+            "pass:isEndStateOf": {
+                "@id": "http://example.org/merge#SBD_Shop"
+            },
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:DoState",
+                "pass:EndState"
+            ],
+            "pass:hasModelComponentID": "End"
+        },
+        {
+            "@id": "http://example.org/merge#Receive",
+            "pass:hasOutgoingTransition": {
+                "@id": "http://example.org/merge#Received"
+            },
+            "pass:belongsTo": {
+                "@id": "http://example.org/merge#SBD_Shop"
+            },
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:ReceiveState",
+                "pass:InitialStateOfBehavior"
+            ],
+            "pass:hasModelComponentID": "Receive",
+            "pass:isInitialStateOf": {
+                "@id": "http://example.org/merge#SBD_Shop"
+            }
+        },
+        {
+            "@id": "http://example.org/merge#Received",
+            "pass:belongsTo": {
+                "@id": "http://example.org/merge#SBD_Shop"
+            },
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:ReceiveTransition"
+            ],
+            "pass:hasModelComponentID": "Received",
+            "pass:hasSourceState": {
+                "@id": "http://example.org/merge#Receive"
+            },
+            "pass:hasTargetState": {
+                "@id": "http://example.org/merge#End"
+            },
+            "pass:hasTransitionCondition": {
+                "@id": "http://example.org/merge#Received_condition"
+            }
+        },
+        {
+            "@id": "http://example.org/merge#Done",
+            "pass:belongsTo": {
+                "@id": "http://example.org/merge#SBD_Customer"
+            },
+            "pass:isEndStateOf": {
+                "@id": "http://example.org/merge#SBD_Customer"
+            },
+            "pass:hasIncomingTransition": {
+                "@id": "http://example.org/merge#Sent"
+            },
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:DoState",
+                "pass:EndState"
+            ],
+            "pass:hasModelComponentID": "Done"
+        },
+        {
+            "@id": "http://example.org/merge#Sent",
+            "pass:belongsTo": {
+                "@id": "http://example.org/merge#SBD_Customer"
+            },
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:SendTransition"
+            ],
+            "pass:hasModelComponentID": "Sent",
+            "pass:hasSourceState": {
+                "@id": "http://example.org/merge#SendOrder"
+            },
+            "pass:hasTargetState": {
+                "@id": "http://example.org/merge#Done"
+            },
+            "pass:hasTransitionCondition": {
+                "@id": "http://example.org/merge#Sent_condition"
+            }
+        },
+        {
+            "@id": "http://example.org/merge#SendOrder",
+            "pass:belongsTo": {
+                "@id": "http://example.org/merge#SBD_Customer"
+            },
+            "pass:hasOutgoingTransition": {
+                "@id": "http://example.org/merge#Sent"
+            },
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:SendState",
+                "pass:InitialStateOfBehavior"
+            ],
+            "pass:hasModelComponentID": "SendOrder",
+            "pass:isInitialStateOf": {
+                "@id": "http://example.org/merge#SBD_Customer"
+            }
+        },
+        {
+            "@id": "http://example.org/merge#Sent_condition",
+            "pass:belongsTo": {
+                "@id": "http://example.org/merge#SBD_Customer"
+            },
+            "@type": [
+                "owl:NamedIndividual",
+                "pass:SendTransitionCondition"
+            ],
+            "pass:hasModelComponentID": "Sent_condition",
+            "pass:requiresSendingOfMessage": {
+                "@id": "http://example.org/merge#Order"
+            },
+            "pass:requiresMessageSentTo": {
+                "@id": "http://example.org/merge#Shop"
+            },
+            "pass:requiresPerformedMessageExchange": {
+                "@id": "http://example.org/merge#Order_from_Customer_to_Shop"
+            }
+        },
+        {
+            "@id": "http://example.org/merge",
+            "@type": "owl:Ontology",
+            "owl:imports": [
+                {
+                    "@id": "http://www.i2pm.net/standard-pass-ont"
+                },
+                {
+                    "@id": "http://www.imi.kit.edu/abstract-pass-ont"
+                }
+            ]
+        }
+    ],
+    "@context": {
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+        "alps": "http://www.imi.kit.edu/abstract-pass-ont#",
+        "pass": "http://www.i2pm.net/standard-pass-ont#",
+        "owl": "http://www.w3.org/2002/07/owl#",
+        "@vocab": "http://example.org/merge#"
+    }
+}

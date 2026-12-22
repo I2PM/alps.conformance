@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New: merge cases in `merges/` (base, ours, theirs) with `expected/merges/<name>/merged.ttl` and `conflicts.txt`;
+  the rules of the three-way merge are in FORMAT.md. generator/MakeMergeCases.java writes the inputs.
 - New: every model's `canonical.ttl` and `content-hash.txt`, and each scenario's `<name>.canonical.ttl`: the
   canonical Turtle form, compared byte for byte, and its SHA-256 (FORMAT.md). New models canonical-edge-cases.ttl
   and canonical-refused.ttl.

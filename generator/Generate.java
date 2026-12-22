@@ -79,6 +79,37 @@ public class Generate {
             writeCanonical(doc, dir.resolve(name + ".canonical.ttl"));
             System.out.println("expected for scenario " + name);
         }
+        List<Path> merges;
+        try (Stream<Path> walk = Files.list(suite.resolve("merges"))) {
+            merges = walk.filter(Files::isDirectory).sorted().toList();
+        }
+        for (Path merge : merges) {
+            Path out = expected.resolve("merges").resolve(merge.getFileName().toString());
+            Files.createDirectories(out);
+            List<String> conflicts = new ArrayList<>();
+            try {
+                PassMerge.Result result = PassMerge.threeWay(mergeInput(merge, "base"), mergeInput(merge, "ours"),
+                        mergeInput(merge, "theirs"));
+                writeCanonical(result.merged(), out.resolve("merged.ttl"));
+                for (PassMerge.Conflict c : result.conflicts()) conflicts.add(c.text());
+            } catch (IllegalArgumentException refused) {
+                conflicts = List.of("refused");
+            }
+            write(out.resolve("conflicts.txt"), conflicts);
+            System.out.println("expected for merge " + merge.getFileName());
+        }
+    }
+
+    /** base.*, ours.* or theirs.* of a merge case; an empty file is an empty document. */
+    static PassDocument mergeInput(Path merge, String name) throws IOException {
+        try (Stream<Path> files = Files.list(merge)) {
+            Path file = files.filter(f -> f.getFileName().toString().startsWith(name + ".")).findFirst()
+                    .orElseThrow(() -> new IOException("no " + name + ".* in " + merge));
+            if (Files.size(file) > 0) return PassDocument.load(file);
+            // an empty document: no statements at all
+            return PassDocument.load(new java.io.ByteArrayInputStream(new byte[0]), RdfFormat.N_TRIPLES,
+                    file.toUri().toString());
+        }
     }
 
     // ---------------------------------------------------------------- models

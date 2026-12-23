@@ -132,26 +132,23 @@ This is its own project. It is worth it once several groups share models.
 ## 4. How it looks in a program (Java; the other languages follow their own conventions)
 
 ```java
-// Today: a file
-PassDocument doc = PassDocument.load(Path.of("order.owl"));
-
-// New: the location decides where the model comes from; the rest of the program is unchanged
-PassDocument doc = PassDocument.open(ModelLocation.file("order.owl"));
-PassDocument doc = PassDocument.open(ModelLocation.graphStore("https://models.example.org/ds", "http://example.org/order")
-        .credentials(Credentials.bearerToken(System.getenv("MODELS_TOKEN"))));
+PassDocument doc = PassDocument.open("order.ttl");      // the location is a text, e.g. from a configuration file
+// Step 4: the same line with a URL opens a model on a server
 
 // ... read, edit, validate as now ...
 
-doc.save();                 // back to where it came from; fails with ConcurrentChangeException if someone else saved
-doc.version();              // the hash of the canonical form of the loaded or last saved state
-doc.saveAs(ModelLocation.file("order-copy.ttl"));   // copy anywhere, e.g. from the server to a file
+doc.save();                      // back to where it came from; nothing to do without changes
+                                 // ConcurrentChangeException if someone else saved meanwhile
+PassMerge.Result r = doc.mergeWithStored();   // then: my changes + what is stored now
+r.conflicts();                   // what both sides changed differently; empty if none
+r.merged().save();
 
-// Merging, for git or for a failed save
-MergeResult r = PassMerge.threeWay(base, mine, theirs);
-r.document();               // the merged model
-r.conflicts();              // what both sides changed differently; empty if none
-r.validation();             // validation of the result
+doc.saveAs(ModelLocation.file(Path.of("copy.ttl")));    // move to another place, e.g. from a server to a file
+doc.contentHash();               // the version of the model's content, the same wherever it is stored
 ```
+
+`ModelLocation` is an interface (name, format, read, write with an expected revision), so programs can add their own
+kinds of storage. Each location says itself what identifies a stored state: for a file the SHA-256 of its bytes.
 
 Credentials come from a provider (environment, a key store, or a login dialog in the add-in), never from the model.
 The library sends them only over HTTPS, unless the server is on the same machine.
@@ -191,7 +188,8 @@ The library sends them only over HTTPS, unless the server is on the same machine
    merged model and conflicts out. *Done 2026-12-20 (not released):* FORMAT.md specifies it (conflicts `VALUE`,
    `DELETED`, `INVALID`); all five libraries give the same results on 8 merge cases; the `merge` command of Java,
    Python, TypeScript and Rust works as git's merge driver and gives byte-identical files.
-3. **`ModelLocation` and `open`/`save`** with the file storage, so the API is in place.
+3. **`ModelLocation` and `open`/`save`** with the file storage, so the API is in place. *Done 2026-12-22 (not
+   released)*, with `mergeWithStored` for the case that someone else saved first.
 4. **Graph Store Protocol client** with version check, tested against Fuseki and Oxigraph. Running these locally means
    installing them, which I'll announce first.
 5. Later, its own project: **the model service (D)**.

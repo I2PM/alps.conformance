@@ -133,7 +133,7 @@ This is its own project. It is worth it once several groups share models.
 
 ```java
 PassDocument doc = PassDocument.open("order.ttl");      // the location is a text, e.g. from a configuration file
-// Step 4: the same line with a URL opens a model on a server
+PassDocument doc = PassDocument.open("https://server/dataset/data?graph=...");      // the same for a model on a server
 
 // ... read, edit, validate as now ...
 
@@ -190,8 +190,17 @@ The library sends them only over HTTPS, unless the server is on the same machine
    Python, TypeScript and Rust works as git's merge driver and gives byte-identical files.
 3. **`ModelLocation` and `open`/`save`** with the file storage, so the API is in place. *Done 2026-12-22 (not
    released)*, with `mergeWithStored` for the case that someone else saved first.
-4. **Graph Store Protocol client** with version check, tested against Fuseki and Oxigraph. Running these locally means
-   installing them, which I'll announce first.
+4. **Graph Store Protocol client** with version check, tested against Fuseki and Oxigraph. *Done 2026-12-24 (not
+   released):* `HttpLocation` with `Credentials` (user and password, or token) in all five libraries, tested with
+   Oxigraph 0.5.14 and Fuseki 6.4.0 (in memory, and with its database and a login). What the real servers taught:
+   - Neither sends an `ETag` or honours `If-Match`, so saving compares the content hash before writing; the moment
+     between check and write stays open, as expected (section 2, B). With a server that sends an `ETag` (such as D) it
+     is closed.
+   - Fuseki's database and Oxigraph rewrite values (`007` to `7`; Oxigraph also `PT0H30M` to `PT30M` and
+     `xsd:positiveInteger` to `xsd:integer`). After writing, the library reads the model back and accepts such changes.
+   - Metadata graphs, history and named versions on a server (section 5) are not built: without a server that enforces
+     them, other programs would bypass them. They belong to D.
+   - Web pages from another address can save to Fuseki, but not to Oxigraph (its CORS answer does not allow `PUT`).
 5. Later, its own project: **the model service (D)**.
 
 Steps 1 and 2 are a self-contained first release (use cases 1–3). Steps 3 and 4 follow as the second (use cases 4–6).

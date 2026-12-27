@@ -1,17 +1,22 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 (2026-12-27)
 
-- New: merge cases in `merges/` (base, ours, theirs) with `expected/merges/<name>/merged.ttl` and `conflicts.txt`;
-  the rules of the three-way merge are in FORMAT.md. generator/MakeMergeCases.java writes the inputs.
-- New: every model's `canonical.ttl` and `content-hash.txt`, and each scenario's `<name>.canonical.ttl`: the
-  canonical Turtle form, compared byte for byte, and its SHA-256 (FORMAT.md). New models canonical-edge-cases.ttl
-  and canonical-refused.ttl.
-- The expected files check the order of lists: lists of elements are written in the order the library returns them,
-  which FORMAT.md now specifies (sorted by IRI, comparing UTF-16 code units, in every library). alps.java.api used to
-  return them in Jena's storage order.
+For version 1.2.0 of the libraries. 81 models, 8 merge cases and 3 editing scenarios.
+
+- The canonical Turtle form and its hash (FORMAT.md): every model's `canonical.ttl` and `content-hash.txt`, and each
+  scenario's `<name>.canonical.ttl`, compared byte for byte. New models canonical-edge-cases.ttl and
+  canonical-refused.ttl.
+- The three-way merge (FORMAT.md): cases in `merges/` (base, ours, theirs) with `expected/merges/<name>/merged.ttl` and
+  `conflicts.txt`. generator/MakeMergeCases.java writes the inputs.
+- The expected files check the order of lists: elements are written in the order the library returns them, sorted by
+  IRI (comparing UTF-16 code units).
 - New layers and behaviors get priority numbers (FORMAT.md, `create_layer` and `create_behavior`); `set_priority` also
   applies to behaviors and transitions. The scenario build-order-process checks both.
+- Limits for documents made to do harm (FORMAT.md, "Limits"): entities, nesting, external contexts, SiSi's path steps, and
+  formulas in CSV files. New models in `models/hostile/`, written by generator/MakeHostileModels.java: files just within
+  and just beyond each limit.
+- design/remote-storage.md: how models are stored beyond a local file, and why.
 
 ## 1.0.0 (2026-12-16)
 

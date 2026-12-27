@@ -1,0 +1,6 @@
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;A;http://example.org/hostile#A;The message > Answer < is defined to be send in the SID but never send in SBD
+CONSTRUCTION;WARNING;A;http://example.org/hostile#A;The message > Question < is defined to be received in the SID but never received in SBD
+CONSTRUCTION;WARNING;B;http://example.org/hostile#B;The message > News < is defined to be send in the SID but never send in SBD
+ADDITIONAL;WARNING;Caller;http://example.org/hostile#AnswerReceived;receive transition: AnswerReceived - could not get a response from: A asking for message: Answer - in response to message: Question
+ADDITIONAL;WARNING;Caller;http://example.org/hostile#Wait;initial receive state: Wait - could not get a first send time from: B asking for message: News (May not be send?)

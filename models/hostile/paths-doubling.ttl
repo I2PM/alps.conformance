@@ -1,0 +1,866 @@
+PREFIX :     <http://example.org/hostile#>
+PREFIX alps: <http://www.imi.kit.edu/abstract-pass-ont#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX pass: <http://www.i2pm.net/standard-pass-ont#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+:Choices_6  a                       owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_6_a , :Choices_6_b;
+        pass:hasModelComponentID    "Choices_6";
+        pass:hasOutgoingTransition  :Choices_7_b , :Choices_7_a .
+
+:Choices_15  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_15_b , :Choices_15_a;
+        pass:hasModelComponentID    "Choices_15";
+        pass:hasOutgoingTransition  :Choices_16_a , :Choices_16_b .
+
+:Choices_23  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_23_b , :Choices_23_a;
+        pass:hasModelComponentID    "Choices_23";
+        pass:hasOutgoingTransition  :Choices_24_a , :Choices_24_b .
+
+:Choices_21_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_21_b";
+        pass:hasSourceState       :Choices_20;
+        pass:hasTargetState       :Choices_21 .
+
+:Choices_30_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_30_a";
+        pass:hasSourceState       :Choices_29;
+        pass:hasTargetState       :Choices_30 .
+
+:Choices_4_a  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_4_a";
+        pass:hasSourceState       :Choices_3;
+        pass:hasTargetState       :Choices_4 .
+
+:Choices_31  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_31_a , :Choices_31_b;
+        pass:hasModelComponentID    "Choices_31";
+        pass:hasOutgoingTransition  :Choices_32_a , :Choices_32_b .
+
+:Choices_19_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_19_a";
+        pass:hasSourceState       :Choices_18;
+        pass:hasTargetState       :Choices_19 .
+
+:Later  a                          owl:NamedIndividual , pass:FullySpecifiedSubject;
+        pass:belongsTo             :Model , :Layer;
+        pass:contains              :SBD_Later;
+        pass:containsBaseBehavior  :SBD_Later;
+        pass:containsBehavior      :SBD_Later;
+        pass:hasModelComponentID   "Later" .
+
+:Choices_40_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_40_a";
+        pass:hasSourceState       :Choices_39;
+        pass:hasTargetState       :Choices_40 .
+
+:Choices_31_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_31_b";
+        pass:hasSourceState       :Choices_30;
+        pass:hasTargetState       :Choices_31 .
+
+:Choices_29_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_29_a";
+        pass:hasSourceState       :Choices_28;
+        pass:hasTargetState       :Choices_29 .
+
+:Choices_5_b  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_5_b";
+        pass:hasSourceState       :Choices_4;
+        pass:hasTargetState       :Choices_5 .
+
+:Choices_1  a                       owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_1_a , :Choices_1_b;
+        pass:hasModelComponentID    "Choices_1";
+        pass:hasOutgoingTransition  :Choices_2_b , :Choices_2_a .
+
+:SBD_Before  a                    pass:SubjectBaseBehavior , owl:NamedIndividual;
+        pass:belongsTo            :Model , :Layer , :Before;
+        pass:contains             :Before_1_b , :Before_1 , :Before_1_a , :Before_0 , :Before_2_b , :Before_2_a , :Before_2;
+        pass:hasEndState          :Before_2;
+        pass:hasInitialState      :Before_0;
+        pass:hasModelComponentID  "SBD_Before";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger;
+        pass:isBaseBehaviorOf     :Before .
+
+:Choices_10  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_10_a , :Choices_10_b;
+        pass:hasModelComponentID    "Choices_10";
+        pass:hasOutgoingTransition  :Choices_11_b , :Choices_11_a .
+
+:Before_1_b  a                    owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Before;
+        pass:hasModelComponentID  "Before_1_b";
+        pass:hasSourceState       :Before_0;
+        pass:hasTargetState       :Before_1 .
+
+:Choices_39_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_39_a";
+        pass:hasSourceState       :Choices_38;
+        pass:hasTargetState       :Choices_39 .
+
+:Later_2  a                         owl:NamedIndividual , pass:DoState , pass:EndState;
+        pass:belongsTo              :SBD_Later;
+        pass:hasIncomingTransition  :Later_2_a;
+        pass:hasModelComponentID    "Later_2";
+        pass:isEndStateOf           :SBD_Later .
+
+:Choices_17_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_17_a";
+        pass:hasSourceState       :Choices_16;
+        pass:hasTargetState       :Choices_17 .
+
+:Choices_2_a  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_2_a";
+        pass:hasSourceState       :Choices_1;
+        pass:hasTargetState       :Choices_2 .
+
+:Choices_38  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_38_a , :Choices_38_b;
+        pass:hasModelComponentID    "Choices_38";
+        pass:hasOutgoingTransition  :Choices_39_b , :Choices_39_a .
+
+:Choices_27_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_27_a";
+        pass:hasSourceState       :Choices_26;
+        pass:hasTargetState       :Choices_27 .
+
+:Choices_18_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_18_b";
+        pass:hasSourceState       :Choices_17;
+        pass:hasTargetState       :Choices_18 .
+
+:Choices_3_b  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_3_b";
+        pass:hasSourceState       :Choices_2;
+        pass:hasTargetState       :Choices_3 .
+
+:Choices_8  a                       owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_8_a , :Choices_8_b;
+        pass:hasModelComponentID    "Choices_8";
+        pass:hasOutgoingTransition  :Choices_9_b , :Choices_9_a .
+
+:Choices_17  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_17_b , :Choices_17_a;
+        pass:hasModelComponentID    "Choices_17";
+        pass:hasOutgoingTransition  :Choices_18_a , :Choices_18_b .
+
+:Choices_25  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_25_b , :Choices_25_a;
+        pass:hasModelComponentID    "Choices_25";
+        pass:hasOutgoingTransition  :Choices_26_a , :Choices_26_b .
+
+:Choices_33  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_33_b , :Choices_33_a;
+        pass:hasModelComponentID    "Choices_33";
+        pass:hasOutgoingTransition  :Choices_34_a , :Choices_34_b .
+
+:Choices_28_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_28_b";
+        pass:hasSourceState       :Choices_27;
+        pass:hasTargetState       :Choices_28 .
+
+:Choices_37_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_37_a";
+        pass:hasSourceState       :Choices_36;
+        pass:hasTargetState       :Choices_37 .
+
+:Choices_15_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_15_a";
+        pass:hasSourceState       :Choices_14;
+        pass:hasTargetState       :Choices_15 .
+
+:Choices_38_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_38_b";
+        pass:hasSourceState       :Choices_37;
+        pass:hasTargetState       :Choices_38 .
+
+:Choices_25_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_25_a";
+        pass:hasSourceState       :Choices_24;
+        pass:hasTargetState       :Choices_25 .
+
+:Choices_3  a                       owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_3_a , :Choices_3_b;
+        pass:hasModelComponentID    "Choices_3";
+        pass:hasOutgoingTransition  :Choices_4_b , :Choices_4_a .
+
+:Choices_16_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_16_b";
+        pass:hasSourceState       :Choices_15;
+        pass:hasTargetState       :Choices_16 .
+
+:Choices_1_b  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_1_b";
+        pass:hasSourceState       :Choices_0;
+        pass:hasTargetState       :Choices_1 .
+
+:Choices_20  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_20_a , :Choices_20_b;
+        pass:hasModelComponentID    "Choices_20";
+        pass:hasOutgoingTransition  :Choices_21_a , :Choices_21_b .
+
+:Choices_12  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_12_a , :Choices_12_b;
+        pass:hasModelComponentID    "Choices_12";
+        pass:hasOutgoingTransition  :Choices_13_b , :Choices_13_a .
+
+:Before_1  a                        owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Before;
+        pass:hasIncomingTransition  :Before_1_a , :Before_1_b;
+        pass:hasModelComponentID    "Before_1";
+        pass:hasOutgoingTransition  :Before_2_a , :Before_2_b .
+
+:Choices_35_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_35_a";
+        pass:hasSourceState       :Choices_34;
+        pass:hasTargetState       :Choices_35 .
+
+:Choices_26_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_26_b";
+        pass:hasSourceState       :Choices_25;
+        pass:hasTargetState       :Choices_26 .
+
+:Choices_9_a  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_9_a";
+        pass:hasSourceState       :Choices_8;
+        pass:hasTargetState       :Choices_9 .
+
+:Choices_13_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_13_a";
+        pass:hasSourceState       :Choices_12;
+        pass:hasTargetState       :Choices_13 .
+
+:Layer  a                         owl:NamedIndividual , alps:ModelLayer;
+        pass:belongsTo            :Model;
+        pass:contains             :Choices , :SBD_Later , :Before , :SBD_Before , :SBD_Choices , :Later;
+        pass:hasModelComponentID  "Layer";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger .
+
+:Choices_36_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_36_b";
+        pass:hasSourceState       :Choices_35;
+        pass:hasTargetState       :Choices_36 .
+
+:Choices_23_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_23_a";
+        pass:hasSourceState       :Choices_22;
+        pass:hasTargetState       :Choices_23 .
+
+:Choices_14_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_14_b";
+        pass:hasSourceState       :Choices_13;
+        pass:hasTargetState       :Choices_14 .
+
+:Choices_19  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_19_b , :Choices_19_a;
+        pass:hasModelComponentID    "Choices_19";
+        pass:hasOutgoingTransition  :Choices_20_a , :Choices_20_b .
+
+:Choices_27  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_27_b , :Choices_27_a;
+        pass:hasModelComponentID    "Choices_27";
+        pass:hasOutgoingTransition  :Choices_28_a , :Choices_28_b .
+
+:Choices_35  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_35_b , :Choices_35_a;
+        pass:hasModelComponentID    "Choices_35";
+        pass:hasOutgoingTransition  :Choices_36_a , :Choices_36_b .
+
+:Choices_33_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_33_a";
+        pass:hasSourceState       :Choices_32;
+        pass:hasTargetState       :Choices_33 .
+
+:Choices_24_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_24_b";
+        pass:hasSourceState       :Choices_23;
+        pass:hasTargetState       :Choices_24 .
+
+:Choices_7_a  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_7_a";
+        pass:hasSourceState       :Choices_6;
+        pass:hasTargetState       :Choices_7 .
+
+:Choices_11_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_11_a";
+        pass:hasSourceState       :Choices_10;
+        pass:hasTargetState       :Choices_11 .
+
+:Choices_34_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_34_b";
+        pass:hasSourceState       :Choices_33;
+        pass:hasTargetState       :Choices_34 .
+
+:Choices_5  a                       owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_5_a , :Choices_5_b;
+        pass:hasModelComponentID    "Choices_5";
+        pass:hasOutgoingTransition  :Choices_6_a , :Choices_6_b .
+
+:Choices_8_b  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_8_b";
+        pass:hasSourceState       :Choices_7;
+        pass:hasTargetState       :Choices_8 .
+
+:Choices_14  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_14_a , :Choices_14_b;
+        pass:hasModelComponentID    "Choices_14";
+        pass:hasOutgoingTransition  :Choices_15_b , :Choices_15_a .
+
+:Choices_22  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_22_a , :Choices_22_b;
+        pass:hasModelComponentID    "Choices_22";
+        pass:hasOutgoingTransition  :Choices_23_b , :Choices_23_a .
+
+:Choices_21_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_21_a";
+        pass:hasSourceState       :Choices_20;
+        pass:hasTargetState       :Choices_21 .
+
+:Choices_12_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_12_b";
+        pass:hasSourceState       :Choices_11;
+        pass:hasTargetState       :Choices_12 .
+
+:Choices_30  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_30_b , :Choices_30_a;
+        pass:hasModelComponentID    "Choices_30";
+        pass:hasOutgoingTransition  :Choices_31_a , :Choices_31_b .
+
+:Choices_31_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_31_a";
+        pass:hasSourceState       :Choices_30;
+        pass:hasTargetState       :Choices_31 .
+
+:Choices_22_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_22_b";
+        pass:hasSourceState       :Choices_21;
+        pass:hasTargetState       :Choices_22 .
+
+:Choices_5_a  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_5_a";
+        pass:hasSourceState       :Choices_4;
+        pass:hasTargetState       :Choices_5 .
+
+:Choices_0  a                       owl:NamedIndividual , pass:DoState , pass:InitialStateOfBehavior;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasModelComponentID    "Choices_0";
+        pass:hasOutgoingTransition  :Choices_1_a , :Choices_1_b;
+        pass:isInitialStateOf       :SBD_Choices .
+
+:SBD_Later  a                     owl:NamedIndividual , pass:SubjectBaseBehavior;
+        pass:belongsTo            :Later , :Model , :Layer;
+        pass:contains             :Later_0 , :Later_1_a , :Later_1 , :Later_2_a , :Later_2;
+        pass:hasEndState          :Later_2;
+        pass:hasInitialState      :Later_0;
+        pass:hasModelComponentID  "SBD_Later";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger;
+        pass:isBaseBehaviorOf     :Later .
+
+:Before_1_a  a                    owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Before;
+        pass:hasModelComponentID  "Before_1_a";
+        pass:hasSourceState       :Before_0;
+        pass:hasTargetState       :Before_1 .
+
+:Choices_32_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_32_b";
+        pass:hasSourceState       :Choices_31;
+        pass:hasTargetState       :Choices_32 .
+
+:Later_1_a  a                     owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Later;
+        pass:hasModelComponentID  "Later_1_a";
+        pass:hasSourceState       :Later_0;
+        pass:hasTargetState       :Later_1 .
+
+:Choices_6_b  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_6_b";
+        pass:hasSourceState       :Choices_5;
+        pass:hasTargetState       :Choices_6 .
+
+:Later_1  a                         owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Later;
+        pass:hasIncomingTransition  :Later_1_a;
+        pass:hasModelComponentID    "Later_1";
+        pass:hasOutgoingTransition  :Later_2_a .
+
+:Choices_10_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_10_b";
+        pass:hasSourceState       :Choices_9;
+        pass:hasTargetState       :Choices_10 .
+
+:Choices_29  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_29_b , :Choices_29_a;
+        pass:hasModelComponentID    "Choices_29";
+        pass:hasOutgoingTransition  :Choices_30_b , :Choices_30_a .
+
+:Choices_37  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_37_b , :Choices_37_a;
+        pass:hasModelComponentID    "Choices_37";
+        pass:hasOutgoingTransition  :Choices_38_a , :Choices_38_b .
+
+:Before_2_b  a                    owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Before;
+        pass:hasModelComponentID  "Before_2_b";
+        pass:hasSourceState       :Before_1;
+        pass:hasTargetState       :Before_2 .
+
+:Choices_18_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_18_a";
+        pass:hasSourceState       :Choices_17;
+        pass:hasTargetState       :Choices_18 .
+
+:Choices_20_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_20_b";
+        pass:hasSourceState       :Choices_19;
+        pass:hasTargetState       :Choices_20 .
+
+:Choices_3_a  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_3_a";
+        pass:hasSourceState       :Choices_2;
+        pass:hasTargetState       :Choices_3 .
+
+:Choices_7  a                       owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_7_b , :Choices_7_a;
+        pass:hasModelComponentID    "Choices_7";
+        pass:hasOutgoingTransition  :Choices_8_a , :Choices_8_b .
+
+:Choices_16  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_16_a , :Choices_16_b;
+        pass:hasModelComponentID    "Choices_16";
+        pass:hasOutgoingTransition  :Choices_17_b , :Choices_17_a .
+
+:Choices_24  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_24_a , :Choices_24_b;
+        pass:hasModelComponentID    "Choices_24";
+        pass:hasOutgoingTransition  :Choices_25_b , :Choices_25_a .
+
+:Choices_19_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_19_b";
+        pass:hasSourceState       :Choices_18;
+        pass:hasTargetState       :Choices_19 .
+
+:Choices_28_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_28_a";
+        pass:hasSourceState       :Choices_27;
+        pass:hasTargetState       :Choices_28 .
+
+:Choices_4_b  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_4_b";
+        pass:hasSourceState       :Choices_3;
+        pass:hasTargetState       :Choices_4 .
+
+:Choices_30_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_30_b";
+        pass:hasSourceState       :Choices_29;
+        pass:hasTargetState       :Choices_30 .
+
+:Choices_32  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_32_a , :Choices_32_b;
+        pass:hasModelComponentID    "Choices_32";
+        pass:hasOutgoingTransition  :Choices_33_b , :Choices_33_a .
+
+:Choices_40  a                      owl:NamedIndividual , pass:DoState , pass:EndState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_40_b , :Choices_40_a;
+        pass:hasModelComponentID    "Choices_40";
+        pass:isEndStateOf           :SBD_Choices .
+
+:Choices_38_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_38_a";
+        pass:hasSourceState       :Choices_37;
+        pass:hasTargetState       :Choices_38 .
+
+:Choices_29_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_29_b";
+        pass:hasSourceState       :Choices_28;
+        pass:hasTargetState       :Choices_29 .
+
+:Choices_40_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_40_b";
+        pass:hasSourceState       :Choices_39;
+        pass:hasTargetState       :Choices_40 .
+
+:Choices_2  a                       owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_2_b , :Choices_2_a;
+        pass:hasModelComponentID    "Choices_2";
+        pass:hasOutgoingTransition  :Choices_3_a , :Choices_3_b .
+
+:Choices_16_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_16_a";
+        pass:hasSourceState       :Choices_15;
+        pass:hasTargetState       :Choices_16 .
+
+:Choices_1_a  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_1_a";
+        pass:hasSourceState       :Choices_0;
+        pass:hasTargetState       :Choices_1 .
+
+:Choices_11  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_11_b , :Choices_11_a;
+        pass:hasModelComponentID    "Choices_11";
+        pass:hasOutgoingTransition  :Choices_12_a , :Choices_12_b .
+
+:Before_0  a                        owl:NamedIndividual , pass:DoState , pass:InitialStateOfBehavior;
+        pass:belongsTo              :SBD_Before;
+        pass:hasModelComponentID    "Before_0";
+        pass:hasOutgoingTransition  :Before_1_a , :Before_1_b;
+        pass:isInitialStateOf       :SBD_Before .
+
+:Choices_39_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_39_b";
+        pass:hasSourceState       :Choices_38;
+        pass:hasTargetState       :Choices_39 .
+
+:Before  a                         owl:NamedIndividual , pass:FullySpecifiedSubject;
+        pass:belongsTo             :Model , :Layer;
+        pass:contains              :SBD_Before;
+        pass:containsBaseBehavior  :SBD_Before;
+        pass:containsBehavior      :SBD_Before;
+        pass:hasModelComponentID   "Before" .
+
+:Choices_26_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_26_a";
+        pass:hasSourceState       :Choices_25;
+        pass:hasTargetState       :Choices_26 .
+
+:Choices_17_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_17_b";
+        pass:hasSourceState       :Choices_16;
+        pass:hasTargetState       :Choices_17 .
+
+:Choices_2_b  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_2_b";
+        pass:hasSourceState       :Choices_1;
+        pass:hasTargetState       :Choices_2 .
+
+:Choices_39  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_39_b , :Choices_39_a;
+        pass:hasModelComponentID    "Choices_39";
+        pass:hasOutgoingTransition  :Choices_40_b , :Choices_40_a .
+
+:Choices_36_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_36_a";
+        pass:hasSourceState       :Choices_35;
+        pass:hasTargetState       :Choices_36 .
+
+:Choices_27_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_27_b";
+        pass:hasSourceState       :Choices_26;
+        pass:hasTargetState       :Choices_27 .
+
+:Choices_14_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_14_a";
+        pass:hasSourceState       :Choices_13;
+        pass:hasTargetState       :Choices_14 .
+
+:Choices_9  a                       owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_9_b , :Choices_9_a;
+        pass:hasModelComponentID    "Choices_9";
+        pass:hasOutgoingTransition  :Choices_10_a , :Choices_10_b .
+
+:Choices_18  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_18_a , :Choices_18_b;
+        pass:hasModelComponentID    "Choices_18";
+        pass:hasOutgoingTransition  :Choices_19_b , :Choices_19_a .
+
+:Choices_26  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_26_a , :Choices_26_b;
+        pass:hasModelComponentID    "Choices_26";
+        pass:hasOutgoingTransition  :Choices_27_b , :Choices_27_a .
+
+:Choices_34  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_34_a , :Choices_34_b;
+        pass:hasModelComponentID    "Choices_34";
+        pass:hasOutgoingTransition  :Choices_35_b , :Choices_35_a .
+
+:Choices_37_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_37_b";
+        pass:hasSourceState       :Choices_36;
+        pass:hasTargetState       :Choices_37 .
+
+:Choices_24_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_24_a";
+        pass:hasSourceState       :Choices_23;
+        pass:hasTargetState       :Choices_24 .
+
+:Choices_15_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_15_b";
+        pass:hasSourceState       :Choices_14;
+        pass:hasTargetState       :Choices_15 .
+
+:Choices_34_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_34_a";
+        pass:hasSourceState       :Choices_33;
+        pass:hasTargetState       :Choices_34 .
+
+:Choices_4  a                       owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_4_b , :Choices_4_a;
+        pass:hasModelComponentID    "Choices_4";
+        pass:hasOutgoingTransition  :Choices_5_a , :Choices_5_b .
+
+:Choices_25_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_25_b";
+        pass:hasSourceState       :Choices_24;
+        pass:hasTargetState       :Choices_25 .
+
+:Choices_8_a  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_8_a";
+        pass:hasSourceState       :Choices_7;
+        pass:hasTargetState       :Choices_8 .
+
+:Choices_13  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_13_b , :Choices_13_a;
+        pass:hasModelComponentID    "Choices_13";
+        pass:hasOutgoingTransition  :Choices_14_a , :Choices_14_b .
+
+:Choices_21  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_21_a , :Choices_21_b;
+        pass:hasModelComponentID    "Choices_21";
+        pass:hasOutgoingTransition  :Choices_22_a , :Choices_22_b .
+
+:SBD_Choices  a                   owl:NamedIndividual , pass:SubjectBaseBehavior;
+        pass:belongsTo            :Model , :Layer , :Choices;
+        pass:contains             :Choices_28_a , :Choices_20 , :Choices_33_a , :Choices_32_a , :Choices_10_b , :Choices_22 , :Choices_22_a , :Choices_21_a , :Choices_18_a , :Choices_17_a , :Choices_1 , :Choices_5_b , :Choices_8_a , :Choices_7_a , :Choices_9_a , :Choices_25 , :Choices_17 , :Choices_4_a , :Choices_3_a , :Choices_19 , :Choices_11_a , :Choices_10_a , :Choices_39 , :Choices_21 , :Choices_13 , :Choices_19_a , :Choices_35 , :Choices_8 , :Choices_5_a , :Choices_6_a , :Choices_14_b , :Choices_16 , :Choices_18 , :Choices_38 , :Choices_12 , :Choices_40 , :Choices_40_a , :Choices_37_a , :Choices_34 , :Choices_7 , :Choices_33_b , :Choices_14_a , :Choices_1_b , :Choices_15 , :Choices_26_a , :Choices_22_b , :Choices_37 , :Choices_11 , :Choices_31 , :Choices_35_b , :Choices_34_b , :Choices_4 , :Choices_15_a , :Choices_33 , :Choices_28 , :Choices_40_b , :Choices_6 , :Choices_11_b , :Choices_38_b , :Choices_37_b , :Choices_24_b , :Choices_23_b , :Choices_2_a , :Choices_1_a , :Choices_0 , :Choices_14 , :Choices_24 , :Choices_27_b , :Choices_26_b , :Choices_36_b , :Choices_36 , :Choices_31_b , :Choices_30_b , :Choices_9 , :Choices_10 , :Choices_13_b , :Choices_12_b , :Choices_30 , :Choices_35_a , :Choices_34_a , :Choices_25_b , :Choices_19_b , :Choices_3 , :Choices_39_b , :Choices_32 , :Choices_20_b , :Choices_27 , :Choices_5 , :Choices_15_b , :Choices_16_b , :Choices_38_a , :Choices_29_b , :Choices_28_b , :Choices_24_a , :Choices_6_b , :Choices_23_a , :Choices_29 , :Choices_32_b , :Choices_23 , :Choices_2_b , :Choices_27_a , :Choices_36_a , :Choices_31_a , :Choices_30_a , :Choices_13_a , :Choices_12_a , :Choices_21_b , :Choices_18_b , :Choices_17_b , :Choices_39_a , :Choices_25_a , :Choices_2 , :Choices_8_b , :Choices_7_b , :Choices_9_b , :Choices_20_a , :Choices_26 , :Choices_16_a , :Choices_29_a , :Choices_4_b , :Choices_3_b;
+        pass:hasEndState          :Choices_40;
+        pass:hasInitialState      :Choices_0;
+        pass:hasModelComponentID  "SBD_Choices";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger;
+        pass:isBaseBehaviorOf     :Choices .
+
+:Before_2  a                        owl:NamedIndividual , pass:DoState , pass:EndState;
+        pass:belongsTo              :SBD_Before;
+        pass:hasIncomingTransition  :Before_2_a , :Before_2_b;
+        pass:hasModelComponentID    "Before_2";
+        pass:isEndStateOf           :SBD_Before .
+
+:Choices_12_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_12_a";
+        pass:hasSourceState       :Choices_11;
+        pass:hasTargetState       :Choices_12 .
+
+:Choices  a                        owl:NamedIndividual , pass:FullySpecifiedSubject;
+        pass:belongsTo             :Model , :Layer;
+        pass:contains              :SBD_Choices;
+        pass:containsBaseBehavior  :SBD_Choices;
+        pass:containsBehavior      :SBD_Choices;
+        pass:hasModelComponentID   "Choices" .
+
+<http://example.org/hostile>
+        a            owl:Ontology;
+        owl:imports  <http://www.i2pm.net/standard-pass-ont> , <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Choices_35_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_35_b";
+        pass:hasSourceState       :Choices_34;
+        pass:hasTargetState       :Choices_35 .
+
+:Choices_9_b  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_9_b";
+        pass:hasSourceState       :Choices_8;
+        pass:hasTargetState       :Choices_9 .
+
+:Choices_22_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_22_a";
+        pass:hasSourceState       :Choices_21;
+        pass:hasTargetState       :Choices_22 .
+
+:Choices_13_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_13_b";
+        pass:hasSourceState       :Choices_12;
+        pass:hasTargetState       :Choices_13 .
+
+:Model  a                         owl:NamedIndividual , pass:PASSProcessModel;
+        pass:contains             :SBD_Before , :Before , :Choices , :SBD_Later , :SBD_Choices , :Later , :Layer;
+        pass:hasModelComponentID  "Model" .
+
+:Choices_32_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_32_a";
+        pass:hasSourceState       :Choices_31;
+        pass:hasTargetState       :Choices_32 .
+
+:Choices_23_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_23_b";
+        pass:hasSourceState       :Choices_22;
+        pass:hasTargetState       :Choices_23 .
+
+:Choices_6_a  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_6_a";
+        pass:hasSourceState       :Choices_5;
+        pass:hasTargetState       :Choices_6 .
+
+:Later_0  a                         owl:NamedIndividual , pass:DoState , pass:InitialStateOfBehavior;
+        pass:belongsTo              :SBD_Later;
+        pass:hasModelComponentID    "Later_0";
+        pass:hasOutgoingTransition  :Later_1_a;
+        pass:isInitialStateOf       :SBD_Later .
+
+:Choices_10_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_10_a";
+        pass:hasSourceState       :Choices_9;
+        pass:hasTargetState       :Choices_10 .
+
+:Choices_28  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_28_a , :Choices_28_b;
+        pass:hasModelComponentID    "Choices_28";
+        pass:hasOutgoingTransition  :Choices_29_b , :Choices_29_a .
+
+:Choices_36  a                      owl:NamedIndividual , pass:DoState;
+        pass:belongsTo              :SBD_Choices;
+        pass:hasIncomingTransition  :Choices_36_a , :Choices_36_b;
+        pass:hasModelComponentID    "Choices_36";
+        pass:hasOutgoingTransition  :Choices_37_b , :Choices_37_a .
+
+:Before_2_a  a                    owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Before;
+        pass:hasModelComponentID  "Before_2_a";
+        pass:hasSourceState       :Before_1;
+        pass:hasTargetState       :Before_2 .
+
+:Choices_33_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_33_b";
+        pass:hasSourceState       :Choices_32;
+        pass:hasTargetState       :Choices_33 .
+
+:Later_2_a  a                     owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Later;
+        pass:hasModelComponentID  "Later_2_a";
+        pass:hasSourceState       :Later_1;
+        pass:hasTargetState       :Later_2 .
+
+:Choices_7_b  a                   owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_7_b";
+        pass:hasSourceState       :Choices_6;
+        pass:hasTargetState       :Choices_7 .
+
+:Choices_20_a  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_20_a";
+        pass:hasSourceState       :Choices_19;
+        pass:hasTargetState       :Choices_20 .
+
+:Choices_11_b  a                  owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_Choices;
+        pass:hasModelComponentID  "Choices_11_b";
+        pass:hasSourceState       :Choices_10;
+        pass:hasTargetState       :Choices_11 .

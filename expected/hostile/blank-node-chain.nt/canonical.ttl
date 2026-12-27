@@ -1,0 +1,4008 @@
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://x/a> <http://x/p> _:b66e78237f727c220 .
+
+_:b0002ddb79ecb221b <http://x/p> _:b1f20db3ab341a9e9 .
+
+_:b002571c295c8276c <http://x/p> _:b106c313f5d3ee423 .
+
+_:b006751902ddb64dd <http://x/p> _:b34e503dcd5397551 .
+
+_:b00a0b3dade3e75ed <http://x/p> _:b977af8a3c1d26e0f .
+
+_:b00a569eb0362f607 <http://x/p> _:be00dd5dd6d1f214d .
+
+_:b00c35206cbcae58a <http://x/p> _:b9353232f80367ee1 .
+
+_:b00df197c98db641d <http://x/p> _:bc49220ee9aac6df7 .
+
+_:b01218efd068ef232 <http://x/p> _:bdac32c37859f7ebf .
+
+_:b0123a23ce48b4f48 <http://x/p> _:b177af42c51323262 .
+
+_:b0177a8d4f88bf1c2 <http://x/p> _:be424eabd376b2796 .
+
+_:b01a1e3f4793927c2 <http://x/p> _:b681a5f4dbd3abb8f .
+
+_:b01d3b7ad69c41651 <http://x/p> _:b219e998aefdf9ba2 .
+
+_:b01e7389742dfbfc4 <http://x/p> _:b32c68213b84c6226 .
+
+_:b021e4240ca506c73 <http://x/p> _:b064b02ee265650aa .
+
+_:b02235b1938a908f3 <http://x/p> _:b880992d093e7c8da .
+
+_:b025b1e4ab8015087 <http://x/p> _:bdf2726e0b805a0a3 .
+
+_:b02659fe499036670 <http://x/p> _:be03f432e73aadd90 .
+
+_:b02780d2914ef7031 <http://x/p> _:ba190bf2ec5aa5bc2 .
+
+_:b027e4ce58d134ac9 <http://x/p> _:bc35b4d947b5271de .
+
+_:b02c6a72d6523017a <http://x/p> _:b103f0130c4c5f2ed .
+
+_:b02e1b5b4f465bf4a <http://x/p> _:b7809c9fd29c4cbdb .
+
+_:b0301e00c7e5b0778 <http://x/p> _:bbf3608fca95d2b60 .
+
+_:b0336a2317d467f35 <http://x/p> _:b10b4797ff395dc90 .
+
+_:b033ea865389a6571 <http://x/p> _:b0f4555cd34ee3524 .
+
+_:b033fb3731fd7dfde <http://x/p> _:b36da00d5ddf00899 .
+
+_:b034324c7e0b9bd44 <http://x/p> _:b9085dca837255a74 .
+
+_:b0353e525f7ee259c <http://x/p> _:ba6c10ded5f971f24 .
+
+_:b038a5bdf7786e442 <http://x/p> _:bb50debbe7d1d3487 .
+
+_:b038e6209394f20e3 <http://x/p> _:b45bc00ef80fae91a .
+
+_:b03e02eaaee5718d4 <http://x/p> _:b89740126dad54f0f .
+
+_:b03e2e337d8ff3ed7 <http://x/p> _:b40938a5829aa1e1e .
+
+_:b04c0b0623f606198 <http://x/p> _:b1c901b4f4e7ae8f1 .
+
+_:b04c52bd4cd99c8b8 <http://x/p> _:ba5f5414424d82832 .
+
+_:b04d4e83f1ed79d6e <http://x/p> _:bfc18ea251ac77054 .
+
+_:b04ded81e722542c0 <http://x/p> _:bce770e2ce7243140 .
+
+_:b04fc247a5eed8002 <http://x/p> _:ba624d2e35cc69ae7 .
+
+_:b05074d9fcb011c49 <http://x/p> _:b0a16a7e5b4bb9d38 .
+
+_:b05261fbb81c4033f <http://x/p> _:ba1dc0c514dad27bc .
+
+_:b054567b55001be3b <http://x/p> _:b14fd28c34a88b910 .
+
+_:b05543e9762385ce2 <http://x/p> _:b5e1bd14f98e811d3 .
+
+_:b05628fbe2c588077 <http://x/p> _:be8412ce706aaf71c .
+
+_:b05729d06c3ee6cc6 <http://x/p> _:bb0e73fb6e531be6f .
+
+_:b05733773ca3f8eb5 <http://x/p> _:bab153ca86a89cca5 .
+
+_:b057e66876883a166 <http://x/p> _:b9db3cabc32f9efa1 .
+
+_:b05bba4562b6597b5 <http://x/p> _:b1563fc2643121754 .
+
+_:b062306236b49d16c <http://x/p> _:ba7fb52ab01154abe .
+
+_:b062a80f09400d38f <http://x/p> _:b41a161196f08bbe6 .
+
+_:b064943cf2ef036d5 <http://x/p> _:bc7464480cf438d86 .
+
+_:b064b02ee265650aa <http://x/p> _:b14a7d6236a83804c .
+
+_:b065cda25609e2931 <http://x/p> _:b05074d9fcb011c49 .
+
+_:b06767b190355e162 <http://x/p> _:b970cbbbf86738eaf .
+
+_:b067e8b6e3676e61c <http://x/p> _:b81d62171d4e26e04 .
+
+_:b068e67df084eb4eb <http://x/p> _:b3ef7022f72bbb5a2 .
+
+_:b06fb28c2927337bb <http://x/p> _:b544dc1a2b3b5e314 .
+
+_:b072419be33516169 <http://x/p> _:b624fa50503d7943a .
+
+_:b0727ad9d2be341f1 <http://x/p> _:b7488ac5441d6be4d .
+
+_:b0758ffd6355312ce <http://x/p> _:be0f7c5119da53102 .
+
+_:b077f0d64a15b720d <http://x/p> _:b63d15b3ca706860c .
+
+_:b07957aa49f6d7876 <http://x/p> _:b8f5f5cf692b32887 .
+
+_:b07ad77fd6985601a <http://x/p> _:bb5ee9b3958dd2fbc .
+
+_:b07afec571c062b8c <http://x/p> _:b5f94f4cc30f3ef59 .
+
+_:b07db02be62fc77db <http://x/p> _:b2986bb0fe5e9a7fc .
+
+_:b07f43ef52ae613a9 <http://x/p> _:b7e28d20e27a73673 .
+
+_:b07f6bdab9c5ac2ce <http://x/p> _:be9562dfcc2dc52c1 .
+
+_:b081eae77cd9e5e1d <http://x/p> _:b51e0dbfe52ab4fd6 .
+
+_:b082579a0186751f6 <http://x/p> _:b0123a23ce48b4f48 .
+
+_:b0834b2ed66b52731 <http://x/p> _:bbbb16d0d4c271735 .
+
+_:b0850e053e969aa25 <http://x/p> _:b0abee76b89c49ac1 .
+
+_:b0857ad87bd5e1581 <http://x/p> _:bcc414948b69a6f27 .
+
+_:b08627f26e428f615 <http://x/p> _:b08d8aff7c1e086db .
+
+_:b087b0f2858bc2122 <http://x/p> _:b73b0fdc22670ee6b .
+
+_:b08b133604c198b21 <http://x/p> _:bee0b54712700ef7e .
+
+_:b08c273dfe7b97746 <http://x/p> _:b8ab436f96ef78e12 .
+
+_:b08c491b9b902b9b7 <http://x/p> _:be16c8dda0a939de1 .
+
+_:b08d8aff7c1e086db <http://x/p> _:badd3556ef7176811 .
+
+_:b08daa7b8bc412b8a <http://x/p> _:b06767b190355e162 .
+
+_:b08fea2d06426de97 <http://x/p> _:bc1907979180c3ab7 .
+
+_:b091370d95dbac57f <http://x/p> _:b07afec571c062b8c .
+
+_:b0928be724328b288 <http://x/p> _:b1dc766e13a3f1a37 .
+
+_:b093827a864f8370c <http://x/p> _:b2f05ecaf47aa70cb .
+
+_:b093bc7670d521ee3 <http://x/p> _:b3f59487fa7d89ba4 .
+
+_:b0945248c939faac4 <http://x/p> _:ba153030edb1ff5ff .
+
+_:b0975509ae1b2b7ad <http://x/p> _:bdf80bb9b566ef362 .
+
+_:b09836a00212b7adf <http://x/p> _:bd4f690b392a346ff .
+
+_:b098acabf7676fd01 <http://x/p> _:b26147a72620c7e5f .
+
+_:b0998fc417952a461 <http://x/p> _:bd87617ce63d56f80 .
+
+_:b09a319eadc867f23 <http://x/p> _:b182d0ffd528609e0 .
+
+_:b09c466502aea9716 <http://x/p> _:b07957aa49f6d7876 .
+
+_:b09ce30e95c6ec978 <http://x/p> _:ba3ffde817a2cfe5e .
+
+_:b09d8709e3470e974 <http://x/p> _:be3d47f8b624a28db .
+
+_:b09f16597ccc4bb53 <http://x/p> _:b034324c7e0b9bd44 .
+
+_:b0a09e068991ff904 <http://x/p> _:b99869cba504c943c .
+
+_:b0a16a7e5b4bb9d38 <http://x/p> _:b80caf6a18dcc822c .
+
+_:b0a48a58badec101b <http://x/p> _:b78def62e3d777938 .
+
+_:b0a497960471e048d <http://x/p> _:bc5a96cd63b8aac39 .
+
+_:b0abee76b89c49ac1 <http://x/p> _:bfdab658c89128a01 .
+
+_:b0ae56f935b78b22d <http://x/p> _:bcbb81cfe3ed216d8 .
+
+_:b0af3a9f0a3b24f72 <http://x/p> _:b53d3961920c86cab .
+
+_:b0af91e17a3174b16 <http://x/p> _:bc8af44eac3b0a8fa .
+
+_:b0b010d009ea2a64f <http://x/p> _:b2df65d5f7b7e52de .
+
+_:b0b4760a51ad7b6c3 <http://x/p> _:b7deeb1931aeb6c1d .
+
+_:b0b6b3ac4a67c8512 <http://x/p> _:b1058a39a01af415b .
+
+_:b0b6b440acbb3ab43 <http://x/p> _:bd015be01c6715152 .
+
+_:b0c0ff180fd9b09c5 <http://x/p> _:b3bc84292cbce97cc .
+
+_:b0c8e02e159dbcd29 <http://x/p> _:b72e79d0e9acfa21c .
+
+_:b0cb20be049110a80 <http://x/p> _:b58ddc6b5e6a8431e .
+
+_:b0cc3f24abbd2a46c <http://x/p> _:b59114938fe3b0ab8 .
+
+_:b0cd61d344abd312b <http://x/p> _:b11063f98159df36a .
+
+_:b0d249c3172078958 <http://x/p> _:b2d7724555c90ed13 .
+
+_:b0d3e98dc24a303c2 <http://x/p> _:b2f76ae970932e721 .
+
+_:b0d59623945579d08 <http://x/p> _:b2c5a13cff85afd79 .
+
+_:b0d5bb40afb0413ab <http://x/p> _:be5ad8be01515919c .
+
+_:b0d8cf4d3bc039bf1 <http://x/p> _:b56d5500425d82a35 .
+
+_:b0db8817cb305e773 <http://x/p> _:bca14460027a2270e .
+
+_:b0db9a5249b7a3168 <http://x/p> _:b3e690ee9538ad464 .
+
+_:b0dce38c7fa89f37d <http://x/p> _:bf4902b0b81e9ad68 .
+
+_:b0dfd4861704d57b9 <http://x/p> _:b9032d91fabe6b27f .
+
+_:b0e24927f7487c8f0 <http://x/p> _:bac800dd1ee988a84 .
+
+_:b0e8164b783fba869 <http://x/p> _:bcb046d14c93692e1 .
+
+_:b0e980ad790e3a8bd <http://x/p> _:b08c273dfe7b97746 .
+
+_:b0e9ce763a95ad93f <http://x/p> _:b5010813fc287650e .
+
+_:b0eba6d79c89005ec <http://x/p> _:b706a3cb0e41806f0 .
+
+_:b0ecda6532afe221b <http://x/p> _:b8ba134d7b00d4d99 .
+
+_:b0f4555cd34ee3524 <http://x/p> _:b61314c924b065d35 .
+
+_:b0f57180327e7a81b <http://x/p> _:b01218efd068ef232 .
+
+_:b0f604e71661bf5a2 <http://x/p> _:b99d3e96b5b2965c5 .
+
+_:b0f6a035e91dee9fc <http://x/p> _:b203766566665bcef .
+
+_:b0f8218c9a3662a97 <http://x/p> _:b14eb4fb38f50fbbf .
+
+_:b0ff20d9709aa1cf7 <http://x/p> _:bdf4120b915d4e234 .
+
+_:b10194026d2cf686c <http://x/p> _:bfec55ce3d65240ab .
+
+_:b103b777f9b43505d <http://x/p> _:ba435f19475ef9458 .
+
+_:b103f0130c4c5f2ed <http://x/p> _:b0e980ad790e3a8bd .
+
+_:b10422f2ea4dc6f82 <http://x/p> _:b64be7c0256c12981 .
+
+_:b1058a39a01af415b <http://x/p> _:b04c0b0623f606198 .
+
+_:b106c313f5d3ee423 <http://x/p> _:b6ab82b1394aee105 .
+
+_:b108180bcc9cfe117 <http://x/p> _:b17894cb91291a434 .
+
+_:b1091d4ac58207bac <http://x/p> _:b03e02eaaee5718d4 .
+
+_:b1092ad99722e3fcc <http://x/p> _:b1569652a65382fc4 .
+
+_:b10b4797ff395dc90 <http://x/p> _:b13d5599a79accacf .
+
+_:b10dacd2b94e11d37 <http://x/p> _:b8efe1bd916bde480 .
+
+_:b11063f98159df36a <http://x/p> _:bd4af4e70948681c8 .
+
+_:b1135a0f3321ac3f9 <http://x/p> _:bcd313e7070d3fd90 .
+
+_:b1139f98df74be750 <http://x/p> _:b12adeac382feb449 .
+
+_:b114aa55bf838435b <http://x/p> _:b002571c295c8276c .
+
+_:b114d74209b1b5d4c <http://x/p> _:b3d275ecf20b802a0 .
+
+_:b11940ddafd4d9e20 <http://x/p> _:bdf92b2587cdd5196 .
+
+_:b1194d7d9f73be5cc <http://x/p> _:b03e2e337d8ff3ed7 .
+
+_:b11b5e840d9be7e76 <http://x/p> _:b240a31cfb3d751ce .
+
+_:b12957e50514f6dc4 <http://x/p> _:bb9268e4f3bd460b1 .
+
+_:b12aa696b5b41b911 <http://x/p> _:b8a2102ba69b90e78 .
+
+_:b12adeac382feb449 <http://x/p> _:b79dc7e24f1ab1b82 .
+
+_:b12bfab8ccc154ad9 <http://x/p> _:bacf6246e491d4bf2 .
+
+_:b12d095bd33c01773 <http://x/p> _:bd1243fad66db7b4a .
+
+_:b12fec78a639b13fd <http://x/p> _:b00c35206cbcae58a .
+
+_:b132ce025488df3de <http://x/p> _:b4acefb0f78986fb5 .
+
+_:b13352a7ebbaef965 <http://x/p> _:b188e77d9876bdf2e .
+
+_:b13620598200f694f <http://x/p> _:b742b62c8062b936d .
+
+_:b13ae06ccfe5194b1 <http://x/p> _:b34fac89c3ab78ebb .
+
+_:b13d5599a79accacf <http://x/p> _:b75b33c12b676cb35 .
+
+_:b13f4918f16657b87 <http://x/p> _:ba027944a531ebd2f .
+
+_:b14208953e265256a <http://x/p> _:ba3db043750223daa .
+
+_:b143104da9d944c63 <http://x/p> _:b82229b2178e6d983 .
+
+_:b145121c7e64df795 <http://x/p> _:b14c45ab0151d0c87 .
+
+_:b1462e9f378cfc083 <http://x/p> _:bf52a3ab18a6d2a07 .
+
+_:b14668dd77fbb368d <http://x/p> _:b3bd69502c6e5a25c .
+
+_:b1492879b9e426fd1 <http://x/p> _:bb5e3e22b498667de .
+
+_:b14a75956a3773425 <http://x/p> _:bd8a31a41880b1224 .
+
+_:b14a7d6236a83804c <http://x/p> _:ba2bab652a86e8cdb .
+
+_:b14c45ab0151d0c87 <http://x/p> _:b09836a00212b7adf .
+
+_:b14c673b8e9976f77 <http://x/p> _:bac2ea1877024d1df .
+
+_:b14ea919e8f35da78 <http://x/p> _:b0758ffd6355312ce .
+
+_:b14eb4fb38f50fbbf <http://x/p> _:be5741081046e2e15 .
+
+_:b14f2912fee1deb36 <http://x/p> _:bfd18687bd9b406be .
+
+_:b14fd28c34a88b910 <http://x/p> _:b8fb5ea4ffdd442df .
+
+_:b150f9b1c248a0972 <http://x/p> _:b1656f5b61e4c926f .
+
+_:b1563fc2643121754 <http://x/p> _:b2eb52162532b1a57 .
+
+_:b1569652a65382fc4 <http://x/p> _:bd19ba09cb75d7878 .
+
+_:b157809e15ef9bf97 <http://x/p> _:bca74d92d91bf1080 .
+
+_:b1589435901a9b1ab <http://x/p> _:bfe7c43433dfd8f32 .
+
+_:b15c1187bec38caab <http://x/p> _:b2cb91be0db63bf14 .
+
+_:b15d48f4e2c07151c <http://x/p> _:bead2f9d1bcde19ea .
+
+_:b15fced8a8925c745 <http://x/p> _:b72d64e27b7cfa0dd .
+
+_:b16116284f199e6e8 <http://x/p> _:b76984a998e6d6a2e .
+
+_:b1637dc2ea5380790 <http://x/p> _:be427a19889e5a62e .
+
+_:b16446235f7163fe4 <http://x/p> _:b6b47c2e93e12d38a .
+
+_:b1656f5b61e4c926f <http://x/p> _:bcdce70d3c62e54d5 .
+
+_:b16873a1a96b485ca <http://x/p> _:bb748da3baa4d9eaf .
+
+_:b169a100d37111ef5 <http://x/p> _:bf53db3bc93e7bff0 .
+
+_:b16dab73489671829 <http://x/p> _:bf0f30e9b4f8ce8d0 .
+
+_:b17414ba43089af0e <http://x/p> _:ba429730b35cf7326 .
+
+_:b174414b090bd61a5 <http://x/p> _:baf651592e907e110 .
+
+_:b174e3b2214dd1c14 <http://x/p> _:b29a50a3b461c0d60 .
+
+_:b1765fa24dd3cf118 <http://x/p> _:be31aec499e2ffff2 .
+
+_:b1770ccc35c0256c0 <http://x/p> _:b4c633a80a908f2d7 .
+
+_:b177af42c51323262 <http://x/p> _:b5a37a455cf652e82 .
+
+_:b17894cb91291a434 <http://x/p> _:b025b1e4ab8015087 .
+
+_:b17b5c7dbe07f0f94 <http://x/p> _:b10422f2ea4dc6f82 .
+
+_:b17cbc81001f8d1a7 <http://x/p> _:b3423caa31808c519 .
+
+_:b17e246f5e37c9d26 <http://x/p> _:b26ea2c15b9211299 .
+
+_:b17f1fb859babfb62 <http://x/p> _:b0e24927f7487c8f0 .
+
+_:b180a6ae2f2e83a0b <http://x/p> _:b093bc7670d521ee3 .
+
+_:b180c2990b1f12bb8 <http://x/p> _:b1ec292efdb613d82 .
+
+_:b182d0ffd528609e0 <http://x/p> _:b09f16597ccc4bb53 .
+
+_:b183296b24dc754e6 <http://x/p> _:bb2afff2ecfdfd02f .
+
+_:b1847518e5ab6af05 <http://x/p> _:b58d749144c6d6b3d .
+
+_:b1860cdd62265d620 <http://x/p> _:babf4f9afd4a5e3be .
+
+_:b188e77d9876bdf2e <http://x/p> _:bffd39757b13e515d .
+
+_:b189c09cfec36b63a <http://x/p> _:b098acabf7676fd01 .
+
+_:b18bf8b43a9080a0e <http://x/p> _:b054567b55001be3b .
+
+_:b19020cad8f5ced7e <http://x/p> _:b9b25648665a095d0 .
+
+_:b1949b6f7f275c9a7 <http://x/p> _:bbc5e75c992f5cf45 .
+
+_:b194cd5d336298b03 <http://x/p> _:b2ece94597c13cf2c .
+
+_:b1975d88cfd511924 <http://x/p> _:bc577ebbce418cd41 .
+
+_:b19a3a00bc8bf4ab6 <http://x/p> _:b90889b137115b5a5 .
+
+_:b19bf458e09a1295c <http://x/p> _:b72a8374b457e1a23 .
+
+_:b19d9b73bfa9e89cb <http://x/p> _:b55c73ee8b81b57f0 .
+
+_:b1a6467ab3c7aeabc <http://x/p> _:b72787e357f624b3e .
+
+_:b1a7b4c9cc1beff06 <http://x/p> _:b91ff55ac0a227ad8 .
+
+_:b1a8016f11be96b96 <http://x/p> _:b9e5462f23ee25a1b .
+
+_:b1a9bea177bb4ad43 <http://x/p> _:b59930b7a829adbe2 .
+
+_:b1aad8b06ed00e262 <http://x/p> _:be45cd12792230aed .
+
+_:b1aca6f4fb205003c <http://x/p> _:ba8018d29e09351b8 .
+
+_:b1af4dc8c8d111d68 <http://x/p> _:bc65eead48bfbf9df .
+
+_:b1b427e5fee855e7d <http://x/p> _:be933811f1629a739 .
+
+_:b1b4e270f5ab0ec6e <http://x/p> _:b43dd196c4f4a8e71 .
+
+_:b1b87120633e49428 <http://x/p> _:b8fb57aa702a5faa8 .
+
+_:b1b9941274f0eb499 <http://x/p> _:b438d0066ae79fda5 .
+
+_:b1bbfe8af315aaab0 <http://x/p> _:b9a9b6762e57f1314 .
+
+_:b1bcc7407c48c108c <http://x/p> _:b0928be724328b288 .
+
+_:b1c3cfec17e53ac4a <http://x/p> _:ba71c77ba95e15777 .
+
+_:b1c5a08017db5e812 <http://x/p> _:b4bb6a228a5593a73 .
+
+_:b1c5ec591319fa979 <http://x/p> _:be12c85b8d5d42771 .
+
+_:b1c901b4f4e7ae8f1 <http://x/p> _:b568df2f4f667586e .
+
+_:b1ce7b46298563927 <http://x/p> _:b14ea919e8f35da78 .
+
+_:b1d84ca3dc8fffa9a <http://x/p> _:b1139f98df74be750 .
+
+_:b1dc00b36a3effcc5 <http://x/p> _:b8ad5c1b3e2f119b8 .
+
+_:b1dc36a1b01d2bfb1 <http://x/p> _:bf00030c97997a297 .
+
+_:b1dc766e13a3f1a37 <http://x/p> _:b0db9a5249b7a3168 .
+
+_:b1e65aea5da6ba32c <http://x/p> _:bc4b17c20d796af40 .
+
+_:b1e7805d591cb595f <http://x/p> _:bfdbd4301fe241cad .
+
+_:b1ec292efdb613d82 <http://x/p> _:bf38ece43df47c6ce .
+
+_:b1efc05a0478a77da <http://x/p> _:bb6544f6ab9a16100 .
+
+_:b1efeb2906c45cd8d <http://x/p> _:b4af14a934bbbb79f .
+
+_:b1f0a625a1e715cc8 <http://x/p> _:b482aef731500ee09 .
+
+_:b1f20db3ab341a9e9 <http://x/p> _:b3728746d07e5576f .
+
+_:b1fb362ea46252c41 <http://x/p> _:becd956abb33b03a3 .
+
+_:b1fc027e5aded0a0d <http://x/p> _:b74aa97fcd76f816b .
+
+_:b1fe98f9f687c1dab <http://x/p> _:be741532bedd94fb4 .
+
+_:b1ff7e903b72debe6 <http://x/p> _:bc9b1e45d9470a8be .
+
+_:b200ca4a9a6cae6f7 <http://x/p> _:b22169eb93422bcd8 .
+
+_:b203766566665bcef <http://x/p> _:b8ffb91c0fb8d0f45 .
+
+_:b20504c4ac8a4b342 <http://x/p> _:b8e3ec5144da86441 .
+
+_:b2052eb43b7c0b65d <http://x/p> _:b057e66876883a166 .
+
+_:b2070c1f64e547587 <http://x/p> _:baee9af133b2fca0f .
+
+_:b20a00cce5384e187 <http://x/p> _:b5053056f027b27e4 .
+
+_:b20a4c702ec531578 <http://x/p> _:b805b69649ff6fb29 .
+
+_:b20e1d65f38b6f1c5 <http://x/p> _:befeee3b7fc5c1ad0 .
+
+_:b20e9cccc8123d502 <http://x/p> _:bdd79d0bce92c31ff .
+
+_:b20f95228a72034fe <http://x/p> _:bb31789517a164ab7 .
+
+_:b211271a06612a8d5 <http://x/p> _:bdd5125ad72b6c09c .
+
+_:b21276a65303b0732 <http://x/p> _:be04158bf11ee6485 .
+
+_:b219e998aefdf9ba2 <http://x/p> _:b0b010d009ea2a64f .
+
+_:b21b055535069a2a7 <http://x/p> _:b8ae679be650f7818 .
+
+_:b220f1eb1020db70b <http://x/p> _:b45c68634773d064f .
+
+_:b22169eb93422bcd8 <http://x/p> _:b61a7e52bcf44ace6 .
+
+_:b2219ed1f0a0c8227 <http://x/p> _:bc9cf5a21bea44b25 .
+
+_:b229fd0672f6b875b <http://x/p> _:b30c0574d9b2589ab .
+
+_:b22b65648a351d2ae <http://x/p> _:bcd7bb1a5da9d7575 .
+
+_:b22bc8322d00d816f <http://x/p> _:ba4db6f7fa21401d0 .
+
+_:b22f5491738771df5 <http://x/p> _:bcc4ade9bab5a4648 .
+
+_:b230a05f6ea141c23 <http://x/p> _:bef6a9abd91d9a06c .
+
+_:b2311a9fa4ea11681 <http://x/p> _:b7a2f51021f113748 .
+
+_:b231491c3fb70e9ef <http://x/p> _:b8ca7152f29d03ae8 .
+
+_:b2325052428634f6c <http://x/p> _:bc5960464f722a3ca .
+
+_:b2377888885ff6d59 <http://x/p> _:b5b803f8f45b34fd1 .
+
+_:b2383aaf797ddd796 <http://x/p> _:bec19a944209599a4 .
+
+_:b2388b07bdcaf16a3 <http://x/p> _:b28e464e98c72d9e8 .
+
+_:b23aae29fd973f85b <http://x/p> _:b54ee05e8bdee4ac3 .
+
+_:b23b8e07fcad62d3b <http://x/p> _:b143104da9d944c63 .
+
+_:b23b9d73bf125923b <http://x/p> _:b832131fe0f4bb90d .
+
+_:b23d6b69b5a1477f8 <http://x/p> _:b384d50a9a060d0dc .
+
+_:b23e3c1c24cb7de4d <http://x/p> _:b7e91dfe92bf6fc82 .
+
+_:b23fd1072a902c847 <http://x/p> _:b385f749efb3a658b .
+
+_:b23fdb010c9bcd230 <http://x/p> _:b8d077f54d6373f17 .
+
+_:b2401059c52d0df15 <http://x/p> _:b71535f5db274e113 .
+
+_:b240142248a324804 <http://x/p> _:b528bdd6ffe6e823e .
+
+_:b240a31cfb3d751ce <http://x/p> _:b85915a5e5b0b6af8 .
+
+_:b240e20c98ee10ce0 <http://x/p> _:b309730caf163910d .
+
+_:b24150e5a94ff167a <http://x/p> _:b006751902ddb64dd .
+
+_:b24434dbeb8465637 <http://x/p> _:b49789d4c51e43e17 .
+
+_:b24afc2959efd93be <http://x/p> _:b9a341d2d055fe908 .
+
+_:b24b17939ccf3ee06 <http://x/p> _:b1efeb2906c45cd8d .
+
+_:b24b2ce3ac48ad38a <http://x/p> _:be07dd279de55ba8f .
+
+_:b24d4524529ab79fe <http://x/p> _:bcc06e7ff900a4662 .
+
+_:b24e834b8fdec9a5a <http://x/p> _:bbc08c61d378226f9 .
+
+_:b24f295ffe5de8970 <http://x/p> _:bd430b305b31cc057 .
+
+_:b24f83f47f284ae4a <http://x/p> _:bfe60634df41ba8a8 .
+
+_:b24fa157f3f81803c <http://x/p> _:bd645d98940fdd585 .
+
+_:b25690599f8793661 <http://x/p> _:b37fed771e83aa762 .
+
+_:b25693faba00d2b3c <http://x/p> _:bf53f90b73f6623b6 .
+
+_:b258fef5dbf131154 <http://x/p> _:b01e7389742dfbfc4 .
+
+_:b2596f826d7199348 <http://x/p> _:bd87a1ce3c99ec34b .
+
+_:b259f55d0ba0df76c <http://x/p> _:bb060c109bc22c643 .
+
+_:b25a5493a3e18dda4 <http://x/p> _:be295a35849b569bb .
+
+_:b25b6e4cdad874ed7 <http://x/p> _:b8d7e70d4242b6b5f .
+
+_:b25d44e6862bf3f89 <http://x/p> _:b62a1d2f17c138d58 .
+
+_:b25fe13dedb71768c <http://x/p> _:b8c9342b98a261a1d .
+
+_:b260bdfb1e3a2c03b <http://x/p> _:bec1f1c9d804d0630 .
+
+_:b26147a72620c7e5f <http://x/p> _:b3bb96367a6731810 .
+
+_:b2623d4fc5b5aaa7c <http://x/p> _:bf86da701fbd1c2ff .
+
+_:b262984c78aaf6e3e <http://x/p> _:bfbc5db0602672191 .
+
+_:b262c6bb6b9a483cb <http://x/p> _:b81207f8f4a7e8f41 .
+
+_:b2630db01189c2275 <http://x/p> _:b3796930bbbb6fffe .
+
+_:b265f654295173c8e <http://x/p> _:be7731f1aeb7e58bd .
+
+_:b26cf315b0d416819 <http://x/p> _:bc3b03cce61cf0e15 .
+
+_:b26ea2c15b9211299 <http://x/p> _:b9ebf4597670bbbe4 .
+
+_:b26ed2951a83d33d1 <http://x/p> _:b390c4b9ea627bbb7 .
+
+_:b273bb0b9b3284ca2 <http://x/p> _:b082579a0186751f6 .
+
+_:b273f658af28e791e <http://x/p> _:b93123d9611c47e09 .
+
+_:b2740a0d49d3f4ce8 <http://x/p> _:bf11c10a261ed6409 .
+
+_:b276ffd14d7296c20 <http://x/p> _:b262984c78aaf6e3e .
+
+_:b277c929ae2433fd3 <http://x/p> _:bfe7c8b7db711573f .
+
+_:b27a09231b6e079bb <http://x/p> _:b3e9082494e783c32 .
+
+_:b27d3801c96d459be <http://x/p> _:b6e1521e3be5616b2 .
+
+_:b27fd51f44219d4e7 <http://x/p> _:bd89c5359cf91f75f .
+
+_:b2845058c7b50eb0b <http://x/p> _:bc928221b5979ec0f .
+
+_:b289c948da0a0025f <http://x/p> _:b80b54dd9c3b5cedf .
+
+_:b289ce094090c4f72 <http://x/p> _:bb28852b2f7eb5f8b .
+
+_:b28b21e495f15e866 <http://x/p> _:b583ae6219e8ab700 .
+
+_:b28e464e98c72d9e8 <http://x/p> _:b92001cfc61097b81 .
+
+_:b28f1cf4b85fcbe33 <http://x/p> _:bc83beed2ef2baa34 .
+
+_:b29232864a9e47bb8 <http://x/p> _:b9c1200d5aeb52162 .
+
+_:b293a7dcfd37f89fe <http://x/p> _:bcfb64c1d4c90a8db .
+
+_:b2981764143814359 <http://x/p> _:b6b5d9464c8ce9516 .
+
+_:b2986bb0fe5e9a7fc <http://x/p> _:b230a05f6ea141c23 .
+
+_:b298a2a32ce255389 <http://x/p> _:bd9d3b48afaad74c4 .
+
+_:b299ab015d2f9a728 <http://x/p> _:ba7fba33270085d75 .
+
+_:b29a50a3b461c0d60 <http://x/p> _:b302395931d5709d3 .
+
+_:b2a02fe58e5221195 <http://x/p> _:be639e4218d1dbc02 .
+
+_:b2a037bccc2a5a4ea <http://x/p> _:be4e6356be4d87e51 .
+
+_:b2a0fd8d5c0333a8d <http://x/p> _:b1efc05a0478a77da .
+
+_:b2a2e5d8557642c53 <http://x/p> _:bbc6b14c987252873 .
+
+_:b2a5e369a81cf537c <http://x/p> _:b00df197c98db641d .
+
+_:b2a696aac84190d5b <http://x/p> _:bb7cd3635869aecfd .
+
+_:b2a956a2ee5846ea6 <http://x/p> _:b145121c7e64df795 .
+
+_:b2a980435c4b820e3 <http://x/p> _:b50304febf76feabe .
+
+_:b2a9915b526147e80 <http://x/p> _:b361d938f16dbb4a3 .
+
+_:b2ac3bf2a8a6e56eb <http://x/p> _:b2a980435c4b820e3 .
+
+_:b2b15ad9f97b01382 <http://x/p> _:bc788c85277a85665 .
+
+_:b2b47c7ce96851050 <http://x/p> _:b5c4036bd2202ff0c .
+
+_:b2b4ed92d3f283581 <http://x/p> _:b6e159430678207af .
+
+_:b2bab918375fa2826 <http://x/p> _:b84059803eda6f2a9 .
+
+_:b2be36838f445c7f0 <http://x/p> _:bc7cec057e6acb3a2 .
+
+_:b2c03d38f5071e66d <http://x/p> _:b3f47146ad8d2fceb .
+
+_:b2c3c90e2a823d1a7 <http://x/p> _:b9044856ac25e8740 .
+
+_:b2c3d1015cb6d1b73 <http://x/p> _:b24e834b8fdec9a5a .
+
+_:b2c5a13cff85afd79 <http://x/p> _:b14668dd77fbb368d .
+
+_:b2c7b1af39b11f751 <http://x/p> _:bce84fea20ca59f19 .
+
+_:b2cb91be0db63bf14 <http://x/p> _:b0945248c939faac4 .
+
+_:b2cf7dab909f6c9c0 <http://x/p> _:b37ffc1f0db1775d3 .
+
+_:b2d5c4668c7c4d844 <http://x/p> _:b75a847600c7d107b .
+
+_:b2d7724555c90ed13 <http://x/p> _:b273f658af28e791e .
+
+_:b2dd6e54e7c10ef67 <http://x/p> _:b0998fc417952a461 .
+
+_:b2df65d5f7b7e52de <http://x/p> _:bd9ccfb5eaf6666c0 .
+
+_:b2eb52162532b1a57 <http://x/p> _:bc2c58d431ae27070 .
+
+_:b2ec2afb433341a34 <http://x/p> _:b6dcfc7013867a998 .
+
+_:b2ece94597c13cf2c <http://x/p> _:bdfba8abdb96bae6d .
+
+_:b2ee7e6092286cd68 <http://x/p> _:bdce413482faa57c8 .
+
+_:b2f05ecaf47aa70cb <http://x/p> _:bdbc3b3253d704785 .
+
+_:b2f4f3d571b39e298 <http://x/p> _:b54d928a4a3a21004 .
+
+_:b2f54369b2237e209 <http://x/p> _:b761b72b29c14702a .
+
+_:b2f61c180467be24f <http://x/p> _:beba63f87263c8eb9 .
+
+_:b2f62e3c8e170b34a <http://x/p> _:b905d6f86180a7ab5 .
+
+_:b2f76ae970932e721 <http://x/p> _:b19d9b73bfa9e89cb .
+
+_:b2f9efe69773f66b5 <http://x/p> _:b1a7b4c9cc1beff06 .
+
+_:b2fa38a8391c477fe <http://x/p> _:b463fc0e366862d47 .
+
+_:b2fab9fc5467e9b64 <http://x/p> _:b9539c7426c80f6cb .
+
+_:b2fcc3617cd46ddcf <http://x/p> _:b6a2e5cbf9310c0ce .
+
+_:b2ff89b51cdbeb9e2 <http://x/p> _:b27fd51f44219d4e7 .
+
+_:b301392da3024fec6 <http://x/p> _:b6af21bb841545314 .
+
+_:b302395931d5709d3 <http://x/p> _:b96fd541bf222a945 .
+
+_:b309730caf163910d <http://x/p> _:b6a4253c77271dd1a .
+
+_:b30c0574d9b2589ab <http://x/p> _:bdcb9093cf18a64a0 .
+
+_:b30c0c2d5583572c0 <http://x/p> _:b8825a70852cefef4 .
+
+_:b314de2cf48c3d7de <http://x/p> _:b0857ad87bd5e1581 .
+
+_:b31713c48926c5797 <http://x/p> _:bf1566394b34ab780 .
+
+_:b3199f4f34e1533a1 <http://x/p> _:b06fb28c2927337bb .
+
+_:b31adcd2ca0d6b619 <http://x/p> _:bac2a96fae43c29d9 .
+
+_:b31d41e77a24f46ee <http://x/p> _:bb4d49e8fc010414d .
+
+_:b31f56e56321aa188 <http://x/p> _:be3d6d064c4799412 .
+
+_:b321c11269d775253 <http://x/p> _:b6e3a85bb43f790a2 .
+
+_:b321d4c0c8bf5fe45 <http://x/p> _:b6099cbbd79b69ba1 .
+
+_:b3222ec84ca8d536e <http://x/p> _:b374424d35f030efa .
+
+_:b32c68213b84c6226 <http://x/p> _:b457bf0aae5ede01e .
+
+_:b32cd0e9e1b8cab54 <http://x/p> _:bcbf06c91328f2813 .
+
+_:b3314a36388b42bee <http://x/p> _:b23e3c1c24cb7de4d .
+
+_:b3319b6807ba64a6d <http://x/p> _:b5cceb74101d3bb34 .
+
+_:b3333ea6b4d8d3d64 <http://x/p> _:b2c7b1af39b11f751 .
+
+_:b3335633f28453801 <http://x/p> _:bada0be95eb469272 .
+
+_:b33ff6453e5bc45c0 <http://x/p> _:b385bed53a9cd24bf .
+
+_:b341d33b85dcaf883 <http://x/p> _:babc02ce7514eb19d .
+
+_:b3423caa31808c519 <http://x/p> _:bc69c412d7a0e01cd .
+
+_:b34264b96038a44bc <http://x/p> _:b7f5583d5e0d618b1 .
+
+_:b343275eca378a2b9 <http://x/p> _:b5a4b11ac1adbe01e .
+
+_:b344af027b5754c14 <http://x/p> _:b1e65aea5da6ba32c .
+
+_:b3453ba749f6460f9 <http://x/p> _:b3b58d6c3fc86b196 .
+
+_:b346dac9857198ddd <http://x/p> _:b3335633f28453801 .
+
+_:b34768eeb3ba44ae0 <http://x/p> _:bc720a9819afbe1e8 .
+
+_:b3478dd85bec4572d <http://x/p> _:b4bf987311fb8d17a .
+
+_:b347e34a33d86d6ea <http://x/p> _:bcf31486e564e9b0c .
+
+_:b3483174bbcd74c02 <http://x/p> _:bc8e0144d6c24bed4 .
+
+_:b348bbaa3527b6499 <http://x/p> _:b9a953d1c76b383b2 .
+
+_:b34cb0f863d15fe4d <http://x/p> _:be6b0911960fd6ef5 .
+
+_:b34dd6a739720bd1c <http://x/p> _:b449ae9facb78252d .
+
+_:b34e503dcd5397551 <http://x/p> _:b68d6d88e47d3c2fc .
+
+_:b34fac89c3ab78ebb <http://x/p> _:ba0566aea82358948 .
+
+_:b34fafb4fabb42f41 <http://x/p> _:be335a5ce9d68ff02 .
+
+_:b352afcdd86909e65 <http://x/p> _:bd3d7cbff6e9d034d .
+
+_:b35803cb67748757b <http://x/p> _:be3775bcb19ff2c9d .
+
+_:b35ac63fc96857d43 <http://x/p> _:b24afc2959efd93be .
+
+_:b35dac51192d276dc <http://x/p> _:b712a677da4386a4d .
+
+_:b361d938f16dbb4a3 <http://x/p> _:bf4e140085fe25e41 .
+
+_:b363dc656cf23f8f8 <http://x/p> _:bc0b84bead3b0283d .
+
+_:b365dc0ec94ecb47a <http://x/p> _:b92bff2446b7a0431 .
+
+_:b3685d5111ca3d427 <http://x/p> _:b077f0d64a15b720d .
+
+_:b3690f5b5cb0aab8f <http://x/p> _:bb1b333e0631e20fa .
+
+_:b36984e25b576dcb5 <http://x/p> _:b8d3e02eca6dee014 .
+
+_:b36a7013c9963ce4f <http://x/p> _:bc639f3866279036f .
+
+_:b36afc109a8d6e303 <http://x/p> _:baccd1a94ed7de74f .
+
+_:b36b34dd0cd495bb2 <http://x/p> _:b3b34b38368561204 .
+
+_:b36c496e45681065f <http://x/p> _:b033ea865389a6571 .
+
+_:b36da00d5ddf00899 <http://x/p> _:b23d6b69b5a1477f8 .
+
+_:b370720a6c18f9f45 <http://x/p> _:b04fc247a5eed8002 .
+
+_:b3718d5d8a56a6fcf <http://x/p> _:bd65f1f7c8005435a .
+
+_:b3728746d07e5576f <http://x/p> _:b343275eca378a2b9 .
+
+_:b374424d35f030efa <http://x/p> _:bed88cefb32505f1d .
+
+_:b377361beaeaebc74 <http://x/p> _:b768a045a9fba908c .
+
+_:b3781c2345de04e6d <http://x/p> _:bb6bb56ba79807db3 .
+
+_:b3796930bbbb6fffe <http://x/p> _:b5a074a00c4d7e22a .
+
+_:b37f044611d39bbe1 <http://x/p> _:b60e6e9e510fbb37d .
+
+_:b37fed771e83aa762 <http://x/p> _:b7d20129526040daf .
+
+_:b37ffc1f0db1775d3 <http://x/p> _:bea34ec1e689ef523 .
+
+_:b384d50a9a060d0dc <http://x/p> _:b9c89acbd51bd04ab .
+
+_:b385bed53a9cd24bf <http://x/p> _:b12957e50514f6dc4 .
+
+_:b385f749efb3a658b <http://x/p> _:b17414ba43089af0e .
+
+_:b38a3696fcdb4953f <http://x/p> _:b7ae936b31bbd074a .
+
+_:b390c4b9ea627bbb7 <http://x/p> _:b907838b04e56ba7a .
+
+_:b39159f181b881ae9 <http://x/p> _:b8cfebfe24d17687a .
+
+_:b392198d026168a31 <http://x/p> _:b04d4e83f1ed79d6e .
+
+_:b39300e0d94c5fc95 <http://x/p> _:b5ffba0e392d483b2 .
+
+_:b3932159b28215090 <http://x/p> _:b2be36838f445c7f0 .
+
+_:b39503f530c7f51a4 <http://x/p> _:bac7d99dae93c09ea .
+
+_:b395d1f1b3c9a3db6 <http://x/p> _:b5ecdb35a86f07394 .
+
+_:b3966768f5daaabc0 <http://x/p> _:bfc0c8f8bc6a9172f .
+
+_:b39c8731f0e834428 <http://x/p> _:b34cb0f863d15fe4d .
+
+_:b39e5546edcabf818 <http://x/p> _:b5916acadf9d23a06 .
+
+_:b3a0fa3f6b81081b2 <http://x/p> _:bf9746bfce617fb19 .
+
+_:b3a1729a35a5a6b23 <http://x/p> _:b824b680f24c2edc4 .
+
+_:b3a67f056653311b0 <http://x/p> _:be5db44b7ed3da331 .
+
+_:b3ae4575f881ba969 <http://x/p> _:bcb4ab45d1d80d64a .
+
+_:b3b20124fc59416b4 <http://x/p> _:bea4618272f93b0f7 .
+
+_:b3b34b38368561204 <http://x/p> _:b80634e852afd2fe0 .
+
+_:b3b58d6c3fc86b196 <http://x/p> _:b934e8e8a3d2c3dd1 .
+
+_:b3b70e90ba858bbba <http://x/p> _:b57f1c7e6a716a9bb .
+
+_:b3ba1f38049c56004 <http://x/p> _:b498df5d1cc9e909c .
+
+_:b3bb96367a6731810 <http://x/p> _:bae4524520edcc945 .
+
+_:b3bc84292cbce97cc <http://x/p> _:bb4faa093157f0f02 .
+
+_:b3bc8ee7b3e954be1 <http://x/p> _:bb4243da43a6f541c .
+
+_:b3bd0af1039a66d3f <http://x/p> _:b8996c1268834ffc8 .
+
+_:b3bd69502c6e5a25c <http://x/p> _:bf2724ce2a4256bd5 .
+
+_:b3bec9952632c7951 <http://x/p> _:be937c2dd51be7889 .
+
+_:b3c091e20378dba78 <http://x/p> _:bd08ffe1a911ee0ea .
+
+_:b3c15e510d8a7138b <http://x/p> _:b541cb32cbdb8c082 .
+
+_:b3c1d0aec7d181c68 <http://x/p> _:b346dac9857198ddd .
+
+_:b3c6fe16951da5d02 <http://x/p> _:bdc049af4006be802 .
+
+_:b3c796182c68c7981 <http://x/p> _:bd756acded56e90f9 .
+
+_:b3c7d3a2b1f83bb7a <http://x/p> _:bfa6db51a8e7f2a05 .
+
+_:b3c91b189fbaa8dda <http://x/p> _:bb20939976d36d6b1 .
+
+_:b3ce315ea61412c56 <http://x/p> _:b24d4524529ab79fe .
+
+_:b3d275ecf20b802a0 <http://x/p> _:b5947b88ba81b7ecb .
+
+_:b3d842775400464dd <http://x/p> _:b19a3a00bc8bf4ab6 .
+
+_:b3dc3ff4185ebdba4 <http://x/p> _:b262c6bb6b9a483cb .
+
+_:b3e24e6bdb84fe50b <http://x/p> _:b7dad249c60e6a89a .
+
+_:b3e690ee9538ad464 <http://x/p> _:b8789a8593abe9837 .
+
+_:b3e9082494e783c32 <http://x/p> _:b5865fc20db4105e3 .
+
+_:b3edb9587d2b73320 <http://x/p> _:b301392da3024fec6 .
+
+_:b3ef7022f72bbb5a2 <http://x/p> _:bfb1f42b243e16c16 .
+
+_:b3f12076547da97b5 <http://x/p> _:ba78678fcea7b051f .
+
+_:b3f47146ad8d2fceb <http://x/p> _:bbe9116ebacc93e3b .
+
+_:b3f4a1584ce916c5f <http://x/p> _:b08c491b9b902b9b7 .
+
+_:b3f4c470ee682f426 <http://x/p> _:bcaa0bf6b89ba9a01 .
+
+_:b3f59487fa7d89ba4 <http://x/p> _:b441da10f194b9756 .
+
+_:b3f666d12e90f4eec <http://x/p> _:b3966768f5daaabc0 .
+
+_:b3f78cdf972d7007c <http://x/p> _:b676b5bc61e020aa6 .
+
+_:b3fa5209eb5c0fa63 <http://x/p> _:bbba69a705a34c091 .
+
+_:b3fbb65219b410139 <http://x/p> _:b56f09b9e274e68fd .
+
+_:b3fcc163e4b37cec3 <http://x/p> _:b0af3a9f0a3b24f72 .
+
+_:b400ad84e63edae30 <http://x/p> _:b692b53604cbff784 .
+
+_:b40228179fd447e39 <http://x/p> _:bc27616cd878ae61b .
+
+_:b4033792fcffd800f <http://x/p> _:b524c0e20bfe504bd .
+
+_:b404ff70e70c8b0b4 <http://x/p> _:b965d0ea587c253ea .
+
+_:b406dc83a4a5f5d46 <http://x/p> _:b6fa0db086516f520 .
+
+_:b408a5396d144255b <http://x/p> _:b072419be33516169 .
+
+_:b40938a5829aa1e1e <http://x/p> _:bd049260ef8541994 .
+
+_:b40bd2e35c15b03b2 <http://x/p> _:b41c3f37c4bcbc8e7 .
+
+_:b415f2ed16bf95446 <http://x/p> _:bf1fd4a02d6093692 .
+
+_:b418b7def32efa3b9 <http://x/p> _:b0db8817cb305e773 .
+
+_:b41a161196f08bbe6 <http://x/p> _:b57f745b1f48cc476 .
+
+_:b41ae68086d45c461 <http://x/p> _:bfb891445a8d6a23d .
+
+_:b41c3f37c4bcbc8e7 <http://x/p> _:b55045a2943a29c14 .
+
+_:b4246c52ed9abd71e <http://x/p> _:b79969a900b6571bb .
+
+_:b425a7e79c44129b9 <http://x/p> _:bdba5bc897e074f62 .
+
+_:b427fd62e3268061e <http://x/p> _:bd1cec2dd867c55b1 .
+
+_:b4349eb107db994ad <http://x/p> _:bc4cb790b30e87a62 .
+
+_:b4376e526bf289e4d <http://x/p> _:b404ff70e70c8b0b4 .
+
+_:b438d0066ae79fda5 <http://x/p> _:b2f9efe69773f66b5 .
+
+_:b43dd196c4f4a8e71 <http://x/p> _:b8462838368a79dcb .
+
+_:b441505fa5df09fb9 <http://x/p> _:b79b612469d09cc0f .
+
+_:b441da10f194b9756 <http://x/p> _:b40bd2e35c15b03b2 .
+
+_:b4478769fa481b734 <http://x/p> _:b6b1e8fbe037ddfc2 .
+
+_:b449ae9facb78252d <http://x/p> _:b7d4465b0a5dcfe25 .
+
+_:b44b0364bbc904156 <http://x/p> _:b59f05ce652956d25 .
+
+_:b44c3ea24b7c65fdd <http://x/p> _:b20a00cce5384e187 .
+
+_:b44d72b1b8eebe1d0 <http://x/p> _:b1e7805d591cb595f .
+
+_:b4518c227796f1573 <http://x/p> _:bc6dd93f02d0eeabe .
+
+_:b4523d879fb3ec9a4 <http://x/p> _:b965d1efbc9dec9a9 .
+
+_:b4544758518694fb2 <http://x/p> _:bfe2d85988ace2eda .
+
+_:b457bf0aae5ede01e <http://x/p> _:b150f9b1c248a0972 .
+
+_:b4584f55006795848 <http://x/p> _:ba3f37b6305debaa9 .
+
+_:b45bc00ef80fae91a <http://x/p> _:b73e1e7359210b273 .
+
+_:b45c68634773d064f <http://x/p> _:bcd380ce566d797c0 .
+
+_:b45c7e4016e915a9d <http://x/p> _:bafa4d17225e29bc6 .
+
+_:b45d2b0d462de4ff1 <http://x/p> _:bcf3728a03de87882 .
+
+_:b45d2d91ae65021e0 <http://x/p> _:b8b170c1e40d38057 .
+
+_:b463fc0e366862d47 <http://x/p> _:ba8c9ad8f7c4e6e4c .
+
+_:b464379090e9ac141 <http://x/p> _:b3483174bbcd74c02 .
+
+_:b46e55d7b8366eee6 <http://x/p> _:b2f54369b2237e209 .
+
+_:b46e595c2e8dcdadd <http://x/p> _:b31713c48926c5797 .
+
+_:b47069b6e2ff30015 <http://x/p> _:b7e1c4da74a37a6ad .
+
+_:b471ac4670a8358b9 <http://x/p> _:b6ebbfe36ca57a030 .
+
+_:b47510d2d63ff4166 <http://x/p> _:b631e00f50f8ee296 .
+
+_:b47aa7bd113ecb0df <http://x/p> _:bd27bf65262cb9ab6 .
+
+_:b48003e76748f0a6c <http://x/p> _:b2981764143814359 .
+
+_:b481162625a2f9dcd <http://x/p> _:ba22bf1da1d815ed7 .
+
+_:b482aef731500ee09 <http://x/p> _:b00a0b3dade3e75ed .
+
+_:b485aebe2e7933f0f <http://x/p> _:b027e4ce58d134ac9 .
+
+_:b489d400e26908a65 <http://x/p> _:b88de8f527dfd8d7b .
+
+_:b49018e1aabacf87c <http://x/p> _:b1f0a625a1e715cc8 .
+
+_:b490190ef2c2396bb <http://x/p> _:b7b95f5c7e1c38bb0 .
+
+_:b49789d4c51e43e17 <http://x/p> _:bb7f08d6b80fcaff7 .
+
+_:b498df5d1cc9e909c <http://x/p> _:b6f983aa1a34784b2 .
+
+_:b4991ad93a00c3af1 <http://x/p> _:b7031b69363a21441 .
+
+_:b49af93764caebe71 <http://x/p> _:bc0d56d070cf7976a .
+
+_:b49f33d325eed8678 <http://x/p> _:b273bb0b9b3284ca2 .
+
+_:b4a0505a1fb9e2133 <http://x/p> _:b2325052428634f6c .
+
+_:b4a14de2748636097 <http://x/p> _:b1dc36a1b01d2bfb1 .
+
+_:b4a1a3135452c5e6a <http://x/p> _:b52a8d4c7955c2417 .
+
+_:b4acefb0f78986fb5 <http://x/p> _:b4c9317ccdbbb6c80 .
+
+_:b4ae0d946248976ce <http://x/p> _:be7adce46c4ccca03 .
+
+_:b4af14a934bbbb79f <http://x/p> _:b14f2912fee1deb36 .
+
+_:b4b1df628a8e2036b <http://x/p> _:b4f4f9116e375eed4 .
+
+_:b4b5755bf150123ce <http://x/p> _:bcdd754377ea6f37c .
+
+_:b4b5ad7a38a668db4 <http://x/p> _:b21b055535069a2a7 .
+
+_:b4b7f4e44d236ba27 <http://x/p> _:bbd7640475da6c2eb .
+
+_:b4b9a089d87ae26e1 <http://x/p> _:bf6a7164b686ca57e .
+
+_:b4bad55bbe9216f5a <http://x/p> _:bbdc0296fb5acf31b .
+
+_:b4bb31a6956fde1e1 <http://x/p> _:b1847518e5ab6af05 .
+
+_:b4bb6a228a5593a73 <http://x/p> _:b774137af0eded58d .
+
+_:b4bd7c1bf8d063497 <http://x/p> _:be5ccdd7d95557840 .
+
+_:b4bf987311fb8d17a <http://x/p> _:b95e1f95400259208 .
+
+_:b4c208301d24ee1dc <http://x/p> _:b0d8cf4d3bc039bf1 .
+
+_:b4c633a80a908f2d7 <http://x/p> _:bf394af4f1e2e6316 .
+
+_:b4c9143bcbed5774f <http://x/p> _:bc3cb1decbec9619e .
+
+_:b4c9317ccdbbb6c80 <http://x/p> _:bf7473084abe63631 .
+
+_:b4c93d61991f4144b <http://x/p> _:b7c83baa749c2a15a .
+
+_:b4cc45f0a3d457af8 <http://x/p> _:b695f2d2022681d8b .
+
+_:b4cfdcbe671fe6191 <http://x/p> _:b93354e6c6355f3c2 .
+
+_:b4d5228872bf4d7ad <http://x/p> _:b0f604e71661bf5a2 .
+
+_:b4dc5250fc18cec69 <http://x/p> _:b6571080f6776a3d1 .
+
+_:b4dff5616675fd009 <http://x/p> _:b5d43a3e3cd0e44ec .
+
+_:b4e2323220b41b148 <http://x/p> _:b833079ba6bfd23be .
+
+_:b4e814b78ca472ba5 <http://x/p> _:ba882e4558de226af .
+
+_:b4e9d4628f1277e8b <http://x/p> _:b8871ea8c703813d9 .
+
+_:b4ec3571f66bd9c63 <http://x/p> _:be3feb265523db987 .
+
+_:b4ec80ffa5ad09af8 <http://x/p> _:b260bdfb1e3a2c03b .
+
+_:b4eedaba2b46c9265 <http://x/p> _:be4947ca3dc4dc22e .
+
+_:b4eee371631807506 <http://x/p> _:be9d9ac015e207a77 .
+
+_:b4efc32e27f8b0f91 <http://x/p> _:b10194026d2cf686c .
+
+_:b4f4f9116e375eed4 <http://x/p> _:be9719e6756166a27 .
+
+_:b4fc414c2e6724c41 <http://x/p> _:b370720a6c18f9f45 .
+
+_:b4fe717259bb99ae1 <http://x/p> _:b51856a5b165378de .
+
+_:b50089176edbd256b <http://x/p> _:bd14a8105adecf49e .
+
+_:b5010813fc287650e <http://x/p> _:b08fea2d06426de97 .
+
+_:b50134e4f31809ff5 <http://x/p> _:b02659fe499036670 .
+
+_:b50304febf76feabe <http://x/p> _:bb1c3a28a194f3737 .
+
+_:b5053056f027b27e4 <http://x/p> _:be8e2b0317a0843ca .
+
+_:b508c7fa156a99d21 <http://x/p> _:b293a7dcfd37f89fe .
+
+_:b50d0b54988ace2d4 <http://x/p> _:be38b7e6d465166b1 .
+
+_:b50e8a5f1d7814a23 <http://x/p> _:ba8ac137cb443b9de .
+
+_:b50f0bcfe919138d4 <http://x/p> _:bb26e7430388f8b39 .
+
+_:b51018283ed45b5a0 <http://x/p> _:b72bda4eb54f26bce .
+
+_:b514816c7e68c6bf4 <http://x/p> _:bf23e534d68190fc6 .
+
+_:b51856a5b165378de <http://x/p> _:b9015ef161e608afc .
+
+_:b51b09dc08a1d879d <http://x/p> _:b6ccdd7559d6f3d50 .
+
+_:b51c44998caabacd7 <http://x/p> _:bc45ae85ae731d007 .
+
+_:b51e0dbfe52ab4fd6 <http://x/p> _:ba922d57b8a2f4ec7 .
+
+_:b5217de2a171058fd <http://x/p> _:b1aad8b06ed00e262 .
+
+_:b5222515ffa6cf03b <http://x/p> _:b8dce9fc463f90d35 .
+
+_:b524c0e20bfe504bd <http://x/p> _:b8599673ec474159d .
+
+_:b527851cab7be1913 <http://x/p> _:b79ad453b436b5e55 .
+
+_:b527c4dc81d141f62 <http://x/p> _:bf332fb0c065635b5 .
+
+_:b528bdd6ffe6e823e <http://x/p> _:bfeb28cf565ea85d1 .
+
+_:b52a8d4c7955c2417 <http://x/p> _:b16446235f7163fe4 .
+
+_:b52b3047bd36a04e5 <http://x/p> _:b6dbdb8ca0ea30dd8 .
+
+_:b52b8124790a0ac5f <http://x/p> _:bf371ae2ebbf1e967 .
+
+_:b52e8374598d889b0 <http://x/p> _:b53ce3b8a3b199d57 .
+
+_:b53ce3b8a3b199d57 <http://x/p> _:b67a776ea148fcced .
+
+_:b53d3961920c86cab <http://x/p> _:b7eddfe9227295c1e .
+
+_:b53e471b33be370bb <http://x/p> _:bb9f2778d541741a9 .
+
+_:b541cb32cbdb8c082 <http://x/p> _:b5cc107362809ad0b .
+
+_:b544dc1a2b3b5e314 <http://x/p> _:bd09423ead82226f6 .
+
+_:b546864250bbc2b4f <http://x/p> _:b8c4e02df789119c0 .
+
+_:b54a683acbd92d15f <http://x/p> _:b45c7e4016e915a9d .
+
+_:b54d928a4a3a21004 <http://x/p> _:b17e246f5e37c9d26 .
+
+_:b54dce48e91750463 <http://x/p> _:b826d322eac52ba0b .
+
+_:b54e6881b2d6deb63 <http://x/p> _:b68abccf9cec02ca0 .
+
+_:b54ee05e8bdee4ac3 <http://x/p> _:b1af4dc8c8d111d68 .
+
+_:b55045a2943a29c14 <http://x/p> _:b55caa158cfefa24b .
+
+_:b551715968713db67 <http://x/p> _:bd2ce1c849db53609 .
+
+_:b5539994d256dee57 <http://x/p> _:be9151d258fa45415 .
+
+_:b555c93d6842dd012 <http://x/p> _:b18bf8b43a9080a0e .
+
+_:b55843bc45e97e865 <http://x/p> _:baecce4895641b61d .
+
+_:b558666c660e18e6f <http://x/p> _:bd89e327212d28368 .
+
+_:b55c73ee8b81b57f0 <http://x/p> _:b94a9bef2032bd894 .
+
+_:b55caa158cfefa24b <http://x/p> _:b50e8a5f1d7814a23 .
+
+_:b55cb9a919b29c16b <http://x/p> _:b56eb43a168fcad4a .
+
+_:b568df2f4f667586e <http://x/p> _:b406dc83a4a5f5d46 .
+
+_:b5691c9d5b3f621ef <http://x/p> _:b983cc44587bdafa2 .
+
+_:b56d5500425d82a35 <http://x/p> _:bb93355e80bc43a3e .
+
+_:b56eb43a168fcad4a <http://x/p> _:bfad77d9a5df47b1e .
+
+_:b56ee00840cb0e80a <http://x/p> _:b34768eeb3ba44ae0 .
+
+_:b56f09b9e274e68fd <http://x/p> _:bf1fb55ecb652749a .
+
+_:b5710ae3b26eee614 <http://x/p> _:bdfeaa401d22cac7d .
+
+_:b5749b2e5c35ba2eb <http://x/p> _:b6bad180f718433b7 .
+
+_:b5774c664cfbe065c <http://x/p> _:b7a9039f7887ecae8 .
+
+_:b57cf0638a5c383a7 <http://x/p> _:bbdbb66361023e624 .
+
+_:b57f1c7e6a716a9bb <http://x/p> _:b8896ba18ef9737f4 .
+
+_:b57f745b1f48cc476 <http://x/p> _:b6df976c553a2b72f .
+
+_:b583ae6219e8ab700 <http://x/p> _:b3932159b28215090 .
+
+_:b583fe2fc66acd0ea <http://x/p> _:b779b70a8fd9727ab .
+
+_:b5847ded5b82fa570 <http://x/p> _:b0cd61d344abd312b .
+
+_:b585ce083ee61f6d4 <http://x/p> _:b94c27f6f1f5b7aec .
+
+_:b5865fc20db4105e3 <http://x/p> _:b6f83076ecec5f0ae .
+
+_:b58a3d8fea2438424 <http://x/p> _:b6d495dbd910f8ab1 .
+
+_:b58a7af97431a7815 <http://x/p> _:b0ff20d9709aa1cf7 .
+
+_:b58a85b10e09dc6cc <http://x/p> _:b4ec80ffa5ad09af8 .
+
+_:b58c3efb9ecef1144 <http://x/p> _:b2ee7e6092286cd68 .
+
+_:b58d749144c6d6b3d <http://x/p> _:b38a3696fcdb4953f .
+
+_:b58ddc6b5e6a8431e <http://x/p> _:be2594b1706d0b67a .
+
+_:b58def87324aafede <http://x/p> _:bfb8836f0fa46978f .
+
+_:b58f2e679841b4ecd <http://x/p> _:b546864250bbc2b4f .
+
+_:b58feb978b4315a1e <http://x/p> _:b5babdf8f6fe49c5d .
+
+_:b59114938fe3b0ab8 <http://x/p> _:bd1a327eeaffdc5e9 .
+
+_:b5916acadf9d23a06 <http://x/p> _:bccc514f7388772ff .
+
+_:b592f5b6d4e89430c <http://x/p> _:b8d2ad2fe3a46ca17 .
+
+_:b5947b88ba81b7ecb <http://x/p> _:bfb06a46defb17c33 .
+
+_:b5961e56d59a7bba5 <http://x/p> _:bfa8ff873bc88ad87 .
+
+_:b59930b7a829adbe2 <http://x/p> _:b4ae0d946248976ce .
+
+_:b59a453a7dd301613 <http://x/p> _:b8a13314a175f26c2 .
+
+_:b59d3d79d1dd72a74 <http://x/p> _:b7653df362f0b83f3 .
+
+_:b59d8ab24e3f4f244 <http://x/p> _:beb6a6cbd4fc26573 .
+
+_:b59f05ce652956d25 <http://x/p> _:b740db894c41891cc .
+
+_:b5a074a00c4d7e22a <http://x/p> _:bb94ec9d303473541 .
+
+_:b5a37a455cf652e82 <http://x/p> _:b990a02e2fb85bfaf .
+
+_:b5a44329d2aa1174d <http://x/p> _:b788d4f985dbc9b4e .
+
+_:b5a4b11ac1adbe01e <http://x/p> _:bffdb3ca825edb05b .
+
+_:b5a689415da457df2 <http://x/p> _:bab094291ef7f06e2 .
+
+_:b5a93ad62814c3878 <http://x/p> _:bf2ad77ed80076d40 .
+
+_:b5ab1b470d3b37a7e <http://x/p> _:be45b18fde42dcee2 .
+
+_:b5adc72d2486c2eb5 <http://x/p> _:b081eae77cd9e5e1d .
+
+_:b5add1c78c69d7969 <http://x/p> _:b427fd62e3268061e .
+
+_:b5aecd34a9af489a3 <http://x/p> _:b6580db7ebbf79411 .
+
+_:b5b0999e762cd746b <http://x/p> _:bd86c33c829510eb8 .
+
+_:b5b195d5ca983f466 <http://x/p> _:b062306236b49d16c .
+
+_:b5b21504936b5f618 <http://x/p> _:bf76e791e60fa686d .
+
+_:b5b2480ebafdb986b <http://x/p> _:b3fa5209eb5c0fa63 .
+
+_:b5b36de810dd9b12d <http://x/p> _:b5d888a0ac988d8ab .
+
+_:b5b803f8f45b34fd1 <http://x/p> _:bb43807cd208c0a3d .
+
+_:b5b93a9f1ed6f15cc <http://x/p> _:bfab63fb14688e28b .
+
+_:b5babdf8f6fe49c5d <http://x/p> _:b2fcc3617cd46ddcf .
+
+_:b5be04e6cde9051da <http://x/p> _:bba03079a9dbaf3e7 .
+
+_:b5c4036bd2202ff0c <http://x/p> _:be99a5203f3cd3421 .
+
+_:b5c5ef69133dea2e8 <http://x/p> _:b65de5f29927fb6fd .
+
+_:b5c8ebbdde2f78301 <http://x/p> _:b4eedaba2b46c9265 .
+
+_:b5cc107362809ad0b <http://x/p> _:b72eeba100c485754 .
+
+_:b5cceb74101d3bb34 <http://x/p> _:b2219ed1f0a0c8227 .
+
+_:b5cef75a01d1c0787 <http://x/p> _:bedbe1ffd172ee4ad .
+
+_:b5cf2b181ae0e489d <http://x/p> _:b88b7b7d14f24abaa .
+
+_:b5d216af0b780c58c <http://x/p> _:b63d8d42e46e6ca21 .
+
+_:b5d2bebcd5f6ff69e <http://x/p> _:be5c624e2f097110b .
+
+_:b5d43a3e3cd0e44ec <http://x/p> _:b3a67f056653311b0 .
+
+_:b5d48d01cdcaceef8 <http://x/p> _:b555c93d6842dd012 .
+
+_:b5d85c350504173a3 <http://x/p> _:bbab771977bc60313 .
+
+_:b5d888a0ac988d8ab <http://x/p> _:bb7f2007db4244989 .
+
+_:b5daa97b2cfb76a12 <http://x/p> _:be9b8c3a5dbb231a1 .
+
+_:b5db5ce2e7824df57 <http://x/p> _:bf94341e01be88e10 .
+
+_:b5db67849811d8328 <http://x/p> _:b9b0071b16385672b .
+
+_:b5dc5cf515f8ac1d3 <http://x/p> _:b15d48f4e2c07151c .
+
+_:b5df1e7509042e5dd <http://x/p> _:b9bb38b54a35cd353 .
+
+_:b5e05de39b67c8f2a <http://x/p> _:b7b4abfc75929415b .
+
+_:b5e1bd14f98e811d3 <http://x/p> _:b4a14de2748636097 .
+
+_:b5e3d85752dab0d8a <http://x/p> _:b6dc2517d377b597d .
+
+_:b5e481e07dd135263 <http://x/p> _:bb86b1e08cd5dd25e .
+
+_:b5e7f20c4e9f5fcf1 <http://x/p> _:bcf03c79e242e8f6b .
+
+_:b5ecdb35a86f07394 <http://x/p> _:b50089176edbd256b .
+
+_:b5f008211709e7ec5 <http://x/p> _:b635f352a5bf7f68f .
+
+_:b5f2ab1ab49294ede <http://x/p> _:ba3bab6f47afd0dca .
+
+_:b5f2dc5e1a4eb0d90 <http://x/p> _:b0e9ce763a95ad93f .
+
+_:b5f2ee2ab0862f226 <http://x/p> _:b70788887bf85db49 .
+
+_:b5f4ad53435ac44cf <http://x/p> _:b558666c660e18e6f .
+
+_:b5f57ea28ea4c5ec9 <http://x/p> _:b5774c664cfbe065c .
+
+_:b5f76164171e15a1a <http://x/p> _:bae56000b9d82c5a5 .
+
+_:b5f7ab70896a14226 <http://x/p> _:b8a42a01e7f698903 .
+
+_:b5f94f4cc30f3ef59 <http://x/p> _:b13ae06ccfe5194b1 .
+
+_:b5ffba0e392d483b2 <http://x/p> _:b4478769fa481b734 .
+
+_:b602a814ec830d0ef <http://x/p> _:b9f5083d83c60cbdf .
+
+_:b606718503e6e478a <http://x/p> _:b9e039bdb8591c4a6 .
+
+_:b608e48ca25b80dba <http://x/p> _:bffa1a2e6d1def79c .
+
+_:b6099cbbd79b69ba1 <http://x/p> _:ba47a6a34c27d5ae2 .
+
+_:b60ce409bf7f17307 <http://x/p> _:b314de2cf48c3d7de .
+
+_:b60e6e9e510fbb37d <http://x/p> _:b962c0ad198907467 .
+
+_:b60f4a99faa4c24fa <http://x/p> _:b1dc00b36a3effcc5 .
+
+_:b61131d18f8a9248f <http://x/p> _:bf6aa67d5e2423905 .
+
+_:b612e61226994afbc <http://x/p> _:b5d85c350504173a3 .
+
+_:b61314c924b065d35 <http://x/p> _:b922e1fc54d542275 .
+
+_:b6154b9d0e55c690e <http://x/p> _:b83070a889f588d2c .
+
+_:b618d9e0eadf050e9 <http://x/p> _:b679374fb76b81157 .
+
+_:b61a7e52bcf44ace6 <http://x/p> _:bd5b9aab2e6a98eeb .
+
+_:b61d8cadca0e5a828 <http://x/p> _:bfc666fc6558c098b .
+
+_:b61e9fadd4fac2cdf <http://x/p> _:b0ae56f935b78b22d .
+
+_:b6215623cd27e5356 <http://x/p> _:bec9712d56ac6f88a .
+
+_:b6230b1d061b14962 <http://x/p> _:b0f6a035e91dee9fc .
+
+_:b62436f3b2c19bfad <http://x/p> _:bfc8145cb60c72d94 .
+
+_:b624fa50503d7943a <http://x/p> _:bf74387fd77946d52 .
+
+_:b6255298225336174 <http://x/p> _:b47510d2d63ff4166 .
+
+_:b62a1d2f17c138d58 <http://x/p> _:bcb16aaba02a627b1 .
+
+_:b62c48e9fb15b94ae <http://x/p> _:b8311f812f58ad248 .
+
+_:b631e00f50f8ee296 <http://x/p> _:b229fd0672f6b875b .
+
+_:b632e59296adb3bbc <http://x/p> _:ba021d4928068fc66 .
+
+_:b635f352a5bf7f68f <http://x/p> _:b408a5396d144255b .
+
+_:b63d15b3ca706860c <http://x/p> _:be97ec35655135de5 .
+
+_:b63d8d42e46e6ca21 <http://x/p> _:b9347088a8829eefa .
+
+_:b6458526c75bea7ca <http://x/p> _:b26cf315b0d416819 .
+
+_:b64be7c0256c12981 <http://x/p> _:b508c7fa156a99d21 .
+
+_:b64cb71164b34be7e <http://x/p> _:b1ce7b46298563927 .
+
+_:b64e3b66d7727ce25 <http://x/p> _:bfea97ad138916b03 .
+
+_:b651c5dcdf023cea4 <http://x/p> _:bd9abfbe57be74e8b .
+
+_:b653bb3896d6067e2 <http://x/p> _:b1860cdd62265d620 .
+
+_:b65617714f53bc247 <http://x/p> _:b4cc45f0a3d457af8 .
+
+_:b6571080f6776a3d1 <http://x/p> _:b96789c5fc72b60de .
+
+_:b6580db7ebbf79411 <http://x/p> _:bd055cd2dc21107c6 .
+
+_:b65de5f29927fb6fd <http://x/p> _:b2a696aac84190d5b .
+
+_:b66530dc81e5c6302 <http://x/p> _:b23fd1072a902c847 .
+
+_:b666103961b48f058 <http://x/p> _:b735be869ca0dadaf .
+
+_:b66878a288059ea53 <http://x/p> _:b95e7542ec37fec0f .
+
+_:b66e78237f727c220 <http://x/p> _:b3c091e20378dba78 .
+
+_:b6714ac72c8587763 <http://x/p> _:bad31c8670c162192 .
+
+_:b674e9bf699320ea0 <http://x/p> _:b27a09231b6e079bb .
+
+_:b6760757082a2bbbe <http://x/p> _:b6cca6b094b1e23ac .
+
+_:b676b5bc61e020aa6 <http://x/p> _:b3f12076547da97b5 .
+
+_:b676f1ca22e5c2bac <http://x/p> _:b038a5bdf7786e442 .
+
+_:b679374fb76b81157 <http://x/p> _:b1492879b9e426fd1 .
+
+_:b67a776ea148fcced <http://x/p> _:b2ff89b51cdbeb9e2 .
+
+_:b67d186bd2ca5a1e5 <http://x/p> _:b97e0cecbe6010f00 .
+
+_:b67e21dcab6a43642 <http://x/p> _:b0a09e068991ff904 .
+
+_:b681a5f4dbd3abb8f <http://x/p> _:ba2a862b03143ad89 .
+
+_:b68512d9174a533da <http://x/p> _:b79eb3cb8c56fc0ae .
+
+_:b6895ecd95beb0ea3 <http://x/p> _:b71a54b789e493f9a .
+
+_:b68abccf9cec02ca0 <http://x/p> _:b859ec30f4df7cfe7 .
+
+_:b68d6d88e47d3c2fc <http://x/p> _:be4cb8c1998188a7b .
+
+_:b68e1fc78a84b85e8 <http://x/p> _:b3c1d0aec7d181c68 .
+
+_:b692b53604cbff784 <http://x/p> _:bb971a93406f6e161 .
+
+_:b693a6f56cb948555 <http://x/p> _:b4a1a3135452c5e6a .
+
+_:b695f2d2022681d8b <http://x/p> _:b81359059a715db2e .
+
+_:b69628901039d891b <http://x/p> _:bc22f1bdd0c1e3fb4 .
+
+_:b698bb73eba884e29 <http://x/p> _:b8d2e84c2555e2aa6 .
+
+_:b69968a970b13d6a1 <http://x/p> _:bac238af57c0c95a8 .
+
+_:b69a0959b7bbdff5b <http://x/p> _:b14208953e265256a .
+
+_:b69cf3e9089ae9d68 <http://x/p> _:ba047038f69927a68 .
+
+_:b6a074b2cd7f42f8e <http://x/p> _:b9ab45ccb11a7dc4b .
+
+_:b6a2e5cbf9310c0ce <http://x/p> _:b5c5ef69133dea2e8 .
+
+_:b6a4253c77271dd1a <http://x/p> _:ba2803d17020a4dd4 .
+
+_:b6a49fe9e744f592d <http://x/p> _:bc27c5cad272ed47e .
+
+_:b6a85b751ccbf6f58 <http://x/p> _:b965d08dae94576a9 .
+
+_:b6ab82b1394aee105 <http://x/p> _:b98019460f500607e .
+
+_:b6af21bb841545314 <http://x/p> _:b9596dc62d1a56908 .
+
+_:b6af7a58052a6105a <http://x/p> _:b5961e56d59a7bba5 .
+
+_:b6b11aeccbaa40d39 <http://x/p> _:b9ff1abc5bf82a1c9 .
+
+_:b6b11af4f7df59b35 <http://x/p> _:b44d72b1b8eebe1d0 .
+
+_:b6b19b1f46a172c3a <http://x/p> _:b3bec9952632c7951 .
+
+_:b6b1e8fbe037ddfc2 <http://x/p> _:bcf162eef4b8cd38e .
+
+_:b6b3a226b2fa1b591 <http://x/p> _:b58c3efb9ecef1144 .
+
+_:b6b47c2e93e12d38a <http://x/p> _:b3ba1f38049c56004 .
+
+_:b6b5d9464c8ce9516 <http://x/p> _:bbc0b47f51a4136d3 .
+
+_:b6bad180f718433b7 <http://x/p> _:b1770ccc35c0256c0 .
+
+_:b6bbb4e0cc16f936b <http://x/p> _:bc8e7ccb704763a14 .
+
+_:b6be9a9e67bc38f71 <http://x/p> _:bba2901e0e67f42dc .
+
+_:b6c5c1b911b2a0069 <http://x/p> _:bba62e6bb773edb70 .
+
+_:b6cca6b094b1e23ac <http://x/p> _:b4b5755bf150123ce .
+
+_:b6ccd61b936d2ad82 <http://x/p> _:b36a7013c9963ce4f .
+
+_:b6ccdd7559d6f3d50 <http://x/p> _:bd38c7f357a39edfa .
+
+_:b6cd40925902c5831 <http://x/p> _:bf4d826aae15209ee .
+
+_:b6cf824f172dadc1c <http://x/p> _:b83fef026e1ecadda .
+
+_:b6d010ef48aa29fbe <http://x/p> _:b2f61c180467be24f .
+
+_:b6d46a33b65466463 <http://x/p> _:bc502a77e178837f6 .
+
+_:b6d495dbd910f8ab1 <http://x/p> _:ba3602ca3b74e93d6 .
+
+_:b6d740dd6bf196d9f <http://x/p> _:bc19fe439ffb5cf1f .
+
+_:b6d867b36359947ec <http://x/p> _:bed7faa32574256d0 .
+
+_:b6d9e832a25a88ae2 <http://x/p> _:b5e3d85752dab0d8a .
+
+_:b6da927db25910c4a <http://x/p> _:b1462e9f378cfc083 .
+
+_:b6daf9045bcb84c12 <http://x/p> _:bf8258f8e8007bd95 .
+
+_:b6dbdb8ca0ea30dd8 <http://x/p> _:b25fe13dedb71768c .
+
+_:b6dbfff56f57f4d1a <http://x/p> _:b4fc414c2e6724c41 .
+
+_:b6dc2517d377b597d <http://x/p> _:bf53a274568a16d87 .
+
+_:b6dcfc7013867a998 <http://x/p> _:bab4c789187407445 .
+
+_:b6df976c553a2b72f <http://x/p> _:bda94f106d119cd84 .
+
+_:b6e04a104e52692a7 <http://x/p> _:b58def87324aafede .
+
+_:b6e1521e3be5616b2 <http://x/p> _:b7f6a528bf285154e .
+
+_:b6e159430678207af <http://x/p> _:bbd9e12dee25ca0a4 .
+
+_:b6e3a85bb43f790a2 <http://x/p> _:bebfa86de9a29e164 .
+
+_:b6e74c7d51ef9776f <http://x/p> _:bd55a059de29d5eb0 .
+
+_:b6e8a8f8903cada86 <http://x/p> _:bf8dcdd467d3d5e3d .
+
+_:b6ebbfe36ca57a030 <http://x/p> _:b6a85b751ccbf6f58 .
+
+_:b6eef7a565405fff3 <http://x/p> _:b64cb71164b34be7e .
+
+_:b6f4a52490ad9e70d <http://x/p> _:bb64d3940929262cc .
+
+_:b6f83076ecec5f0ae <http://x/p> _:baedf8a35a0f53500 .
+
+_:b6f983aa1a34784b2 <http://x/p> _:bb39d6b0a111359a2 .
+
+_:b6fa0db086516f520 <http://x/p> _:b3c15e510d8a7138b .
+
+_:b6fb19c8c00bc0190 <http://x/p> _:b78585bf820170949 .
+
+_:b70200c949f3c0a7d <http://x/p> _:b25693faba00d2b3c .
+
+_:b702b58d7101096bb <http://x/p> _:beac6f33e500529b5 .
+
+_:b7031b69363a21441 <http://x/p> _:b2401059c52d0df15 .
+
+_:b703f16fbd40173d9 <http://x/p> _:bac9fdb6d26ae2e4e .
+
+_:b706a3cb0e41806f0 <http://x/p> _:b20e1d65f38b6f1c5 .
+
+_:b70788887bf85db49 <http://x/p> _:b94ad63a6d0dffe21 .
+
+_:b70dabe1413b16e8f <http://x/p> _:b321d4c0c8bf5fe45 .
+
+_:b711c4b2fd0ced07d <http://x/p> _:b4c208301d24ee1dc .
+
+_:b712a677da4386a4d <http://x/p> _:b24b17939ccf3ee06 .
+
+_:b7142dc0227f1cf73 <http://x/p> _:bfc7f6a6f065fa6a8 .
+
+_:b71535f5db274e113 <http://x/p> _:ba0af4928213c1ca1 .
+
+_:b7194ec0a07458454 <http://x/p> _:b180a6ae2f2e83a0b .
+
+_:b719c28dbad9c453f <http://x/p> _:b490190ef2c2396bb .
+
+_:b71a54b789e493f9a <http://x/p> _:bae5154736c32d35b .
+
+_:b71b52e08fac37ebc <http://x/p> _:b7c9c05d772b13519 .
+
+_:b71c6be1a3fca6e3e <http://x/p> _:bc8e294148c146d82 .
+
+_:b72168f0781fde83e <http://x/p> _:ba4762658815fc52b .
+
+_:b723e29a2c83295dd <http://x/p> _:b276ffd14d7296c20 .
+
+_:b7246ef2883c7be80 <http://x/p> _:bd81599e7d414cb33 .
+
+_:b724f3cbdc94f5c07 <http://x/p> _:bb89f52f128ea7197 .
+
+_:b72787e357f624b3e <http://x/p> _:bb8b7ddb7dd887885 .
+
+_:b7288503011207bb4 <http://x/p> _:bc6555ba59158be58 .
+
+_:b72a8374b457e1a23 <http://x/p> _:b289c948da0a0025f .
+
+_:b72bda4eb54f26bce <http://x/p> _:b021e4240ca506c73 .
+
+_:b72d64e27b7cfa0dd <http://x/p> _:b9f9ebee75eb528c4 .
+
+_:b72e79d0e9acfa21c <http://x/p> _:b90ed80927a661e90 .
+
+_:b72eeba100c485754 <http://x/p> _:bf78d7ffea4509eda .
+
+_:b731bc9c838f40f55 <http://x/p> _:b9aa7adf67239837f .
+
+_:b735be869ca0dadaf <http://x/p> _:b711c4b2fd0ced07d .
+
+_:b7389fe8142c8d3bd <http://x/p> _:b81f519c741f24282 .
+
+_:b73b0fdc22670ee6b <http://x/p> _:b814311914b97789f .
+
+_:b73c175910009fe55 <http://x/p> _:b0f8218c9a3662a97 .
+
+_:b73e1e7359210b273 <http://x/p> _:bff418c5b7bd6c1d9 .
+
+_:b73f6eab7d31f25f0 <http://x/p> _:be2f920a1870c850d .
+
+_:b740db894c41891cc <http://x/p> _:b6b11af4f7df59b35 .
+
+_:b74121f491628b3b0 <http://x/p> _:b91285efbf3ab165d .
+
+_:b742b62c8062b936d <http://x/p> _:b81961a616308a49c .
+
+_:b742efd0dfc62f6e5 <http://x/p> _:b0002ddb79ecb221b .
+
+_:b7434617958cf8eaa <http://x/p> _:b4b1df628a8e2036b .
+
+_:b744cddd1b951ea17 <http://x/p> _:b4efc32e27f8b0f91 .
+
+_:b745a51c19678735c <http://x/p> _:bc0e37d5395fd42ea .
+
+_:b7488ac5441d6be4d <http://x/p> _:b4ec3571f66bd9c63 .
+
+_:b74aa97fcd76f816b <http://x/p> _:b51b09dc08a1d879d .
+
+_:b74bc6893de3d9bc5 <http://x/p> _:ba8a65a4e2dcc0de3 .
+
+_:b74ca5b53cf7a2733 <http://x/p> _:bfade5ed5ebb862c6 .
+
+_:b75205f92880d99ef <http://x/p> _:b0336a2317d467f35 .
+
+_:b75587dece9eca920 <http://x/p> _:b12fec78a639b13fd .
+
+_:b755903135cb65c2c <http://x/p> _:bbdd8bae429856cce .
+
+_:b7573bca8ef7ef189 <http://x/p> _:bd8c3f73ac005e5c0 .
+
+_:b75a847600c7d107b <http://x/p> _:bcb32f0176fd2a9c2 .
+
+_:b75b33c12b676cb35 <http://x/p> _:b8114ac47709a8b81 .
+
+_:b760546b0b1b0246c <http://x/p> _:bd37a26d8750a5432 .
+
+_:b761b72b29c14702a <http://x/p> _:bc99dc645d7c650d6 .
+
+_:b7631389aaba454d0 <http://x/p> _:b8ea140f1d0308554 .
+
+_:b76403ce37369818b <http://x/p> _:bb52fbf45b2764536 .
+
+_:b7653df362f0b83f3 <http://x/p> _:bb14e6d51b5136909 .
+
+_:b766e5f73188eae1f <http://x/p> _:bf7f4724388cfd8bd .
+
+_:b76754252afd46132 <http://x/p> _:bceae68ebd9786af0 .
+
+_:b768a045a9fba908c <http://x/p> _:bb33fd8a6e920ff52 .
+
+_:b768d04e0875a6f8f <http://x/p> _:bd1bf0dffa9f05ab4 .
+
+_:b76984a998e6d6a2e <http://x/p> _:b54dce48e91750463 .
+
+_:b76f185d928bee1f3 <http://x/p> _:b3453ba749f6460f9 .
+
+_:b7701356c4f2c80e6 <http://x/p> _:bd8272d1392af98d7 .
+
+_:b7715bc21ee7f6c5a <http://x/p> _:bf64120665ab249a1 .
+
+_:b7727b6dce50ed0d4 <http://x/p> _:b0850e053e969aa25 .
+
+_:b774137af0eded58d <http://x/p> _:bdfa9f78ec84c7371 .
+
+_:b7749ac5aed297446 <http://x/p> _:ba90a78805e160588 .
+
+_:b779b70a8fd9727ab <http://x/p> _:b0af91e17a3174b16 .
+
+_:b77c5f6a332ec9ed3 <http://x/p> _:b86e02fe67a270c0b .
+
+_:b77d57da973b87469 <http://x/p> _:bcfa3567cca9097db .
+
+_:b77f8a38e280c0bde <http://x/p> _:b9b6dec380f77f582 .
+
+_:b7809c9fd29c4cbdb <http://x/p> _:b02c6a72d6523017a .
+
+_:b78585bf820170949 <http://x/p> _:b24f83f47f284ae4a .
+
+_:b7874f9ea50e94e79 <http://x/p> _:b174414b090bd61a5 .
+
+_:b788d4f985dbc9b4e <http://x/p> _:b527c4dc81d141f62 .
+
+_:b788f9ff02e9a2699 <http://x/p> _:b14a75956a3773425 .
+
+_:b78def62e3d777938 <http://x/p> _:b7d840f9abd7f2d50 .
+
+_:b7989fb2331ecaaf2 <http://x/p> _:b7c35e94ad80b0899 .
+
+_:b79969a900b6571bb <http://x/p> _:b5b2480ebafdb986b .
+
+_:b799fb865c07c6055 <http://x/p> _:b96e8ab7c50c3bb18 .
+
+_:b79ad453b436b5e55 <http://x/p> _:bf56693053b450eea .
+
+_:b79b612469d09cc0f <http://x/p> _:b7b1b75076b094786 .
+
+_:b79bfd21982f70322 <http://x/p> _:b59d3d79d1dd72a74 .
+
+_:b79dc7e24f1ab1b82 <http://x/p> _:b6760757082a2bbbe .
+
+_:b79eb3cb8c56fc0ae <http://x/p> _:b174e3b2214dd1c14 .
+
+_:b7a0618056b2a7c52 <http://x/p> _:b3c796182c68c7981 .
+
+_:b7a0cdd81382d9ad4 <http://x/p> _:b04c52bd4cd99c8b8 .
+
+_:b7a2f51021f113748 <http://x/p> _:b7fb110f689c5b61f .
+
+_:b7a7263e7a78204f2 <http://x/p> _:b183296b24dc754e6 .
+
+_:b7a8933b1a8051d2c <http://x/p> _:b885529ce2ea3c071 .
+
+_:b7a9039f7887ecae8 <http://x/p> _:b05543e9762385ce2 .
+
+_:b7ad2ae987aa448ff <http://x/p> _:b0353e525f7ee259c .
+
+_:b7ae936b31bbd074a <http://x/p> _:ba16c953e063bd12c .
+
+_:b7afc006bc304dc9e <http://x/p> _:b3edb9587d2b73320 .
+
+_:b7b0a8b88c0dab53f <http://x/p> _:be6bc1e9adb766417 .
+
+_:b7b1b75076b094786 <http://x/p> _:b8d2e60888628c90d .
+
+_:b7b32da920c023480 <http://x/p> _:bd2d6d676e4e74bff .
+
+_:b7b4a1dd788d8d2b6 <http://x/p> _:bd368364facc379c9 .
+
+_:b7b4abfc75929415b <http://x/p> _:ba6badf915eae99a2 .
+
+_:b7b95f5c7e1c38bb0 <http://x/p> _:b07f6bdab9c5ac2ce .
+
+_:b7bb7140a2f2c4cc6 <http://x/p> _:b51c44998caabacd7 .
+
+_:b7bdbf6341a7c7b4f <http://x/p> _:b879170103963f00c .
+
+_:b7c35e94ad80b0899 <http://x/p> _:beec1891b81d217e3 .
+
+_:b7c5c00f4b0074356 <http://x/p> _:b13352a7ebbaef965 .
+
+_:b7c762d19019a8a30 <http://x/p> _:ba55ae273bf8067df .
+
+_:b7c78ed70c1ca8622 <http://x/p> _:b98b554905b7d9aaa .
+
+_:b7c83baa749c2a15a <http://x/p> _:be2d6e706b12dbfa8 .
+
+_:b7c9c05d772b13519 <http://x/p> _:b8085c6d62d775126 .
+
+_:b7ce961044d783b5d <http://x/p> _:b392198d026168a31 .
+
+_:b7d20129526040daf <http://x/p> _:b52b3047bd36a04e5 .
+
+_:b7d3b1153c27de60f <http://x/p> _:b766e5f73188eae1f .
+
+_:b7d4465b0a5dcfe25 <http://x/p> _:b9d9637817febf227 .
+
+_:b7d7a5f8bfca2a8f7 <http://x/p> _:b0c0ff180fd9b09c5 .
+
+_:b7d840f9abd7f2d50 <http://x/p> _:ba7a63015cf3f348b .
+
+_:b7da63ea24245f084 <http://x/p> _:b3dc3ff4185ebdba4 .
+
+_:b7da7594c79d8ef82 <http://x/p> _:bc365b60ac00c77a5 .
+
+_:b7dad249c60e6a89a <http://x/p> _:ba1a7a02dabd84b13 .
+
+_:b7db797f398474cdd <http://x/p> _:bb5474b8408ca7dd8 .
+
+_:b7deeb1931aeb6c1d <http://x/p> _:b033fb3731fd7dfde .
+
+_:b7e07a2a2ab48328b <http://x/p> _:bf23e3acd73b9b6b5 .
+
+_:b7e0e2cd958c5c3b1 <http://x/p> _:b24150e5a94ff167a .
+
+_:b7e1c4da74a37a6ad <http://x/p> _:b54a683acbd92d15f .
+
+_:b7e28d20e27a73673 <http://x/p> _:bfd20881060f632ab .
+
+_:b7e300c05f42f32a5 <http://x/p> _:bcb957660429aa728 .
+
+_:b7e383bb5883c092b <http://x/p> _:b2f4f3d571b39e298 .
+
+_:b7e398cce48dd3934 <http://x/p> _:be804ebf8849355aa .
+
+_:b7e552bd5ce43a090 <http://x/p> _:b4e9d4628f1277e8b .
+
+_:b7e91dfe92bf6fc82 <http://x/p> _:bbb526ad889865373 .
+
+_:b7eba1ffa5a1f4f54 <http://x/p> _:bdb2114748edf38e3 .
+
+_:b7eddfe9227295c1e <http://x/p> _:baf6982fa013e4843 .
+
+_:b7f5583d5e0d618b1 <http://x/p> _:b2377888885ff6d59 .
+
+_:b7f6a528bf285154e <http://x/p> _:b169a100d37111ef5 .
+
+_:b7fb110f689c5b61f <http://x/p> _:b77c5f6a332ec9ed3 .
+
+_:b7fbab603ed2d8296 <http://x/p> _:bfdd48daadd8c730f .
+
+_:b805b69649ff6fb29 <http://x/p> _:b45d2d91ae65021e0 .
+
+_:b80634e852afd2fe0 <http://x/p> _:bec7ce7bf0e1fb129 .
+
+_:b806633265f69aac8 <http://x/p> _:b49018e1aabacf87c .
+
+_:b8085c6d62d775126 <http://x/p> _:be6dd106a1399646a .
+
+_:b80a8bacc9ac04e9a <http://x/p> _:bdcd0176488d3d6de .
+
+_:b80ac1d20f3f28736 <http://x/p> _:b441505fa5df09fb9 .
+
+_:b80b54dd9c3b5cedf <http://x/p> _:b0a497960471e048d .
+
+_:b80caf6a18dcc822c <http://x/p> _:b4eee371631807506 .
+
+_:b80cb0f0cf51370aa <http://x/p> _:ba034cc0537cc357d .
+
+_:b80dc12658439b9f4 <http://x/p> _:b28f1cf4b85fcbe33 .
+
+_:b80ef4e5e5cc70779 <http://x/p> _:bf9a9077a8a4fdb45 .
+
+_:b8114ac47709a8b81 <http://x/p> _:bb06c428949958835 .
+
+_:b8115f11bec61f932 <http://x/p> _:b3a1729a35a5a6b23 .
+
+_:b81207f8f4a7e8f41 <http://x/p> _:b95f72e7ff7872429 .
+
+_:b81359059a715db2e <http://x/p> _:be8c51c0723cb4210 .
+
+_:b814311914b97789f <http://x/p> _:bc61fda2d1e751e13 .
+
+_:b8158bc5908c35c9c <http://x/p> _:b20f95228a72034fe .
+
+_:b818a7b58597b4f97 <http://x/p> _:b2630db01189c2275 .
+
+_:b81961a616308a49c <http://x/p> _:bc8aeee596a11647e .
+
+_:b8196ff6b8e58f910 <http://x/p> _:b58a7af97431a7815 .
+
+_:b81973d8b1040efab <http://x/p> _:be5ba0116b894ed2b .
+
+_:b81d62171d4e26e04 <http://x/p> _:b05729d06c3ee6cc6 .
+
+_:b81dc2dcc0029bbb5 <http://x/p> _:bc4c56d83c9dec62a .
+
+_:b81f519c741f24282 <http://x/p> _:b1589435901a9b1ab .
+
+_:b82229b2178e6d983 <http://x/p> _:b8c88e84edfaf595d .
+
+_:b824b680f24c2edc4 <http://x/p> _:b0834b2ed66b52731 .
+
+_:b826d322eac52ba0b <http://x/p> _:b3690f5b5cb0aab8f .
+
+_:b82d29df4b63d483b <http://x/p> _:b85682f3fe30e780d .
+
+_:b82d8032fc7618d63 <http://x/p> _:b3314a36388b42bee .
+
+_:b82dcdf3b8216d68d <http://x/p> _:bc1790e5af3cc23db .
+
+_:b82df51031fba047e <http://x/p> _:ba1a58c380abd1be3 .
+
+_:b82ffe0322a5938b9 <http://x/p> _:bf01e7b5a061efbb3 .
+
+_:b83070a889f588d2c <http://x/p> _:b881bc6f523a0f025 .
+
+_:b8311f812f58ad248 <http://x/p> _:bf8e294a40d58e4a9 .
+
+_:b832131fe0f4bb90d <http://x/p> _:b41ae68086d45c461 .
+
+_:b832bb6f5b01dad37 <http://x/p> _:b9d3cc02b1d5e3f1b .
+
+_:b833079ba6bfd23be <http://x/p> _:b108180bcc9cfe117 .
+
+_:b8392d5024d0ebe81 <http://x/p> _:bae81f6e67644b549 .
+
+_:b83b78c9fd7450197 <http://x/p> _:b6e04a104e52692a7 .
+
+_:b83d65b1cc0a97ae8 <http://x/p> _:b34fafb4fabb42f41 .
+
+_:b83f93d6160bf3329 <http://x/p> _:bab06d19b251b220d .
+
+_:b83fc89a5938b8672 <http://x/p> _:b55cb9a919b29c16b .
+
+_:b83fef026e1ecadda <http://x/p> _:bc13009853fe30582 .
+
+_:b8402c31bf5a014a0 <http://x/p> _:b71b52e08fac37ebc .
+
+_:b84055e35bc32be31 <http://x/p> _:b9fbf81b7ac24eeb7 .
+
+_:b84059803eda6f2a9 <http://x/p> _:be35b057755103ae4 .
+
+_:b84124c0e166bad9d <http://x/p> _:b04ded81e722542c0 .
+
+_:b842cac6c384d5883 <http://x/p> _:b676f1ca22e5c2bac .
+
+_:b8446287677742f7f <http://x/p> _:b965dee627c0205f7 .
+
+_:b8462838368a79dcb <http://x/p> _:b24b2ce3ac48ad38a .
+
+_:b8469cef714cc852f <http://x/p> _:bf00f96f670958b5e .
+
+_:b846b938af8c632aa <http://x/p> _:b6d010ef48aa29fbe .
+
+_:b84b8ae728c3910c6 <http://x/p> _:bb6d30cc0d7f0ae4b .
+
+_:b8519358405836f6e <http://x/p> _:bdbc827f622a5f804 .
+
+_:b853abe0d6a5db3a5 <http://x/p> _:b7874f9ea50e94e79 .
+
+_:b85682f3fe30e780d <http://x/p> _:b8bd85ca74cf76089 .
+
+_:b857433f0e7368281 <http://x/p> _:b277c929ae2433fd3 .
+
+_:b85915a5e5b0b6af8 <http://x/p> _:b7a8933b1a8051d2c .
+
+_:b8599673ec474159d <http://x/p> _:b1135a0f3321ac3f9 .
+
+_:b859ec30f4df7cfe7 <http://x/p> _:b9e1202f546485911 .
+
+_:b85b02c1297c1acb2 <http://x/p> _:bcc82f01916906e35 .
+
+_:b85c540b0b20224e5 <http://x/p> _:b2cf7dab909f6c9c0 .
+
+_:b85e3773122cc13f0 <http://x/p> _:b36c496e45681065f .
+
+_:b86d4fe2ecea7ada6 <http://x/p> _:bccaaf636d2a14a6c .
+
+_:b86e02fe67a270c0b <http://x/p> _:bb022d2273613d0f0 .
+
+_:b86e31db55bceba33 <http://x/p> _:bf58b43f56ded5c8e .
+
+_:b870ab801206dc3ee <http://x/p> _:bd100fc601cd49eff .
+
+_:b8738496a76279835 <http://x/p> _:bc0e3569a375a532f .
+
+_:b877c4c5dc100cf38 <http://x/p> _:bd1d7c38ac2cd12f9 .
+
+_:b8789a8593abe9837 <http://x/p> _:bbe4e17210047026e .
+
+_:b879170103963f00c <http://x/p> _:bb739e022582ebaf2 .
+
+_:b87afef92b947c8ef <http://x/p> _:b3478dd85bec4572d .
+
+_:b87b598bb56a469c4 <http://x/p> _:b9de92caae1076472 .
+
+_:b87e31bc073a765aa <http://x/p> _:b062a80f09400d38f .
+
+_:b880992d093e7c8da <http://x/p> _:b39e5546edcabf818 .
+
+_:b881bc6f523a0f025 <http://x/p> _:b7fbab603ed2d8296 .
+
+_:b882189cb6550adfe <http://x/p> _:bd5306ad0ec302f4f .
+
+_:b8825a70852cefef4 <http://x/p> _:b9f7b55577e23d196 .
+
+_:b885529ce2ea3c071 <http://x/p> _:b39159f181b881ae9 .
+
+_:b8871ea8c703813d9 <http://x/p> _:b259f55d0ba0df76c .
+
+_:b8896ba18ef9737f4 <http://x/p> _:b71c6be1a3fca6e3e .
+
+_:b88b7b7d14f24abaa <http://x/p> _:b6fb19c8c00bc0190 .
+
+_:b88de8f527dfd8d7b <http://x/p> _:b8158bc5908c35c9c .
+
+_:b88f3f82e07d7d0ba <http://x/p> _:bbe60a340ff6dc747 .
+
+_:b8908074cc7c3cac6 <http://x/p> _:ba0f02da079e28a80 .
+
+_:b891f8749ac47f49d <http://x/p> _:b091370d95dbac57f .
+
+_:b894ee09bbb23d3c1 <http://x/p> _:b200ca4a9a6cae6f7 .
+
+_:b89740126dad54f0f <http://x/p> _:b7e552bd5ce43a090 .
+
+_:b8996c1268834ffc8 <http://x/p> _:be62a263841fda73a .
+
+_:b89a60aa8323733e7 <http://x/p> _:b347e34a33d86d6ea .
+
+_:b89b2040b5a3b6775 <http://x/p> _:b4518c227796f1573 .
+
+_:b89c31aca1c5d20b8 <http://x/p> _:b2596f826d7199348 .
+
+_:b8a13314a175f26c2 <http://x/p> _:bb4991aca865bb963 .
+
+_:b8a2102ba69b90e78 <http://x/p> _:b6b3a226b2fa1b591 .
+
+_:b8a392e203dd54d56 <http://x/p> _:be19cfb2be5620a16 .
+
+_:b8a42a01e7f698903 <http://x/p> _:b8f9f37fccca894d9 .
+
+_:b8aa0198e399ee02a <http://x/p> _:b70dabe1413b16e8f .
+
+_:b8ab436f96ef78e12 <http://x/p> _:b882189cb6550adfe .
+
+_:b8ac4d61cc12dce9c <http://x/p> _:bfcec932a46842e0c .
+
+_:b8ad5c1b3e2f119b8 <http://x/p> _:ba8007b529255ec62 .
+
+_:b8ad907d49f65a253 <http://x/p> _:b05628fbe2c588077 .
+
+_:b8ae679be650f7818 <http://x/p> _:b6be9a9e67bc38f71 .
+
+_:b8af31f4a3f096538 <http://x/p> _:b4991ad93a00c3af1 .
+
+_:b8b014a72e397ba43 <http://x/p> _:b2ac3bf2a8a6e56eb .
+
+_:b8b120172ad12698c <http://x/p> _:bc461d39c673c5852 .
+
+_:b8b166c668b18631c <http://x/p> _:b9c72b10ef475edd0 .
+
+_:b8b170c1e40d38057 <http://x/p> _:b62c48e9fb15b94ae .
+
+_:b8b3d86a48fb53900 <http://x/p> _:ba00c07eff39fdae1 .
+
+_:b8ba134d7b00d4d99 <http://x/p> _:b17b5c7dbe07f0f94 .
+
+_:b8bbf1fd6d961eba0 <http://x/p> _:bd501b2ee99e587bc .
+
+_:b8bced7c146b9da35 <http://x/p> _:b377361beaeaebc74 .
+
+_:b8bd85ca74cf76089 <http://x/p> _:b6da927db25910c4a .
+
+_:b8bf1193c71171fe4 <http://x/p> _:b6895ecd95beb0ea3 .
+
+_:b8c3926533c1ada27 <http://x/p> _:b39c8731f0e834428 .
+
+_:b8c3f57236cabbddc <http://x/p> _:b592f5b6d4e89430c .
+
+_:b8c4381318a709800 <http://x/p> _:bc184a84870921118 .
+
+_:b8c4e02df789119c0 <http://x/p> _:b17f1fb859babfb62 .
+
+_:b8c7b579f25b51ff6 <http://x/p> _:b7749ac5aed297446 .
+
+_:b8c88e84edfaf595d <http://x/p> _:bf0c58e8c32b28f7c .
+
+_:b8c9342b98a261a1d <http://x/p> _:bb69fd343a0aa2898 .
+
+_:b8ca7152f29d03ae8 <http://x/p> _:b5b36de810dd9b12d .
+
+_:b8cee0ab4f60abfd4 <http://x/p> _:bc1b6123ee4838c50 .
+
+_:b8cfebfe24d17687a <http://x/p> _:b93dd00da196c6c81 .
+
+_:b8d077f54d6373f17 <http://x/p> _:b4b9a089d87ae26e1 .
+
+_:b8d2ad2fe3a46ca17 <http://x/p> _:b8ad907d49f65a253 .
+
+_:b8d2e60888628c90d <http://x/p> _:bec2919d511aa347d .
+
+_:b8d2e84c2555e2aa6 <http://x/p> _:bfdfcfb257f355f55 .
+
+_:b8d3b670a773a3142 <http://x/p> _:bcf7fac550cc97c44 .
+
+_:b8d3e02eca6dee014 <http://x/p> _:b75205f92880d99ef .
+
+_:b8d6167cae766cbfb <http://x/p> _:bebab42c0aeab65cf .
+
+_:b8d7e70d4242b6b5f <http://x/p> _:b2623d4fc5b5aaa7c .
+
+_:b8db0f0b98a3f01c8 <http://x/p> _:baff71345d4de20de .
+
+_:b8dce9fc463f90d35 <http://x/p> _:b22bc8322d00d816f .
+
+_:b8dd5495735630bf8 <http://x/p> _:bf0a518ab3616f514 .
+
+_:b8e3ec5144da86441 <http://x/p> _:be3cb501efe3dec86 .
+
+_:b8ea09c47c166f34d <http://x/p> _:b44c3ea24b7c65fdd .
+
+_:b8ea140f1d0308554 <http://x/p> _:b58feb978b4315a1e .
+
+_:b8efe1bd916bde480 <http://x/p> _:be90af685deac6bf6 .
+
+_:b8f5f5cf692b32887 <http://x/p> _:b84b8ae728c3910c6 .
+
+_:b8f9f37fccca894d9 <http://x/p> _:bdace30df59f5b12b .
+
+_:b8fa1d52b18283a60 <http://x/p> _:b3c91b189fbaa8dda .
+
+_:b8fa9066c8e229322 <http://x/p> _:b4bad55bbe9216f5a .
+
+_:b8fb57aa702a5faa8 <http://x/p> _:b8fa1d52b18283a60 .
+
+_:b8fb5ea4ffdd442df <http://x/p> _:b755903135cb65c2c .
+
+_:b8ffb91c0fb8d0f45 <http://x/p> _:bcf7b1191cfe5a129 .
+
+_:b9015ef161e608afc <http://x/p> _:b2a0fd8d5c0333a8d .
+
+_:b9032d91fabe6b27f <http://x/p> _:b85c540b0b20224e5 .
+
+_:b9044856ac25e8740 <http://x/p> _:bf8a6c4d54dad4d56 .
+
+_:b905d6f86180a7ab5 <http://x/p> _:ba678aaf81e455608 .
+
+_:b907838b04e56ba7a <http://x/p> _:b94f33eac2b0b37f1 .
+
+_:b907f39981abe27bc <http://x/p> _:b240e20c98ee10ce0 .
+
+_:b9085dca837255a74 <http://x/p> _:be1979a1fec0d0d2e .
+
+_:b90889b137115b5a5 <http://x/p> _:b3319b6807ba64a6d .
+
+_:b90df0aabe0b35179 <http://x/p> _:b94ab9da467ac7852 .
+
+_:b90ed80927a661e90 <http://x/p> _:be430fe767f52582e .
+
+_:b90ee5b113556b60f <http://x/p> _:b8af31f4a3f096538 .
+
+_:b91285efbf3ab165d <http://x/p> _:ba38a369c5c714f59 .
+
+_:b915ce2bd72432568 <http://x/p> _:bff17e4651b32199a .
+
+_:b917f60985e5ce8f9 <http://x/p> _:b3199f4f34e1533a1 .
+
+_:b91ff55ac0a227ad8 <http://x/p> _:bf82df5ce2e951093 .
+
+_:b92001cfc61097b81 <http://x/p> _:b2070c1f64e547587 .
+
+_:b922e1fc54d542275 <http://x/p> _:be2fbec5f6a4663a2 .
+
+_:b9231ad31a88ca104 <http://x/p> _:bde58c09fd720d4fe .
+
+_:b92b32ac15c913c4d <http://x/p> _:b24fa157f3f81803c .
+
+_:b92bff2446b7a0431 <http://x/p> _:b5f2ee2ab0862f226 .
+
+_:b92d21fad585a0930 <http://x/p> _:b6d46a33b65466463 .
+
+_:b92e8d3c17fde4511 <http://x/p> _:bdae1bcac92dc75d0 .
+
+_:b93123d9611c47e09 <http://x/p> _:b299ab015d2f9a728 .
+
+_:b93354e6c6355f3c2 <http://x/p> _:b52b8124790a0ac5f .
+
+_:b9347088a8829eefa <http://x/p> _:bb35249f9529d70c4 .
+
+_:b934e8e8a3d2c3dd1 <http://x/p> _:b51018283ed45b5a0 .
+
+_:b9353232f80367ee1 <http://x/p> _:b9d69ea0461b55962 .
+
+_:b9367ebe38c3f7110 <http://x/p> _:b8c7b579f25b51ff6 .
+
+_:b93d4d2474e272eda <http://x/p> _:b5f2ab1ab49294ede .
+
+_:b93dd00da196c6c81 <http://x/p> _:b0d59623945579d08 .
+
+_:b93f24e0350894110 <http://x/p> _:bc4e24c92d321f4e9 .
+
+_:b948f8360839a302a <http://x/p> _:ba8b9f53fa9aa76a8 .
+
+_:b94a9bef2032bd894 <http://x/p> _:bbdb20965629a116e .
+
+_:b94ab9da467ac7852 <http://x/p> _:b4349eb107db994ad .
+
+_:b94ad63a6d0dffe21 <http://x/p> _:b05733773ca3f8eb5 .
+
+_:b94bf3683fc8e8469 <http://x/p> _:bf3f7ea906862459d .
+
+_:b94c27f6f1f5b7aec <http://x/p> _:b31adcd2ca0d6b619 .
+
+_:b94ce2e3d2239ba2c <http://x/p> _:b21276a65303b0732 .
+
+_:b94f33eac2b0b37f1 <http://x/p> _:bb278c5d5f5b37e3b .
+
+_:b9539c7426c80f6cb <http://x/p> _:b36b34dd0cd495bb2 .
+
+_:b959391ea09960639 <http://x/p> _:be548c19b553c843e .
+
+_:b9596dc62d1a56908 <http://x/p> _:bb15ffe02ba3750a7 .
+
+_:b95e1f95400259208 <http://x/p> _:b88f3f82e07d7d0ba .
+
+_:b95e7542ec37fec0f <http://x/p> _:b01a1e3f4793927c2 .
+
+_:b95f72e7ff7872429 <http://x/p> _:b3c7d3a2b1f83bb7a .
+
+_:b96172544d2e05470 <http://x/p> _:baadf738a618168c1 .
+
+_:b962c0ad198907467 <http://x/p> _:ba6acc97a9fda4adc .
+
+_:b963226d5d4f2ee12 <http://x/p> _:bbfe99e00b30b08cb .
+
+_:b964d3fd50ddad558 <http://x/p> _:bd3b0306cb919b273 .
+
+_:b965d08dae94576a9 <http://x/p> _:bcc26cb4954446e1e .
+
+_:b965d0ea587c253ea <http://x/p> _:b8bbf1fd6d961eba0 .
+
+_:b965d1efbc9dec9a9 <http://x/p> _:b0b4760a51ad7b6c3 .
+
+_:b965dee627c0205f7 <http://x/p> _:b6d9e832a25a88ae2 .
+
+_:b96789c5fc72b60de <http://x/p> _:bbf0e00b31767bbc3 .
+
+_:b96c9c7fb36c7cc0c <http://x/p> _:b6dbfff56f57f4d1a .
+
+_:b96e8ab7c50c3bb18 <http://x/p> _:b01d3b7ad69c41651 .
+
+_:b96fd541bf222a945 <http://x/p> _:b09a319eadc867f23 .
+
+_:b970cbbbf86738eaf <http://x/p> _:b77d57da973b87469 .
+
+_:b973b95234df731e7 <http://x/p> _:be206b1ed35740f06 .
+
+_:b97723349b2037084 <http://x/p> _:bb26acb816d20e12f .
+
+_:b977af8a3c1d26e0f <http://x/p> _:b6cd40925902c5831 .
+
+_:b978effdeff1c5409 <http://x/p> _:b0dce38c7fa89f37d .
+
+_:b97e0cecbe6010f00 <http://x/p> _:b6230b1d061b14962 .
+
+_:b97f91b921e0e961d <http://x/p> _:ba7a81fbd35489c4d .
+
+_:b98019460f500607e <http://x/p> _:b33ff6453e5bc45c0 .
+
+_:b983cc44587bdafa2 <http://x/p> _:bd12b46a73a9b2193 .
+
+_:b98597dc78ad166d2 <http://x/p> _:bd15438e92a8fc257 .
+
+_:b989ce5018663d14e <http://x/p> _:b4dff5616675fd009 .
+
+_:b98a6b349dabc8fbb <http://x/p> _:b74121f491628b3b0 .
+
+_:b98b554905b7d9aaa <http://x/p> _:b24434dbeb8465637 .
+
+_:b98f047a679affb08 <http://x/p> _:bf7d720eb6fb81b7d .
+
+_:b990a02e2fb85bfaf <http://x/p> _:bd468be945798b988 .
+
+_:b997a37ebacf17d63 <http://x/p> _:b832bb6f5b01dad37 .
+
+_:b99869cba504c943c <http://x/p> _:b0b6b440acbb3ab43 .
+
+_:b99a4c697fdac10fa <http://x/p> _:b3fcc163e4b37cec3 .
+
+_:b99b295cb48419398 <http://x/p> _:bce0877a0b1c619b3 .
+
+_:b99d3e96b5b2965c5 <http://x/p> _:b1ff7e903b72debe6 .
+
+_:b9a341d2d055fe908 <http://x/p> _:b608e48ca25b80dba .
+
+_:b9a6ae6642e5ff458 <http://x/p> _:b768d04e0875a6f8f .
+
+_:b9a953d1c76b383b2 <http://x/p> _:b9c0a75abf4049185 .
+
+_:b9a9b6762e57f1314 <http://x/p> _:bd409ed24291a47bb .
+
+_:b9aa7adf67239837f <http://x/p> _:b978effdeff1c5409 .
+
+_:b9ab45ccb11a7dc4b <http://x/p> _:b23aae29fd973f85b .
+
+_:b9b0071b16385672b <http://x/p> _:bdab86c1ba82da9db .
+
+_:b9b25648665a095d0 <http://x/p> _:b54e6881b2d6deb63 .
+
+_:b9b6dec380f77f582 <http://x/p> _:b363dc656cf23f8f8 .
+
+_:b9bb38b54a35cd353 <http://x/p> _:b4bb31a6956fde1e1 .
+
+_:b9bcd0f566537550f <http://x/p> _:b415f2ed16bf95446 .
+
+_:b9c0a75abf4049185 <http://x/p> _:bda7f146489fa8161 .
+
+_:b9c1200d5aeb52162 <http://x/p> _:baeffa03024bb2f21 .
+
+_:b9c3f4dbcf7f9580b <http://x/p> _:babcf3c3219aca122 .
+
+_:b9c4809fdecf98b15 <http://x/p> _:b7a0618056b2a7c52 .
+
+_:b9c72b10ef475edd0 <http://x/p> _:bb9459202a685b8fb .
+
+_:b9c89acbd51bd04ab <http://x/p> _:b6714ac72c8587763 .
+
+_:b9c8c2227b80920b6 <http://x/p> _:b806633265f69aac8 .
+
+_:b9cf806acc92e6f2d <http://x/p> _:b96172544d2e05470 .
+
+_:b9d349916a3b47388 <http://x/p> _:b321c11269d775253 .
+
+_:b9d3cc02b1d5e3f1b <http://x/p> _:b17cbc81001f8d1a7 .
+
+_:b9d69ea0461b55962 <http://x/p> _:bec0cf32144cdc911 .
+
+_:b9d9637817febf227 <http://x/p> _:bdf9190f187e3e7e9 .
+
+_:b9db3cabc32f9efa1 <http://x/p> _:bea7b8ff5c4fd8378 .
+
+_:b9dce766ee3cd6e08 <http://x/p> _:b77f8a38e280c0bde .
+
+_:b9de92caae1076472 <http://x/p> _:bffd1c9efffa5a1b8 .
+
+_:b9e039bdb8591c4a6 <http://x/p> _:b4544758518694fb2 .
+
+_:b9e0e780386d1eae8 <http://x/p> _:b744cddd1b951ea17 .
+
+_:b9e1202f546485911 <http://x/p> _:b60f4a99faa4c24fa .
+
+_:b9e2a2f77ca0665e0 <http://x/p> _:b85e3773122cc13f0 .
+
+_:b9e536f101ef50cbb <http://x/p> _:b612e61226994afbc .
+
+_:b9e5462f23ee25a1b <http://x/p> _:b89b2040b5a3b6775 .
+
+_:b9e56a31cba69cbca <http://x/p> _:bd54ce0c3d37380ec .
+
+_:b9e69280abbedf9dc <http://x/p> _:bd54017eb65e974b8 .
+
+_:b9ebf4597670bbbe4 <http://x/p> _:b6f4a52490ad9e70d .
+
+_:b9f5083d83c60cbdf <http://x/p> _:b67e21dcab6a43642 .
+
+_:b9f5b66e5e7e036e8 <http://x/p> _:bc032a40680132ace .
+
+_:b9f5d0f29373e7c94 <http://x/p> _:b49af93764caebe71 .
+
+_:b9f7b55577e23d196 <http://x/p> _:bba2921fb1f20dbc1 .
+
+_:b9f9ebee75eb528c4 <http://x/p> _:bde7104b5d983a857 .
+
+_:b9fbf81b7ac24eeb7 <http://x/p> _:b9c8c2227b80920b6 .
+
+_:b9fc806416b8b9ee2 <http://x/p> _:b5f4ad53435ac44cf .
+
+_:b9ff1abc5bf82a1c9 <http://x/p> _:bd7e85a4c8d65fc83 .
+
+_:ba00c07eff39fdae1 <http://x/p> _:bee4207dd2b84f489 .
+
+_:ba021d4928068fc66 <http://x/p> _:bc2cbea2d0515345d .
+
+_:ba027944a531ebd2f <http://x/p> _:bd506502391d008ce .
+
+_:ba03479da71b1c254 <http://x/p> _:b870ab801206dc3ee .
+
+_:ba034cc0537cc357d <http://x/p> _:b5d2bebcd5f6ff69e .
+
+_:ba047038f69927a68 <http://x/p> _:b2a9915b526147e80 .
+
+_:ba0566aea82358948 <http://x/p> _:bcbdf6b70cff8b78a .
+
+_:ba075494ffd700034 <http://x/p> _:b3b70e90ba858bbba .
+
+_:ba0af4928213c1ca1 <http://x/p> _:b27d3801c96d459be .
+
+_:ba0cf4872139a14f6 <http://x/p> _:b9f5b66e5e7e036e8 .
+
+_:ba0f02da079e28a80 <http://x/p> _:ba75309431cdf216f .
+
+_:ba153030edb1ff5ff <http://x/p> _:bf0d1e873351b4c1f .
+
+_:ba16c953e063bd12c <http://x/p> _:b12d095bd33c01773 .
+
+_:ba190bf2ec5aa5bc2 <http://x/p> _:b666103961b48f058 .
+
+_:ba197d5e9e50fae74 <http://x/p> _:bc1f4f1569cef19b1 .
+
+_:ba19cc25c85141b61 <http://x/p> _:bfcb40d2b7443cd99 .
+
+_:ba1a58c380abd1be3 <http://x/p> _:bbf39bf44fc7cc5a5 .
+
+_:ba1a7a02dabd84b13 <http://x/p> _:b8ac4d61cc12dce9c .
+
+_:ba1dc0c514dad27bc <http://x/p> _:bf290384fc154b112 .
+
+_:ba22bf1da1d815ed7 <http://x/p> _:bbe65fd2889d189fb .
+
+_:ba250e528cf6fe75a <http://x/p> _:b20e9cccc8123d502 .
+
+_:ba2803d17020a4dd4 <http://x/p> _:bbf6b0d49dc8cd4fa .
+
+_:ba2a862b03143ad89 <http://x/p> _:b4c93d61991f4144b .
+
+_:ba2b9df7c12919773 <http://x/p> _:b13f4918f16657b87 .
+
+_:ba2bab652a86e8cdb <http://x/p> _:baabd2833eeee71ab .
+
+_:ba3158664dc56d84e <http://x/p> _:b23b9d73bf125923b .
+
+_:ba3602ca3b74e93d6 <http://x/p> _:b6cf824f172dadc1c .
+
+_:ba38a369c5c714f59 <http://x/p> _:b265f654295173c8e .
+
+_:ba3bab6f47afd0dca <http://x/p> _:b7eba1ffa5a1f4f54 .
+
+_:ba3db043750223daa <http://x/p> _:b02780d2914ef7031 .
+
+_:ba3f37b6305debaa9 <http://x/p> _:b3685d5111ca3d427 .
+
+_:ba3ffde817a2cfe5e <http://x/p> _:b35803cb67748757b .
+
+_:ba429730b35cf7326 <http://x/p> _:b1975d88cfd511924 .
+
+_:ba435f19475ef9458 <http://x/p> _:b485aebe2e7933f0f .
+
+_:ba4762658815fc52b <http://x/p> _:b45d2b0d462de4ff1 .
+
+_:ba47a6a34c27d5ae2 <http://x/p> _:be8702d0eecd32e79 .
+
+_:ba4db6f7fa21401d0 <http://x/p> _:bdfcefe48f66fab80 .
+
+_:ba54c635cde7d8186 <http://x/p> _:b7b4a1dd788d8d2b6 .
+
+_:ba5518a3a1f8b5169 <http://x/p> _:b07db02be62fc77db .
+
+_:ba55ae273bf8067df <http://x/p> _:b26ed2951a83d33d1 .
+
+_:ba5bb06249fcca89e <http://x/p> _:ba8457304be7a6fdf .
+
+_:ba5f5414424d82832 <http://x/p> _:bd7d9f7af63ace61d .
+
+_:ba6149f622955934b <http://x/p> _:b341d33b85dcaf883 .
+
+_:ba617c512a0e0607c <http://x/p> _:b114aa55bf838435b .
+
+_:ba624d2e35cc69ae7 <http://x/p> _:b8aa0198e399ee02a .
+
+_:ba6549c12ff10f37b <http://x/p> _:b1fc027e5aded0a0d .
+
+_:ba678aaf81e455608 <http://x/p> _:b7e383bb5883c092b .
+
+_:ba6acc97a9fda4adc <http://x/p> _:b2b47c7ce96851050 .
+
+_:ba6badf915eae99a2 <http://x/p> _:bae7deb97428c078d .
+
+_:ba6c10ded5f971f24 <http://x/p> _:b36afc109a8d6e303 .
+
+_:ba719dff9c2c663c0 <http://x/p> _:bf42786fd88230fd2 .
+
+_:ba71c77ba95e15777 <http://x/p> _:bace18d3e897fe1cd .
+
+_:ba723d34284bd5d98 <http://x/p> _:b2a037bccc2a5a4ea .
+
+_:ba75309431cdf216f <http://x/p> _:bbb3f7476a47a7fe4 .
+
+_:ba78678fcea7b051f <http://x/p> _:b8469cef714cc852f .
+
+_:ba7a63015cf3f348b <http://x/p> _:b7246ef2883c7be80 .
+
+_:ba7a81fbd35489c4d <http://x/p> _:b47069b6e2ff30015 .
+
+_:ba7cee8026543371b <http://x/p> _:b3f4a1584ce916c5f .
+
+_:ba7fb52ab01154abe <http://x/p> _:bc91c7cd4fe75a0f3 .
+
+_:ba7fba33270085d75 <http://x/p> _:b31f56e56321aa188 .
+
+_:ba8007b529255ec62 <http://x/p> _:b103b777f9b43505d .
+
+_:ba8018d29e09351b8 <http://x/p> _:b55843bc45e97e865 .
+
+_:ba8457304be7a6fdf <http://x/p> _:b1c5ec591319fa979 .
+
+_:ba882e4558de226af <http://x/p> _:bc03ef07b3a5b1707 .
+
+_:ba8a65a4e2dcc0de3 <http://x/p> _:b5f57ea28ea4c5ec9 .
+
+_:ba8a887b73bf2e64c <http://x/p> _:b84055e35bc32be31 .
+
+_:ba8ac137cb443b9de <http://x/p> _:baa9f10c3b5518c9c .
+
+_:ba8b9f53fa9aa76a8 <http://x/p> _:b59d8ab24e3f4f244 .
+
+_:ba8c9ad8f7c4e6e4c <http://x/p> _:bdfd74cda138b0de6 .
+
+_:ba90a78805e160588 <http://x/p> _:bb96a326105548a97 .
+
+_:ba9138cf8d1fead4d <http://x/p> _:b20504c4ac8a4b342 .
+
+_:ba922d57b8a2f4ec7 <http://x/p> _:b799fb865c07c6055 .
+
+_:ba9a57b0dc86d12a5 <http://x/p> _:b75587dece9eca920 .
+
+_:baa75642c95121960 <http://x/p> _:bc17aefae455d0603 .
+
+_:baa9f10c3b5518c9c <http://x/p> _:ba03479da71b1c254 .
+
+_:baabd2833eeee71ab <http://x/p> _:b86e31db55bceba33 .
+
+_:baadf738a618168c1 <http://x/p> _:b258fef5dbf131154 .
+
+_:bab06d19b251b220d <http://x/p> _:bf02b01d9c553f9a8 .
+
+_:bab094291ef7f06e2 <http://x/p> _:b24f295ffe5de8970 .
+
+_:bab153ca86a89cca5 <http://x/p> _:b818a7b58597b4f97 .
+
+_:bab4c789187407445 <http://x/p> _:ba9a57b0dc86d12a5 .
+
+_:bab4e846409d3e5ed <http://x/p> _:b82dcdf3b8216d68d .
+
+_:babc02ce7514eb19d <http://x/p> _:bf306fd542a3f0428 .
+
+_:babc25e16efdaf88a <http://x/p> _:be5d42fb4bd7a1e5d .
+
+_:babcf3c3219aca122 <http://x/p> _:b068e67df084eb4eb .
+
+_:babf4f9afd4a5e3be <http://x/p> _:be9a73d773f283be9 .
+
+_:bac238af57c0c95a8 <http://x/p> _:bb87eda2aa7d41fb8 .
+
+_:bac2a96fae43c29d9 <http://x/p> _:b80ac1d20f3f28736 .
+
+_:bac2ea1877024d1df <http://x/p> _:bf59f4ac017a3a93d .
+
+_:bac7d99dae93c09ea <http://x/p> _:beaacc5f154a0f818 .
+
+_:bac800dd1ee988a84 <http://x/p> _:b8d3b670a773a3142 .
+
+_:bac9fdb6d26ae2e4e <http://x/p> _:b4b5ad7a38a668db4 .
+
+_:baccd1a94ed7de74f <http://x/p> _:b8dd5495735630bf8 .
+
+_:baccfa693b2e512dd <http://x/p> _:b08627f26e428f615 .
+
+_:bace18d3e897fe1cd <http://x/p> _:b240142248a324804 .
+
+_:bacf6246e491d4bf2 <http://x/p> _:bd7e06cc21a1c6125 .
+
+_:bad13b27db2996d2d <http://x/p> _:b08b133604c198b21 .
+
+_:bad31c8670c162192 <http://x/p> _:b23fdb010c9bcd230 .
+
+_:bada0be95eb469272 <http://x/p> _:bbec7e5784040c970 .
+
+_:badac68d4094f1b6c <http://x/p> _:b997a37ebacf17d63 .
+
+_:badd3556ef7176811 <http://x/p> _:baeeb35739a493959 .
+
+_:badf8e772b1084f18 <http://x/p> _:b3b20124fc59416b4 .
+
+_:bae2035e4cd8fe2e6 <http://x/p> _:b9cf806acc92e6f2d .
+
+_:bae4524520edcc945 <http://x/p> _:b46e595c2e8dcdadd .
+
+_:bae5154736c32d35b <http://x/p> _:b6eef7a565405fff3 .
+
+_:bae56000b9d82c5a5 <http://x/p> _:bb548020adcdaac71 .
+
+_:bae7deb97428c078d <http://x/p> _:bda929020766fae18 .
+
+_:bae81f6e67644b549 <http://x/p> _:bdfc1729e064df19b .
+
+_:baea7e8cb27527a5a <http://x/p> _:bdec2ba6663feb44e .
+
+_:baeb4cc0fb84d81ca <http://x/p> _:be923bd969e703d2e .
+
+_:baec794f693710a16 <http://x/p> _:baea7e8cb27527a5a .
+
+_:baecce4895641b61d <http://x/p> _:b7da63ea24245f084 .
+
+_:baedf8a35a0f53500 <http://x/p> _:b89c31aca1c5d20b8 .
+
+_:baee9af133b2fca0f <http://x/p> _:bdedd9a8514b6a695 .
+
+_:baeeb35739a493959 <http://x/p> _:b61e9fadd4fac2cdf .
+
+_:baeffa03024bb2f21 <http://x/p> _:b5f008211709e7ec5 .
+
+_:baf0d4bd6f0aeb7b1 <http://x/p> _:b57cf0638a5c383a7 .
+
+_:baf651592e907e110 <http://x/p> _:b7bdbf6341a7c7b4f .
+
+_:baf6982fa013e4843 <http://x/p> _:bc756f9dbc1e6353d .
+
+_:baf888a77135248e0 <http://x/p> _:b4523d879fb3ec9a4 .
+
+_:bafa4d17225e29bc6 <http://x/p> _:bcc68bfe727d85335 .
+
+_:baff71345d4de20de <http://x/p> _:b7701356c4f2c80e6 .
+
+_:bb022d2273613d0f0 <http://x/p> _:bc7150ca49aac1eb6 .
+
+_:bb060c109bc22c643 <http://x/p> _:bf591aaee1a32ce6e .
+
+_:bb06c428949958835 <http://x/p> _:b1637dc2ea5380790 .
+
+_:bb0e73fb6e531be6f <http://x/p> _:bce7cd78154e9ea30 .
+
+_:bb14e6d51b5136909 <http://x/p> _:b5db5ce2e7824df57 .
+
+_:bb15df2ec3e8a1cc2 <http://x/p> _:b0eba6d79c89005ec .
+
+_:bb15ffe02ba3750a7 <http://x/p> _:b352afcdd86909e65 .
+
+_:bb19b8d54572169e1 <http://x/p> _:bf4241bfeb24bd8bb .
+
+_:bb1b333e0631e20fa <http://x/p> _:ba3158664dc56d84e .
+
+_:bb1c3a28a194f3737 <http://x/p> _:ba197d5e9e50fae74 .
+
+_:bb20939976d36d6b1 <http://x/p> _:b7d3b1153c27de60f .
+
+_:bb22a43ee1e43b0f5 <http://x/p> _:b5222515ffa6cf03b .
+
+_:bb255deb5aef39d94 <http://x/p> _:bde4016ad597a4859 .
+
+_:bb25f76d4968de6ca <http://x/p> _:b365dc0ec94ecb47a .
+
+_:bb26acb816d20e12f <http://x/p> _:b11b5e840d9be7e76 .
+
+_:bb26e7430388f8b39 <http://x/p> _:b7c762d19019a8a30 .
+
+_:bb278c5d5f5b37e3b <http://x/p> _:bb7704e525556ec4b .
+
+_:bb28234f55fe74ca5 <http://x/p> _:b087b0f2858bc2122 .
+
+_:bb28852b2f7eb5f8b <http://x/p> _:bb568efe95b6bbc87 .
+
+_:bb2afff2ecfdfd02f <http://x/p> _:b8bced7c146b9da35 .
+
+_:bb3008c544362bbbb <http://x/p> _:bda1e268b0a46d62b .
+
+_:bb31789517a164ab7 <http://x/p> _:b13620598200f694f .
+
+_:bb33fd8a6e920ff52 <http://x/p> _:ba19cc25c85141b61 .
+
+_:bb35249f9529d70c4 <http://x/p> _:b7389fe8142c8d3bd .
+
+_:bb3862b7b4f83ecc7 <http://x/p> _:b3c6fe16951da5d02 .
+
+_:bb39d6b0a111359a2 <http://x/p> _:b25690599f8793661 .
+
+_:bb3cfb21d27d94e0c <http://x/p> _:b674e9bf699320ea0 .
+
+_:bb4243da43a6f541c <http://x/p> _:bb78519410c45164a .
+
+_:bb43807cd208c0a3d <http://x/p> _:b731bc9c838f40f55 .
+
+_:bb446242b5dd7fdf1 <http://x/p> _:b093827a864f8370c .
+
+_:bb46f8dad80b22624 <http://x/p> _:be422fcf62fed1722 .
+
+_:bb4991aca865bb963 <http://x/p> _:b8cee0ab4f60abfd4 .
+
+_:bb4d49e8fc010414d <http://x/p> _:b1d84ca3dc8fffa9a .
+
+_:bb4faa093157f0f02 <http://x/p> _:bb8c632856ad5b8d0 .
+
+_:bb50debbe7d1d3487 <http://x/p> _:bc8bb6444d1df0215 .
+
+_:bb52fbf45b2764536 <http://x/p> _:b7db797f398474cdd .
+
+_:bb536eaa289d98b48 <http://x/p> _:b5a93ad62814c3878 .
+
+_:bb5474b8408ca7dd8 <http://x/p> _:b9bcd0f566537550f .
+
+_:bb548020adcdaac71 <http://x/p> _:b348bbaa3527b6499 .
+
+_:bb568efe95b6bbc87 <http://x/p> _:b34264b96038a44bc .
+
+_:bb59a7aa53d6ab387 <http://x/p> _:b68512d9174a533da .
+
+_:bb5e3e22b498667de <http://x/p> _:bdd9b6cb59238ae31 .
+
+_:bb5ee9b3958dd2fbc <http://x/p> _:bdc3fcafc22842315 .
+
+_:bb6055e4372d889b4 <http://x/p> _:beba15425fe54442a .
+
+_:bb608e7027557cddc <http://x/p> _:b846b938af8c632aa .
+
+_:bb6117da57957d882 <http://x/p> _:b5d216af0b780c58c .
+
+_:bb64d3940929262cc <http://x/p> _:b58a85b10e09dc6cc .
+
+_:bb6544f6ab9a16100 <http://x/p> _:b70200c949f3c0a7d .
+
+_:bb697f8aa5ad17f23 <http://x/p> _:bff4dfb2d816feca8 .
+
+_:bb69fd343a0aa2898 <http://x/p> _:bff1c28907c201404 .
+
+_:bb6bb56ba79807db3 <http://x/p> _:bebd5f88d987f6543 .
+
+_:bb6cf4490a07a43a4 <http://x/p> _:b8db0f0b98a3f01c8 .
+
+_:bb6d30cc0d7f0ae4b <http://x/p> _:b963226d5d4f2ee12 .
+
+_:bb739e022582ebaf2 <http://x/p> _:b07ad77fd6985601a .
+
+_:bb748da3baa4d9eaf <http://x/p> _:b39503f530c7f51a4 .
+
+_:bb7704e525556ec4b <http://x/p> _:b9e56a31cba69cbca .
+
+_:bb78519410c45164a <http://x/p> _:b8b120172ad12698c .
+
+_:bb7b7806885a6d3fe <http://x/p> _:bc07f18e133d1849c .
+
+_:bb7cd3635869aecfd <http://x/p> _:bc2a5e8b432299532 .
+
+_:bb7f08d6b80fcaff7 <http://x/p> _:bdb5fcd4f20a3d8ef .
+
+_:bb7f2007db4244989 <http://x/p> _:b61d8cadca0e5a828 .
+
+_:bb84b824f6b9a17bc <http://x/p> _:bd5ea49eff6833dab .
+
+_:bb86b1e08cd5dd25e <http://x/p> _:b5dc5cf515f8ac1d3 .
+
+_:bb87eda2aa7d41fb8 <http://x/p> _:bbb2b22223903f618 .
+
+_:bb891b6719ee3a4c9 <http://x/p> _:bfdae0349dbcf4b34 .
+
+_:bb89f52f128ea7197 <http://x/p> _:ba5518a3a1f8b5169 .
+
+_:bb8b7ddb7dd887885 <http://x/p> _:bfe69f68730f574da .
+
+_:bb8c632856ad5b8d0 <http://x/p> _:bfcbd85c574b16cfe .
+
+_:bb8f0f461dcf373e2 <http://x/p> _:beb92ef396e0d915b .
+
+_:bb9268e4f3bd460b1 <http://x/p> _:b9e0e780386d1eae8 .
+
+_:bb93355e80bc43a3e <http://x/p> _:b8221b8ad95678ea9 .
+
+_:bb9459202a685b8fb <http://x/p> _:b0dfd4861704d57b9 .
+
+_:bb94ec9d303473541 <http://x/p> _:b5691c9d5b3f621ef .
+
+_:bb96a326105548a97 <http://x/p> _:b7e0e2cd958c5c3b1 .
+
+_:bb971a93406f6e161 <http://x/p> _:b7e07a2a2ab48328b .
+
+_:bb9f2778d541741a9 <http://x/p> _:bb608e7027557cddc .
+
+_:bba03079a9dbaf3e7 <http://x/p> _:bd94623a5c560b5a4 .
+
+_:bba2901e0e67f42dc <http://x/p> _:bf963b49c52bfb9a5 .
+
+_:bba2921fb1f20dbc1 <http://x/p> _:bbde17d8c7faaef96 .
+
+_:bba62e6bb773edb70 <http://x/p> _:bf0cccc2d0baa8868 .
+
+_:bbab771977bc60313 <http://x/p> _:b7c78ed70c1ca8622 .
+
+_:bbb2b22223903f618 <http://x/p> _:b5539994d256dee57 .
+
+_:bbb3f7476a47a7fe4 <http://x/p> _:be081c4525125eb8d .
+
+_:bbb526ad889865373 <http://x/p> _:be6c6a826632ccb3c .
+
+_:bbba69a705a34c091 <http://x/p> _:b0d249c3172078958 .
+
+_:bbbb16d0d4c271735 <http://x/p> _:ba719dff9c2c663c0 .
+
+_:bbbb6a7d437792d1e <http://x/p> _:be470af47ab31071e .
+
+_:bbc08c61d378226f9 <http://x/p> _:badf8e772b1084f18 .
+
+_:bbc0b47f51a4136d3 <http://x/p> _:b724f3cbdc94f5c07 .
+
+_:bbc5e75c992f5cf45 <http://x/p> _:b1091d4ac58207bac .
+
+_:bbc6b14c987252873 <http://x/p> _:bd6231bfb645cfcc3 .
+
+_:bbc96024ad6cc5eb0 <http://x/p> _:ba9138cf8d1fead4d .
+
+_:bbd1370c0da2ac2b8 <http://x/p> _:b5f2dc5e1a4eb0d90 .
+
+_:bbd7546c3af55b61e <http://x/p> _:b5b93a9f1ed6f15cc .
+
+_:bbd7640475da6c2eb <http://x/p> _:b89a60aa8323733e7 .
+
+_:bbd8acc85a45f7602 <http://x/p> _:b7989fb2331ecaaf2 .
+
+_:bbd9e12dee25ca0a4 <http://x/p> _:bb28234f55fe74ca5 .
+
+_:bbdb20965629a116e <http://x/p> _:b94bf3683fc8e8469 .
+
+_:bbdbb66361023e624 <http://x/p> _:b15fced8a8925c745 .
+
+_:bbdc0296fb5acf31b <http://x/p> _:bee14d02bbfde670f .
+
+_:bbdd8bae429856cce <http://x/p> _:bf09377e93a1b54aa .
+
+_:bbddbb7480652b155 <http://x/p> _:ba8a887b73bf2e64c .
+
+_:bbde17d8c7faaef96 <http://x/p> _:b60ce409bf7f17307 .
+
+_:bbdedd56ec3354aac <http://x/p> _:bf0b42e0ad762c518 .
+
+_:bbe3082e777797dd2 <http://x/p> _:bc2851fa335d9f423 .
+
+_:bbe4e17210047026e <http://x/p> _:b92b32ac15c913c4d .
+
+_:bbe60a340ff6dc747 <http://x/p> _:b76f185d928bee1f3 .
+
+_:bbe65fd2889d189fb <http://x/p> _:babc25e16efdaf88a .
+
+_:bbe9116ebacc93e3b <http://x/p> _:bbdedd56ec3354aac .
+
+_:bbeb8b056307bb269 <http://x/p> _:b05bba4562b6597b5 .
+
+_:bbebfbcf9cf134f03 <http://x/p> _:b12aa696b5b41b911 .
+
+_:bbec7e5784040c970 <http://x/p> _:b22f5491738771df5 .
+
+_:bbee0f66587b06dc4 <http://x/p> _:bf968396b1acc8673 .
+
+_:bbf0e00b31767bbc3 <http://x/p> _:b35dac51192d276dc .
+
+_:bbf3608fca95d2b60 <http://x/p> _:bfb3565cb2138dcb9 .
+
+_:bbf39bf44fc7cc5a5 <http://x/p> _:bbddbb7480652b155 .
+
+_:bbf50f8785d9b35da <http://x/p> _:bfa87ae64f1cc1c7d .
+
+_:bbf55773a611ef955 <http://x/p> _:bce41befc1a7b3208 .
+
+_:bbf660d8d50caedbe <http://x/p> _:b8fa9066c8e229322 .
+
+_:bbf6b0d49dc8cd4fa <http://x/p> _:b96c9c7fb36c7cc0c .
+
+_:bbfe99e00b30b08cb <http://x/p> _:bc1bc62675cca8bc6 .
+
+_:bc01f4f4e5ca25092 <http://x/p> _:b81dc2dcc0029bbb5 .
+
+_:bc032a40680132ace <http://x/p> _:b66530dc81e5c6302 .
+
+_:bc03ef07b3a5b1707 <http://x/p> _:bc01f4f4e5ca25092 .
+
+_:bc067c72b22447fdd <http://x/p> _:bbf50f8785d9b35da .
+
+_:bc07f18e133d1849c <http://x/p> _:b80dc12658439b9f4 .
+
+_:bc09a96f9d809e022 <http://x/p> _:b6a074b2cd7f42f8e .
+
+_:bc0a49c1a70240170 <http://x/p> _:b87b598bb56a469c4 .
+
+_:bc0b84bead3b0283d <http://x/p> _:bf9dd7d05883acacd .
+
+_:bc0ca5afd4394bc60 <http://x/p> _:be73bf1ba0164cb3f .
+
+_:bc0d56d070cf7976a <http://x/p> _:bddb9566aeca2c640 .
+
+_:bc0e3569a375a532f <http://x/p> _:b19020cad8f5ced7e .
+
+_:bc0e37d5395fd42ea <http://x/p> _:b15c1187bec38caab .
+
+_:bc13009853fe30582 <http://x/p> _:b5b21504936b5f618 .
+
+_:bc16ffd8896f5c53d <http://x/p> _:baccfa693b2e512dd .
+
+_:bc1790e5af3cc23db <http://x/p> _:b693a6f56cb948555 .
+
+_:bc17aefae455d0603 <http://x/p> _:b2fab9fc5467e9b64 .
+
+_:bc184a84870921118 <http://x/p> _:bbc96024ad6cc5eb0 .
+
+_:bc1907979180c3ab7 <http://x/p> _:b2845058c7b50eb0b .
+
+_:bc19fe439ffb5cf1f <http://x/p> _:b82d8032fc7618d63 .
+
+_:bc1b6123ee4838c50 <http://x/p> _:bd1725a8ffacd2628 .
+
+_:bc1bc62675cca8bc6 <http://x/p> _:be02135b8a175f9d7 .
+
+_:bc1f4f1569cef19b1 <http://x/p> _:b2c03d38f5071e66d .
+
+_:bc225a786673882f1 <http://x/p> _:b1b427e5fee855e7d .
+
+_:bc22f1bdd0c1e3fb4 <http://x/p> _:b8ea09c47c166f34d .
+
+_:bc27616cd878ae61b <http://x/p> _:be077941f5a53c329 .
+
+_:bc27c5cad272ed47e <http://x/p> _:b114d74209b1b5d4c .
+
+_:bc2851fa335d9f423 <http://x/p> _:bb536eaa289d98b48 .
+
+_:bc2a5e8b432299532 <http://x/p> _:b298a2a32ce255389 .
+
+_:bc2b82880e37be3b6 <http://x/p> _:b7194ec0a07458454 .
+
+_:bc2c58d431ae27070 <http://x/p> _:b65617714f53bc247 .
+
+_:bc2cbea2d0515345d <http://x/p> _:b3781c2345de04e6d .
+
+_:bc30dc70f81c0739e <http://x/p> _:bb6117da57957d882 .
+
+_:bc3125b8d5eb0a541 <http://x/p> _:bbf660d8d50caedbe .
+
+_:bc316fc171618f1b3 <http://x/p> _:b788f9ff02e9a2699 .
+
+_:bc31d78317f9a5716 <http://x/p> _:b4e2323220b41b148 .
+
+_:bc330e747a70d47c0 <http://x/p> _:bf4a9ee4a7987359f .
+
+_:bc35b4d947b5271de <http://x/p> _:bedb20adf1983f42f .
+
+_:bc365b60ac00c77a5 <http://x/p> _:b1bbfe8af315aaab0 .
+
+_:bc3b03cce61cf0e15 <http://x/p> _:b25d44e6862bf3f89 .
+
+_:bc3cb1decbec9619e <http://x/p> _:b8738496a76279835 .
+
+_:bc45ae85ae731d007 <http://x/p> _:b1aca6f4fb205003c .
+
+_:bc461d39c673c5852 <http://x/p> _:bb3862b7b4f83ecc7 .
+
+_:bc475f2d02ec2a7cb <http://x/p> _:b471ac4670a8358b9 .
+
+_:bc49220ee9aac6df7 <http://x/p> _:bbd1370c0da2ac2b8 .
+
+_:bc4b17c20d796af40 <http://x/p> _:b964d3fd50ddad558 .
+
+_:bc4b36137ba84b65a <http://x/p> _:b7142dc0227f1cf73 .
+
+_:bc4c56d83c9dec62a <http://x/p> _:b74bc6893de3d9bc5 .
+
+_:bc4cb790b30e87a62 <http://x/p> _:b489d400e26908a65 .
+
+_:bc4e24c92d321f4e9 <http://x/p> _:b2311a9fa4ea11681 .
+
+_:bc502a77e178837f6 <http://x/p> _:bfd2a287482167c7c .
+
+_:bc577ebbce418cd41 <http://x/p> _:bda7e8f9d9c7ae9f9 .
+
+_:bc5960464f722a3ca <http://x/p> _:b97723349b2037084 .
+
+_:bc5a96cd63b8aac39 <http://x/p> _:b73c175910009fe55 .
+
+_:bc5f34c6b40617ccb <http://x/p> _:bab4e846409d3e5ed .
+
+_:bc61fda2d1e751e13 <http://x/p> _:bde2b748a37061d13 .
+
+_:bc633357b3d084560 <http://x/p> _:b4e814b78ca472ba5 .
+
+_:bc639f3866279036f <http://x/p> _:baeb4cc0fb84d81ca .
+
+_:bc6555ba59158be58 <http://x/p> _:b651c5dcdf023cea4 .
+
+_:bc65eead48bfbf9df <http://x/p> _:b7b0a8b88c0dab53f .
+
+_:bc69c412d7a0e01cd <http://x/p> _:b10dacd2b94e11d37 .
+
+_:bc6d6e6eba941b005 <http://x/p> _:b915ce2bd72432568 .
+
+_:bc6dd93f02d0eeabe <http://x/p> _:b84124c0e166bad9d .
+
+_:bc7150ca49aac1eb6 <http://x/p> _:b8c3926533c1ada27 .
+
+_:bc720a9819afbe1e8 <http://x/p> _:b93f24e0350894110 .
+
+_:bc7464480cf438d86 <http://x/p> _:b132ce025488df3de .
+
+_:bc756f9dbc1e6353d <http://x/p> _:bbee0f66587b06dc4 .
+
+_:bc75b8a9c01c2e561 <http://x/p> _:b1b4e270f5ab0ec6e .
+
+_:bc788c85277a85665 <http://x/p> _:b2c3d1015cb6d1b73 .
+
+_:bc7abf67e7b41f8b5 <http://x/p> _:b9e536f101ef50cbb .
+
+_:bc7cec057e6acb3a2 <http://x/p> _:b1765fa24dd3cf118 .
+
+_:bc83beed2ef2baa34 <http://x/p> _:b09d8709e3470e974 .
+
+_:bc8aeee596a11647e <http://x/p> _:b8392d5024d0ebe81 .
+
+_:bc8af44eac3b0a8fa <http://x/p> _:b8b3d86a48fb53900 .
+
+_:bc8bb6444d1df0215 <http://x/p> _:be4169ba33c9bd4d2 .
+
+_:bc8dcc772cbf81178 <http://x/p> _:bd7833373f59a7d6b .
+
+_:bc8e0144d6c24bed4 <http://x/p> _:b2388b07bdcaf16a3 .
+
+_:bc8e294148c146d82 <http://x/p> _:bedb11e75eeb6e811 .
+
+_:bc8e7ccb704763a14 <http://x/p> _:b87e31bc073a765aa .
+
+_:bc915263f831ffdb1 <http://x/p> _:b6b11aeccbaa40d39 .
+
+_:bc91c7cd4fe75a0f3 <http://x/p> _:bebc130270e88ad00 .
+
+_:bc928221b5979ec0f <http://x/p> _:b0177a8d4f88bf1c2 .
+
+_:bc9444f58ba6663ff <http://x/p> _:b02e1b5b4f465bf4a .
+
+_:bc97cdbf2a2f4a203 <http://x/p> _:b1a8016f11be96b96 .
+
+_:bc99dc645d7c650d6 <http://x/p> _:b29232864a9e47bb8 .
+
+_:bc9a1fa40cc321315 <http://x/p> _:baf888a77135248e0 .
+
+_:bc9b1e45d9470a8be <http://x/p> _:ba0cf4872139a14f6 .
+
+_:bc9cf5a21bea44b25 <http://x/p> _:b395d1f1b3c9a3db6 .
+
+_:bca0fe33461f86997 <http://x/p> _:bc2b82880e37be3b6 .
+
+_:bca14460027a2270e <http://x/p> _:bfd56346c47b7d8e1 .
+
+_:bca319a04bc194b3a <http://x/p> _:b702b58d7101096bb .
+
+_:bca49205104ac59c4 <http://x/p> _:b1c5a08017db5e812 .
+
+_:bca74d92d91bf1080 <http://x/p> _:b3222ec84ca8d536e .
+
+_:bcaa0bf6b89ba9a01 <http://x/p> _:b7631389aaba454d0 .
+
+_:bcb046d14c93692e1 <http://x/p> _:b92d21fad585a0930 .
+
+_:bcb16aaba02a627b1 <http://x/p> _:bf1d504fb0b145d78 .
+
+_:bcb32f0176fd2a9c2 <http://x/p> _:b32cd0e9e1b8cab54 .
+
+_:bcb4ab45d1d80d64a <http://x/p> _:b16dab73489671829 .
+
+_:bcb7cc2f92a83dbf7 <http://x/p> _:bbd8acc85a45f7602 .
+
+_:bcb957660429aa728 <http://x/p> _:b16873a1a96b485ca .
+
+_:bcbb81cfe3ed216d8 <http://x/p> _:bde8f18a411a831e7 .
+
+_:bcbdf6b70cff8b78a <http://x/p> _:bc0ca5afd4394bc60 .
+
+_:bcbf06c91328f2813 <http://x/p> _:b3ae4575f881ba969 .
+
+_:bcc06e7ff900a4662 <http://x/p> _:b6e8a8f8903cada86 .
+
+_:bcc26cb4954446e1e <http://x/p> _:b69cf3e9089ae9d68 .
+
+_:bcc3acc3445745f88 <http://x/p> _:bc09a96f9d809e022 .
+
+_:bcc414948b69a6f27 <http://x/p> _:b44b0364bbc904156 .
+
+_:bcc4ade9bab5a4648 <http://x/p> _:ba5bb06249fcca89e .
+
+_:bcc68bfe727d85335 <http://x/p> _:b4fe717259bb99ae1 .
+
+_:bcc82f01916906e35 <http://x/p> _:b481162625a2f9dcd .
+
+_:bccaaf636d2a14a6c <http://x/p> _:b3e24e6bdb84fe50b .
+
+_:bccc514f7388772ff <http://x/p> _:b98f047a679affb08 .
+
+_:bcd02f11248c6d2ff <http://x/p> _:b8196ff6b8e58f910 .
+
+_:bcd313e7070d3fd90 <http://x/p> _:b34dd6a739720bd1c .
+
+_:bcd380ce566d797c0 <http://x/p> _:bc30dc70f81c0739e .
+
+_:bcd5dbe1d398ef802 <http://x/p> _:b9231ad31a88ca104 .
+
+_:bcd7bb1a5da9d7575 <http://x/p> _:b7727b6dce50ed0d4 .
+
+_:bcdac93d1d7ea7ed5 <http://x/p> _:bda00bfc68b6de73c .
+
+_:bcdb90130ce306e8d <http://x/p> _:be4ebfede675a521d .
+
+_:bcdce70d3c62e54d5 <http://x/p> _:b5710ae3b26eee614 .
+
+_:bcdd754377ea6f37c <http://x/p> _:bc316fc171618f1b3 .
+
+_:bce0877a0b1c619b3 <http://x/p> _:b83b78c9fd7450197 .
+
+_:bce41befc1a7b3208 <http://x/p> _:b2ec2afb433341a34 .
+
+_:bce770e2ce7243140 <http://x/p> _:b3fbb65219b410139 .
+
+_:bce7cd78154e9ea30 <http://x/p> _:b0d3e98dc24a303c2 .
+
+_:bce84fea20ca59f19 <http://x/p> _:ba6549c12ff10f37b .
+
+_:bceae68ebd9786af0 <http://x/p> _:bb6cf4490a07a43a4 .
+
+_:bcf03c79e242e8f6b <http://x/p> _:b83f93d6160bf3329 .
+
+_:bcf162eef4b8cd38e <http://x/p> _:bf1fea1b4fad054d9 .
+
+_:bcf31486e564e9b0c <http://x/p> _:ba54c635cde7d8186 .
+
+_:bcf3728a03de87882 <http://x/p> _:bc5f34c6b40617ccb .
+
+_:bcf7b1191cfe5a129 <http://x/p> _:b52e8374598d889b0 .
+
+_:bcf7fac550cc97c44 <http://x/p> _:b5cf2b181ae0e489d .
+
+_:bcf91e849031e091a <http://x/p> _:bc4b36137ba84b65a .
+
+_:bcfa3567cca9097db <http://x/p> _:bad13b27db2996d2d .
+
+_:bcfb64c1d4c90a8db <http://x/p> _:b8c4381318a709800 .
+
+_:bd015be01c6715152 <http://x/p> _:b5f76164171e15a1a .
+
+_:bd049260ef8541994 <http://x/p> _:b6ccd61b936d2ad82 .
+
+_:bd055cd2dc21107c6 <http://x/p> _:b5e05de39b67c8f2a .
+
+_:bd08ffe1a911ee0ea <http://x/p> _:bececec222eb26e2d .
+
+_:bd093c97db7b7e4d5 <http://x/p> _:b90ee5b113556b60f .
+
+_:bd09423ead82226f6 <http://x/p> _:b5c8ebbdde2f78301 .
+
+_:bd0964b725b389005 <http://x/p> _:bf472fcd4ba6446e3 .
+
+_:bd0a05f182ae5fac8 <http://x/p> _:b98597dc78ad166d2 .
+
+_:bd100fc601cd49eff <http://x/p> _:b1194d7d9f73be5cc .
+
+_:bd1243fad66db7b4a <http://x/p> _:b02235b1938a908f3 .
+
+_:bd12b46a73a9b2193 <http://x/p> _:bbe3082e777797dd2 .
+
+_:bd14a8105adecf49e <http://x/p> _:b68e1fc78a84b85e8 .
+
+_:bd15438e92a8fc257 <http://x/p> _:be10520a4ae173740 .
+
+_:bd1725a8ffacd2628 <http://x/p> _:b85b02c1297c1acb2 .
+
+_:bd19ba09cb75d7878 <http://x/p> _:b9d349916a3b47388 .
+
+_:bd1a327eeaffdc5e9 <http://x/p> _:b2c3c90e2a823d1a7 .
+
+_:bd1bf0dffa9f05ab4 <http://x/p> _:b0975509ae1b2b7ad .
+
+_:bd1cec2dd867c55b1 <http://x/p> _:bda79221977354d7b .
+
+_:bd1d7c38ac2cd12f9 <http://x/p> _:b2fa38a8391c477fe .
+
+_:bd262326f139f2079 <http://x/p> _:b0d5bb40afb0413ab .
+
+_:bd27bf65262cb9ab6 <http://x/p> _:b62436f3b2c19bfad .
+
+_:bd2ce1c849db53609 <http://x/p> _:b5749b2e5c35ba2eb .
+
+_:bd2d6d676e4e74bff <http://x/p> _:b1b87120633e49428 .
+
+_:bd2e52fc21271df96 <http://x/p> _:b189c09cfec36b63a .
+
+_:bd35838982aeb3c31 <http://x/p> _:ba075494ffd700034 .
+
+_:bd368364facc379c9 <http://x/p> _:b989ce5018663d14e .
+
+_:bd376c0c58f8eec6f <http://x/p> _:b1b9941274f0eb499 .
+
+_:bd37a26d8750a5432 <http://x/p> _:b2052eb43b7c0b65d .
+
+_:bd38c7f357a39edfa <http://x/p> _:b00a569eb0362f607 .
+
+_:bd3b0306cb919b273 <http://x/p> _:b3ce315ea61412c56 .
+
+_:bd3ca238452856f6d <http://x/p> _:bbf55773a611ef955 .
+
+_:bd3d7cbff6e9d034d <http://x/p> _:b5df1e7509042e5dd .
+
+_:bd409ed24291a47bb <http://x/p> _:b8908074cc7c3cac6 .
+
+_:bd42cb3446cb96d64 <http://x/p> _:b6bbb4e0cc16f936b .
+
+_:bd430b305b31cc057 <http://x/p> _:b7afc006bc304dc9e .
+
+_:bd468be945798b988 <http://x/p> _:ba617c512a0e0607c .
+
+_:bd470e1aa2ee389c6 <http://x/p> _:bf5437ff01fe6dc43 .
+
+_:bd4af4e70948681c8 <http://x/p> _:b5b0999e762cd746b .
+
+_:bd4f690b392a346ff <http://x/p> _:b6255298225336174 .
+
+_:bd501b2ee99e587bc <http://x/p> _:b61131d18f8a9248f .
+
+_:bd506502391d008ce <http://x/p> _:b7a0cdd81382d9ad4 .
+
+_:bd5306ad0ec302f4f <http://x/p> _:b4d5228872bf4d7ad .
+
+_:bd54017eb65e974b8 <http://x/p> _:b7e398cce48dd3934 .
+
+_:bd54ce0c3d37380ec <http://x/p> _:be6ab2d66325e4c7b .
+
+_:bd55a059de29d5eb0 <http://x/p> _:b93d4d2474e272eda .
+
+_:bd5ad7e7bc4fa133b <http://x/p> _:b425a7e79c44129b9 .
+
+_:bd5b373d94b7c96d6 <http://x/p> _:bd3ca238452856f6d .
+
+_:bd5b9aab2e6a98eeb <http://x/p> _:b3bd0af1039a66d3f .
+
+_:bd5ea49eff6833dab <http://x/p> _:b4bd7c1bf8d063497 .
+
+_:bd6231bfb645cfcc3 <http://x/p> _:b8d6167cae766cbfb .
+
+_:bd645d98940fdd585 <http://x/p> _:b1a6467ab3c7aeabc .
+
+_:bd659697fbd3cff3c <http://x/p> _:b1a9bea177bb4ad43 .
+
+_:bd65f1f7c8005435a <http://x/p> _:bed6c4f9c546c3c80 .
+
+_:bd6aa87dce54d9104 <http://x/p> _:bd470e1aa2ee389c6 .
+
+_:bd739ef922855737d <http://x/p> _:b4246c52ed9abd71e .
+
+_:bd756acded56e90f9 <http://x/p> _:b8a392e203dd54d56 .
+
+_:bd7833373f59a7d6b <http://x/p> _:b90df0aabe0b35179 .
+
+_:bd7d9f7af63ace61d <http://x/p> _:b632e59296adb3bbc .
+
+_:bd7e06cc21a1c6125 <http://x/p> _:beb1a3d3c60f76d52 .
+
+_:bd7e85a4c8d65fc83 <http://x/p> _:b464379090e9ac141 .
+
+_:bd81599e7d414cb33 <http://x/p> _:bcf91e849031e091a .
+
+_:bd8272d1392af98d7 <http://x/p> _:b067e8b6e3676e61c .
+
+_:bd830579e6b7ec74c <http://x/p> _:b9e69280abbedf9dc .
+
+_:bd86c33c829510eb8 <http://x/p> _:bc475f2d02ec2a7cb .
+
+_:bd87617ce63d56f80 <http://x/p> _:bca49205104ac59c4 .
+
+_:bd87a1ce3c99ec34b <http://x/p> _:b698bb73eba884e29 .
+
+_:bd89c5359cf91f75f <http://x/p> _:b2dd6e54e7c10ef67 .
+
+_:bd89e327212d28368 <http://x/p> _:b99a4c697fdac10fa .
+
+_:bd8a31a41880b1224 <http://x/p> _:b6daf9045bcb84c12 .
+
+_:bd8c3f73ac005e5c0 <http://x/p> _:bd42cb3446cb96d64 .
+
+_:bd94623a5c560b5a4 <http://x/p> _:b602a814ec830d0ef .
+
+_:bd9abfbe57be74e8b <http://x/p> _:b28b21e495f15e866 .
+
+_:bd9ccfb5eaf6666c0 <http://x/p> _:bbd7546c3af55b61e .
+
+_:bd9d3b48afaad74c4 <http://x/p> _:b2d5c4668c7c4d844 .
+
+_:bda00bfc68b6de73c <http://x/p> _:bf167ac7ec2f38fc0 .
+
+_:bda1e268b0a46d62b <http://x/p> _:b69968a970b13d6a1 .
+
+_:bda79221977354d7b <http://x/p> _:bb25f76d4968de6ca .
+
+_:bda7e8f9d9c7ae9f9 <http://x/p> _:b6d867b36359947ec .
+
+_:bda7f146489fa8161 <http://x/p> _:bd35838982aeb3c31 .
+
+_:bda929020766fae18 <http://x/p> _:bc31d78317f9a5716 .
+
+_:bda94f106d119cd84 <http://x/p> _:ba6149f622955934b .
+
+_:bdab86c1ba82da9db <http://x/p> _:be97a83fcc9618da0 .
+
+_:bdac32c37859f7ebf <http://x/p> _:b231491c3fb70e9ef .
+
+_:bdace30df59f5b12b <http://x/p> _:b9e2a2f77ca0665e0 .
+
+_:bdae1bcac92dc75d0 <http://x/p> _:bbeb8b056307bb269 .
+
+_:bdb2114748edf38e3 <http://x/p> _:bc330e747a70d47c0 .
+
+_:bdb5fcd4f20a3d8ef <http://x/p> _:b67d186bd2ca5a1e5 .
+
+_:bdb6eafaf56476e76 <http://x/p> _:b58a3d8fea2438424 .
+
+_:bdba5bc897e074f62 <http://x/p> _:b4584f55006795848 .
+
+_:bdbc3b3253d704785 <http://x/p> _:bf49ebe11f4c2b0c0 .
+
+_:bdbc827f622a5f804 <http://x/p> _:b3333ea6b4d8d3d64 .
+
+_:bdc049af4006be802 <http://x/p> _:be04b0fed6a1ae6ca .
+
+_:bdc1a24bff7d6e8da <http://x/p> _:bef4a58f844558c07 .
+
+_:bdc3fcafc22842315 <http://x/p> _:bd739ef922855737d .
+
+_:bdcae52818bb5a946 <http://x/p> _:b59a453a7dd301613 .
+
+_:bdcb9093cf18a64a0 <http://x/p> _:b1c3cfec17e53ac4a .
+
+_:bdcd0176488d3d6de <http://x/p> _:becb65bdc6a99b30b .
+
+_:bdce413482faa57c8 <http://x/p> _:b4c9143bcbed5774f .
+
+_:bdd5125ad72b6c09c <http://x/p> _:b05261fbb81c4033f .
+
+_:bdd79d0bce92c31ff <http://x/p> _:bebe14f6f35d40b79 .
+
+_:bdd9b6cb59238ae31 <http://x/p> _:bd659697fbd3cff3c .
+
+_:bddb9566aeca2c640 <http://x/p> _:b5f7ab70896a14226 .
+
+_:bde2b748a37061d13 <http://x/p> _:b3f78cdf972d7007c .
+
+_:bde4016ad597a4859 <http://x/p> _:be0a37c7f25e711f6 .
+
+_:bde58c09fd720d4fe <http://x/p> _:b7c5c00f4b0074356 .
+
+_:bde7104b5d983a857 <http://x/p> _:ba723d34284bd5d98 .
+
+_:bde8f18a411a831e7 <http://x/p> _:b7434617958cf8eaa .
+
+_:bdec2ba6663feb44e <http://x/p> _:b742efd0dfc62f6e5 .
+
+_:bdedd9a8514b6a695 <http://x/p> _:b514816c7e68c6bf4 .
+
+_:bdf2726e0b805a0a3 <http://x/p> _:b2bab918375fa2826 .
+
+_:bdf2b6c963c6d3529 <http://x/p> _:baec794f693710a16 .
+
+_:bdf4120b915d4e234 <http://x/p> _:b5b195d5ca983f466 .
+
+_:bdf80bb9b566ef362 <http://x/p> _:b1bcc7407c48c108c .
+
+_:bdf9190f187e3e7e9 <http://x/p> _:b74ca5b53cf7a2733 .
+
+_:bdf92b2587cdd5196 <http://x/p> _:b3f4c470ee682f426 .
+
+_:bdfa9f78ec84c7371 <http://x/p> _:b8b014a72e397ba43 .
+
+_:bdfba8abdb96bae6d <http://x/p> _:b0f57180327e7a81b .
+
+_:bdfc1729e064df19b <http://x/p> _:bd262326f139f2079 .
+
+_:bdfcefe48f66fab80 <http://x/p> _:ba2b9df7c12919773 .
+
+_:bdfd74cda138b0de6 <http://x/p> _:bf893535fe58176b6 .
+
+_:bdfeaa401d22cac7d <http://x/p> _:b3f666d12e90f4eec .
+
+_:be00dd5dd6d1f214d <http://x/p> _:b08daa7b8bc412b8a .
+
+_:be02135b8a175f9d7 <http://x/p> _:b5aecd34a9af489a3 .
+
+_:be03f432e73aadd90 <http://x/p> _:bd5ad7e7bc4fa133b .
+
+_:be04158bf11ee6485 <http://x/p> _:b3a0fa3f6b81081b2 .
+
+_:be04b0fed6a1ae6ca <http://x/p> _:bdb6eafaf56476e76 .
+
+_:be05f0cb769dd86cc <http://x/p> _:bf20920e7923bd4a0 .
+
+_:be06e3b7eb0c7be73 <http://x/p> _:b3718d5d8a56a6fcf .
+
+_:be077941f5a53c329 <http://x/p> _:b723e29a2c83295dd .
+
+_:be07dd279de55ba8f <http://x/p> _:bb3008c544362bbbb .
+
+_:be081c4525125eb8d <http://x/p> _:b19bf458e09a1295c .
+
+_:be08dc3129a758eb2 <http://x/p> _:bc9444f58ba6663ff .
+
+_:be0a37c7f25e711f6 <http://x/p> _:b79bfd21982f70322 .
+
+_:be0f7c5119da53102 <http://x/p> _:b5a689415da457df2 .
+
+_:be10520a4ae173740 <http://x/p> _:b2a02fe58e5221195 .
+
+_:be12c85b8d5d42771 <http://x/p> _:b2b4ed92d3f283581 .
+
+_:be16c8dda0a939de1 <http://x/p> _:b1fb362ea46252c41 .
+
+_:be1979a1fec0d0d2e <http://x/p> _:b69a0959b7bbdff5b .
+
+_:be19cfb2be5620a16 <http://x/p> _:b12bfab8ccc154ad9 .
+
+_:be206b1ed35740f06 <http://x/p> _:b20a4c702ec531578 .
+
+_:be20af6b4165a5d70 <http://x/p> _:b5cef75a01d1c0787 .
+
+_:be21f23f38dfc1d58 <http://x/p> _:bb3cfb21d27d94e0c .
+
+_:be2594b1706d0b67a <http://x/p> _:b31d41e77a24f46ee .
+
+_:be295a35849b569bb <http://x/p> _:bcd02f11248c6d2ff .
+
+_:be2d6e706b12dbfa8 <http://x/p> _:bcc3acc3445745f88 .
+
+_:be2f920a1870c850d <http://x/p> _:bb446242b5dd7fdf1 .
+
+_:be2fbec5f6a4663a2 <http://x/p> _:bcdac93d1d7ea7ed5 .
+
+_:be31aec499e2ffff2 <http://x/p> _:b8bf1193c71171fe4 .
+
+_:be335a5ce9d68ff02 <http://x/p> _:b703f16fbd40173d9 .
+
+_:be35b057755103ae4 <http://x/p> _:b8c3f57236cabbddc .
+
+_:be3775bcb19ff2c9d <http://x/p> _:b23b8e07fcad62d3b .
+
+_:be38b7e6d465166b1 <http://x/p> _:b344af027b5754c14 .
+
+_:be3cb501efe3dec86 <http://x/p> _:b53e471b33be370bb .
+
+_:be3d47f8b624a28db <http://x/p> _:bb255deb5aef39d94 .
+
+_:be3d6d064c4799412 <http://x/p> _:be7beb692dcc15ca5 .
+
+_:be3feb265523db987 <http://x/p> _:bf32618880ec858c9 .
+
+_:be4169ba33c9bd4d2 <http://x/p> _:b9f5d0f29373e7c94 .
+
+_:be422fcf62fed1722 <http://x/p> _:b6215623cd27e5356 .
+
+_:be424eabd376b2796 <http://x/p> _:b14c673b8e9976f77 .
+
+_:be427a19889e5a62e <http://x/p> _:b289ce094090c4f72 .
+
+_:be430fe767f52582e <http://x/p> _:b418b7def32efa3b9 .
+
+_:be44930154bc4c5b4 <http://x/p> _:bf52a4bb63b530201 .
+
+_:be45b18fde42dcee2 <http://x/p> _:be05f0cb769dd86cc .
+
+_:be45cd12792230aed <http://x/p> _:be20af6b4165a5d70 .
+
+_:be470af47ab31071e <http://x/p> _:b69628901039d891b .
+
+_:be4947ca3dc4dc22e <http://x/p> _:be6749a66dd77ba84 .
+
+_:be4cb8c1998188a7b <http://x/p> _:b8115f11bec61f932 .
+
+_:be4dd482d18a55338 <http://x/p> _:b5db67849811d8328 .
+
+_:be4e6356be4d87e51 <http://x/p> _:ba250e528cf6fe75a .
+
+_:be4ebfede675a521d <http://x/p> _:bf96557784cc1094b .
+
+_:be548c19b553c843e <http://x/p> _:bc067c72b22447fdd .
+
+_:be5741081046e2e15 <http://x/p> _:b50134e4f31809ff5 .
+
+_:be57929a47c96658d <http://x/p> _:be06e3b7eb0c7be73 .
+
+_:be5ad8be01515919c <http://x/p> _:b9a6ae6642e5ff458 .
+
+_:be5ba0116b894ed2b <http://x/p> _:b064943cf2ef036d5 .
+
+_:be5c624e2f097110b <http://x/p> _:b5e481e07dd135263 .
+
+_:be5ccdd7d95557840 <http://x/p> _:bed9abe18050cfa7f .
+
+_:be5d42fb4bd7a1e5d <http://x/p> _:b25a5493a3e18dda4 .
+
+_:be5db44b7ed3da331 <http://x/p> _:b0e8164b783fba869 .
+
+_:be62a263841fda73a <http://x/p> _:b76403ce37369818b .
+
+_:be639e4218d1dbc02 <http://x/p> _:bf7ae8d402ca954c1 .
+
+_:be6749a66dd77ba84 <http://x/p> _:b7a7263e7a78204f2 .
+
+_:be6a2cc91c392c144 <http://x/p> _:b35ac63fc96857d43 .
+
+_:be6ab2d66325e4c7b <http://x/p> _:b527851cab7be1913 .
+
+_:be6b0911960fd6ef5 <http://x/p> _:b4a0505a1fb9e2133 .
+
+_:be6bc1e9adb766417 <http://x/p> _:b50f0bcfe919138d4 .
+
+_:be6c6a826632ccb3c <http://x/p> _:bca0fe33461f86997 .
+
+_:be6dd106a1399646a <http://x/p> _:bb15df2ec3e8a1cc2 .
+
+_:be73bf1ba0164cb3f <http://x/p> _:b7ce961044d783b5d .
+
+_:be741532bedd94fb4 <http://x/p> _:bee5a21af72e6bc90 .
+
+_:be7684d6910247eab <http://x/p> _:b6458526c75bea7ca .
+
+_:be7731f1aeb7e58bd <http://x/p> _:b6154b9d0e55c690e .
+
+_:be7adce46c4ccca03 <http://x/p> _:bc225a786673882f1 .
+
+_:be7beb692dcc15ca5 <http://x/p> _:b0ecda6532afe221b .
+
+_:be804ebf8849355aa <http://x/p> _:bc3125b8d5eb0a541 .
+
+_:be8412ce706aaf71c <http://x/p> _:b959391ea09960639 .
+
+_:be8702d0eecd32e79 <http://x/p> _:bfa790e02783cc0fc .
+
+_:be8c51c0723cb4210 <http://x/p> _:b8402c31bf5a014a0 .
+
+_:be8e2b0317a0843ca <http://x/p> _:b0cc3f24abbd2a46c .
+
+_:be8ed77f0056b408e <http://x/p> _:be08dc3129a758eb2 .
+
+_:be90af685deac6bf6 <http://x/p> _:b4cfdcbe671fe6191 .
+
+_:be9151d258fa45415 <http://x/p> _:b5be04e6cde9051da .
+
+_:be923bd969e703d2e <http://x/p> _:b72168f0781fde83e .
+
+_:be933811f1629a739 <http://x/p> _:b73f6eab7d31f25f0 .
+
+_:be937c2dd51be7889 <http://x/p> _:bfd55df636b1fa1dd .
+
+_:be9562dfcc2dc52c1 <http://x/p> _:b5daa97b2cfb76a12 .
+
+_:be9719e6756166a27 <http://x/p> _:bcb7cc2f92a83dbf7 .
+
+_:be97a83fcc9618da0 <http://x/p> _:bef6c93c368a09d4c .
+
+_:be97ec35655135de5 <http://x/p> _:b9367ebe38c3f7110 .
+
+_:be99a5203f3cd3421 <http://x/p> _:b038e6209394f20e3 .
+
+_:be9a73d773f283be9 <http://x/p> _:b98a6b349dabc8fbb .
+
+_:be9b8c3a5dbb231a1 <http://x/p> _:b0301e00c7e5b0778 .
+
+_:be9d9ac015e207a77 <http://x/p> _:bdcae52818bb5a946 .
+
+_:bea20901e9f76b076 <http://x/p> _:b606718503e6e478a .
+
+_:bea34ec1e689ef523 <http://x/p> _:bb8f0f461dcf373e2 .
+
+_:bea4618272f93b0f7 <http://x/p> _:be44930154bc4c5b4 .
+
+_:bea7b8ff5c4fd8378 <http://x/p> _:bb84b824f6b9a17bc .
+
+_:beaacc5f154a0f818 <http://x/p> _:bbbb6a7d437792d1e .
+
+_:beac6f33e500529b5 <http://x/p> _:b877c4c5dc100cf38 .
+
+_:bead2f9d1bcde19ea <http://x/p> _:b0c8e02e159dbcd29 .
+
+_:beb1a3d3c60f76d52 <http://x/p> _:b2a5e369a81cf537c .
+
+_:beb6a6cbd4fc26573 <http://x/p> _:b5adc72d2486c2eb5 .
+
+_:beb92ef396e0d915b <http://x/p> _:bc8dcc772cbf81178 .
+
+_:beba15425fe54442a <http://x/p> _:b50d0b54988ace2d4 .
+
+_:beba63f87263c8eb9 <http://x/p> _:b40228179fd447e39 .
+
+_:bebab42c0aeab65cf <http://x/p> _:b56ee00840cb0e80a .
+
+_:bebc130270e88ad00 <http://x/p> _:b11940ddafd4d9e20 .
+
+_:bebd5f88d987f6543 <http://x/p> _:bc0a49c1a70240170 .
+
+_:bebe14f6f35d40b79 <http://x/p> _:bca319a04bc194b3a .
+
+_:bebfa86de9a29e164 <http://x/p> _:bc97cdbf2a2f4a203 .
+
+_:bec0cf32144cdc911 <http://x/p> _:b2740a0d49d3f4ce8 .
+
+_:bec19a944209599a4 <http://x/p> _:b48003e76748f0a6c .
+
+_:bec1f1c9d804d0630 <http://x/p> _:b0727ad9d2be341f1 .
+
+_:bec2919d511aa347d <http://x/p> _:b618d9e0eadf050e9 .
+
+_:bec7ce7bf0e1fb129 <http://x/p> _:bef6ae61ed2276cf6 .
+
+_:bec9712d56ac6f88a <http://x/p> _:be4dd482d18a55338 .
+
+_:becb65bdc6a99b30b <http://x/p> _:baf0d4bd6f0aeb7b1 .
+
+_:becd956abb33b03a3 <http://x/p> _:bfaf6567ae5146918 .
+
+_:bececec222eb26e2d <http://x/p> _:b86d4fe2ecea7ada6 .
+
+_:becf4ce6f5f7c1ae3 <http://x/p> _:b5e7f20c4e9f5fcf1 .
+
+_:bed6c4f9c546c3c80 <http://x/p> _:b3bc8ee7b3e954be1 .
+
+_:bed7faa32574256d0 <http://x/p> _:b3d842775400464dd .
+
+_:bed88cefb32505f1d <http://x/p> _:b30c0c2d5583572c0 .
+
+_:bed9abe18050cfa7f <http://x/p> _:b81973d8b1040efab .
+
+_:bedb11e75eeb6e811 <http://x/p> _:b583fe2fc66acd0ea .
+
+_:bedb20adf1983f42f <http://x/p> _:b2383aaf797ddd796 .
+
+_:bedbe1ffd172ee4ad <http://x/p> _:b46e55d7b8366eee6 .
+
+_:bee0b54712700ef7e <http://x/p> _:bd376c0c58f8eec6f .
+
+_:bee14d02bbfde670f <http://x/p> _:b97f91b921e0e961d .
+
+_:bee4207dd2b84f489 <http://x/p> _:bd0a05f182ae5fac8 .
+
+_:bee5a21af72e6bc90 <http://x/p> _:bd6aa87dce54d9104 .
+
+_:beec1891b81d217e3 <http://x/p> _:b7573bca8ef7ef189 .
+
+_:bef4a58f844558c07 <http://x/p> _:b6c5c1b911b2a0069 .
+
+_:bef6a9abd91d9a06c <http://x/p> _:b194cd5d336298b03 .
+
+_:bef6ae61ed2276cf6 <http://x/p> _:bb6055e4372d889b4 .
+
+_:bef6c93c368a09d4c <http://x/p> _:b7288503011207bb4 .
+
+_:befeee3b7fc5c1ad0 <http://x/p> _:b7da7594c79d8ef82 .
+
+_:bf00030c97997a297 <http://x/p> _:bb697f8aa5ad17f23 .
+
+_:bf00f96f670958b5e <http://x/p> _:b2a2e5d8557642c53 .
+
+_:bf01e7b5a061efbb3 <http://x/p> _:badac68d4094f1b6c .
+
+_:bf02b01d9c553f9a8 <http://x/p> _:b9c3f4dbcf7f9580b .
+
+_:bf09377e93a1b54aa <http://x/p> _:b1092ad99722e3fcc .
+
+_:bf09ef564434b4072 <http://x/p> _:bc9a1fa40cc321315 .
+
+_:bf0a518ab3616f514 <http://x/p> _:bd2e52fc21271df96 .
+
+_:bf0b42e0ad762c518 <http://x/p> _:b2b15ad9f97b01382 .
+
+_:bf0c58e8c32b28f7c <http://x/p> _:b37f044611d39bbe1 .
+
+_:bf0cccc2d0baa8868 <http://x/p> _:b66878a288059ea53 .
+
+_:bf0d1e873351b4c1f <http://x/p> _:b4376e526bf289e4d .
+
+_:bf0f30e9b4f8ce8d0 <http://x/p> _:b653bb3896d6067e2 .
+
+_:bf11c10a261ed6409 <http://x/p> _:b80a8bacc9ac04e9a .
+
+_:bf1566394b34ab780 <http://x/p> _:b157809e15ef9bf97 .
+
+_:bf167ac7ec2f38fc0 <http://x/p> _:bea20901e9f76b076 .
+
+_:bf1d504fb0b145d78 <http://x/p> _:b551715968713db67 .
+
+_:bf1fb55ecb652749a <http://x/p> _:b917f60985e5ce8f9 .
+
+_:bf1fd4a02d6093692 <http://x/p> _:be6a2cc91c392c144 .
+
+_:bf1fea1b4fad054d9 <http://x/p> _:bb46f8dad80b22624 .
+
+_:bf20920e7923bd4a0 <http://x/p> _:b09c466502aea9716 .
+
+_:bf23e3acd73b9b6b5 <http://x/p> _:b8b166c668b18631c .
+
+_:bf23e534d68190fc6 <http://x/p> _:bd093c97db7b7e4d5 .
+
+_:bf2724ce2a4256bd5 <http://x/p> _:b58f2e679841b4ecd .
+
+_:bf290384fc154b112 <http://x/p> _:bfa7eb0e73badd0f4 .
+
+_:bf2ad77ed80076d40 <http://x/p> _:be57929a47c96658d .
+
+_:bf2c92c4aa6e36026 <http://x/p> _:b80cb0f0cf51370aa .
+
+_:bf306fd542a3f0428 <http://x/p> _:bf468d5e8d9b7de5f .
+
+_:bf32618880ec858c9 <http://x/p> _:b49f33d325eed8678 .
+
+_:bf332fb0c065635b5 <http://x/p> _:b83fc89a5938b8672 .
+
+_:bf371ae2ebbf1e967 <http://x/p> _:b8519358405836f6e .
+
+_:bf38ece43df47c6ce <http://x/p> _:bd0964b725b389005 .
+
+_:bf394af4f1e2e6316 <http://x/p> _:bc75b8a9c01c2e561 .
+
+_:bf3f7ea906862459d <http://x/p> _:b36984e25b576dcb5 .
+
+_:bf4241bfeb24bd8bb <http://x/p> _:bdf2b6c963c6d3529 .
+
+_:bf42786fd88230fd2 <http://x/p> _:b0a48a58badec101b .
+
+_:bf468d5e8d9b7de5f <http://x/p> _:b853abe0d6a5db3a5 .
+
+_:bf472fcd4ba6446e3 <http://x/p> _:b065cda25609e2931 .
+
+_:bf4902b0b81e9ad68 <http://x/p> _:b6d740dd6bf196d9f .
+
+_:bf49ebe11f4c2b0c0 <http://x/p> _:b94ce2e3d2239ba2c .
+
+_:bf4a9ee4a7987359f <http://x/p> _:bb22a43ee1e43b0f5 .
+
+_:bf4d826aae15209ee <http://x/p> _:b180c2990b1f12bb8 .
+
+_:bf4e140085fe25e41 <http://x/p> _:b4b7f4e44d236ba27 .
+
+_:bf52a3ab18a6d2a07 <http://x/p> _:bf2c92c4aa6e36026 .
+
+_:bf52a4bb63b530201 <http://x/p> _:b99b295cb48419398 .
+
+_:bf53a274568a16d87 <http://x/p> _:b87afef92b947c8ef .
+
+_:bf53db3bc93e7bff0 <http://x/p> _:be8ed77f0056b408e .
+
+_:bf53f90b73f6623b6 <http://x/p> _:b5217de2a171058fd .
+
+_:bf5437ff01fe6dc43 <http://x/p> _:bf09ef564434b4072 .
+
+_:bf56693053b450eea <http://x/p> _:b5d48d01cdcaceef8 .
+
+_:bf58b43f56ded5c8e <http://x/p> _:b83d65b1cc0a97ae8 .
+
+_:bf591aaee1a32ce6e <http://x/p> _:be21f23f38dfc1d58 .
+
+_:bf59f4ac017a3a93d <http://x/p> _:baa75642c95121960 .
+
+_:bf64120665ab249a1 <http://x/p> _:b7d7a5f8bfca2a8f7 .
+
+_:bf6a7164b686ca57e <http://x/p> _:b400ad84e63edae30 .
+
+_:bf6aa67d5e2423905 <http://x/p> _:b25b6e4cdad874ed7 .
+
+_:bf74387fd77946d52 <http://x/p> _:b1fe98f9f687c1dab .
+
+_:bf7473084abe63631 <http://x/p> _:b82df51031fba047e .
+
+_:bf76e791e60fa686d <http://x/p> _:bd830579e6b7ec74c .
+
+_:bf78d7ffea4509eda <http://x/p> _:bb19b8d54572169e1 .
+
+_:bf7ae8d402ca954c1 <http://x/p> _:bc6d6e6eba941b005 .
+
+_:bf7d720eb6fb81b7d <http://x/p> _:b8446287677742f7f .
+
+_:bf7f4724388cfd8bd <http://x/p> _:b1949b6f7f275c9a7 .
+
+_:bf8258f8e8007bd95 <http://x/p> _:b7715bc21ee7f6c5a .
+
+_:bf82df5ce2e951093 <http://x/p> _:b719c28dbad9c453f .
+
+_:bf86da701fbd1c2ff <http://x/p> _:b16116284f199e6e8 .
+
+_:bf893535fe58176b6 <http://x/p> _:b07f43ef52ae613a9 .
+
+_:bf8a6c4d54dad4d56 <http://x/p> _:b6a49fe9e744f592d .
+
+_:bf8dcdd467d3d5e3d <http://x/p> _:b64e3b66d7727ce25 .
+
+_:bf8e294a40d58e4a9 <http://x/p> _:b907f39981abe27bc .
+
+_:bf94341e01be88e10 <http://x/p> _:bc16ffd8896f5c53d .
+
+_:bf963b49c52bfb9a5 <http://x/p> _:b5add1c78c69d7969 .
+
+_:bf96557784cc1094b <http://x/p> _:bc633357b3d084560 .
+
+_:bf968396b1acc8673 <http://x/p> _:b894ee09bbb23d3c1 .
+
+_:bf9746bfce617fb19 <http://x/p> _:b5ab1b470d3b37a7e .
+
+_:bf9a9077a8a4fdb45 <http://x/p> _:b09ce30e95c6ec978 .
+
+_:bf9dd7d05883acacd <http://x/p> _:b973b95234df731e7 .
+
+_:bfa6db51a8e7f2a05 <http://x/p> _:b92e8d3c17fde4511 .
+
+_:bfa729ac66c7aaaa6 <http://x/p> _:becf4ce6f5f7c1ae3 .
+
+_:bfa790e02783cc0fc <http://x/p> _:b211271a06612a8d5 .
+
+_:bfa7eb0e73badd0f4 <http://x/p> _:b22b65648a351d2ae .
+
+_:bfa87ae64f1cc1c7d <http://x/p> _:b82d29df4b63d483b .
+
+_:bfa8ff873bc88ad87 <http://x/p> _:b948f8360839a302a .
+
+_:bfab63fb14688e28b <http://x/p> _:b80ef4e5e5cc70779 .
+
+_:bfad77d9a5df47b1e <http://x/p> _:b0b6b3ac4a67c8512 .
+
+_:bfade5ed5ebb862c6 <http://x/p> _:b745a51c19678735c .
+
+_:bfaf6567ae5146918 <http://x/p> _:bae2035e4cd8fe2e6 .
+
+_:bfb06a46defb17c33 <http://x/p> _:b4dc5250fc18cec69 .
+
+_:bfb1f42b243e16c16 <http://x/p> _:b6b19b1f46a172c3a .
+
+_:bfb3565cb2138dcb9 <http://x/p> _:bd5b373d94b7c96d6 .
+
+_:bfb8836f0fa46978f <http://x/p> _:b39300e0d94c5fc95 .
+
+_:bfb891445a8d6a23d <http://x/p> _:b0cb20be049110a80 .
+
+_:bfbc5db0602672191 <http://x/p> _:b891f8749ac47f49d .
+
+_:bfc0c8f8bc6a9172f <http://x/p> _:bb891b6719ee3a4c9 .
+
+_:bfc18ea251ac77054 <http://x/p> _:bcd5dbe1d398ef802 .
+
+_:bfc26278bef44b9ce <http://x/p> _:b7ad2ae987aa448ff .
+
+_:bfc666fc6558c098b <http://x/p> _:b842cac6c384d5883 .
+
+_:bfc7f6a6f065fa6a8 <http://x/p> _:bcdb90130ce306e8d .
+
+_:bfc8145cb60c72d94 <http://x/p> _:bb59a7aa53d6ab387 .
+
+_:bfcb40d2b7443cd99 <http://x/p> _:b7b32da920c023480 .
+
+_:bfcbd85c574b16cfe <http://x/p> _:b857433f0e7368281 .
+
+_:bfcec932a46842e0c <http://x/p> _:b6af7a58052a6105a .
+
+_:bfd18687bd9b406be <http://x/p> _:b6e74c7d51ef9776f .
+
+_:bfd20881060f632ab <http://x/p> _:b220f1eb1020db70b .
+
+_:bfd2a287482167c7c <http://x/p> _:be7684d6910247eab .
+
+_:bfd55df636b1fa1dd <http://x/p> _:bb7b7806885a6d3fe .
+
+_:bfd56346c47b7d8e1 <http://x/p> _:bbebfbcf9cf134f03 .
+
+_:bfdab658c89128a01 <http://x/p> _:bc915263f831ffdb1 .
+
+_:bfdae0349dbcf4b34 <http://x/p> _:b9c4809fdecf98b15 .
+
+_:bfdbd4301fe241cad <http://x/p> _:b585ce083ee61f6d4 .
+
+_:bfdd48daadd8c730f <http://x/p> _:ba7cee8026543371b .
+
+_:bfdfcfb257f355f55 <http://x/p> _:b7e300c05f42f32a5 .
+
+_:bfe2d85988ace2eda <http://x/p> _:b5a44329d2aa1174d .
+
+_:bfe60634df41ba8a8 <http://x/p> _:bc7abf67e7b41f8b5 .
+
+_:bfe69f68730f574da <http://x/p> _:b4033792fcffd800f .
+
+_:bfe7c43433dfd8f32 <http://x/p> _:b47aa7bd113ecb0df .
+
+_:bfe7c8b7db711573f <http://x/p> _:b2f62e3c8e170b34a .
+
+_:bfea97ad138916b03 <http://x/p> _:b76754252afd46132 .
+
+_:bfeb28cf565ea85d1 <http://x/p> _:b9dce766ee3cd6e08 .
+
+_:bfec55ce3d65240ab <http://x/p> _:b9fc806416b8b9ee2 .
+
+_:bff17e4651b32199a <http://x/p> _:bdc1a24bff7d6e8da .
+
+_:bff1c28907c201404 <http://x/p> _:b7bb7140a2f2c4cc6 .
+
+_:bff418c5b7bd6c1d9 <http://x/p> _:b2a956a2ee5846ea6 .
+
+_:bff4dfb2d816feca8 <http://x/p> _:bfa729ac66c7aaaa6 .
+
+_:bffa1a2e6d1def79c <http://x/p> _:bfc26278bef44b9ce .
+
+_:bffd1c9efffa5a1b8 <http://x/p> _:b82ffe0322a5938b9 .
+
+_:bffd39757b13e515d <http://x/p> _:b5847ded5b82fa570 .
+
+_:bffdb3ca825edb05b <http://x/p> _:b760546b0b1b0246c .

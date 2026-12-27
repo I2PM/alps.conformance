@@ -4,7 +4,7 @@ A shared conformance suite for the PASS libraries: [alps.java.api](https://githu
 reference), [alps.python.api](https://github.com/I2PM/alps.python.api),
 [alps.typescript.api](https://github.com/I2PM/alps.typescript.api),
 [alps.net.api](https://github.com/I2PM/alps.net.api) (.NET; folder `v2`) and
-[alps.rust.api](https://github.com/I2PM/alps.rust.api). Version 1.0.0, matching the libraries' 1.1.1. It holds
+[alps.rust.api](https://github.com/I2PM/alps.rust.api). Version 1.1.0, matching the libraries' 1.2.0. It holds
 test models, editing scenarios, and what the reference gives for them. A library conforms when it gives exactly the
 same results, so a model reads, validates and simulates the same in every language.
 
@@ -37,18 +37,19 @@ corners where libraries went wrong: invalid IRIs in RDF/XML and JSON-LD, invalid
 literals and timeouts at Java's limits, encodings, JSON-LD named graphs, ties in validation and Jena's namespace
 split, the canonical Turtle form) and `models/sisi/` (22 small models for SiSi: sequences, choices,
 loops, timeouts, communication, interface subjects, choice segments, extensions, guards, value stream and
-categories).
+categories), and `models/hostile/` (37 files made to use up memory, crash a parser or contact another computer, and
+files that just stay within the limits).
 
 ## The reference
 
 The expected results are written by `generator/Generate.java` with alps.java.api and alps-sisi:
 
 ```sh
-java -cp "alps-java-api-1.1.1-all.jar;alps-sisi-1.1.1.jar" generator/Generate.java .
+java -cp "alps-java-api-1.2.0-all.jar;alps-sisi-1.2.0.jar" generator/Generate.java .
 ```
 
 (separate the jars with `:` on Linux and macOS). It rewrites `expected/` completely. The current results come from
-alps.java.api 1.1.1 and alps-sisi 1.1.1.
+alps.java.api 1.2.0 and alps-sisi 1.2.0.
 
 **Checking the Java library:** build it, run the generator with the new jars, and look at `git status`: no change
 means it still conforms; a change is either a bug or an intended change, which then needs the same change in the
@@ -64,7 +65,7 @@ results for any folder; alps.python.api's `tools/compare_with_java.py` uses that
 
 Add a model to `models/` or a scenario to `scenarios/`, run the generator, check the new expected files by eye, and
 run every library's check. A library that differs from the reference has a bug, unless the reference has one: the
-suite has found bugs in every library, the reference included (see the libraries' changelogs for 1.1.1).
+suite has found bugs in every library, the reference included (see the libraries' changelogs).
 
 ## License
 

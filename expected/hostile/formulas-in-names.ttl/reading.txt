@@ -1,0 +1,37 @@
+model http://example.org/hostile#Model
+  layer http://example.org/hostile#Layer kind=STANDARD priority=1 extends=[]
+  subject http://example.org/hostile#S0 "=1+1" kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_S0 kind=BASE initial=http://example.org/hostile#S0_0 ends=[http://example.org/hostile#S0_1]
+      state http://example.org/hostile#S0_0 kind=DO initial=true end=false out=[http://example.org/hostile#S0_1_a]
+      state http://example.org/hostile#S0_1 "=1+1" kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#S0_1_a kind=DO alps=NONE source=http://example.org/hostile#S0_0 target=http://example.org/hostile#S0_1 condition=- message=- partner=- timeout=-
+  subject http://example.org/hostile#S1 "+1" kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_S1 kind=BASE initial=http://example.org/hostile#S1_0 ends=[http://example.org/hostile#S1_1]
+      state http://example.org/hostile#S1_0 kind=DO initial=true end=false out=[http://example.org/hostile#S1_1_a]
+      state http://example.org/hostile#S1_1 "+1" kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#S1_1_a kind=DO alps=NONE source=http://example.org/hostile#S1_0 target=http://example.org/hostile#S1_1 condition=- message=- partner=- timeout=-
+  subject http://example.org/hostile#S2 "-1" kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_S2 kind=BASE initial=http://example.org/hostile#S2_0 ends=[http://example.org/hostile#S2_1]
+      state http://example.org/hostile#S2_0 kind=DO initial=true end=false out=[http://example.org/hostile#S2_1_a]
+      state http://example.org/hostile#S2_1 "-1" kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#S2_1_a kind=DO alps=NONE source=http://example.org/hostile#S2_0 target=http://example.org/hostile#S2_1 condition=- message=- partner=- timeout=-
+  subject http://example.org/hostile#S3 "@SUM(1)" kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_S3 kind=BASE initial=http://example.org/hostile#S3_0 ends=[http://example.org/hostile#S3_1]
+      state http://example.org/hostile#S3_0 kind=DO initial=true end=false out=[http://example.org/hostile#S3_1_a]
+      state http://example.org/hostile#S3_1 "@SUM(1)" kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#S3_1_a kind=DO alps=NONE source=http://example.org/hostile#S3_0 target=http://example.org/hostile#S3_1 condition=- message=- partner=- timeout=-
+  subject http://example.org/hostile#S4 "=HYPERLINK("http://example.invalid/";"x")" kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_S4 kind=BASE initial=http://example.org/hostile#S4_0 ends=[http://example.org/hostile#S4_1]
+      state http://example.org/hostile#S4_0 kind=DO initial=true end=false out=[http://example.org/hostile#S4_1_a]
+      state http://example.org/hostile#S4_1 "=HYPERLINK("http://example.invalid/";"x")" kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#S4_1_a kind=DO alps=NONE source=http://example.org/hostile#S4_0 target=http://example.org/hostile#S4_1 condition=- message=- partner=- timeout=-
+  subject http://example.org/hostile#S5 "1=1" kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_S5 kind=BASE initial=http://example.org/hostile#S5_0 ends=[http://example.org/hostile#S5_1]
+      state http://example.org/hostile#S5_0 kind=DO initial=true end=false out=[http://example.org/hostile#S5_1_a]
+      state http://example.org/hostile#S5_1 "1=1" kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#S5_1_a kind=DO alps=NONE source=http://example.org/hostile#S5_0 target=http://example.org/hostile#S5_1 condition=- message=- partner=- timeout=-
+  subject http://example.org/hostile#S6 "'=1" kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_S6 kind=BASE initial=http://example.org/hostile#S6_0 ends=[http://example.org/hostile#S6_1]
+      state http://example.org/hostile#S6_0 kind=DO initial=true end=false out=[http://example.org/hostile#S6_1_a]
+      state http://example.org/hostile#S6_1 "'=1" kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#S6_1_a kind=DO alps=NONE source=http://example.org/hostile#S6_0 target=http://example.org/hostile#S6_1 condition=- message=- partner=- timeout=-

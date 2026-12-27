@@ -1,0 +1,272 @@
+PREFIX :     <http://example.org/hostile#>
+PREFIX alps: <http://www.imi.kit.edu/abstract-pass-ont#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX pass: <http://www.i2pm.net/standard-pass-ont#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+:S6_1_a  a                        owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_S6;
+        pass:hasModelComponentID  "S6_1_a";
+        pass:hasSourceState       :S6_0;
+        pass:hasTargetState       :S6_1 .
+
+:S3     a                            owl:NamedIndividual , pass:FullySpecifiedSubject;
+        pass:belongsTo               :Layer , :Model;
+        pass:contains                :SBD_S3;
+        pass:containsBaseBehavior    :SBD_S3;
+        pass:containsBehavior        :SBD_S3;
+        pass:hasModelComponentID     "S3";
+        pass:hasModelComponentLabel  "@SUM(1)"@en .
+
+:S2_1   a                            owl:NamedIndividual , pass:DoState , pass:EndState;
+        pass:belongsTo               :SBD_S2;
+        pass:hasIncomingTransition   :S2_1_a;
+        pass:hasModelComponentID     "S2_1";
+        pass:hasModelComponentLabel  "-1"@en;
+        pass:isEndStateOf            :SBD_S2 .
+
+:S6_0   a                           owl:NamedIndividual , pass:DoState , pass:InitialStateOfBehavior;
+        pass:belongsTo              :SBD_S6;
+        pass:hasModelComponentID    "S6_0";
+        pass:hasOutgoingTransition  :S6_1_a;
+        pass:isInitialStateOf       :SBD_S6 .
+
+:S3_1_a  a                        owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_S3;
+        pass:hasModelComponentID  "S3_1_a";
+        pass:hasSourceState       :S3_0;
+        pass:hasTargetState       :S3_1 .
+
+:S0_1_a  a                        owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_S0;
+        pass:hasModelComponentID  "S0_1_a";
+        pass:hasSourceState       :S0_0;
+        pass:hasTargetState       :S0_1 .
+
+:S3_1   a                            owl:NamedIndividual , pass:DoState , pass:EndState;
+        pass:belongsTo               :SBD_S3;
+        pass:hasIncomingTransition   :S3_1_a;
+        pass:hasModelComponentID     "S3_1";
+        pass:hasModelComponentLabel  "@SUM(1)"@en;
+        pass:isEndStateOf            :SBD_S3 .
+
+:SBD_S6  a                        pass:SubjectBaseBehavior , owl:NamedIndividual;
+        pass:belongsTo            :Layer , :Model , :S6;
+        pass:contains             :S6_0 , :S6_1 , :S6_1_a;
+        pass:hasEndState          :S6_1;
+        pass:hasInitialState      :S6_0;
+        pass:hasModelComponentID  "SBD_S6";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger;
+        pass:isBaseBehaviorOf     :S6 .
+
+:S6     a                            owl:NamedIndividual , pass:FullySpecifiedSubject;
+        pass:belongsTo               :Layer , :Model;
+        pass:contains                :SBD_S6;
+        pass:containsBaseBehavior    :SBD_S6;
+        pass:containsBehavior        :SBD_S6;
+        pass:hasModelComponentID     "S6";
+        pass:hasModelComponentLabel  "'=1"@en .
+
+:SBD_S1  a                        owl:NamedIndividual , pass:SubjectBaseBehavior;
+        pass:belongsTo            :Layer , :S1 , :Model;
+        pass:contains             :S1_1 , :S1_0 , :S1_1_a;
+        pass:hasEndState          :S1_1;
+        pass:hasInitialState      :S1_0;
+        pass:hasModelComponentID  "SBD_S1";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger;
+        pass:isBaseBehaviorOf     :S1 .
+
+:S1     a                            owl:NamedIndividual , pass:FullySpecifiedSubject;
+        pass:belongsTo               :Layer , :Model;
+        pass:contains                :SBD_S1;
+        pass:containsBaseBehavior    :SBD_S1;
+        pass:containsBehavior        :SBD_S1;
+        pass:hasModelComponentID     "S1";
+        pass:hasModelComponentLabel  "+1"@en .
+
+:S4_1   a                            owl:NamedIndividual , pass:DoState , pass:EndState;
+        pass:belongsTo               :SBD_S4;
+        pass:hasIncomingTransition   :S4_1_a;
+        pass:hasModelComponentID     "S4_1";
+        pass:hasModelComponentLabel  "=HYPERLINK(\"http://example.invalid/\";\"x\")"@en;
+        pass:isEndStateOf            :SBD_S4 .
+
+:S5_1   a                            owl:NamedIndividual , pass:DoState , pass:EndState;
+        pass:belongsTo               :SBD_S5;
+        pass:hasIncomingTransition   :S5_1_a;
+        pass:hasModelComponentID     "S5_1";
+        pass:hasModelComponentLabel  "1=1"@en;
+        pass:isEndStateOf            :SBD_S5 .
+
+:S4_1_a  a                        owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_S4;
+        pass:hasModelComponentID  "S4_1_a";
+        pass:hasSourceState       :S4_0;
+        pass:hasTargetState       :S4_1 .
+
+:SBD_S4  a                        owl:NamedIndividual , pass:SubjectBaseBehavior;
+        pass:belongsTo            :S4 , :Model , :Layer;
+        pass:contains             :S4_1_a , :S4_1 , :S4_0;
+        pass:hasEndState          :S4_1;
+        pass:hasInitialState      :S4_0;
+        pass:hasModelComponentID  "SBD_S4";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger;
+        pass:isBaseBehaviorOf     :S4 .
+
+:S4     a                            owl:NamedIndividual , pass:FullySpecifiedSubject;
+        pass:belongsTo               :Layer , :Model;
+        pass:contains                :SBD_S4;
+        pass:containsBaseBehavior    :SBD_S4;
+        pass:containsBehavior        :SBD_S4;
+        pass:hasModelComponentID     "S4";
+        pass:hasModelComponentLabel  "=HYPERLINK(\"http://example.invalid/\";\"x\")"@en .
+
+:S1_1_a  a                        owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_S1;
+        pass:hasModelComponentID  "S1_1_a";
+        pass:hasSourceState       :S1_0;
+        pass:hasTargetState       :S1_1 .
+
+<http://example.org/hostile>
+        a            owl:Ontology;
+        owl:imports  <http://www.i2pm.net/standard-pass-ont> , <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:S0_0   a                           owl:NamedIndividual , pass:DoState , pass:InitialStateOfBehavior;
+        pass:belongsTo              :SBD_S0;
+        pass:hasModelComponentID    "S0_0";
+        pass:hasOutgoingTransition  :S0_1_a;
+        pass:isInitialStateOf       :SBD_S0 .
+
+:S6_1   a                            owl:NamedIndividual , pass:DoState , pass:EndState;
+        pass:belongsTo               :SBD_S6;
+        pass:hasIncomingTransition   :S6_1_a;
+        pass:hasModelComponentID     "S6_1";
+        pass:hasModelComponentLabel  "'=1"@en;
+        pass:isEndStateOf            :SBD_S6 .
+
+:S1_0   a                           owl:NamedIndividual , pass:DoState , pass:InitialStateOfBehavior;
+        pass:belongsTo              :SBD_S1;
+        pass:hasModelComponentID    "S1_0";
+        pass:hasOutgoingTransition  :S1_1_a;
+        pass:isInitialStateOf       :SBD_S1 .
+
+:SBD_S2  a                        owl:NamedIndividual , pass:SubjectBaseBehavior;
+        pass:belongsTo            :Layer , :S2 , :Model;
+        pass:contains             :S2_1 , :S2_1_a , :S2_0;
+        pass:hasEndState          :S2_1;
+        pass:hasInitialState      :S2_0;
+        pass:hasModelComponentID  "SBD_S2";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger;
+        pass:isBaseBehaviorOf     :S2 .
+
+:S2     a                            owl:NamedIndividual , pass:FullySpecifiedSubject;
+        pass:belongsTo               :Layer , :Model;
+        pass:contains                :SBD_S2;
+        pass:containsBaseBehavior    :SBD_S2;
+        pass:containsBehavior        :SBD_S2;
+        pass:hasModelComponentID     "S2";
+        pass:hasModelComponentLabel  "-1"@en .
+
+:S2_0   a                           owl:NamedIndividual , pass:DoState , pass:InitialStateOfBehavior;
+        pass:belongsTo              :SBD_S2;
+        pass:hasModelComponentID    "S2_0";
+        pass:hasOutgoingTransition  :S2_1_a;
+        pass:isInitialStateOf       :SBD_S2 .
+
+:Model  a                         owl:NamedIndividual , pass:PASSProcessModel;
+        pass:contains             :SBD_S6 , :S3 , :SBD_S3 , :S0 , :SBD_S0 , :S4 , :SBD_S4 , :S1 , :S5 , :S2 , :SBD_S1 , :S6 , :SBD_S5 , :Layer , :SBD_S2;
+        pass:hasModelComponentID  "Model" .
+
+:S5_1_a  a                        owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_S5;
+        pass:hasModelComponentID  "S5_1_a";
+        pass:hasSourceState       :S5_0;
+        pass:hasTargetState       :S5_1 .
+
+:S2_1_a  a                        owl:NamedIndividual , pass:DoTransition;
+        pass:belongsTo            :SBD_S2;
+        pass:hasModelComponentID  "S2_1_a";
+        pass:hasSourceState       :S2_0;
+        pass:hasTargetState       :S2_1 .
+
+:S3_0   a                           owl:NamedIndividual , pass:DoState , pass:InitialStateOfBehavior;
+        pass:belongsTo              :SBD_S3;
+        pass:hasModelComponentID    "S3_0";
+        pass:hasOutgoingTransition  :S3_1_a;
+        pass:isInitialStateOf       :SBD_S3 .
+
+:SBD_S5  a                        pass:SubjectBaseBehavior , owl:NamedIndividual;
+        pass:belongsTo            :Layer , :S5 , :Model;
+        pass:contains             :S5_1 , :S5_1_a , :S5_0;
+        pass:hasEndState          :S5_1;
+        pass:hasInitialState      :S5_0;
+        pass:hasModelComponentID  "SBD_S5";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger;
+        pass:isBaseBehaviorOf     :S5 .
+
+:S5     a                            owl:NamedIndividual , pass:FullySpecifiedSubject;
+        pass:belongsTo               :Layer , :Model;
+        pass:contains                :SBD_S5;
+        pass:containsBaseBehavior    :SBD_S5;
+        pass:containsBehavior        :SBD_S5;
+        pass:hasModelComponentID     "S5";
+        pass:hasModelComponentLabel  "1=1"@en .
+
+:SBD_S0  a                        pass:SubjectBaseBehavior , owl:NamedIndividual;
+        pass:belongsTo            :S0 , :Layer , :Model;
+        pass:contains             :S0_0 , :S0_1 , :S0_1_a;
+        pass:hasEndState          :S0_1;
+        pass:hasInitialState      :S0_0;
+        pass:hasModelComponentID  "SBD_S0";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger;
+        pass:isBaseBehaviorOf     :S0 .
+
+:S0_1   a                            owl:NamedIndividual , pass:DoState , pass:EndState;
+        pass:belongsTo               :SBD_S0;
+        pass:hasIncomingTransition   :S0_1_a;
+        pass:hasModelComponentID     "S0_1";
+        pass:hasModelComponentLabel  "=1+1"@en;
+        pass:isEndStateOf            :SBD_S0 .
+
+:S0     a                            owl:NamedIndividual , pass:FullySpecifiedSubject;
+        pass:belongsTo               :Layer , :Model;
+        pass:contains                :SBD_S0;
+        pass:containsBaseBehavior    :SBD_S0;
+        pass:containsBehavior        :SBD_S0;
+        pass:hasModelComponentID     "S0";
+        pass:hasModelComponentLabel  "=1+1"@en .
+
+:Layer  a                         owl:NamedIndividual , alps:ModelLayer;
+        pass:belongsTo            :Model;
+        pass:contains             :SBD_S2 , :S5 , :SBD_S0 , :S6 , :S0 , :SBD_S3 , :S3 , :SBD_S4 , :SBD_S5 , :S1 , :S4 , :SBD_S1 , :SBD_S6 , :S2;
+        pass:hasModelComponentID  "Layer";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger .
+
+:S4_0   a                           owl:NamedIndividual , pass:DoState , pass:InitialStateOfBehavior;
+        pass:belongsTo              :SBD_S4;
+        pass:hasModelComponentID    "S4_0";
+        pass:hasOutgoingTransition  :S4_1_a;
+        pass:isInitialStateOf       :SBD_S4 .
+
+:S1_1   a                            owl:NamedIndividual , pass:DoState , pass:EndState;
+        pass:belongsTo               :SBD_S1;
+        pass:hasIncomingTransition   :S1_1_a;
+        pass:hasModelComponentID     "S1_1";
+        pass:hasModelComponentLabel  "+1"@en;
+        pass:isEndStateOf            :SBD_S1 .
+
+:S5_0   a                           owl:NamedIndividual , pass:DoState , pass:InitialStateOfBehavior;
+        pass:belongsTo              :SBD_S5;
+        pass:hasModelComponentID    "S5_0";
+        pass:hasOutgoingTransition  :S5_1_a;
+        pass:isInitialStateOf       :SBD_S5 .
+
+:SBD_S3  a                        owl:NamedIndividual , pass:SubjectBaseBehavior;
+        pass:belongsTo            :Model , :Layer , :S3;
+        pass:contains             :S3_0 , :S3_1_a , :S3_1;
+        pass:hasEndState          :S3_1;
+        pass:hasInitialState      :S3_0;
+        pass:hasModelComponentID  "SBD_S3";
+        pass:hasPriorityNumber    "1"^^xsd:positiveInteger;
+        pass:isBaseBehaviorOf     :S3 .

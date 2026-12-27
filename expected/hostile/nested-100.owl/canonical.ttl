@@ -1,0 +1,104 @@
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+_:b055afa40292fec60 <http://example.org/x#p> _:bb64bfd0eb56f6e4b .
+
+_:b0f2be276e57ce17c <http://example.org/x#p> _:ba36fc3763b84b9a3 .
+
+_:b1919530b895dbfe4 <http://example.org/x#p> _:b5102584fbba19db1 .
+
+_:b1ca7d937c31f1606 <http://example.org/x#p> _:bec3410549e33992d .
+
+_:b2178ad39fe7c06cf <http://example.org/x#p> _:bb84c734b65cb41e1 .
+
+_:b245cd8a69c2b3c81 <http://example.org/x#p> _:bb4782fced8a9ae28 .
+
+_:b25a2bc5db65ce7ac <http://example.org/x#p> _:be48633f0fcc3683a .
+
+_:b263f1412d7bf7546 <http://example.org/x#p> _:b58ef91991dd855a9 .
+
+_:b28eef80c4de4fa75 <http://example.org/x#p> _:b76c8beb98fae0e4e .
+
+_:b3122329e76dd9f55 <http://example.org/x#p> _:bde45acf0505410e8 .
+
+_:b31834f142ff70fc3 <http://example.org/x#p> _:bc0ca7049dca89ffd .
+
+_:b3b7bbcc918c0fd61 <http://example.org/x#p> _:b3122329e76dd9f55 .
+
+_:b477d8285a31667db <http://example.org/x#p> _:bb53a0e639c057f88 .
+
+_:b4d2eb61cd0c888ba <http://example.org/x#p> _:bc75964ac3833b09c .
+
+_:b5102584fbba19db1 <http://example.org/x#p> _:bdaaa04c31db2a562 .
+
+_:b5343990b9155c07e <http://example.org/x#p> _:b3b7bbcc918c0fd61 .
+
+_:b58ef91991dd855a9 <http://example.org/x#p> _:bd286ce8f82571994 .
+
+_:b6fb567bdcb5f3339 <http://example.org/x#p> _:b28eef80c4de4fa75 .
+
+_:b7263be43300aa65f <http://example.org/x#p> _:b1919530b895dbfe4 .
+
+_:b7393dc3eed214182 <http://example.org/x#p> _:b25a2bc5db65ce7ac .
+
+_:b74525d7e273b3d3a <http://example.org/x#p> _:b1ca7d937c31f1606 .
+
+_:b76c8beb98fae0e4e <http://example.org/x#p> _:ba151a8873fc797ca .
+
+_:b76f1edfa1f89a459 <http://example.org/x#p> _:b4d2eb61cd0c888ba .
+
+_:b971dde9a10b38a03 <http://example.org/x#p> _:b76f1edfa1f89a459 .
+
+_:b97273f26a2e9beea <http://example.org/x#p> _:b971dde9a10b38a03 .
+
+_:ba151a8873fc797ca <http://example.org/x#p> _:bf24fd5b25ee9c674 .
+
+_:ba36fc3763b84b9a3 <http://example.org/x#p> _:bff22e187d78fe6e4 .
+
+_:baa14d9f4a67cdabe <http://example.org/x#p> _:b263f1412d7bf7546 .
+
+_:bb4782fced8a9ae28 <http://example.org/x#p> _:bccd129fb9bdf87d6 .
+
+_:bb53a0e639c057f88 <http://example.org/x#p> _:b6fb567bdcb5f3339 .
+
+_:bb64bfd0eb56f6e4b <http://example.org/x#p> _:b31834f142ff70fc3 .
+
+_:bb84c734b65cb41e1 <http://example.org/x#p> _:bf542842f8ba38157 .
+
+_:bc0ca7049dca89ffd <http://example.org/x#p> _:b2178ad39fe7c06cf .
+
+_:bc67e5aa272bd861c <http://example.org/x#p> _:b7263be43300aa65f .
+
+_:bc75964ac3833b09c <http://example.org/x#p> _:bd47c900a4b0de678 .
+
+_:bcc2a8eee7dfa924b <http://example.org/x#p> _:b0f2be276e57ce17c .
+
+_:bccd129fb9bdf87d6 <http://example.org/x#p> _:b477d8285a31667db .
+
+_:bd286ce8f82571994 <http://example.org/x#p> _:bfd8a4378dd9e2b77 .
+
+_:bd47c900a4b0de678 <http://example.org/x#p> _:b7393dc3eed214182 .
+
+_:bdaaa04c31db2a562 <http://example.org/x#p> _:b055afa40292fec60 .
+
+_:bde45acf0505410e8 <http://example.org/x#p> _:bb3b644beb7f2eae8 .
+
+_:be48633f0fcc3683a <http://example.org/x#p> _:bc67e5aa272bd861c .
+
+_:bec3410549e33992d <http://example.org/x#p> _:b97273f26a2e9beea .
+
+_:bedd2d38895667987 <http://example.org/x#p> _:bf19d604994e04d99 .
+
+_:bf19d604994e04d99 <http://example.org/x#p> _:b245cd8a69c2b3c81 .
+
+_:bf24fd5b25ee9c674 <http://example.org/x#p> _:bcc2a8eee7dfa924b .
+
+_:bf542842f8ba38157 <http://example.org/x#p> _:b5343990b9155c07e .
+
+_:bfd8a4378dd9e2b77 <http://example.org/x#p> _:bedd2d38895667987 .
+
+_:bff22e187d78fe6e4 <http://example.org/x#p> _:b74525d7e273b3d3a .

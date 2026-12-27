@@ -216,6 +216,50 @@ Saving in RDF/XML is refused (an error; nothing is written), as by Jena, if an I
 that XML 1.0 does not allow: U+0000–U+0008, U+000B, U+000C, U+000E–U+001F, U+FFFE or U+FFFF (tab, line feed and
 carriage return are allowed). `canonical-edge-cases.ttl` has such a literal. Saving in the other formats writes it.
 
+## Limits
+
+Models come from other people. A reader refuses a document that goes beyond these limits (`reading.txt` is
+`unreadable`), before its RDF parser sees it. The limits are the same in every library, so a document is readable
+everywhere or nowhere. `models/hostile/` has documents within and beyond each of them.
+
+**Entities in RDF/XML.** The reader replaces entity references itself and gives the XML parser a document without a DTD.
+
+- The DTD is the `<!DOCTYPE ...>` that follows only white space, a byte order mark, comments and processing
+  instructions. Comments, processing instructions, quoted texts and the internal subset `[...]` inside it do not end
+  it. A DTD that does not end makes the document unreadable. For line numbers, it is replaced by as many line feeds as
+  it contains.
+- Definitions are `<!ENTITY name "value">` (or with single quotes) in the DTD, outside its comments and processing
+  instructions; the first one of a name counts. Definitions of `amp`, `lt`, `gt`, `quot` and `apos` are ignored, and so
+  are all other declarations: external entities (`SYSTEM`, `PUBLIC`) and parameter entities (`%`). In a value, the
+  character references of `%` and `&` (decimal and hexadecimal) are replaced when it is defined.
+- References `&name;` are replaced in text and in tags, not in comments, processing instructions and CDATA sections,
+  and not the five predefined ones and character references. In a tag, `"` and `'` of the value are written as `&#34;`
+  and `&#39;`. A `&` without a name and `;` is left to the parser.
+- Unreadable: a reference to an entity that is not defined this way (if there is a DTD), one that contains itself, a
+  reference inside values that are nested more than 20 deep (`entities-20-levels.owl` is the deepest readable case),
+  and entities that add too much. The lengths of all values put in place, each entity's own value worked out once, may
+  add up to 10,000,000 UTF-16 code units, or ten times the document's length if that is more.
+
+**Nesting.** Counted from the text, outside strings, comments, IRIs and CDATA sections: at most 100 open elements in
+RDF/XML (after replacing the entities), 100 open brackets `[ ( {` and `<<` together in Turtle and N-Triples, and 60 open
+objects and arrays in JSON-LD. Blank nodes may be nested deeper by statements (`blank-node-chain.nt`); reading and the
+canonical form must not run out of stack for them. Saving never writes a document that is nested beyond these limits:
+a library writes such blank nodes side by side, or refuses to save in that format.
+
+**External contexts in JSON-LD.** `"@context": "address"` and `@import` are not loaded, and make the document unreadable,
+unless the program explicitly allows it. No other part of a document makes a reader open an address either
+(`owl:imports`, external DTDs and entities).
+
+**SiSi.** All paths of a run together may have 200,000 steps (states as visited on one path, including those cut off by
+the recursion depth; the setting `maxPathSteps`), counted in the order they are built. A path may have 500 steps,
+including those of the states calling the macro it is in. A behavior that goes beyond is not simulated; the steps
+counted so far stay counted, so with the total used up, neither are the behaviors after it. Its findings so far are
+kept, one `ERROR` is added for the subject (see `paths-doubling.ttl` and `paths-long.ttl`), and its states are not
+reported as unreachable.
+
+**Formulas in CSV.** A text that starts with `=`, `+`, `-`, `@`, a tab or a carriage return gets an apostrophe in front
+(before quoting), so a spreadsheet does not run it. A text with a carriage return is quoted as well.
+
 ## `merges/<name>/` and `expected/merges/<name>/` — three-way merge
 
 A merge case is a folder with three documents: `base` (the common earlier version), `ours` and `theirs` (two edits of

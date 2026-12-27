@@ -1,0 +1,317 @@
+@prefix : <http://example.org/hostile#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:A pass:belongsTo :Layer .
+:A pass:belongsTo :Model .
+:A pass:contains :SBD_A .
+:A pass:containsBaseBehavior :SBD_A .
+:A pass:containsBehavior :SBD_A .
+:A pass:hasIncomingMessageExchange :Question_from_Caller_to_A .
+:A pass:hasMessageExchange :Answer_from_A_to_Caller .
+:A pass:hasMessageExchange :Question_from_Caller_to_A .
+:A pass:hasModelComponentID "A" .
+:A pass:hasOutgoingMessageExchange :Answer_from_A_to_Caller .
+:A pass:isReferencedBy :B .
+:A pass:references :B .
+:A alps:extends :B .
+:A alps:isExtendedBy :B .
+:A a pass:FullySpecifiedSubject .
+:A a owl:NamedIndividual .
+
+:A_0 pass:belongsTo :SBD_A .
+:A_0 pass:hasModelComponentID "A_0" .
+:A_0 pass:hasOutgoingTransition :A_1_a .
+:A_0 pass:isInitialStateOf :SBD_A .
+:A_0 a pass:DoState .
+:A_0 a pass:InitialStateOfBehavior .
+:A_0 a owl:NamedIndividual .
+
+:A_1 pass:belongsTo :SBD_A .
+:A_1 pass:hasIncomingTransition :A_1_a .
+:A_1 pass:hasModelComponentID "A_1" .
+:A_1 pass:isEndStateOf :SBD_A .
+:A_1 a pass:DoState .
+:A_1 a pass:EndState .
+:A_1 a owl:NamedIndividual .
+
+:A_1_a pass:belongsTo :SBD_A .
+:A_1_a pass:hasModelComponentID "A_1_a" .
+:A_1_a pass:hasSourceState :A_0 .
+:A_1_a pass:hasTargetState :A_1 .
+:A_1_a a pass:DoTransition .
+:A_1_a a owl:NamedIndividual .
+
+:Answer pass:belongsTo :Layer .
+:Answer pass:belongsTo :Model .
+:Answer pass:hasModelComponentID "Answer" .
+:Answer a pass:MessageSpecification .
+:Answer a owl:NamedIndividual .
+
+:AnswerReceived pass:belongsTo :SBD_Caller .
+:AnswerReceived pass:hasModelComponentID "AnswerReceived" .
+:AnswerReceived pass:hasSourceState :Listen .
+:AnswerReceived pass:hasTargetState :End .
+:AnswerReceived pass:hasTransitionCondition :AnswerReceived_condition .
+:AnswerReceived a pass:ReceiveTransition .
+:AnswerReceived a owl:NamedIndividual .
+
+:AnswerReceived_condition pass:belongsTo :SBD_Caller .
+:AnswerReceived_condition pass:hasModelComponentID "AnswerReceived_condition" .
+:AnswerReceived_condition pass:requiresMessageSentFrom :A .
+:AnswerReceived_condition pass:requiresPerformedMessageExchange :Answer_from_A_to_Caller .
+:AnswerReceived_condition pass:requiresReceptionOfMessage :Answer .
+:AnswerReceived_condition a pass:ReceiveTransitionCondition .
+:AnswerReceived_condition a owl:NamedIndividual .
+
+:Answer_from_A_to_Caller pass:belongsTo :Layer .
+:Answer_from_A_to_Caller pass:belongsTo :Model .
+:Answer_from_A_to_Caller pass:hasCorrespondent :A .
+:Answer_from_A_to_Caller pass:hasCorrespondent :Caller .
+:Answer_from_A_to_Caller pass:hasMessageType :Answer .
+:Answer_from_A_to_Caller pass:hasModelComponentID "Answer_from_A_to_Caller" .
+:Answer_from_A_to_Caller pass:hasReceiver :Caller .
+:Answer_from_A_to_Caller pass:hasSender :A .
+:Answer_from_A_to_Caller a pass:MessageExchange .
+:Answer_from_A_to_Caller a owl:NamedIndividual .
+
+:Ask pass:belongsTo :SBD_Caller .
+:Ask pass:hasIncomingTransition :NewsReceived .
+:Ask pass:hasModelComponentID "Ask" .
+:Ask pass:hasOutgoingTransition :QuestionSent .
+:Ask a pass:SendState .
+:Ask a owl:NamedIndividual .
+
+:B pass:belongsTo :Layer .
+:B pass:belongsTo :Model .
+:B pass:contains :SBD_B .
+:B pass:containsBaseBehavior :SBD_B .
+:B pass:containsBehavior :SBD_B .
+:B pass:hasMessageExchange :News_from_B_to_Caller .
+:B pass:hasModelComponentID "B" .
+:B pass:hasOutgoingMessageExchange :News_from_B_to_Caller .
+:B pass:isReferencedBy :A .
+:B pass:references :A .
+:B alps:extends :A .
+:B alps:isExtendedBy :A .
+:B a pass:FullySpecifiedSubject .
+:B a owl:NamedIndividual .
+
+:B_0 pass:belongsTo :SBD_B .
+:B_0 pass:hasModelComponentID "B_0" .
+:B_0 pass:hasOutgoingTransition :B_1_a .
+:B_0 pass:isInitialStateOf :SBD_B .
+:B_0 a pass:DoState .
+:B_0 a pass:InitialStateOfBehavior .
+:B_0 a owl:NamedIndividual .
+
+:B_1 pass:belongsTo :SBD_B .
+:B_1 pass:hasIncomingTransition :B_1_a .
+:B_1 pass:hasModelComponentID "B_1" .
+:B_1 pass:isEndStateOf :SBD_B .
+:B_1 a pass:DoState .
+:B_1 a pass:EndState .
+:B_1 a owl:NamedIndividual .
+
+:B_1_a pass:belongsTo :SBD_B .
+:B_1_a pass:hasModelComponentID "B_1_a" .
+:B_1_a pass:hasSourceState :B_0 .
+:B_1_a pass:hasTargetState :B_1 .
+:B_1_a a pass:DoTransition .
+:B_1_a a owl:NamedIndividual .
+
+:Caller pass:belongsTo :Layer .
+:Caller pass:belongsTo :Model .
+:Caller pass:contains :SBD_Caller .
+:Caller pass:containsBaseBehavior :SBD_Caller .
+:Caller pass:containsBehavior :SBD_Caller .
+:Caller pass:hasIncomingMessageExchange :Answer_from_A_to_Caller .
+:Caller pass:hasIncomingMessageExchange :News_from_B_to_Caller .
+:Caller pass:hasMessageExchange :Answer_from_A_to_Caller .
+:Caller pass:hasMessageExchange :News_from_B_to_Caller .
+:Caller pass:hasMessageExchange :Question_from_Caller_to_A .
+:Caller pass:hasModelComponentID "Caller" .
+:Caller pass:hasOutgoingMessageExchange :Question_from_Caller_to_A .
+:Caller a pass:FullySpecifiedSubject .
+:Caller a owl:NamedIndividual .
+
+:End pass:belongsTo :SBD_Caller .
+:End pass:hasIncomingTransition :AnswerReceived .
+:End pass:hasModelComponentID "End" .
+:End pass:isEndStateOf :SBD_Caller .
+:End a pass:DoState .
+:End a pass:EndState .
+:End a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :A .
+:Layer pass:contains :Answer .
+:Layer pass:contains :Answer_from_A_to_Caller .
+:Layer pass:contains :B .
+:Layer pass:contains :Caller .
+:Layer pass:contains :News .
+:Layer pass:contains :News_from_B_to_Caller .
+:Layer pass:contains :Question .
+:Layer pass:contains :Question_from_Caller_to_A .
+:Layer pass:contains :SBD_A .
+:Layer pass:contains :SBD_B .
+:Layer pass:contains :SBD_Caller .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:Layer a alps:ModelLayer .
+:Layer a owl:NamedIndividual .
+
+:Listen pass:belongsTo :SBD_Caller .
+:Listen pass:hasIncomingTransition :QuestionSent .
+:Listen pass:hasModelComponentID "Listen" .
+:Listen pass:hasOutgoingTransition :AnswerReceived .
+:Listen a pass:ReceiveState .
+:Listen a owl:NamedIndividual .
+
+:Model pass:contains :A .
+:Model pass:contains :Answer .
+:Model pass:contains :Answer_from_A_to_Caller .
+:Model pass:contains :B .
+:Model pass:contains :Caller .
+:Model pass:contains :Layer .
+:Model pass:contains :News .
+:Model pass:contains :News_from_B_to_Caller .
+:Model pass:contains :Question .
+:Model pass:contains :Question_from_Caller_to_A .
+:Model pass:contains :SBD_A .
+:Model pass:contains :SBD_B .
+:Model pass:contains :SBD_Caller .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:News pass:belongsTo :Layer .
+:News pass:belongsTo :Model .
+:News pass:hasModelComponentID "News" .
+:News a pass:MessageSpecification .
+:News a owl:NamedIndividual .
+
+:NewsReceived pass:belongsTo :SBD_Caller .
+:NewsReceived pass:hasModelComponentID "NewsReceived" .
+:NewsReceived pass:hasSourceState :Wait .
+:NewsReceived pass:hasTargetState :Ask .
+:NewsReceived pass:hasTransitionCondition :NewsReceived_condition .
+:NewsReceived a pass:ReceiveTransition .
+:NewsReceived a owl:NamedIndividual .
+
+:NewsReceived_condition pass:belongsTo :SBD_Caller .
+:NewsReceived_condition pass:hasModelComponentID "NewsReceived_condition" .
+:NewsReceived_condition pass:requiresMessageSentFrom :B .
+:NewsReceived_condition pass:requiresPerformedMessageExchange :News_from_B_to_Caller .
+:NewsReceived_condition pass:requiresReceptionOfMessage :News .
+:NewsReceived_condition a pass:ReceiveTransitionCondition .
+:NewsReceived_condition a owl:NamedIndividual .
+
+:News_from_B_to_Caller pass:belongsTo :Layer .
+:News_from_B_to_Caller pass:belongsTo :Model .
+:News_from_B_to_Caller pass:hasCorrespondent :B .
+:News_from_B_to_Caller pass:hasCorrespondent :Caller .
+:News_from_B_to_Caller pass:hasMessageType :News .
+:News_from_B_to_Caller pass:hasModelComponentID "News_from_B_to_Caller" .
+:News_from_B_to_Caller pass:hasReceiver :Caller .
+:News_from_B_to_Caller pass:hasSender :B .
+:News_from_B_to_Caller a pass:MessageExchange .
+:News_from_B_to_Caller a owl:NamedIndividual .
+
+:Question pass:belongsTo :Layer .
+:Question pass:belongsTo :Model .
+:Question pass:hasModelComponentID "Question" .
+:Question a pass:MessageSpecification .
+:Question a owl:NamedIndividual .
+
+:QuestionSent pass:belongsTo :SBD_Caller .
+:QuestionSent pass:hasModelComponentID "QuestionSent" .
+:QuestionSent pass:hasSourceState :Ask .
+:QuestionSent pass:hasTargetState :Listen .
+:QuestionSent pass:hasTransitionCondition :QuestionSent_condition .
+:QuestionSent a pass:SendTransition .
+:QuestionSent a owl:NamedIndividual .
+
+:QuestionSent_condition pass:belongsTo :SBD_Caller .
+:QuestionSent_condition pass:hasModelComponentID "QuestionSent_condition" .
+:QuestionSent_condition pass:requiresMessageSentTo :A .
+:QuestionSent_condition pass:requiresPerformedMessageExchange :Question_from_Caller_to_A .
+:QuestionSent_condition pass:requiresSendingOfMessage :Question .
+:QuestionSent_condition a pass:SendTransitionCondition .
+:QuestionSent_condition a owl:NamedIndividual .
+
+:Question_from_Caller_to_A pass:belongsTo :Layer .
+:Question_from_Caller_to_A pass:belongsTo :Model .
+:Question_from_Caller_to_A pass:hasCorrespondent :A .
+:Question_from_Caller_to_A pass:hasCorrespondent :Caller .
+:Question_from_Caller_to_A pass:hasMessageType :Question .
+:Question_from_Caller_to_A pass:hasModelComponentID "Question_from_Caller_to_A" .
+:Question_from_Caller_to_A pass:hasReceiver :A .
+:Question_from_Caller_to_A pass:hasSender :Caller .
+:Question_from_Caller_to_A a pass:MessageExchange .
+:Question_from_Caller_to_A a owl:NamedIndividual .
+
+:SBD_A pass:belongsTo :A .
+:SBD_A pass:belongsTo :Layer .
+:SBD_A pass:belongsTo :Model .
+:SBD_A pass:contains :A_0 .
+:SBD_A pass:contains :A_1 .
+:SBD_A pass:contains :A_1_a .
+:SBD_A pass:hasEndState :A_1 .
+:SBD_A pass:hasInitialState :A_0 .
+:SBD_A pass:hasModelComponentID "SBD_A" .
+:SBD_A pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_A pass:isBaseBehaviorOf :A .
+:SBD_A a pass:SubjectBaseBehavior .
+:SBD_A a owl:NamedIndividual .
+
+:SBD_B pass:belongsTo :B .
+:SBD_B pass:belongsTo :Layer .
+:SBD_B pass:belongsTo :Model .
+:SBD_B pass:contains :B_0 .
+:SBD_B pass:contains :B_1 .
+:SBD_B pass:contains :B_1_a .
+:SBD_B pass:hasEndState :B_1 .
+:SBD_B pass:hasInitialState :B_0 .
+:SBD_B pass:hasModelComponentID "SBD_B" .
+:SBD_B pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_B pass:isBaseBehaviorOf :B .
+:SBD_B a pass:SubjectBaseBehavior .
+:SBD_B a owl:NamedIndividual .
+
+:SBD_Caller pass:belongsTo :Caller .
+:SBD_Caller pass:belongsTo :Layer .
+:SBD_Caller pass:belongsTo :Model .
+:SBD_Caller pass:contains :AnswerReceived .
+:SBD_Caller pass:contains :AnswerReceived_condition .
+:SBD_Caller pass:contains :Ask .
+:SBD_Caller pass:contains :End .
+:SBD_Caller pass:contains :Listen .
+:SBD_Caller pass:contains :NewsReceived .
+:SBD_Caller pass:contains :NewsReceived_condition .
+:SBD_Caller pass:contains :QuestionSent .
+:SBD_Caller pass:contains :QuestionSent_condition .
+:SBD_Caller pass:contains :Wait .
+:SBD_Caller pass:hasEndState :End .
+:SBD_Caller pass:hasInitialState :Wait .
+:SBD_Caller pass:hasModelComponentID "SBD_Caller" .
+:SBD_Caller pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Caller pass:isBaseBehaviorOf :Caller .
+:SBD_Caller a pass:SubjectBaseBehavior .
+:SBD_Caller a owl:NamedIndividual .
+
+:Wait pass:belongsTo :SBD_Caller .
+:Wait pass:hasModelComponentID "Wait" .
+:Wait pass:hasOutgoingTransition :NewsReceived .
+:Wait pass:isInitialStateOf :SBD_Caller .
+:Wait a pass:InitialStateOfBehavior .
+:Wait a pass:ReceiveState .
+:Wait a owl:NamedIndividual .
+
+<http://example.org/hostile> a owl:Ontology .
+<http://example.org/hostile> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/hostile> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

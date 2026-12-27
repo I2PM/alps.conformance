@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!DOCTYPE rdf:RDF [
+<!-- <!ENTITY c "not a definition"> ]> -->
+<!ENTITY q "it's>first">
+<!ENTITY q "second-definition">
+<!ENTITY amp "&#38;#38;">
+<!ENTITY pc "100&#37;25&#38;amp;more">
+<!ENTITY nested "(&q;)">
+<!ENTITY unused SYSTEM "http://example.invalid/unused">
+]>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:x="http://example.org/x#" xml:base="http://example.org/hostile">
+<!-- &nothing; -->
+<rdf:Description rdf:about="#A"><rdfs:label><![CDATA[&q;]]> &q; &nested; &pc; &amp; &#38; &lt;</rdfs:label></rdf:Description>
+<rdf:Description rdf:about="#B" rdfs:label="&nested; &pc; &gt;" rdfs:comment='&q;'/>
+</rdf:RDF>

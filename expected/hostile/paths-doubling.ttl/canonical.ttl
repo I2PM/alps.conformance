@@ -1,0 +1,1248 @@
+@prefix : <http://example.org/hostile#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Before pass:belongsTo :Layer .
+:Before pass:belongsTo :Model .
+:Before pass:contains :SBD_Before .
+:Before pass:containsBaseBehavior :SBD_Before .
+:Before pass:containsBehavior :SBD_Before .
+:Before pass:hasModelComponentID "Before" .
+:Before a pass:FullySpecifiedSubject .
+:Before a owl:NamedIndividual .
+
+:Before_0 pass:belongsTo :SBD_Before .
+:Before_0 pass:hasModelComponentID "Before_0" .
+:Before_0 pass:hasOutgoingTransition :Before_1_a .
+:Before_0 pass:hasOutgoingTransition :Before_1_b .
+:Before_0 pass:isInitialStateOf :SBD_Before .
+:Before_0 a pass:DoState .
+:Before_0 a pass:InitialStateOfBehavior .
+:Before_0 a owl:NamedIndividual .
+
+:Before_1 pass:belongsTo :SBD_Before .
+:Before_1 pass:hasIncomingTransition :Before_1_a .
+:Before_1 pass:hasIncomingTransition :Before_1_b .
+:Before_1 pass:hasModelComponentID "Before_1" .
+:Before_1 pass:hasOutgoingTransition :Before_2_a .
+:Before_1 pass:hasOutgoingTransition :Before_2_b .
+:Before_1 a pass:DoState .
+:Before_1 a owl:NamedIndividual .
+
+:Before_1_a pass:belongsTo :SBD_Before .
+:Before_1_a pass:hasModelComponentID "Before_1_a" .
+:Before_1_a pass:hasSourceState :Before_0 .
+:Before_1_a pass:hasTargetState :Before_1 .
+:Before_1_a a pass:DoTransition .
+:Before_1_a a owl:NamedIndividual .
+
+:Before_1_b pass:belongsTo :SBD_Before .
+:Before_1_b pass:hasModelComponentID "Before_1_b" .
+:Before_1_b pass:hasSourceState :Before_0 .
+:Before_1_b pass:hasTargetState :Before_1 .
+:Before_1_b a pass:DoTransition .
+:Before_1_b a owl:NamedIndividual .
+
+:Before_2 pass:belongsTo :SBD_Before .
+:Before_2 pass:hasIncomingTransition :Before_2_a .
+:Before_2 pass:hasIncomingTransition :Before_2_b .
+:Before_2 pass:hasModelComponentID "Before_2" .
+:Before_2 pass:isEndStateOf :SBD_Before .
+:Before_2 a pass:DoState .
+:Before_2 a pass:EndState .
+:Before_2 a owl:NamedIndividual .
+
+:Before_2_a pass:belongsTo :SBD_Before .
+:Before_2_a pass:hasModelComponentID "Before_2_a" .
+:Before_2_a pass:hasSourceState :Before_1 .
+:Before_2_a pass:hasTargetState :Before_2 .
+:Before_2_a a pass:DoTransition .
+:Before_2_a a owl:NamedIndividual .
+
+:Before_2_b pass:belongsTo :SBD_Before .
+:Before_2_b pass:hasModelComponentID "Before_2_b" .
+:Before_2_b pass:hasSourceState :Before_1 .
+:Before_2_b pass:hasTargetState :Before_2 .
+:Before_2_b a pass:DoTransition .
+:Before_2_b a owl:NamedIndividual .
+
+:Choices pass:belongsTo :Layer .
+:Choices pass:belongsTo :Model .
+:Choices pass:contains :SBD_Choices .
+:Choices pass:containsBaseBehavior :SBD_Choices .
+:Choices pass:containsBehavior :SBD_Choices .
+:Choices pass:hasModelComponentID "Choices" .
+:Choices a pass:FullySpecifiedSubject .
+:Choices a owl:NamedIndividual .
+
+:Choices_0 pass:belongsTo :SBD_Choices .
+:Choices_0 pass:hasModelComponentID "Choices_0" .
+:Choices_0 pass:hasOutgoingTransition :Choices_1_a .
+:Choices_0 pass:hasOutgoingTransition :Choices_1_b .
+:Choices_0 pass:isInitialStateOf :SBD_Choices .
+:Choices_0 a pass:DoState .
+:Choices_0 a pass:InitialStateOfBehavior .
+:Choices_0 a owl:NamedIndividual .
+
+:Choices_10 pass:belongsTo :SBD_Choices .
+:Choices_10 pass:hasIncomingTransition :Choices_10_a .
+:Choices_10 pass:hasIncomingTransition :Choices_10_b .
+:Choices_10 pass:hasModelComponentID "Choices_10" .
+:Choices_10 pass:hasOutgoingTransition :Choices_11_a .
+:Choices_10 pass:hasOutgoingTransition :Choices_11_b .
+:Choices_10 a pass:DoState .
+:Choices_10 a owl:NamedIndividual .
+
+:Choices_10_a pass:belongsTo :SBD_Choices .
+:Choices_10_a pass:hasModelComponentID "Choices_10_a" .
+:Choices_10_a pass:hasSourceState :Choices_9 .
+:Choices_10_a pass:hasTargetState :Choices_10 .
+:Choices_10_a a pass:DoTransition .
+:Choices_10_a a owl:NamedIndividual .
+
+:Choices_10_b pass:belongsTo :SBD_Choices .
+:Choices_10_b pass:hasModelComponentID "Choices_10_b" .
+:Choices_10_b pass:hasSourceState :Choices_9 .
+:Choices_10_b pass:hasTargetState :Choices_10 .
+:Choices_10_b a pass:DoTransition .
+:Choices_10_b a owl:NamedIndividual .
+
+:Choices_11 pass:belongsTo :SBD_Choices .
+:Choices_11 pass:hasIncomingTransition :Choices_11_a .
+:Choices_11 pass:hasIncomingTransition :Choices_11_b .
+:Choices_11 pass:hasModelComponentID "Choices_11" .
+:Choices_11 pass:hasOutgoingTransition :Choices_12_a .
+:Choices_11 pass:hasOutgoingTransition :Choices_12_b .
+:Choices_11 a pass:DoState .
+:Choices_11 a owl:NamedIndividual .
+
+:Choices_11_a pass:belongsTo :SBD_Choices .
+:Choices_11_a pass:hasModelComponentID "Choices_11_a" .
+:Choices_11_a pass:hasSourceState :Choices_10 .
+:Choices_11_a pass:hasTargetState :Choices_11 .
+:Choices_11_a a pass:DoTransition .
+:Choices_11_a a owl:NamedIndividual .
+
+:Choices_11_b pass:belongsTo :SBD_Choices .
+:Choices_11_b pass:hasModelComponentID "Choices_11_b" .
+:Choices_11_b pass:hasSourceState :Choices_10 .
+:Choices_11_b pass:hasTargetState :Choices_11 .
+:Choices_11_b a pass:DoTransition .
+:Choices_11_b a owl:NamedIndividual .
+
+:Choices_12 pass:belongsTo :SBD_Choices .
+:Choices_12 pass:hasIncomingTransition :Choices_12_a .
+:Choices_12 pass:hasIncomingTransition :Choices_12_b .
+:Choices_12 pass:hasModelComponentID "Choices_12" .
+:Choices_12 pass:hasOutgoingTransition :Choices_13_a .
+:Choices_12 pass:hasOutgoingTransition :Choices_13_b .
+:Choices_12 a pass:DoState .
+:Choices_12 a owl:NamedIndividual .
+
+:Choices_12_a pass:belongsTo :SBD_Choices .
+:Choices_12_a pass:hasModelComponentID "Choices_12_a" .
+:Choices_12_a pass:hasSourceState :Choices_11 .
+:Choices_12_a pass:hasTargetState :Choices_12 .
+:Choices_12_a a pass:DoTransition .
+:Choices_12_a a owl:NamedIndividual .
+
+:Choices_12_b pass:belongsTo :SBD_Choices .
+:Choices_12_b pass:hasModelComponentID "Choices_12_b" .
+:Choices_12_b pass:hasSourceState :Choices_11 .
+:Choices_12_b pass:hasTargetState :Choices_12 .
+:Choices_12_b a pass:DoTransition .
+:Choices_12_b a owl:NamedIndividual .
+
+:Choices_13 pass:belongsTo :SBD_Choices .
+:Choices_13 pass:hasIncomingTransition :Choices_13_a .
+:Choices_13 pass:hasIncomingTransition :Choices_13_b .
+:Choices_13 pass:hasModelComponentID "Choices_13" .
+:Choices_13 pass:hasOutgoingTransition :Choices_14_a .
+:Choices_13 pass:hasOutgoingTransition :Choices_14_b .
+:Choices_13 a pass:DoState .
+:Choices_13 a owl:NamedIndividual .
+
+:Choices_13_a pass:belongsTo :SBD_Choices .
+:Choices_13_a pass:hasModelComponentID "Choices_13_a" .
+:Choices_13_a pass:hasSourceState :Choices_12 .
+:Choices_13_a pass:hasTargetState :Choices_13 .
+:Choices_13_a a pass:DoTransition .
+:Choices_13_a a owl:NamedIndividual .
+
+:Choices_13_b pass:belongsTo :SBD_Choices .
+:Choices_13_b pass:hasModelComponentID "Choices_13_b" .
+:Choices_13_b pass:hasSourceState :Choices_12 .
+:Choices_13_b pass:hasTargetState :Choices_13 .
+:Choices_13_b a pass:DoTransition .
+:Choices_13_b a owl:NamedIndividual .
+
+:Choices_14 pass:belongsTo :SBD_Choices .
+:Choices_14 pass:hasIncomingTransition :Choices_14_a .
+:Choices_14 pass:hasIncomingTransition :Choices_14_b .
+:Choices_14 pass:hasModelComponentID "Choices_14" .
+:Choices_14 pass:hasOutgoingTransition :Choices_15_a .
+:Choices_14 pass:hasOutgoingTransition :Choices_15_b .
+:Choices_14 a pass:DoState .
+:Choices_14 a owl:NamedIndividual .
+
+:Choices_14_a pass:belongsTo :SBD_Choices .
+:Choices_14_a pass:hasModelComponentID "Choices_14_a" .
+:Choices_14_a pass:hasSourceState :Choices_13 .
+:Choices_14_a pass:hasTargetState :Choices_14 .
+:Choices_14_a a pass:DoTransition .
+:Choices_14_a a owl:NamedIndividual .
+
+:Choices_14_b pass:belongsTo :SBD_Choices .
+:Choices_14_b pass:hasModelComponentID "Choices_14_b" .
+:Choices_14_b pass:hasSourceState :Choices_13 .
+:Choices_14_b pass:hasTargetState :Choices_14 .
+:Choices_14_b a pass:DoTransition .
+:Choices_14_b a owl:NamedIndividual .
+
+:Choices_15 pass:belongsTo :SBD_Choices .
+:Choices_15 pass:hasIncomingTransition :Choices_15_a .
+:Choices_15 pass:hasIncomingTransition :Choices_15_b .
+:Choices_15 pass:hasModelComponentID "Choices_15" .
+:Choices_15 pass:hasOutgoingTransition :Choices_16_a .
+:Choices_15 pass:hasOutgoingTransition :Choices_16_b .
+:Choices_15 a pass:DoState .
+:Choices_15 a owl:NamedIndividual .
+
+:Choices_15_a pass:belongsTo :SBD_Choices .
+:Choices_15_a pass:hasModelComponentID "Choices_15_a" .
+:Choices_15_a pass:hasSourceState :Choices_14 .
+:Choices_15_a pass:hasTargetState :Choices_15 .
+:Choices_15_a a pass:DoTransition .
+:Choices_15_a a owl:NamedIndividual .
+
+:Choices_15_b pass:belongsTo :SBD_Choices .
+:Choices_15_b pass:hasModelComponentID "Choices_15_b" .
+:Choices_15_b pass:hasSourceState :Choices_14 .
+:Choices_15_b pass:hasTargetState :Choices_15 .
+:Choices_15_b a pass:DoTransition .
+:Choices_15_b a owl:NamedIndividual .
+
+:Choices_16 pass:belongsTo :SBD_Choices .
+:Choices_16 pass:hasIncomingTransition :Choices_16_a .
+:Choices_16 pass:hasIncomingTransition :Choices_16_b .
+:Choices_16 pass:hasModelComponentID "Choices_16" .
+:Choices_16 pass:hasOutgoingTransition :Choices_17_a .
+:Choices_16 pass:hasOutgoingTransition :Choices_17_b .
+:Choices_16 a pass:DoState .
+:Choices_16 a owl:NamedIndividual .
+
+:Choices_16_a pass:belongsTo :SBD_Choices .
+:Choices_16_a pass:hasModelComponentID "Choices_16_a" .
+:Choices_16_a pass:hasSourceState :Choices_15 .
+:Choices_16_a pass:hasTargetState :Choices_16 .
+:Choices_16_a a pass:DoTransition .
+:Choices_16_a a owl:NamedIndividual .
+
+:Choices_16_b pass:belongsTo :SBD_Choices .
+:Choices_16_b pass:hasModelComponentID "Choices_16_b" .
+:Choices_16_b pass:hasSourceState :Choices_15 .
+:Choices_16_b pass:hasTargetState :Choices_16 .
+:Choices_16_b a pass:DoTransition .
+:Choices_16_b a owl:NamedIndividual .
+
+:Choices_17 pass:belongsTo :SBD_Choices .
+:Choices_17 pass:hasIncomingTransition :Choices_17_a .
+:Choices_17 pass:hasIncomingTransition :Choices_17_b .
+:Choices_17 pass:hasModelComponentID "Choices_17" .
+:Choices_17 pass:hasOutgoingTransition :Choices_18_a .
+:Choices_17 pass:hasOutgoingTransition :Choices_18_b .
+:Choices_17 a pass:DoState .
+:Choices_17 a owl:NamedIndividual .
+
+:Choices_17_a pass:belongsTo :SBD_Choices .
+:Choices_17_a pass:hasModelComponentID "Choices_17_a" .
+:Choices_17_a pass:hasSourceState :Choices_16 .
+:Choices_17_a pass:hasTargetState :Choices_17 .
+:Choices_17_a a pass:DoTransition .
+:Choices_17_a a owl:NamedIndividual .
+
+:Choices_17_b pass:belongsTo :SBD_Choices .
+:Choices_17_b pass:hasModelComponentID "Choices_17_b" .
+:Choices_17_b pass:hasSourceState :Choices_16 .
+:Choices_17_b pass:hasTargetState :Choices_17 .
+:Choices_17_b a pass:DoTransition .
+:Choices_17_b a owl:NamedIndividual .
+
+:Choices_18 pass:belongsTo :SBD_Choices .
+:Choices_18 pass:hasIncomingTransition :Choices_18_a .
+:Choices_18 pass:hasIncomingTransition :Choices_18_b .
+:Choices_18 pass:hasModelComponentID "Choices_18" .
+:Choices_18 pass:hasOutgoingTransition :Choices_19_a .
+:Choices_18 pass:hasOutgoingTransition :Choices_19_b .
+:Choices_18 a pass:DoState .
+:Choices_18 a owl:NamedIndividual .
+
+:Choices_18_a pass:belongsTo :SBD_Choices .
+:Choices_18_a pass:hasModelComponentID "Choices_18_a" .
+:Choices_18_a pass:hasSourceState :Choices_17 .
+:Choices_18_a pass:hasTargetState :Choices_18 .
+:Choices_18_a a pass:DoTransition .
+:Choices_18_a a owl:NamedIndividual .
+
+:Choices_18_b pass:belongsTo :SBD_Choices .
+:Choices_18_b pass:hasModelComponentID "Choices_18_b" .
+:Choices_18_b pass:hasSourceState :Choices_17 .
+:Choices_18_b pass:hasTargetState :Choices_18 .
+:Choices_18_b a pass:DoTransition .
+:Choices_18_b a owl:NamedIndividual .
+
+:Choices_19 pass:belongsTo :SBD_Choices .
+:Choices_19 pass:hasIncomingTransition :Choices_19_a .
+:Choices_19 pass:hasIncomingTransition :Choices_19_b .
+:Choices_19 pass:hasModelComponentID "Choices_19" .
+:Choices_19 pass:hasOutgoingTransition :Choices_20_a .
+:Choices_19 pass:hasOutgoingTransition :Choices_20_b .
+:Choices_19 a pass:DoState .
+:Choices_19 a owl:NamedIndividual .
+
+:Choices_19_a pass:belongsTo :SBD_Choices .
+:Choices_19_a pass:hasModelComponentID "Choices_19_a" .
+:Choices_19_a pass:hasSourceState :Choices_18 .
+:Choices_19_a pass:hasTargetState :Choices_19 .
+:Choices_19_a a pass:DoTransition .
+:Choices_19_a a owl:NamedIndividual .
+
+:Choices_19_b pass:belongsTo :SBD_Choices .
+:Choices_19_b pass:hasModelComponentID "Choices_19_b" .
+:Choices_19_b pass:hasSourceState :Choices_18 .
+:Choices_19_b pass:hasTargetState :Choices_19 .
+:Choices_19_b a pass:DoTransition .
+:Choices_19_b a owl:NamedIndividual .
+
+:Choices_1 pass:belongsTo :SBD_Choices .
+:Choices_1 pass:hasIncomingTransition :Choices_1_a .
+:Choices_1 pass:hasIncomingTransition :Choices_1_b .
+:Choices_1 pass:hasModelComponentID "Choices_1" .
+:Choices_1 pass:hasOutgoingTransition :Choices_2_a .
+:Choices_1 pass:hasOutgoingTransition :Choices_2_b .
+:Choices_1 a pass:DoState .
+:Choices_1 a owl:NamedIndividual .
+
+:Choices_1_a pass:belongsTo :SBD_Choices .
+:Choices_1_a pass:hasModelComponentID "Choices_1_a" .
+:Choices_1_a pass:hasSourceState :Choices_0 .
+:Choices_1_a pass:hasTargetState :Choices_1 .
+:Choices_1_a a pass:DoTransition .
+:Choices_1_a a owl:NamedIndividual .
+
+:Choices_1_b pass:belongsTo :SBD_Choices .
+:Choices_1_b pass:hasModelComponentID "Choices_1_b" .
+:Choices_1_b pass:hasSourceState :Choices_0 .
+:Choices_1_b pass:hasTargetState :Choices_1 .
+:Choices_1_b a pass:DoTransition .
+:Choices_1_b a owl:NamedIndividual .
+
+:Choices_20 pass:belongsTo :SBD_Choices .
+:Choices_20 pass:hasIncomingTransition :Choices_20_a .
+:Choices_20 pass:hasIncomingTransition :Choices_20_b .
+:Choices_20 pass:hasModelComponentID "Choices_20" .
+:Choices_20 pass:hasOutgoingTransition :Choices_21_a .
+:Choices_20 pass:hasOutgoingTransition :Choices_21_b .
+:Choices_20 a pass:DoState .
+:Choices_20 a owl:NamedIndividual .
+
+:Choices_20_a pass:belongsTo :SBD_Choices .
+:Choices_20_a pass:hasModelComponentID "Choices_20_a" .
+:Choices_20_a pass:hasSourceState :Choices_19 .
+:Choices_20_a pass:hasTargetState :Choices_20 .
+:Choices_20_a a pass:DoTransition .
+:Choices_20_a a owl:NamedIndividual .
+
+:Choices_20_b pass:belongsTo :SBD_Choices .
+:Choices_20_b pass:hasModelComponentID "Choices_20_b" .
+:Choices_20_b pass:hasSourceState :Choices_19 .
+:Choices_20_b pass:hasTargetState :Choices_20 .
+:Choices_20_b a pass:DoTransition .
+:Choices_20_b a owl:NamedIndividual .
+
+:Choices_21 pass:belongsTo :SBD_Choices .
+:Choices_21 pass:hasIncomingTransition :Choices_21_a .
+:Choices_21 pass:hasIncomingTransition :Choices_21_b .
+:Choices_21 pass:hasModelComponentID "Choices_21" .
+:Choices_21 pass:hasOutgoingTransition :Choices_22_a .
+:Choices_21 pass:hasOutgoingTransition :Choices_22_b .
+:Choices_21 a pass:DoState .
+:Choices_21 a owl:NamedIndividual .
+
+:Choices_21_a pass:belongsTo :SBD_Choices .
+:Choices_21_a pass:hasModelComponentID "Choices_21_a" .
+:Choices_21_a pass:hasSourceState :Choices_20 .
+:Choices_21_a pass:hasTargetState :Choices_21 .
+:Choices_21_a a pass:DoTransition .
+:Choices_21_a a owl:NamedIndividual .
+
+:Choices_21_b pass:belongsTo :SBD_Choices .
+:Choices_21_b pass:hasModelComponentID "Choices_21_b" .
+:Choices_21_b pass:hasSourceState :Choices_20 .
+:Choices_21_b pass:hasTargetState :Choices_21 .
+:Choices_21_b a pass:DoTransition .
+:Choices_21_b a owl:NamedIndividual .
+
+:Choices_22 pass:belongsTo :SBD_Choices .
+:Choices_22 pass:hasIncomingTransition :Choices_22_a .
+:Choices_22 pass:hasIncomingTransition :Choices_22_b .
+:Choices_22 pass:hasModelComponentID "Choices_22" .
+:Choices_22 pass:hasOutgoingTransition :Choices_23_a .
+:Choices_22 pass:hasOutgoingTransition :Choices_23_b .
+:Choices_22 a pass:DoState .
+:Choices_22 a owl:NamedIndividual .
+
+:Choices_22_a pass:belongsTo :SBD_Choices .
+:Choices_22_a pass:hasModelComponentID "Choices_22_a" .
+:Choices_22_a pass:hasSourceState :Choices_21 .
+:Choices_22_a pass:hasTargetState :Choices_22 .
+:Choices_22_a a pass:DoTransition .
+:Choices_22_a a owl:NamedIndividual .
+
+:Choices_22_b pass:belongsTo :SBD_Choices .
+:Choices_22_b pass:hasModelComponentID "Choices_22_b" .
+:Choices_22_b pass:hasSourceState :Choices_21 .
+:Choices_22_b pass:hasTargetState :Choices_22 .
+:Choices_22_b a pass:DoTransition .
+:Choices_22_b a owl:NamedIndividual .
+
+:Choices_23 pass:belongsTo :SBD_Choices .
+:Choices_23 pass:hasIncomingTransition :Choices_23_a .
+:Choices_23 pass:hasIncomingTransition :Choices_23_b .
+:Choices_23 pass:hasModelComponentID "Choices_23" .
+:Choices_23 pass:hasOutgoingTransition :Choices_24_a .
+:Choices_23 pass:hasOutgoingTransition :Choices_24_b .
+:Choices_23 a pass:DoState .
+:Choices_23 a owl:NamedIndividual .
+
+:Choices_23_a pass:belongsTo :SBD_Choices .
+:Choices_23_a pass:hasModelComponentID "Choices_23_a" .
+:Choices_23_a pass:hasSourceState :Choices_22 .
+:Choices_23_a pass:hasTargetState :Choices_23 .
+:Choices_23_a a pass:DoTransition .
+:Choices_23_a a owl:NamedIndividual .
+
+:Choices_23_b pass:belongsTo :SBD_Choices .
+:Choices_23_b pass:hasModelComponentID "Choices_23_b" .
+:Choices_23_b pass:hasSourceState :Choices_22 .
+:Choices_23_b pass:hasTargetState :Choices_23 .
+:Choices_23_b a pass:DoTransition .
+:Choices_23_b a owl:NamedIndividual .
+
+:Choices_24 pass:belongsTo :SBD_Choices .
+:Choices_24 pass:hasIncomingTransition :Choices_24_a .
+:Choices_24 pass:hasIncomingTransition :Choices_24_b .
+:Choices_24 pass:hasModelComponentID "Choices_24" .
+:Choices_24 pass:hasOutgoingTransition :Choices_25_a .
+:Choices_24 pass:hasOutgoingTransition :Choices_25_b .
+:Choices_24 a pass:DoState .
+:Choices_24 a owl:NamedIndividual .
+
+:Choices_24_a pass:belongsTo :SBD_Choices .
+:Choices_24_a pass:hasModelComponentID "Choices_24_a" .
+:Choices_24_a pass:hasSourceState :Choices_23 .
+:Choices_24_a pass:hasTargetState :Choices_24 .
+:Choices_24_a a pass:DoTransition .
+:Choices_24_a a owl:NamedIndividual .
+
+:Choices_24_b pass:belongsTo :SBD_Choices .
+:Choices_24_b pass:hasModelComponentID "Choices_24_b" .
+:Choices_24_b pass:hasSourceState :Choices_23 .
+:Choices_24_b pass:hasTargetState :Choices_24 .
+:Choices_24_b a pass:DoTransition .
+:Choices_24_b a owl:NamedIndividual .
+
+:Choices_25 pass:belongsTo :SBD_Choices .
+:Choices_25 pass:hasIncomingTransition :Choices_25_a .
+:Choices_25 pass:hasIncomingTransition :Choices_25_b .
+:Choices_25 pass:hasModelComponentID "Choices_25" .
+:Choices_25 pass:hasOutgoingTransition :Choices_26_a .
+:Choices_25 pass:hasOutgoingTransition :Choices_26_b .
+:Choices_25 a pass:DoState .
+:Choices_25 a owl:NamedIndividual .
+
+:Choices_25_a pass:belongsTo :SBD_Choices .
+:Choices_25_a pass:hasModelComponentID "Choices_25_a" .
+:Choices_25_a pass:hasSourceState :Choices_24 .
+:Choices_25_a pass:hasTargetState :Choices_25 .
+:Choices_25_a a pass:DoTransition .
+:Choices_25_a a owl:NamedIndividual .
+
+:Choices_25_b pass:belongsTo :SBD_Choices .
+:Choices_25_b pass:hasModelComponentID "Choices_25_b" .
+:Choices_25_b pass:hasSourceState :Choices_24 .
+:Choices_25_b pass:hasTargetState :Choices_25 .
+:Choices_25_b a pass:DoTransition .
+:Choices_25_b a owl:NamedIndividual .
+
+:Choices_26 pass:belongsTo :SBD_Choices .
+:Choices_26 pass:hasIncomingTransition :Choices_26_a .
+:Choices_26 pass:hasIncomingTransition :Choices_26_b .
+:Choices_26 pass:hasModelComponentID "Choices_26" .
+:Choices_26 pass:hasOutgoingTransition :Choices_27_a .
+:Choices_26 pass:hasOutgoingTransition :Choices_27_b .
+:Choices_26 a pass:DoState .
+:Choices_26 a owl:NamedIndividual .
+
+:Choices_26_a pass:belongsTo :SBD_Choices .
+:Choices_26_a pass:hasModelComponentID "Choices_26_a" .
+:Choices_26_a pass:hasSourceState :Choices_25 .
+:Choices_26_a pass:hasTargetState :Choices_26 .
+:Choices_26_a a pass:DoTransition .
+:Choices_26_a a owl:NamedIndividual .
+
+:Choices_26_b pass:belongsTo :SBD_Choices .
+:Choices_26_b pass:hasModelComponentID "Choices_26_b" .
+:Choices_26_b pass:hasSourceState :Choices_25 .
+:Choices_26_b pass:hasTargetState :Choices_26 .
+:Choices_26_b a pass:DoTransition .
+:Choices_26_b a owl:NamedIndividual .
+
+:Choices_27 pass:belongsTo :SBD_Choices .
+:Choices_27 pass:hasIncomingTransition :Choices_27_a .
+:Choices_27 pass:hasIncomingTransition :Choices_27_b .
+:Choices_27 pass:hasModelComponentID "Choices_27" .
+:Choices_27 pass:hasOutgoingTransition :Choices_28_a .
+:Choices_27 pass:hasOutgoingTransition :Choices_28_b .
+:Choices_27 a pass:DoState .
+:Choices_27 a owl:NamedIndividual .
+
+:Choices_27_a pass:belongsTo :SBD_Choices .
+:Choices_27_a pass:hasModelComponentID "Choices_27_a" .
+:Choices_27_a pass:hasSourceState :Choices_26 .
+:Choices_27_a pass:hasTargetState :Choices_27 .
+:Choices_27_a a pass:DoTransition .
+:Choices_27_a a owl:NamedIndividual .
+
+:Choices_27_b pass:belongsTo :SBD_Choices .
+:Choices_27_b pass:hasModelComponentID "Choices_27_b" .
+:Choices_27_b pass:hasSourceState :Choices_26 .
+:Choices_27_b pass:hasTargetState :Choices_27 .
+:Choices_27_b a pass:DoTransition .
+:Choices_27_b a owl:NamedIndividual .
+
+:Choices_28 pass:belongsTo :SBD_Choices .
+:Choices_28 pass:hasIncomingTransition :Choices_28_a .
+:Choices_28 pass:hasIncomingTransition :Choices_28_b .
+:Choices_28 pass:hasModelComponentID "Choices_28" .
+:Choices_28 pass:hasOutgoingTransition :Choices_29_a .
+:Choices_28 pass:hasOutgoingTransition :Choices_29_b .
+:Choices_28 a pass:DoState .
+:Choices_28 a owl:NamedIndividual .
+
+:Choices_28_a pass:belongsTo :SBD_Choices .
+:Choices_28_a pass:hasModelComponentID "Choices_28_a" .
+:Choices_28_a pass:hasSourceState :Choices_27 .
+:Choices_28_a pass:hasTargetState :Choices_28 .
+:Choices_28_a a pass:DoTransition .
+:Choices_28_a a owl:NamedIndividual .
+
+:Choices_28_b pass:belongsTo :SBD_Choices .
+:Choices_28_b pass:hasModelComponentID "Choices_28_b" .
+:Choices_28_b pass:hasSourceState :Choices_27 .
+:Choices_28_b pass:hasTargetState :Choices_28 .
+:Choices_28_b a pass:DoTransition .
+:Choices_28_b a owl:NamedIndividual .
+
+:Choices_29 pass:belongsTo :SBD_Choices .
+:Choices_29 pass:hasIncomingTransition :Choices_29_a .
+:Choices_29 pass:hasIncomingTransition :Choices_29_b .
+:Choices_29 pass:hasModelComponentID "Choices_29" .
+:Choices_29 pass:hasOutgoingTransition :Choices_30_a .
+:Choices_29 pass:hasOutgoingTransition :Choices_30_b .
+:Choices_29 a pass:DoState .
+:Choices_29 a owl:NamedIndividual .
+
+:Choices_29_a pass:belongsTo :SBD_Choices .
+:Choices_29_a pass:hasModelComponentID "Choices_29_a" .
+:Choices_29_a pass:hasSourceState :Choices_28 .
+:Choices_29_a pass:hasTargetState :Choices_29 .
+:Choices_29_a a pass:DoTransition .
+:Choices_29_a a owl:NamedIndividual .
+
+:Choices_29_b pass:belongsTo :SBD_Choices .
+:Choices_29_b pass:hasModelComponentID "Choices_29_b" .
+:Choices_29_b pass:hasSourceState :Choices_28 .
+:Choices_29_b pass:hasTargetState :Choices_29 .
+:Choices_29_b a pass:DoTransition .
+:Choices_29_b a owl:NamedIndividual .
+
+:Choices_2 pass:belongsTo :SBD_Choices .
+:Choices_2 pass:hasIncomingTransition :Choices_2_a .
+:Choices_2 pass:hasIncomingTransition :Choices_2_b .
+:Choices_2 pass:hasModelComponentID "Choices_2" .
+:Choices_2 pass:hasOutgoingTransition :Choices_3_a .
+:Choices_2 pass:hasOutgoingTransition :Choices_3_b .
+:Choices_2 a pass:DoState .
+:Choices_2 a owl:NamedIndividual .
+
+:Choices_2_a pass:belongsTo :SBD_Choices .
+:Choices_2_a pass:hasModelComponentID "Choices_2_a" .
+:Choices_2_a pass:hasSourceState :Choices_1 .
+:Choices_2_a pass:hasTargetState :Choices_2 .
+:Choices_2_a a pass:DoTransition .
+:Choices_2_a a owl:NamedIndividual .
+
+:Choices_2_b pass:belongsTo :SBD_Choices .
+:Choices_2_b pass:hasModelComponentID "Choices_2_b" .
+:Choices_2_b pass:hasSourceState :Choices_1 .
+:Choices_2_b pass:hasTargetState :Choices_2 .
+:Choices_2_b a pass:DoTransition .
+:Choices_2_b a owl:NamedIndividual .
+
+:Choices_30 pass:belongsTo :SBD_Choices .
+:Choices_30 pass:hasIncomingTransition :Choices_30_a .
+:Choices_30 pass:hasIncomingTransition :Choices_30_b .
+:Choices_30 pass:hasModelComponentID "Choices_30" .
+:Choices_30 pass:hasOutgoingTransition :Choices_31_a .
+:Choices_30 pass:hasOutgoingTransition :Choices_31_b .
+:Choices_30 a pass:DoState .
+:Choices_30 a owl:NamedIndividual .
+
+:Choices_30_a pass:belongsTo :SBD_Choices .
+:Choices_30_a pass:hasModelComponentID "Choices_30_a" .
+:Choices_30_a pass:hasSourceState :Choices_29 .
+:Choices_30_a pass:hasTargetState :Choices_30 .
+:Choices_30_a a pass:DoTransition .
+:Choices_30_a a owl:NamedIndividual .
+
+:Choices_30_b pass:belongsTo :SBD_Choices .
+:Choices_30_b pass:hasModelComponentID "Choices_30_b" .
+:Choices_30_b pass:hasSourceState :Choices_29 .
+:Choices_30_b pass:hasTargetState :Choices_30 .
+:Choices_30_b a pass:DoTransition .
+:Choices_30_b a owl:NamedIndividual .
+
+:Choices_31 pass:belongsTo :SBD_Choices .
+:Choices_31 pass:hasIncomingTransition :Choices_31_a .
+:Choices_31 pass:hasIncomingTransition :Choices_31_b .
+:Choices_31 pass:hasModelComponentID "Choices_31" .
+:Choices_31 pass:hasOutgoingTransition :Choices_32_a .
+:Choices_31 pass:hasOutgoingTransition :Choices_32_b .
+:Choices_31 a pass:DoState .
+:Choices_31 a owl:NamedIndividual .
+
+:Choices_31_a pass:belongsTo :SBD_Choices .
+:Choices_31_a pass:hasModelComponentID "Choices_31_a" .
+:Choices_31_a pass:hasSourceState :Choices_30 .
+:Choices_31_a pass:hasTargetState :Choices_31 .
+:Choices_31_a a pass:DoTransition .
+:Choices_31_a a owl:NamedIndividual .
+
+:Choices_31_b pass:belongsTo :SBD_Choices .
+:Choices_31_b pass:hasModelComponentID "Choices_31_b" .
+:Choices_31_b pass:hasSourceState :Choices_30 .
+:Choices_31_b pass:hasTargetState :Choices_31 .
+:Choices_31_b a pass:DoTransition .
+:Choices_31_b a owl:NamedIndividual .
+
+:Choices_32 pass:belongsTo :SBD_Choices .
+:Choices_32 pass:hasIncomingTransition :Choices_32_a .
+:Choices_32 pass:hasIncomingTransition :Choices_32_b .
+:Choices_32 pass:hasModelComponentID "Choices_32" .
+:Choices_32 pass:hasOutgoingTransition :Choices_33_a .
+:Choices_32 pass:hasOutgoingTransition :Choices_33_b .
+:Choices_32 a pass:DoState .
+:Choices_32 a owl:NamedIndividual .
+
+:Choices_32_a pass:belongsTo :SBD_Choices .
+:Choices_32_a pass:hasModelComponentID "Choices_32_a" .
+:Choices_32_a pass:hasSourceState :Choices_31 .
+:Choices_32_a pass:hasTargetState :Choices_32 .
+:Choices_32_a a pass:DoTransition .
+:Choices_32_a a owl:NamedIndividual .
+
+:Choices_32_b pass:belongsTo :SBD_Choices .
+:Choices_32_b pass:hasModelComponentID "Choices_32_b" .
+:Choices_32_b pass:hasSourceState :Choices_31 .
+:Choices_32_b pass:hasTargetState :Choices_32 .
+:Choices_32_b a pass:DoTransition .
+:Choices_32_b a owl:NamedIndividual .
+
+:Choices_33 pass:belongsTo :SBD_Choices .
+:Choices_33 pass:hasIncomingTransition :Choices_33_a .
+:Choices_33 pass:hasIncomingTransition :Choices_33_b .
+:Choices_33 pass:hasModelComponentID "Choices_33" .
+:Choices_33 pass:hasOutgoingTransition :Choices_34_a .
+:Choices_33 pass:hasOutgoingTransition :Choices_34_b .
+:Choices_33 a pass:DoState .
+:Choices_33 a owl:NamedIndividual .
+
+:Choices_33_a pass:belongsTo :SBD_Choices .
+:Choices_33_a pass:hasModelComponentID "Choices_33_a" .
+:Choices_33_a pass:hasSourceState :Choices_32 .
+:Choices_33_a pass:hasTargetState :Choices_33 .
+:Choices_33_a a pass:DoTransition .
+:Choices_33_a a owl:NamedIndividual .
+
+:Choices_33_b pass:belongsTo :SBD_Choices .
+:Choices_33_b pass:hasModelComponentID "Choices_33_b" .
+:Choices_33_b pass:hasSourceState :Choices_32 .
+:Choices_33_b pass:hasTargetState :Choices_33 .
+:Choices_33_b a pass:DoTransition .
+:Choices_33_b a owl:NamedIndividual .
+
+:Choices_34 pass:belongsTo :SBD_Choices .
+:Choices_34 pass:hasIncomingTransition :Choices_34_a .
+:Choices_34 pass:hasIncomingTransition :Choices_34_b .
+:Choices_34 pass:hasModelComponentID "Choices_34" .
+:Choices_34 pass:hasOutgoingTransition :Choices_35_a .
+:Choices_34 pass:hasOutgoingTransition :Choices_35_b .
+:Choices_34 a pass:DoState .
+:Choices_34 a owl:NamedIndividual .
+
+:Choices_34_a pass:belongsTo :SBD_Choices .
+:Choices_34_a pass:hasModelComponentID "Choices_34_a" .
+:Choices_34_a pass:hasSourceState :Choices_33 .
+:Choices_34_a pass:hasTargetState :Choices_34 .
+:Choices_34_a a pass:DoTransition .
+:Choices_34_a a owl:NamedIndividual .
+
+:Choices_34_b pass:belongsTo :SBD_Choices .
+:Choices_34_b pass:hasModelComponentID "Choices_34_b" .
+:Choices_34_b pass:hasSourceState :Choices_33 .
+:Choices_34_b pass:hasTargetState :Choices_34 .
+:Choices_34_b a pass:DoTransition .
+:Choices_34_b a owl:NamedIndividual .
+
+:Choices_35 pass:belongsTo :SBD_Choices .
+:Choices_35 pass:hasIncomingTransition :Choices_35_a .
+:Choices_35 pass:hasIncomingTransition :Choices_35_b .
+:Choices_35 pass:hasModelComponentID "Choices_35" .
+:Choices_35 pass:hasOutgoingTransition :Choices_36_a .
+:Choices_35 pass:hasOutgoingTransition :Choices_36_b .
+:Choices_35 a pass:DoState .
+:Choices_35 a owl:NamedIndividual .
+
+:Choices_35_a pass:belongsTo :SBD_Choices .
+:Choices_35_a pass:hasModelComponentID "Choices_35_a" .
+:Choices_35_a pass:hasSourceState :Choices_34 .
+:Choices_35_a pass:hasTargetState :Choices_35 .
+:Choices_35_a a pass:DoTransition .
+:Choices_35_a a owl:NamedIndividual .
+
+:Choices_35_b pass:belongsTo :SBD_Choices .
+:Choices_35_b pass:hasModelComponentID "Choices_35_b" .
+:Choices_35_b pass:hasSourceState :Choices_34 .
+:Choices_35_b pass:hasTargetState :Choices_35 .
+:Choices_35_b a pass:DoTransition .
+:Choices_35_b a owl:NamedIndividual .
+
+:Choices_36 pass:belongsTo :SBD_Choices .
+:Choices_36 pass:hasIncomingTransition :Choices_36_a .
+:Choices_36 pass:hasIncomingTransition :Choices_36_b .
+:Choices_36 pass:hasModelComponentID "Choices_36" .
+:Choices_36 pass:hasOutgoingTransition :Choices_37_a .
+:Choices_36 pass:hasOutgoingTransition :Choices_37_b .
+:Choices_36 a pass:DoState .
+:Choices_36 a owl:NamedIndividual .
+
+:Choices_36_a pass:belongsTo :SBD_Choices .
+:Choices_36_a pass:hasModelComponentID "Choices_36_a" .
+:Choices_36_a pass:hasSourceState :Choices_35 .
+:Choices_36_a pass:hasTargetState :Choices_36 .
+:Choices_36_a a pass:DoTransition .
+:Choices_36_a a owl:NamedIndividual .
+
+:Choices_36_b pass:belongsTo :SBD_Choices .
+:Choices_36_b pass:hasModelComponentID "Choices_36_b" .
+:Choices_36_b pass:hasSourceState :Choices_35 .
+:Choices_36_b pass:hasTargetState :Choices_36 .
+:Choices_36_b a pass:DoTransition .
+:Choices_36_b a owl:NamedIndividual .
+
+:Choices_37 pass:belongsTo :SBD_Choices .
+:Choices_37 pass:hasIncomingTransition :Choices_37_a .
+:Choices_37 pass:hasIncomingTransition :Choices_37_b .
+:Choices_37 pass:hasModelComponentID "Choices_37" .
+:Choices_37 pass:hasOutgoingTransition :Choices_38_a .
+:Choices_37 pass:hasOutgoingTransition :Choices_38_b .
+:Choices_37 a pass:DoState .
+:Choices_37 a owl:NamedIndividual .
+
+:Choices_37_a pass:belongsTo :SBD_Choices .
+:Choices_37_a pass:hasModelComponentID "Choices_37_a" .
+:Choices_37_a pass:hasSourceState :Choices_36 .
+:Choices_37_a pass:hasTargetState :Choices_37 .
+:Choices_37_a a pass:DoTransition .
+:Choices_37_a a owl:NamedIndividual .
+
+:Choices_37_b pass:belongsTo :SBD_Choices .
+:Choices_37_b pass:hasModelComponentID "Choices_37_b" .
+:Choices_37_b pass:hasSourceState :Choices_36 .
+:Choices_37_b pass:hasTargetState :Choices_37 .
+:Choices_37_b a pass:DoTransition .
+:Choices_37_b a owl:NamedIndividual .
+
+:Choices_38 pass:belongsTo :SBD_Choices .
+:Choices_38 pass:hasIncomingTransition :Choices_38_a .
+:Choices_38 pass:hasIncomingTransition :Choices_38_b .
+:Choices_38 pass:hasModelComponentID "Choices_38" .
+:Choices_38 pass:hasOutgoingTransition :Choices_39_a .
+:Choices_38 pass:hasOutgoingTransition :Choices_39_b .
+:Choices_38 a pass:DoState .
+:Choices_38 a owl:NamedIndividual .
+
+:Choices_38_a pass:belongsTo :SBD_Choices .
+:Choices_38_a pass:hasModelComponentID "Choices_38_a" .
+:Choices_38_a pass:hasSourceState :Choices_37 .
+:Choices_38_a pass:hasTargetState :Choices_38 .
+:Choices_38_a a pass:DoTransition .
+:Choices_38_a a owl:NamedIndividual .
+
+:Choices_38_b pass:belongsTo :SBD_Choices .
+:Choices_38_b pass:hasModelComponentID "Choices_38_b" .
+:Choices_38_b pass:hasSourceState :Choices_37 .
+:Choices_38_b pass:hasTargetState :Choices_38 .
+:Choices_38_b a pass:DoTransition .
+:Choices_38_b a owl:NamedIndividual .
+
+:Choices_39 pass:belongsTo :SBD_Choices .
+:Choices_39 pass:hasIncomingTransition :Choices_39_a .
+:Choices_39 pass:hasIncomingTransition :Choices_39_b .
+:Choices_39 pass:hasModelComponentID "Choices_39" .
+:Choices_39 pass:hasOutgoingTransition :Choices_40_a .
+:Choices_39 pass:hasOutgoingTransition :Choices_40_b .
+:Choices_39 a pass:DoState .
+:Choices_39 a owl:NamedIndividual .
+
+:Choices_39_a pass:belongsTo :SBD_Choices .
+:Choices_39_a pass:hasModelComponentID "Choices_39_a" .
+:Choices_39_a pass:hasSourceState :Choices_38 .
+:Choices_39_a pass:hasTargetState :Choices_39 .
+:Choices_39_a a pass:DoTransition .
+:Choices_39_a a owl:NamedIndividual .
+
+:Choices_39_b pass:belongsTo :SBD_Choices .
+:Choices_39_b pass:hasModelComponentID "Choices_39_b" .
+:Choices_39_b pass:hasSourceState :Choices_38 .
+:Choices_39_b pass:hasTargetState :Choices_39 .
+:Choices_39_b a pass:DoTransition .
+:Choices_39_b a owl:NamedIndividual .
+
+:Choices_3 pass:belongsTo :SBD_Choices .
+:Choices_3 pass:hasIncomingTransition :Choices_3_a .
+:Choices_3 pass:hasIncomingTransition :Choices_3_b .
+:Choices_3 pass:hasModelComponentID "Choices_3" .
+:Choices_3 pass:hasOutgoingTransition :Choices_4_a .
+:Choices_3 pass:hasOutgoingTransition :Choices_4_b .
+:Choices_3 a pass:DoState .
+:Choices_3 a owl:NamedIndividual .
+
+:Choices_3_a pass:belongsTo :SBD_Choices .
+:Choices_3_a pass:hasModelComponentID "Choices_3_a" .
+:Choices_3_a pass:hasSourceState :Choices_2 .
+:Choices_3_a pass:hasTargetState :Choices_3 .
+:Choices_3_a a pass:DoTransition .
+:Choices_3_a a owl:NamedIndividual .
+
+:Choices_3_b pass:belongsTo :SBD_Choices .
+:Choices_3_b pass:hasModelComponentID "Choices_3_b" .
+:Choices_3_b pass:hasSourceState :Choices_2 .
+:Choices_3_b pass:hasTargetState :Choices_3 .
+:Choices_3_b a pass:DoTransition .
+:Choices_3_b a owl:NamedIndividual .
+
+:Choices_40 pass:belongsTo :SBD_Choices .
+:Choices_40 pass:hasIncomingTransition :Choices_40_a .
+:Choices_40 pass:hasIncomingTransition :Choices_40_b .
+:Choices_40 pass:hasModelComponentID "Choices_40" .
+:Choices_40 pass:isEndStateOf :SBD_Choices .
+:Choices_40 a pass:DoState .
+:Choices_40 a pass:EndState .
+:Choices_40 a owl:NamedIndividual .
+
+:Choices_40_a pass:belongsTo :SBD_Choices .
+:Choices_40_a pass:hasModelComponentID "Choices_40_a" .
+:Choices_40_a pass:hasSourceState :Choices_39 .
+:Choices_40_a pass:hasTargetState :Choices_40 .
+:Choices_40_a a pass:DoTransition .
+:Choices_40_a a owl:NamedIndividual .
+
+:Choices_40_b pass:belongsTo :SBD_Choices .
+:Choices_40_b pass:hasModelComponentID "Choices_40_b" .
+:Choices_40_b pass:hasSourceState :Choices_39 .
+:Choices_40_b pass:hasTargetState :Choices_40 .
+:Choices_40_b a pass:DoTransition .
+:Choices_40_b a owl:NamedIndividual .
+
+:Choices_4 pass:belongsTo :SBD_Choices .
+:Choices_4 pass:hasIncomingTransition :Choices_4_a .
+:Choices_4 pass:hasIncomingTransition :Choices_4_b .
+:Choices_4 pass:hasModelComponentID "Choices_4" .
+:Choices_4 pass:hasOutgoingTransition :Choices_5_a .
+:Choices_4 pass:hasOutgoingTransition :Choices_5_b .
+:Choices_4 a pass:DoState .
+:Choices_4 a owl:NamedIndividual .
+
+:Choices_4_a pass:belongsTo :SBD_Choices .
+:Choices_4_a pass:hasModelComponentID "Choices_4_a" .
+:Choices_4_a pass:hasSourceState :Choices_3 .
+:Choices_4_a pass:hasTargetState :Choices_4 .
+:Choices_4_a a pass:DoTransition .
+:Choices_4_a a owl:NamedIndividual .
+
+:Choices_4_b pass:belongsTo :SBD_Choices .
+:Choices_4_b pass:hasModelComponentID "Choices_4_b" .
+:Choices_4_b pass:hasSourceState :Choices_3 .
+:Choices_4_b pass:hasTargetState :Choices_4 .
+:Choices_4_b a pass:DoTransition .
+:Choices_4_b a owl:NamedIndividual .
+
+:Choices_5 pass:belongsTo :SBD_Choices .
+:Choices_5 pass:hasIncomingTransition :Choices_5_a .
+:Choices_5 pass:hasIncomingTransition :Choices_5_b .
+:Choices_5 pass:hasModelComponentID "Choices_5" .
+:Choices_5 pass:hasOutgoingTransition :Choices_6_a .
+:Choices_5 pass:hasOutgoingTransition :Choices_6_b .
+:Choices_5 a pass:DoState .
+:Choices_5 a owl:NamedIndividual .
+
+:Choices_5_a pass:belongsTo :SBD_Choices .
+:Choices_5_a pass:hasModelComponentID "Choices_5_a" .
+:Choices_5_a pass:hasSourceState :Choices_4 .
+:Choices_5_a pass:hasTargetState :Choices_5 .
+:Choices_5_a a pass:DoTransition .
+:Choices_5_a a owl:NamedIndividual .
+
+:Choices_5_b pass:belongsTo :SBD_Choices .
+:Choices_5_b pass:hasModelComponentID "Choices_5_b" .
+:Choices_5_b pass:hasSourceState :Choices_4 .
+:Choices_5_b pass:hasTargetState :Choices_5 .
+:Choices_5_b a pass:DoTransition .
+:Choices_5_b a owl:NamedIndividual .
+
+:Choices_6 pass:belongsTo :SBD_Choices .
+:Choices_6 pass:hasIncomingTransition :Choices_6_a .
+:Choices_6 pass:hasIncomingTransition :Choices_6_b .
+:Choices_6 pass:hasModelComponentID "Choices_6" .
+:Choices_6 pass:hasOutgoingTransition :Choices_7_a .
+:Choices_6 pass:hasOutgoingTransition :Choices_7_b .
+:Choices_6 a pass:DoState .
+:Choices_6 a owl:NamedIndividual .
+
+:Choices_6_a pass:belongsTo :SBD_Choices .
+:Choices_6_a pass:hasModelComponentID "Choices_6_a" .
+:Choices_6_a pass:hasSourceState :Choices_5 .
+:Choices_6_a pass:hasTargetState :Choices_6 .
+:Choices_6_a a pass:DoTransition .
+:Choices_6_a a owl:NamedIndividual .
+
+:Choices_6_b pass:belongsTo :SBD_Choices .
+:Choices_6_b pass:hasModelComponentID "Choices_6_b" .
+:Choices_6_b pass:hasSourceState :Choices_5 .
+:Choices_6_b pass:hasTargetState :Choices_6 .
+:Choices_6_b a pass:DoTransition .
+:Choices_6_b a owl:NamedIndividual .
+
+:Choices_7 pass:belongsTo :SBD_Choices .
+:Choices_7 pass:hasIncomingTransition :Choices_7_a .
+:Choices_7 pass:hasIncomingTransition :Choices_7_b .
+:Choices_7 pass:hasModelComponentID "Choices_7" .
+:Choices_7 pass:hasOutgoingTransition :Choices_8_a .
+:Choices_7 pass:hasOutgoingTransition :Choices_8_b .
+:Choices_7 a pass:DoState .
+:Choices_7 a owl:NamedIndividual .
+
+:Choices_7_a pass:belongsTo :SBD_Choices .
+:Choices_7_a pass:hasModelComponentID "Choices_7_a" .
+:Choices_7_a pass:hasSourceState :Choices_6 .
+:Choices_7_a pass:hasTargetState :Choices_7 .
+:Choices_7_a a pass:DoTransition .
+:Choices_7_a a owl:NamedIndividual .
+
+:Choices_7_b pass:belongsTo :SBD_Choices .
+:Choices_7_b pass:hasModelComponentID "Choices_7_b" .
+:Choices_7_b pass:hasSourceState :Choices_6 .
+:Choices_7_b pass:hasTargetState :Choices_7 .
+:Choices_7_b a pass:DoTransition .
+:Choices_7_b a owl:NamedIndividual .
+
+:Choices_8 pass:belongsTo :SBD_Choices .
+:Choices_8 pass:hasIncomingTransition :Choices_8_a .
+:Choices_8 pass:hasIncomingTransition :Choices_8_b .
+:Choices_8 pass:hasModelComponentID "Choices_8" .
+:Choices_8 pass:hasOutgoingTransition :Choices_9_a .
+:Choices_8 pass:hasOutgoingTransition :Choices_9_b .
+:Choices_8 a pass:DoState .
+:Choices_8 a owl:NamedIndividual .
+
+:Choices_8_a pass:belongsTo :SBD_Choices .
+:Choices_8_a pass:hasModelComponentID "Choices_8_a" .
+:Choices_8_a pass:hasSourceState :Choices_7 .
+:Choices_8_a pass:hasTargetState :Choices_8 .
+:Choices_8_a a pass:DoTransition .
+:Choices_8_a a owl:NamedIndividual .
+
+:Choices_8_b pass:belongsTo :SBD_Choices .
+:Choices_8_b pass:hasModelComponentID "Choices_8_b" .
+:Choices_8_b pass:hasSourceState :Choices_7 .
+:Choices_8_b pass:hasTargetState :Choices_8 .
+:Choices_8_b a pass:DoTransition .
+:Choices_8_b a owl:NamedIndividual .
+
+:Choices_9 pass:belongsTo :SBD_Choices .
+:Choices_9 pass:hasIncomingTransition :Choices_9_a .
+:Choices_9 pass:hasIncomingTransition :Choices_9_b .
+:Choices_9 pass:hasModelComponentID "Choices_9" .
+:Choices_9 pass:hasOutgoingTransition :Choices_10_a .
+:Choices_9 pass:hasOutgoingTransition :Choices_10_b .
+:Choices_9 a pass:DoState .
+:Choices_9 a owl:NamedIndividual .
+
+:Choices_9_a pass:belongsTo :SBD_Choices .
+:Choices_9_a pass:hasModelComponentID "Choices_9_a" .
+:Choices_9_a pass:hasSourceState :Choices_8 .
+:Choices_9_a pass:hasTargetState :Choices_9 .
+:Choices_9_a a pass:DoTransition .
+:Choices_9_a a owl:NamedIndividual .
+
+:Choices_9_b pass:belongsTo :SBD_Choices .
+:Choices_9_b pass:hasModelComponentID "Choices_9_b" .
+:Choices_9_b pass:hasSourceState :Choices_8 .
+:Choices_9_b pass:hasTargetState :Choices_9 .
+:Choices_9_b a pass:DoTransition .
+:Choices_9_b a owl:NamedIndividual .
+
+:Later pass:belongsTo :Layer .
+:Later pass:belongsTo :Model .
+:Later pass:contains :SBD_Later .
+:Later pass:containsBaseBehavior :SBD_Later .
+:Later pass:containsBehavior :SBD_Later .
+:Later pass:hasModelComponentID "Later" .
+:Later a pass:FullySpecifiedSubject .
+:Later a owl:NamedIndividual .
+
+:Later_0 pass:belongsTo :SBD_Later .
+:Later_0 pass:hasModelComponentID "Later_0" .
+:Later_0 pass:hasOutgoingTransition :Later_1_a .
+:Later_0 pass:isInitialStateOf :SBD_Later .
+:Later_0 a pass:DoState .
+:Later_0 a pass:InitialStateOfBehavior .
+:Later_0 a owl:NamedIndividual .
+
+:Later_1 pass:belongsTo :SBD_Later .
+:Later_1 pass:hasIncomingTransition :Later_1_a .
+:Later_1 pass:hasModelComponentID "Later_1" .
+:Later_1 pass:hasOutgoingTransition :Later_2_a .
+:Later_1 a pass:DoState .
+:Later_1 a owl:NamedIndividual .
+
+:Later_1_a pass:belongsTo :SBD_Later .
+:Later_1_a pass:hasModelComponentID "Later_1_a" .
+:Later_1_a pass:hasSourceState :Later_0 .
+:Later_1_a pass:hasTargetState :Later_1 .
+:Later_1_a a pass:DoTransition .
+:Later_1_a a owl:NamedIndividual .
+
+:Later_2 pass:belongsTo :SBD_Later .
+:Later_2 pass:hasIncomingTransition :Later_2_a .
+:Later_2 pass:hasModelComponentID "Later_2" .
+:Later_2 pass:isEndStateOf :SBD_Later .
+:Later_2 a pass:DoState .
+:Later_2 a pass:EndState .
+:Later_2 a owl:NamedIndividual .
+
+:Later_2_a pass:belongsTo :SBD_Later .
+:Later_2_a pass:hasModelComponentID "Later_2_a" .
+:Later_2_a pass:hasSourceState :Later_1 .
+:Later_2_a pass:hasTargetState :Later_2 .
+:Later_2_a a pass:DoTransition .
+:Later_2_a a owl:NamedIndividual .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Before .
+:Layer pass:contains :Choices .
+:Layer pass:contains :Later .
+:Layer pass:contains :SBD_Before .
+:Layer pass:contains :SBD_Choices .
+:Layer pass:contains :SBD_Later .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:Layer a alps:ModelLayer .
+:Layer a owl:NamedIndividual .
+
+:Model pass:contains :Before .
+:Model pass:contains :Choices .
+:Model pass:contains :Later .
+:Model pass:contains :Layer .
+:Model pass:contains :SBD_Before .
+:Model pass:contains :SBD_Choices .
+:Model pass:contains :SBD_Later .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:SBD_Before pass:belongsTo :Before .
+:SBD_Before pass:belongsTo :Layer .
+:SBD_Before pass:belongsTo :Model .
+:SBD_Before pass:contains :Before_0 .
+:SBD_Before pass:contains :Before_1 .
+:SBD_Before pass:contains :Before_1_a .
+:SBD_Before pass:contains :Before_1_b .
+:SBD_Before pass:contains :Before_2 .
+:SBD_Before pass:contains :Before_2_a .
+:SBD_Before pass:contains :Before_2_b .
+:SBD_Before pass:hasEndState :Before_2 .
+:SBD_Before pass:hasInitialState :Before_0 .
+:SBD_Before pass:hasModelComponentID "SBD_Before" .
+:SBD_Before pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Before pass:isBaseBehaviorOf :Before .
+:SBD_Before a pass:SubjectBaseBehavior .
+:SBD_Before a owl:NamedIndividual .
+
+:SBD_Choices pass:belongsTo :Choices .
+:SBD_Choices pass:belongsTo :Layer .
+:SBD_Choices pass:belongsTo :Model .
+:SBD_Choices pass:contains :Choices_0 .
+:SBD_Choices pass:contains :Choices_10 .
+:SBD_Choices pass:contains :Choices_10_a .
+:SBD_Choices pass:contains :Choices_10_b .
+:SBD_Choices pass:contains :Choices_11 .
+:SBD_Choices pass:contains :Choices_11_a .
+:SBD_Choices pass:contains :Choices_11_b .
+:SBD_Choices pass:contains :Choices_12 .
+:SBD_Choices pass:contains :Choices_12_a .
+:SBD_Choices pass:contains :Choices_12_b .
+:SBD_Choices pass:contains :Choices_13 .
+:SBD_Choices pass:contains :Choices_13_a .
+:SBD_Choices pass:contains :Choices_13_b .
+:SBD_Choices pass:contains :Choices_14 .
+:SBD_Choices pass:contains :Choices_14_a .
+:SBD_Choices pass:contains :Choices_14_b .
+:SBD_Choices pass:contains :Choices_15 .
+:SBD_Choices pass:contains :Choices_15_a .
+:SBD_Choices pass:contains :Choices_15_b .
+:SBD_Choices pass:contains :Choices_16 .
+:SBD_Choices pass:contains :Choices_16_a .
+:SBD_Choices pass:contains :Choices_16_b .
+:SBD_Choices pass:contains :Choices_17 .
+:SBD_Choices pass:contains :Choices_17_a .
+:SBD_Choices pass:contains :Choices_17_b .
+:SBD_Choices pass:contains :Choices_18 .
+:SBD_Choices pass:contains :Choices_18_a .
+:SBD_Choices pass:contains :Choices_18_b .
+:SBD_Choices pass:contains :Choices_19 .
+:SBD_Choices pass:contains :Choices_19_a .
+:SBD_Choices pass:contains :Choices_19_b .
+:SBD_Choices pass:contains :Choices_1 .
+:SBD_Choices pass:contains :Choices_1_a .
+:SBD_Choices pass:contains :Choices_1_b .
+:SBD_Choices pass:contains :Choices_20 .
+:SBD_Choices pass:contains :Choices_20_a .
+:SBD_Choices pass:contains :Choices_20_b .
+:SBD_Choices pass:contains :Choices_21 .
+:SBD_Choices pass:contains :Choices_21_a .
+:SBD_Choices pass:contains :Choices_21_b .
+:SBD_Choices pass:contains :Choices_22 .
+:SBD_Choices pass:contains :Choices_22_a .
+:SBD_Choices pass:contains :Choices_22_b .
+:SBD_Choices pass:contains :Choices_23 .
+:SBD_Choices pass:contains :Choices_23_a .
+:SBD_Choices pass:contains :Choices_23_b .
+:SBD_Choices pass:contains :Choices_24 .
+:SBD_Choices pass:contains :Choices_24_a .
+:SBD_Choices pass:contains :Choices_24_b .
+:SBD_Choices pass:contains :Choices_25 .
+:SBD_Choices pass:contains :Choices_25_a .
+:SBD_Choices pass:contains :Choices_25_b .
+:SBD_Choices pass:contains :Choices_26 .
+:SBD_Choices pass:contains :Choices_26_a .
+:SBD_Choices pass:contains :Choices_26_b .
+:SBD_Choices pass:contains :Choices_27 .
+:SBD_Choices pass:contains :Choices_27_a .
+:SBD_Choices pass:contains :Choices_27_b .
+:SBD_Choices pass:contains :Choices_28 .
+:SBD_Choices pass:contains :Choices_28_a .
+:SBD_Choices pass:contains :Choices_28_b .
+:SBD_Choices pass:contains :Choices_29 .
+:SBD_Choices pass:contains :Choices_29_a .
+:SBD_Choices pass:contains :Choices_29_b .
+:SBD_Choices pass:contains :Choices_2 .
+:SBD_Choices pass:contains :Choices_2_a .
+:SBD_Choices pass:contains :Choices_2_b .
+:SBD_Choices pass:contains :Choices_30 .
+:SBD_Choices pass:contains :Choices_30_a .
+:SBD_Choices pass:contains :Choices_30_b .
+:SBD_Choices pass:contains :Choices_31 .
+:SBD_Choices pass:contains :Choices_31_a .
+:SBD_Choices pass:contains :Choices_31_b .
+:SBD_Choices pass:contains :Choices_32 .
+:SBD_Choices pass:contains :Choices_32_a .
+:SBD_Choices pass:contains :Choices_32_b .
+:SBD_Choices pass:contains :Choices_33 .
+:SBD_Choices pass:contains :Choices_33_a .
+:SBD_Choices pass:contains :Choices_33_b .
+:SBD_Choices pass:contains :Choices_34 .
+:SBD_Choices pass:contains :Choices_34_a .
+:SBD_Choices pass:contains :Choices_34_b .
+:SBD_Choices pass:contains :Choices_35 .
+:SBD_Choices pass:contains :Choices_35_a .
+:SBD_Choices pass:contains :Choices_35_b .
+:SBD_Choices pass:contains :Choices_36 .
+:SBD_Choices pass:contains :Choices_36_a .
+:SBD_Choices pass:contains :Choices_36_b .
+:SBD_Choices pass:contains :Choices_37 .
+:SBD_Choices pass:contains :Choices_37_a .
+:SBD_Choices pass:contains :Choices_37_b .
+:SBD_Choices pass:contains :Choices_38 .
+:SBD_Choices pass:contains :Choices_38_a .
+:SBD_Choices pass:contains :Choices_38_b .
+:SBD_Choices pass:contains :Choices_39 .
+:SBD_Choices pass:contains :Choices_39_a .
+:SBD_Choices pass:contains :Choices_39_b .
+:SBD_Choices pass:contains :Choices_3 .
+:SBD_Choices pass:contains :Choices_3_a .
+:SBD_Choices pass:contains :Choices_3_b .
+:SBD_Choices pass:contains :Choices_40 .
+:SBD_Choices pass:contains :Choices_40_a .
+:SBD_Choices pass:contains :Choices_40_b .
+:SBD_Choices pass:contains :Choices_4 .
+:SBD_Choices pass:contains :Choices_4_a .
+:SBD_Choices pass:contains :Choices_4_b .
+:SBD_Choices pass:contains :Choices_5 .
+:SBD_Choices pass:contains :Choices_5_a .
+:SBD_Choices pass:contains :Choices_5_b .
+:SBD_Choices pass:contains :Choices_6 .
+:SBD_Choices pass:contains :Choices_6_a .
+:SBD_Choices pass:contains :Choices_6_b .
+:SBD_Choices pass:contains :Choices_7 .
+:SBD_Choices pass:contains :Choices_7_a .
+:SBD_Choices pass:contains :Choices_7_b .
+:SBD_Choices pass:contains :Choices_8 .
+:SBD_Choices pass:contains :Choices_8_a .
+:SBD_Choices pass:contains :Choices_8_b .
+:SBD_Choices pass:contains :Choices_9 .
+:SBD_Choices pass:contains :Choices_9_a .
+:SBD_Choices pass:contains :Choices_9_b .
+:SBD_Choices pass:hasEndState :Choices_40 .
+:SBD_Choices pass:hasInitialState :Choices_0 .
+:SBD_Choices pass:hasModelComponentID "SBD_Choices" .
+:SBD_Choices pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Choices pass:isBaseBehaviorOf :Choices .
+:SBD_Choices a pass:SubjectBaseBehavior .
+:SBD_Choices a owl:NamedIndividual .
+
+:SBD_Later pass:belongsTo :Later .
+:SBD_Later pass:belongsTo :Layer .
+:SBD_Later pass:belongsTo :Model .
+:SBD_Later pass:contains :Later_0 .
+:SBD_Later pass:contains :Later_1 .
+:SBD_Later pass:contains :Later_1_a .
+:SBD_Later pass:contains :Later_2 .
+:SBD_Later pass:contains :Later_2_a .
+:SBD_Later pass:hasEndState :Later_2 .
+:SBD_Later pass:hasInitialState :Later_0 .
+:SBD_Later pass:hasModelComponentID "SBD_Later" .
+:SBD_Later pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Later pass:isBaseBehaviorOf :Later .
+:SBD_Later a pass:SubjectBaseBehavior .
+:SBD_Later a owl:NamedIndividual .
+
+<http://example.org/hostile> a owl:Ontology .
+<http://example.org/hostile> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/hostile> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

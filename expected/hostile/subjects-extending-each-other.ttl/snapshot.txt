@@ -1,0 +1,23 @@
+snapshot http://example.org/hostile#Model size=25 start=[]
+  subject http://example.org/hostile#A kind=FULLY_SPECIFIED base=http://example.org/hostile#SBD_A behaviors=[http://example.org/hostile#SBD_A] in=[http://example.org/hostile#Question_from_Caller_to_A] out=[http://example.org/hostile#Answer_from_A_to_Caller] refs=http://example.org/hostile#B
+    behavior http://example.org/hostile#SBD_A initial=http://example.org/hostile#A_0 ends=[http://example.org/hostile#A_1] states=2 transitions=1
+      state http://example.org/hostile#A_0 containing=- inner=[] initialInner=- out=[http://example.org/hostile#A_1_a] in=[]
+      state http://example.org/hostile#A_1 containing=- inner=[] initialInner=- out=[] in=[http://example.org/hostile#A_1_a]
+      transition http://example.org/hostile#A_1_a source=http://example.org/hostile#A_0 target=http://example.org/hostile#A_1 message=- partner=- exchange=- duration=-
+  subject http://example.org/hostile#B kind=FULLY_SPECIFIED base=http://example.org/hostile#SBD_B behaviors=[http://example.org/hostile#SBD_B] in=[] out=[http://example.org/hostile#News_from_B_to_Caller] refs=http://example.org/hostile#A
+    behavior http://example.org/hostile#SBD_B initial=http://example.org/hostile#B_0 ends=[http://example.org/hostile#B_1] states=2 transitions=1
+      state http://example.org/hostile#B_0 containing=- inner=[] initialInner=- out=[http://example.org/hostile#B_1_a] in=[]
+      state http://example.org/hostile#B_1 containing=- inner=[] initialInner=- out=[] in=[http://example.org/hostile#B_1_a]
+      transition http://example.org/hostile#B_1_a source=http://example.org/hostile#B_0 target=http://example.org/hostile#B_1 message=- partner=- exchange=- duration=-
+  subject http://example.org/hostile#Caller kind=FULLY_SPECIFIED base=http://example.org/hostile#SBD_Caller behaviors=[http://example.org/hostile#SBD_Caller] in=[http://example.org/hostile#Answer_from_A_to_Caller,http://example.org/hostile#News_from_B_to_Caller] out=[http://example.org/hostile#Question_from_Caller_to_A] refs=-
+    behavior http://example.org/hostile#SBD_Caller initial=http://example.org/hostile#Wait ends=[http://example.org/hostile#End] states=4 transitions=3
+      state http://example.org/hostile#Ask containing=- inner=[] initialInner=- out=[http://example.org/hostile#QuestionSent] in=[http://example.org/hostile#NewsReceived]
+      state http://example.org/hostile#End containing=- inner=[] initialInner=- out=[] in=[http://example.org/hostile#AnswerReceived]
+      state http://example.org/hostile#Listen containing=- inner=[] initialInner=- out=[http://example.org/hostile#AnswerReceived] in=[http://example.org/hostile#QuestionSent]
+      state http://example.org/hostile#Wait containing=- inner=[] initialInner=- out=[http://example.org/hostile#NewsReceived] in=[]
+      transition http://example.org/hostile#AnswerReceived source=http://example.org/hostile#Listen target=http://example.org/hostile#End message=http://example.org/hostile#Answer partner=http://example.org/hostile#A exchange=http://example.org/hostile#Answer_from_A_to_Caller duration=-
+        sends=[]
+      transition http://example.org/hostile#NewsReceived source=http://example.org/hostile#Wait target=http://example.org/hostile#Ask message=http://example.org/hostile#News partner=http://example.org/hostile#B exchange=http://example.org/hostile#News_from_B_to_Caller duration=-
+        sends=[]
+      transition http://example.org/hostile#QuestionSent source=http://example.org/hostile#Ask target=http://example.org/hostile#Listen message=http://example.org/hostile#Question partner=http://example.org/hostile#A exchange=http://example.org/hostile#Question_from_Caller_to_A duration=-
+        receives=[]

@@ -1,0 +1,27 @@
+model http://example.org/hostile#Model
+  layer http://example.org/hostile#Layer kind=STANDARD priority=1 extends=[]
+  subject http://example.org/hostile#A kind=FULLY_SPECIFIED start=false extends=http://example.org/hostile#B max=-
+    behavior http://example.org/hostile#SBD_A kind=BASE initial=http://example.org/hostile#A_0 ends=[http://example.org/hostile#A_1]
+      state http://example.org/hostile#A_0 kind=DO initial=true end=false out=[http://example.org/hostile#A_1_a]
+      state http://example.org/hostile#A_1 kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#A_1_a kind=DO alps=NONE source=http://example.org/hostile#A_0 target=http://example.org/hostile#A_1 condition=- message=- partner=- timeout=-
+  subject http://example.org/hostile#B kind=FULLY_SPECIFIED start=false extends=http://example.org/hostile#A max=-
+    behavior http://example.org/hostile#SBD_B kind=BASE initial=http://example.org/hostile#B_0 ends=[http://example.org/hostile#B_1]
+      state http://example.org/hostile#B_0 kind=DO initial=true end=false out=[http://example.org/hostile#B_1_a]
+      state http://example.org/hostile#B_1 kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#B_1_a kind=DO alps=NONE source=http://example.org/hostile#B_0 target=http://example.org/hostile#B_1 condition=- message=- partner=- timeout=-
+  subject http://example.org/hostile#Caller kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_Caller kind=BASE initial=http://example.org/hostile#Wait ends=[http://example.org/hostile#End]
+      state http://example.org/hostile#Ask kind=SEND initial=false end=false out=[http://example.org/hostile#QuestionSent]
+      state http://example.org/hostile#End kind=DO initial=false end=true out=[]
+      state http://example.org/hostile#Listen kind=RECEIVE initial=false end=false out=[http://example.org/hostile#AnswerReceived]
+      state http://example.org/hostile#Wait kind=RECEIVE initial=true end=false out=[http://example.org/hostile#NewsReceived]
+      transition http://example.org/hostile#AnswerReceived kind=RECEIVE alps=NONE source=http://example.org/hostile#Listen target=http://example.org/hostile#End condition=RECEIVE message=http://example.org/hostile#Answer partner=http://example.org/hostile#A timeout=-
+      transition http://example.org/hostile#NewsReceived kind=RECEIVE alps=NONE source=http://example.org/hostile#Wait target=http://example.org/hostile#Ask condition=RECEIVE message=http://example.org/hostile#News partner=http://example.org/hostile#B timeout=-
+      transition http://example.org/hostile#QuestionSent kind=SEND alps=NONE source=http://example.org/hostile#Ask target=http://example.org/hostile#Listen condition=SEND message=http://example.org/hostile#Question partner=http://example.org/hostile#A timeout=-
+  message http://example.org/hostile#Answer
+  message http://example.org/hostile#News
+  message http://example.org/hostile#Question
+  exchange http://example.org/hostile#Answer_from_A_to_Caller sender=http://example.org/hostile#A receiver=http://example.org/hostile#Caller message=http://example.org/hostile#Answer
+  exchange http://example.org/hostile#News_from_B_to_Caller sender=http://example.org/hostile#B receiver=http://example.org/hostile#Caller message=http://example.org/hostile#News
+  exchange http://example.org/hostile#Question_from_Caller_to_A sender=http://example.org/hostile#Caller receiver=http://example.org/hostile#A message=http://example.org/hostile#Question

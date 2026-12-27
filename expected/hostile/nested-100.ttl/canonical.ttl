@@ -1,0 +1,208 @@
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://x/a> <http://x/p> _:b71c460a09ae1a66b .
+
+_:b019c7d561289a703 <http://x/p> _:b4905af3c8b8d02b3 .
+
+_:b047bd96f48915970 <http://x/p> _:bd1bff3f286db6250 .
+
+_:b0818b8f4a53373fd <http://x/p> _:bad69d86a8772fa05 .
+
+_:b0ccabf46443c85f8 <http://x/p> _:b951c8f87fc3bd3ea .
+
+_:b11de7ebf20e8ef6e <http://x/p> _:b3e3869e607229098 .
+
+_:b17a6e78aeb02afa0 <http://x/p> _:b576dda09119152ac .
+
+_:b1869f3958c46d27a <http://x/p> _:bf12e432d03521ebe .
+
+_:b18e5a6cd8d842a53 <http://x/p> _:b11de7ebf20e8ef6e .
+
+_:b19026bf84dbbde09 <http://x/p> _:b24da94979f6acad1 .
+
+_:b1914aebfea55518c <http://x/p> _:b17a6e78aeb02afa0 .
+
+_:b19c71cf9c17ca692 <http://x/p> _:b0ccabf46443c85f8 .
+
+_:b1afa43c1fb1af68c <http://x/p> _:b18e5a6cd8d842a53 .
+
+_:b1e77385b6fad2310 <http://x/p> _:bd3d8a164845be576 .
+
+_:b24da94979f6acad1 <http://x/p> _:b63709ea2511888f0 .
+
+_:b24f2f875b3adc27f <http://x/p> _:b7a4ee38b88b4ea04 .
+
+_:b26ff0791469482be <http://x/p> _:b54712ed389da310e .
+
+_:b274aad6048706e5f <http://x/p> _:b76c80ebb9f9e3ced .
+
+_:b28f629cc6965aa1d <http://x/p> _:be59bca2849bc3848 .
+
+_:b3aa8e3e0dcece401 <http://x/p> _:b5bc4e69c4ab2b01d .
+
+_:b3d6dec0601e21152 <http://x/p> _:b864f7eb48d36cc1e .
+
+_:b3dd7ab08f299545d <http://x/p> _:b9be3b58a4cb31f23 .
+
+_:b3e3869e607229098 <http://x/p> _:b4df7689a15e5efa2 .
+
+_:b3f7a06e42840faa7 <http://x/p> _:b0818b8f4a53373fd .
+
+_:b40e4a90e4687e31e <http://x/p> _:b7208b76a7e1a4a4e .
+
+_:b43890e6c2b90885b <http://x/p> _:b55552dec1d7beca8 .
+
+_:b453dc5df0f9246ff <http://x/p> _:b66461810e55d85a1 .
+
+_:b45e93439513a02f4 <http://x/p> _:b8a2eb29e455929ef .
+
+_:b4677704479485b63 <http://x/p> _:bfee6e1378e281e4b .
+
+_:b48a9df9464ab919c <http://x/p> _:b87f5f069140d1a86 .
+
+_:b4905af3c8b8d02b3 <http://x/p> _:b24f2f875b3adc27f .
+
+_:b4d05bc90551c78de <http://x/p> _:b019c7d561289a703 .
+
+_:b4df7689a15e5efa2 <http://x/p> _:beb5d6c9d2555b5e8 .
+
+_:b4ef8794b95760582 <http://x/p> _:b4d05bc90551c78de .
+
+_:b532844b5b1baa199 <http://x/p> _:b79680ac5e0f637f8 .
+
+_:b54712ed389da310e <http://x/p> _:badc68f4e3a70dcc2 .
+
+_:b55552dec1d7beca8 <http://x/p> _:bdcd1817cade095b6 .
+
+_:b56bf747d44254dfc <http://x/p> _:b7174c52b7607596a .
+
+_:b576dda09119152ac <http://x/p> _:b56bf747d44254dfc .
+
+_:b581f5da692fc3a5b <http://x/p> "1"^^xsd:integer .
+
+_:b5ade267e3097d634 <http://x/p> _:bcf48c5cb5806408e .
+
+_:b5bc4e69c4ab2b01d <http://x/p> _:b453dc5df0f9246ff .
+
+_:b5d2179834a941ac3 <http://x/p> _:bd893e0750147fdb5 .
+
+_:b63709ea2511888f0 <http://x/p> _:bc1292a42d2e61f5a .
+
+_:b66461810e55d85a1 <http://x/p> _:b047bd96f48915970 .
+
+_:b6f2bf361e12fd981 <http://x/p> _:b1914aebfea55518c .
+
+_:b6f30ca9195a0300c <http://x/p> _:b3d6dec0601e21152 .
+
+_:b7174c52b7607596a <http://x/p> _:b9d56a7f8e6ff49cf .
+
+_:b71c460a09ae1a66b <http://x/p> _:bc295b7c53525f8c9 .
+
+_:b71efcea83c11641d <http://x/p> _:ba96fefbe774440ca .
+
+_:b7208b76a7e1a4a4e <http://x/p> _:bf15fd147bcde0a8f .
+
+_:b74770e9e98dc1e85 <http://x/p> _:b3dd7ab08f299545d .
+
+_:b74f7e1ebce90b756 <http://x/p> _:b3aa8e3e0dcece401 .
+
+_:b76c80ebb9f9e3ced <http://x/p> _:b71efcea83c11641d .
+
+_:b79680ac5e0f637f8 <http://x/p> _:bde618c1517ce7921 .
+
+_:b7a4ee38b88b4ea04 <http://x/p> _:b4677704479485b63 .
+
+_:b7c79116cbf07f9a5 <http://x/p> _:b45e93439513a02f4 .
+
+_:b80d51899d16d272d <http://x/p> _:b80dc43088aa2a4d3 .
+
+_:b80dc43088aa2a4d3 <http://x/p> _:ba283d02830f5622b .
+
+_:b864f7eb48d36cc1e <http://x/p> _:bac02459522181a31 .
+
+_:b87f5f069140d1a86 <http://x/p> _:b74770e9e98dc1e85 .
+
+_:b8a2eb29e455929ef <http://x/p> _:bc5406b033609601e .
+
+_:b8c3832136b841a9f <http://x/p> _:b1e77385b6fad2310 .
+
+_:b951c8f87fc3bd3ea <http://x/p> _:bc836a6060c22798a .
+
+_:b9be3b58a4cb31f23 <http://x/p> _:b74f7e1ebce90b756 .
+
+_:b9d56a7f8e6ff49cf <http://x/p> _:b40e4a90e4687e31e .
+
+_:b9d983d2d8198dccd <http://x/p> _:b48a9df9464ab919c .
+
+_:b9f3ac7b4df083f14 <http://x/p> _:ba936269ed2a80cb3 .
+
+_:ba0997da5c4c574eb <http://x/p> _:bc27e84c4a8de9a55 .
+
+_:ba283d02830f5622b <http://x/p> _:bb234750149e3a7f8 .
+
+_:ba4d567f9f6e83ebd <http://x/p> _:b26ff0791469482be .
+
+_:ba92f44360ff46701 <http://x/p> _:b5d2179834a941ac3 .
+
+_:ba936269ed2a80cb3 <http://x/p> _:b4ef8794b95760582 .
+
+_:ba96fefbe774440ca <http://x/p> _:b8c3832136b841a9f .
+
+_:bab9bf11a03d9b705 <http://x/p> _:b43890e6c2b90885b .
+
+_:bac02459522181a31 <http://x/p> _:b19026bf84dbbde09 .
+
+_:bad69d86a8772fa05 <http://x/p> _:b581f5da692fc3a5b .
+
+_:badc68f4e3a70dcc2 <http://x/p> _:bb7d5e4279813331a .
+
+_:bb03a0e51f4f22cf1 <http://x/p> _:b6f30ca9195a0300c .
+
+_:bb234750149e3a7f8 <http://x/p> _:bc681253d41c9e230 .
+
+_:bb7d5e4279813331a <http://x/p> _:bdcc5124934b025c9 .
+
+_:bc1292a42d2e61f5a <http://x/p> _:b6f2bf361e12fd981 .
+
+_:bc27e84c4a8de9a55 <http://x/p> _:bb03a0e51f4f22cf1 .
+
+_:bc295b7c53525f8c9 <http://x/p> _:ba4d567f9f6e83ebd .
+
+_:bc5406b033609601e <http://x/p> _:b3f7a06e42840faa7 .
+
+_:bc681253d41c9e230 <http://x/p> _:b5ade267e3097d634 .
+
+_:bc836a6060c22798a <http://x/p> _:b532844b5b1baa199 .
+
+_:bcf48c5cb5806408e <http://x/p> _:ba0997da5c4c574eb .
+
+_:bd1bff3f286db6250 <http://x/p> _:b19c71cf9c17ca692 .
+
+_:bd3d8a164845be576 <http://x/p> _:b9f3ac7b4df083f14 .
+
+_:bd893e0750147fdb5 <http://x/p> _:b274aad6048706e5f .
+
+_:bdcc5124934b025c9 <http://x/p> _:b28f629cc6965aa1d .
+
+_:bdcd1817cade095b6 <http://x/p> _:b80d51899d16d272d .
+
+_:bde489d43dc6a6ebd <http://x/p> _:b9d983d2d8198dccd .
+
+_:bde618c1517ce7921 <http://x/p> _:bab9bf11a03d9b705 .
+
+_:be59bca2849bc3848 <http://x/p> _:bde489d43dc6a6ebd .
+
+_:beb5d6c9d2555b5e8 <http://x/p> _:bf3d28ed79a6be65c .
+
+_:bf12e432d03521ebe <http://x/p> _:b7c79116cbf07f9a5 .
+
+_:bf15fd147bcde0a8f <http://x/p> _:ba92f44360ff46701 .
+
+_:bf3d28ed79a6be65c <http://x/p> _:b1869f3958c46d27a .
+
+_:bfee6e1378e281e4b <http://x/p> _:b1afa43c1fb1af68c .

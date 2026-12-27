@@ -179,19 +179,19 @@ The library sends them only over HTTPS, unless the server is on the same machine
 
 1. **Canonical form and version hash** in all five libraries, plus suite tests in which all five write byte-identical
    files and compute equal hashes. With it, a small **convert command** between all formats, including the canonical
-   form (use cases 1–3). *Done 2026-12-19 (not released):* FORMAT.md specifies it; Java, Python, TypeScript, C# and
+   form (use cases 1–3). *Done 2026-12-19 (version 1.2.0):* FORMAT.md specifies it; Java, Python, TypeScript, C# and
    Rust write the same text for all 44 suite models and 30 real models; command line in Java, Python, TypeScript and
    Rust. Open: XML literals (`rdf:parseType="Literal"`) exactly as Jena reads and validates them in every library;
    the test model for that is `design/pending/xml-literals.owl`.
 2. **Three-way merge** in all five libraries, plus a merge command usable as a git merge driver (one small program is
    enough, for example the Java CLI or the Rust binary, which needs no runtime). Suite tests: base, mine and theirs in,
-   merged model and conflicts out. *Done 2026-12-20 (not released):* FORMAT.md specifies it (conflicts `VALUE`,
+   merged model and conflicts out. *Done 2026-12-20 (version 1.2.0):* FORMAT.md specifies it (conflicts `VALUE`,
    `DELETED`, `INVALID`); all five libraries give the same results on 8 merge cases; the `merge` command of Java,
    Python, TypeScript and Rust works as git's merge driver and gives byte-identical files.
-3. **`ModelLocation` and `open`/`save`** with the file storage, so the API is in place. *Done 2026-12-22 (not
-   released)*, with `mergeWithStored` for the case that someone else saved first.
-4. **Graph Store Protocol client** with version check, tested against Fuseki and Oxigraph. *Done 2026-12-24 (not
-   released):* `HttpLocation` with `Credentials` (user and password, or token) in all five libraries, tested with
+3. **`ModelLocation` and `open`/`save`** with the file storage, so the API is in place. *Done 2026-12-22 (version
+   1.2.0)*, with `mergeWithStored` for the case that someone else saved first.
+4. **Graph Store Protocol client** with version check, tested against Fuseki and Oxigraph. *Done 2026-12-24 (version
+   1.2.0):* `HttpLocation` with `Credentials` (user and password, or token) in all five libraries, tested with
    Oxigraph 0.5.14 and Fuseki 6.4.0 (in memory, and with its database and a login). What the real servers taught:
    - Neither sends an `ETag` or honours `If-Match`, so saving compares the content hash before writing; the moment
      between check and write stays open, as expected (section 2, B). With a server that sends an `ETag` (such as D) it

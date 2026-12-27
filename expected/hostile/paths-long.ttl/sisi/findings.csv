@@ -1,0 +1,2 @@
+section;severity;subject;element;message
+CONSTRUCTION;ERROR;Steps501;http://example.org/hostile#Steps501;The behavior of Steps501 is not simulated: a path has more than 500 steps. Fewer choices in a row, or a smaller recursion depth, reduce the paths.

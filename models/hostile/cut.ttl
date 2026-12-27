@@ -1,0 +1,2 @@
+<http://x/a> <http://x/p> "one" .
+<http://x/b> <http://x/p>

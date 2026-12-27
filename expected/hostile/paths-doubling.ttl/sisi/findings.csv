@@ -1,0 +1,21 @@
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;Before;http://example.org/hostile#Before_1;Do-State: state: Before_1 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Before;http://example.org/hostile#Before_0;Do-State: state: Before_0 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_39;Do-State: state: Choices_39 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_38;Do-State: state: Choices_38 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_37;Do-State: state: Choices_37 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_36;Do-State: state: Choices_36 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_35;Do-State: state: Choices_35 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_34;Do-State: state: Choices_34 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_33;Do-State: state: Choices_33 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_32;Do-State: state: Choices_32 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_31;Do-State: state: Choices_31 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_30;Do-State: state: Choices_30 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_29;Do-State: state: Choices_29 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_28;Do-State: state: Choices_28 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_27;Do-State: state: Choices_27 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_26;Do-State: state: Choices_26 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_25;Do-State: state: Choices_25 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;WARNING;Choices;http://example.org/hostile#Choices_24;Do-State: state: Choices_24 - multiple outgoing Do-Transitions with the same label found ()
+CONSTRUCTION;ERROR;Choices;http://example.org/hostile#Choices;The behavior of Choices is not simulated: the paths of the model have more than 200000 steps in total. Fewer choices in a row, or a smaller recursion depth, reduce the paths.
+CONSTRUCTION;ERROR;Later;http://example.org/hostile#Later;The behavior of Later is not simulated: the paths of the model have more than 200000 steps in total. Fewer choices in a row, or a smaller recursion depth, reduce the paths.

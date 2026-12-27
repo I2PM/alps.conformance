@@ -1,0 +1,4506 @@
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/hostile#E0> a owl:NamedIndividual .
+<http://example.org/hostile#E0> a owl:Thing .
+
+<http://example.org/hostile#E1000> a owl:NamedIndividual .
+<http://example.org/hostile#E1000> a owl:Thing .
+
+<http://example.org/hostile#E1001> a owl:NamedIndividual .
+<http://example.org/hostile#E1001> a owl:Thing .
+
+<http://example.org/hostile#E1002> a owl:NamedIndividual .
+<http://example.org/hostile#E1002> a owl:Thing .
+
+<http://example.org/hostile#E1003> a owl:NamedIndividual .
+<http://example.org/hostile#E1003> a owl:Thing .
+
+<http://example.org/hostile#E1004> a owl:NamedIndividual .
+<http://example.org/hostile#E1004> a owl:Thing .
+
+<http://example.org/hostile#E1005> a owl:NamedIndividual .
+<http://example.org/hostile#E1005> a owl:Thing .
+
+<http://example.org/hostile#E1006> a owl:NamedIndividual .
+<http://example.org/hostile#E1006> a owl:Thing .
+
+<http://example.org/hostile#E1007> a owl:NamedIndividual .
+<http://example.org/hostile#E1007> a owl:Thing .
+
+<http://example.org/hostile#E1008> a owl:NamedIndividual .
+<http://example.org/hostile#E1008> a owl:Thing .
+
+<http://example.org/hostile#E1009> a owl:NamedIndividual .
+<http://example.org/hostile#E1009> a owl:Thing .
+
+<http://example.org/hostile#E100> a owl:NamedIndividual .
+<http://example.org/hostile#E100> a owl:Thing .
+
+<http://example.org/hostile#E1010> a owl:NamedIndividual .
+<http://example.org/hostile#E1010> a owl:Thing .
+
+<http://example.org/hostile#E1011> a owl:NamedIndividual .
+<http://example.org/hostile#E1011> a owl:Thing .
+
+<http://example.org/hostile#E1012> a owl:NamedIndividual .
+<http://example.org/hostile#E1012> a owl:Thing .
+
+<http://example.org/hostile#E1013> a owl:NamedIndividual .
+<http://example.org/hostile#E1013> a owl:Thing .
+
+<http://example.org/hostile#E1014> a owl:NamedIndividual .
+<http://example.org/hostile#E1014> a owl:Thing .
+
+<http://example.org/hostile#E1015> a owl:NamedIndividual .
+<http://example.org/hostile#E1015> a owl:Thing .
+
+<http://example.org/hostile#E1016> a owl:NamedIndividual .
+<http://example.org/hostile#E1016> a owl:Thing .
+
+<http://example.org/hostile#E1017> a owl:NamedIndividual .
+<http://example.org/hostile#E1017> a owl:Thing .
+
+<http://example.org/hostile#E1018> a owl:NamedIndividual .
+<http://example.org/hostile#E1018> a owl:Thing .
+
+<http://example.org/hostile#E1019> a owl:NamedIndividual .
+<http://example.org/hostile#E1019> a owl:Thing .
+
+<http://example.org/hostile#E101> a owl:NamedIndividual .
+<http://example.org/hostile#E101> a owl:Thing .
+
+<http://example.org/hostile#E1020> a owl:NamedIndividual .
+<http://example.org/hostile#E1020> a owl:Thing .
+
+<http://example.org/hostile#E1021> a owl:NamedIndividual .
+<http://example.org/hostile#E1021> a owl:Thing .
+
+<http://example.org/hostile#E1022> a owl:NamedIndividual .
+<http://example.org/hostile#E1022> a owl:Thing .
+
+<http://example.org/hostile#E1023> a owl:NamedIndividual .
+<http://example.org/hostile#E1023> a owl:Thing .
+
+<http://example.org/hostile#E1024> a owl:NamedIndividual .
+<http://example.org/hostile#E1024> a owl:Thing .
+
+<http://example.org/hostile#E1025> a owl:NamedIndividual .
+<http://example.org/hostile#E1025> a owl:Thing .
+
+<http://example.org/hostile#E1026> a owl:NamedIndividual .
+<http://example.org/hostile#E1026> a owl:Thing .
+
+<http://example.org/hostile#E1027> a owl:NamedIndividual .
+<http://example.org/hostile#E1027> a owl:Thing .
+
+<http://example.org/hostile#E1028> a owl:NamedIndividual .
+<http://example.org/hostile#E1028> a owl:Thing .
+
+<http://example.org/hostile#E1029> a owl:NamedIndividual .
+<http://example.org/hostile#E1029> a owl:Thing .
+
+<http://example.org/hostile#E102> a owl:NamedIndividual .
+<http://example.org/hostile#E102> a owl:Thing .
+
+<http://example.org/hostile#E1030> a owl:NamedIndividual .
+<http://example.org/hostile#E1030> a owl:Thing .
+
+<http://example.org/hostile#E1031> a owl:NamedIndividual .
+<http://example.org/hostile#E1031> a owl:Thing .
+
+<http://example.org/hostile#E1032> a owl:NamedIndividual .
+<http://example.org/hostile#E1032> a owl:Thing .
+
+<http://example.org/hostile#E1033> a owl:NamedIndividual .
+<http://example.org/hostile#E1033> a owl:Thing .
+
+<http://example.org/hostile#E1034> a owl:NamedIndividual .
+<http://example.org/hostile#E1034> a owl:Thing .
+
+<http://example.org/hostile#E1035> a owl:NamedIndividual .
+<http://example.org/hostile#E1035> a owl:Thing .
+
+<http://example.org/hostile#E1036> a owl:NamedIndividual .
+<http://example.org/hostile#E1036> a owl:Thing .
+
+<http://example.org/hostile#E1037> a owl:NamedIndividual .
+<http://example.org/hostile#E1037> a owl:Thing .
+
+<http://example.org/hostile#E1038> a owl:NamedIndividual .
+<http://example.org/hostile#E1038> a owl:Thing .
+
+<http://example.org/hostile#E1039> a owl:NamedIndividual .
+<http://example.org/hostile#E1039> a owl:Thing .
+
+<http://example.org/hostile#E103> a owl:NamedIndividual .
+<http://example.org/hostile#E103> a owl:Thing .
+
+<http://example.org/hostile#E1040> a owl:NamedIndividual .
+<http://example.org/hostile#E1040> a owl:Thing .
+
+<http://example.org/hostile#E1041> a owl:NamedIndividual .
+<http://example.org/hostile#E1041> a owl:Thing .
+
+<http://example.org/hostile#E1042> a owl:NamedIndividual .
+<http://example.org/hostile#E1042> a owl:Thing .
+
+<http://example.org/hostile#E1043> a owl:NamedIndividual .
+<http://example.org/hostile#E1043> a owl:Thing .
+
+<http://example.org/hostile#E1044> a owl:NamedIndividual .
+<http://example.org/hostile#E1044> a owl:Thing .
+
+<http://example.org/hostile#E1045> a owl:NamedIndividual .
+<http://example.org/hostile#E1045> a owl:Thing .
+
+<http://example.org/hostile#E1046> a owl:NamedIndividual .
+<http://example.org/hostile#E1046> a owl:Thing .
+
+<http://example.org/hostile#E1047> a owl:NamedIndividual .
+<http://example.org/hostile#E1047> a owl:Thing .
+
+<http://example.org/hostile#E1048> a owl:NamedIndividual .
+<http://example.org/hostile#E1048> a owl:Thing .
+
+<http://example.org/hostile#E1049> a owl:NamedIndividual .
+<http://example.org/hostile#E1049> a owl:Thing .
+
+<http://example.org/hostile#E104> a owl:NamedIndividual .
+<http://example.org/hostile#E104> a owl:Thing .
+
+<http://example.org/hostile#E1050> a owl:NamedIndividual .
+<http://example.org/hostile#E1050> a owl:Thing .
+
+<http://example.org/hostile#E1051> a owl:NamedIndividual .
+<http://example.org/hostile#E1051> a owl:Thing .
+
+<http://example.org/hostile#E1052> a owl:NamedIndividual .
+<http://example.org/hostile#E1052> a owl:Thing .
+
+<http://example.org/hostile#E1053> a owl:NamedIndividual .
+<http://example.org/hostile#E1053> a owl:Thing .
+
+<http://example.org/hostile#E1054> a owl:NamedIndividual .
+<http://example.org/hostile#E1054> a owl:Thing .
+
+<http://example.org/hostile#E1055> a owl:NamedIndividual .
+<http://example.org/hostile#E1055> a owl:Thing .
+
+<http://example.org/hostile#E1056> a owl:NamedIndividual .
+<http://example.org/hostile#E1056> a owl:Thing .
+
+<http://example.org/hostile#E1057> a owl:NamedIndividual .
+<http://example.org/hostile#E1057> a owl:Thing .
+
+<http://example.org/hostile#E1058> a owl:NamedIndividual .
+<http://example.org/hostile#E1058> a owl:Thing .
+
+<http://example.org/hostile#E1059> a owl:NamedIndividual .
+<http://example.org/hostile#E1059> a owl:Thing .
+
+<http://example.org/hostile#E105> a owl:NamedIndividual .
+<http://example.org/hostile#E105> a owl:Thing .
+
+<http://example.org/hostile#E1060> a owl:NamedIndividual .
+<http://example.org/hostile#E1060> a owl:Thing .
+
+<http://example.org/hostile#E1061> a owl:NamedIndividual .
+<http://example.org/hostile#E1061> a owl:Thing .
+
+<http://example.org/hostile#E1062> a owl:NamedIndividual .
+<http://example.org/hostile#E1062> a owl:Thing .
+
+<http://example.org/hostile#E1063> a owl:NamedIndividual .
+<http://example.org/hostile#E1063> a owl:Thing .
+
+<http://example.org/hostile#E1064> a owl:NamedIndividual .
+<http://example.org/hostile#E1064> a owl:Thing .
+
+<http://example.org/hostile#E1065> a owl:NamedIndividual .
+<http://example.org/hostile#E1065> a owl:Thing .
+
+<http://example.org/hostile#E1066> a owl:NamedIndividual .
+<http://example.org/hostile#E1066> a owl:Thing .
+
+<http://example.org/hostile#E1067> a owl:NamedIndividual .
+<http://example.org/hostile#E1067> a owl:Thing .
+
+<http://example.org/hostile#E1068> a owl:NamedIndividual .
+<http://example.org/hostile#E1068> a owl:Thing .
+
+<http://example.org/hostile#E1069> a owl:NamedIndividual .
+<http://example.org/hostile#E1069> a owl:Thing .
+
+<http://example.org/hostile#E106> a owl:NamedIndividual .
+<http://example.org/hostile#E106> a owl:Thing .
+
+<http://example.org/hostile#E1070> a owl:NamedIndividual .
+<http://example.org/hostile#E1070> a owl:Thing .
+
+<http://example.org/hostile#E1071> a owl:NamedIndividual .
+<http://example.org/hostile#E1071> a owl:Thing .
+
+<http://example.org/hostile#E1072> a owl:NamedIndividual .
+<http://example.org/hostile#E1072> a owl:Thing .
+
+<http://example.org/hostile#E1073> a owl:NamedIndividual .
+<http://example.org/hostile#E1073> a owl:Thing .
+
+<http://example.org/hostile#E1074> a owl:NamedIndividual .
+<http://example.org/hostile#E1074> a owl:Thing .
+
+<http://example.org/hostile#E1075> a owl:NamedIndividual .
+<http://example.org/hostile#E1075> a owl:Thing .
+
+<http://example.org/hostile#E1076> a owl:NamedIndividual .
+<http://example.org/hostile#E1076> a owl:Thing .
+
+<http://example.org/hostile#E1077> a owl:NamedIndividual .
+<http://example.org/hostile#E1077> a owl:Thing .
+
+<http://example.org/hostile#E1078> a owl:NamedIndividual .
+<http://example.org/hostile#E1078> a owl:Thing .
+
+<http://example.org/hostile#E1079> a owl:NamedIndividual .
+<http://example.org/hostile#E1079> a owl:Thing .
+
+<http://example.org/hostile#E107> a owl:NamedIndividual .
+<http://example.org/hostile#E107> a owl:Thing .
+
+<http://example.org/hostile#E1080> a owl:NamedIndividual .
+<http://example.org/hostile#E1080> a owl:Thing .
+
+<http://example.org/hostile#E1081> a owl:NamedIndividual .
+<http://example.org/hostile#E1081> a owl:Thing .
+
+<http://example.org/hostile#E1082> a owl:NamedIndividual .
+<http://example.org/hostile#E1082> a owl:Thing .
+
+<http://example.org/hostile#E1083> a owl:NamedIndividual .
+<http://example.org/hostile#E1083> a owl:Thing .
+
+<http://example.org/hostile#E1084> a owl:NamedIndividual .
+<http://example.org/hostile#E1084> a owl:Thing .
+
+<http://example.org/hostile#E1085> a owl:NamedIndividual .
+<http://example.org/hostile#E1085> a owl:Thing .
+
+<http://example.org/hostile#E1086> a owl:NamedIndividual .
+<http://example.org/hostile#E1086> a owl:Thing .
+
+<http://example.org/hostile#E1087> a owl:NamedIndividual .
+<http://example.org/hostile#E1087> a owl:Thing .
+
+<http://example.org/hostile#E1088> a owl:NamedIndividual .
+<http://example.org/hostile#E1088> a owl:Thing .
+
+<http://example.org/hostile#E1089> a owl:NamedIndividual .
+<http://example.org/hostile#E1089> a owl:Thing .
+
+<http://example.org/hostile#E108> a owl:NamedIndividual .
+<http://example.org/hostile#E108> a owl:Thing .
+
+<http://example.org/hostile#E1090> a owl:NamedIndividual .
+<http://example.org/hostile#E1090> a owl:Thing .
+
+<http://example.org/hostile#E1091> a owl:NamedIndividual .
+<http://example.org/hostile#E1091> a owl:Thing .
+
+<http://example.org/hostile#E1092> a owl:NamedIndividual .
+<http://example.org/hostile#E1092> a owl:Thing .
+
+<http://example.org/hostile#E1093> a owl:NamedIndividual .
+<http://example.org/hostile#E1093> a owl:Thing .
+
+<http://example.org/hostile#E1094> a owl:NamedIndividual .
+<http://example.org/hostile#E1094> a owl:Thing .
+
+<http://example.org/hostile#E1095> a owl:NamedIndividual .
+<http://example.org/hostile#E1095> a owl:Thing .
+
+<http://example.org/hostile#E1096> a owl:NamedIndividual .
+<http://example.org/hostile#E1096> a owl:Thing .
+
+<http://example.org/hostile#E1097> a owl:NamedIndividual .
+<http://example.org/hostile#E1097> a owl:Thing .
+
+<http://example.org/hostile#E1098> a owl:NamedIndividual .
+<http://example.org/hostile#E1098> a owl:Thing .
+
+<http://example.org/hostile#E1099> a owl:NamedIndividual .
+<http://example.org/hostile#E1099> a owl:Thing .
+
+<http://example.org/hostile#E109> a owl:NamedIndividual .
+<http://example.org/hostile#E109> a owl:Thing .
+
+<http://example.org/hostile#E10> a owl:NamedIndividual .
+<http://example.org/hostile#E10> a owl:Thing .
+
+<http://example.org/hostile#E1100> a owl:NamedIndividual .
+<http://example.org/hostile#E1100> a owl:Thing .
+
+<http://example.org/hostile#E1101> a owl:NamedIndividual .
+<http://example.org/hostile#E1101> a owl:Thing .
+
+<http://example.org/hostile#E1102> a owl:NamedIndividual .
+<http://example.org/hostile#E1102> a owl:Thing .
+
+<http://example.org/hostile#E1103> a owl:NamedIndividual .
+<http://example.org/hostile#E1103> a owl:Thing .
+
+<http://example.org/hostile#E1104> a owl:NamedIndividual .
+<http://example.org/hostile#E1104> a owl:Thing .
+
+<http://example.org/hostile#E1105> a owl:NamedIndividual .
+<http://example.org/hostile#E1105> a owl:Thing .
+
+<http://example.org/hostile#E1106> a owl:NamedIndividual .
+<http://example.org/hostile#E1106> a owl:Thing .
+
+<http://example.org/hostile#E1107> a owl:NamedIndividual .
+<http://example.org/hostile#E1107> a owl:Thing .
+
+<http://example.org/hostile#E1108> a owl:NamedIndividual .
+<http://example.org/hostile#E1108> a owl:Thing .
+
+<http://example.org/hostile#E1109> a owl:NamedIndividual .
+<http://example.org/hostile#E1109> a owl:Thing .
+
+<http://example.org/hostile#E110> a owl:NamedIndividual .
+<http://example.org/hostile#E110> a owl:Thing .
+
+<http://example.org/hostile#E1110> a owl:NamedIndividual .
+<http://example.org/hostile#E1110> a owl:Thing .
+
+<http://example.org/hostile#E1111> a owl:NamedIndividual .
+<http://example.org/hostile#E1111> a owl:Thing .
+
+<http://example.org/hostile#E1112> a owl:NamedIndividual .
+<http://example.org/hostile#E1112> a owl:Thing .
+
+<http://example.org/hostile#E1113> a owl:NamedIndividual .
+<http://example.org/hostile#E1113> a owl:Thing .
+
+<http://example.org/hostile#E1114> a owl:NamedIndividual .
+<http://example.org/hostile#E1114> a owl:Thing .
+
+<http://example.org/hostile#E1115> a owl:NamedIndividual .
+<http://example.org/hostile#E1115> a owl:Thing .
+
+<http://example.org/hostile#E1116> a owl:NamedIndividual .
+<http://example.org/hostile#E1116> a owl:Thing .
+
+<http://example.org/hostile#E1117> a owl:NamedIndividual .
+<http://example.org/hostile#E1117> a owl:Thing .
+
+<http://example.org/hostile#E1118> a owl:NamedIndividual .
+<http://example.org/hostile#E1118> a owl:Thing .
+
+<http://example.org/hostile#E1119> a owl:NamedIndividual .
+<http://example.org/hostile#E1119> a owl:Thing .
+
+<http://example.org/hostile#E111> a owl:NamedIndividual .
+<http://example.org/hostile#E111> a owl:Thing .
+
+<http://example.org/hostile#E1120> a owl:NamedIndividual .
+<http://example.org/hostile#E1120> a owl:Thing .
+
+<http://example.org/hostile#E1121> a owl:NamedIndividual .
+<http://example.org/hostile#E1121> a owl:Thing .
+
+<http://example.org/hostile#E1122> a owl:NamedIndividual .
+<http://example.org/hostile#E1122> a owl:Thing .
+
+<http://example.org/hostile#E1123> a owl:NamedIndividual .
+<http://example.org/hostile#E1123> a owl:Thing .
+
+<http://example.org/hostile#E1124> a owl:NamedIndividual .
+<http://example.org/hostile#E1124> a owl:Thing .
+
+<http://example.org/hostile#E1125> a owl:NamedIndividual .
+<http://example.org/hostile#E1125> a owl:Thing .
+
+<http://example.org/hostile#E1126> a owl:NamedIndividual .
+<http://example.org/hostile#E1126> a owl:Thing .
+
+<http://example.org/hostile#E1127> a owl:NamedIndividual .
+<http://example.org/hostile#E1127> a owl:Thing .
+
+<http://example.org/hostile#E1128> a owl:NamedIndividual .
+<http://example.org/hostile#E1128> a owl:Thing .
+
+<http://example.org/hostile#E1129> a owl:NamedIndividual .
+<http://example.org/hostile#E1129> a owl:Thing .
+
+<http://example.org/hostile#E112> a owl:NamedIndividual .
+<http://example.org/hostile#E112> a owl:Thing .
+
+<http://example.org/hostile#E1130> a owl:NamedIndividual .
+<http://example.org/hostile#E1130> a owl:Thing .
+
+<http://example.org/hostile#E1131> a owl:NamedIndividual .
+<http://example.org/hostile#E1131> a owl:Thing .
+
+<http://example.org/hostile#E1132> a owl:NamedIndividual .
+<http://example.org/hostile#E1132> a owl:Thing .
+
+<http://example.org/hostile#E1133> a owl:NamedIndividual .
+<http://example.org/hostile#E1133> a owl:Thing .
+
+<http://example.org/hostile#E1134> a owl:NamedIndividual .
+<http://example.org/hostile#E1134> a owl:Thing .
+
+<http://example.org/hostile#E1135> a owl:NamedIndividual .
+<http://example.org/hostile#E1135> a owl:Thing .
+
+<http://example.org/hostile#E1136> a owl:NamedIndividual .
+<http://example.org/hostile#E1136> a owl:Thing .
+
+<http://example.org/hostile#E1137> a owl:NamedIndividual .
+<http://example.org/hostile#E1137> a owl:Thing .
+
+<http://example.org/hostile#E1138> a owl:NamedIndividual .
+<http://example.org/hostile#E1138> a owl:Thing .
+
+<http://example.org/hostile#E1139> a owl:NamedIndividual .
+<http://example.org/hostile#E1139> a owl:Thing .
+
+<http://example.org/hostile#E113> a owl:NamedIndividual .
+<http://example.org/hostile#E113> a owl:Thing .
+
+<http://example.org/hostile#E1140> a owl:NamedIndividual .
+<http://example.org/hostile#E1140> a owl:Thing .
+
+<http://example.org/hostile#E1141> a owl:NamedIndividual .
+<http://example.org/hostile#E1141> a owl:Thing .
+
+<http://example.org/hostile#E1142> a owl:NamedIndividual .
+<http://example.org/hostile#E1142> a owl:Thing .
+
+<http://example.org/hostile#E1143> a owl:NamedIndividual .
+<http://example.org/hostile#E1143> a owl:Thing .
+
+<http://example.org/hostile#E1144> a owl:NamedIndividual .
+<http://example.org/hostile#E1144> a owl:Thing .
+
+<http://example.org/hostile#E1145> a owl:NamedIndividual .
+<http://example.org/hostile#E1145> a owl:Thing .
+
+<http://example.org/hostile#E1146> a owl:NamedIndividual .
+<http://example.org/hostile#E1146> a owl:Thing .
+
+<http://example.org/hostile#E1147> a owl:NamedIndividual .
+<http://example.org/hostile#E1147> a owl:Thing .
+
+<http://example.org/hostile#E1148> a owl:NamedIndividual .
+<http://example.org/hostile#E1148> a owl:Thing .
+
+<http://example.org/hostile#E1149> a owl:NamedIndividual .
+<http://example.org/hostile#E1149> a owl:Thing .
+
+<http://example.org/hostile#E114> a owl:NamedIndividual .
+<http://example.org/hostile#E114> a owl:Thing .
+
+<http://example.org/hostile#E1150> a owl:NamedIndividual .
+<http://example.org/hostile#E1150> a owl:Thing .
+
+<http://example.org/hostile#E1151> a owl:NamedIndividual .
+<http://example.org/hostile#E1151> a owl:Thing .
+
+<http://example.org/hostile#E1152> a owl:NamedIndividual .
+<http://example.org/hostile#E1152> a owl:Thing .
+
+<http://example.org/hostile#E1153> a owl:NamedIndividual .
+<http://example.org/hostile#E1153> a owl:Thing .
+
+<http://example.org/hostile#E1154> a owl:NamedIndividual .
+<http://example.org/hostile#E1154> a owl:Thing .
+
+<http://example.org/hostile#E1155> a owl:NamedIndividual .
+<http://example.org/hostile#E1155> a owl:Thing .
+
+<http://example.org/hostile#E1156> a owl:NamedIndividual .
+<http://example.org/hostile#E1156> a owl:Thing .
+
+<http://example.org/hostile#E1157> a owl:NamedIndividual .
+<http://example.org/hostile#E1157> a owl:Thing .
+
+<http://example.org/hostile#E1158> a owl:NamedIndividual .
+<http://example.org/hostile#E1158> a owl:Thing .
+
+<http://example.org/hostile#E1159> a owl:NamedIndividual .
+<http://example.org/hostile#E1159> a owl:Thing .
+
+<http://example.org/hostile#E115> a owl:NamedIndividual .
+<http://example.org/hostile#E115> a owl:Thing .
+
+<http://example.org/hostile#E1160> a owl:NamedIndividual .
+<http://example.org/hostile#E1160> a owl:Thing .
+
+<http://example.org/hostile#E1161> a owl:NamedIndividual .
+<http://example.org/hostile#E1161> a owl:Thing .
+
+<http://example.org/hostile#E1162> a owl:NamedIndividual .
+<http://example.org/hostile#E1162> a owl:Thing .
+
+<http://example.org/hostile#E1163> a owl:NamedIndividual .
+<http://example.org/hostile#E1163> a owl:Thing .
+
+<http://example.org/hostile#E1164> a owl:NamedIndividual .
+<http://example.org/hostile#E1164> a owl:Thing .
+
+<http://example.org/hostile#E1165> a owl:NamedIndividual .
+<http://example.org/hostile#E1165> a owl:Thing .
+
+<http://example.org/hostile#E1166> a owl:NamedIndividual .
+<http://example.org/hostile#E1166> a owl:Thing .
+
+<http://example.org/hostile#E1167> a owl:NamedIndividual .
+<http://example.org/hostile#E1167> a owl:Thing .
+
+<http://example.org/hostile#E1168> a owl:NamedIndividual .
+<http://example.org/hostile#E1168> a owl:Thing .
+
+<http://example.org/hostile#E1169> a owl:NamedIndividual .
+<http://example.org/hostile#E1169> a owl:Thing .
+
+<http://example.org/hostile#E116> a owl:NamedIndividual .
+<http://example.org/hostile#E116> a owl:Thing .
+
+<http://example.org/hostile#E1170> a owl:NamedIndividual .
+<http://example.org/hostile#E1170> a owl:Thing .
+
+<http://example.org/hostile#E1171> a owl:NamedIndividual .
+<http://example.org/hostile#E1171> a owl:Thing .
+
+<http://example.org/hostile#E1172> a owl:NamedIndividual .
+<http://example.org/hostile#E1172> a owl:Thing .
+
+<http://example.org/hostile#E1173> a owl:NamedIndividual .
+<http://example.org/hostile#E1173> a owl:Thing .
+
+<http://example.org/hostile#E1174> a owl:NamedIndividual .
+<http://example.org/hostile#E1174> a owl:Thing .
+
+<http://example.org/hostile#E1175> a owl:NamedIndividual .
+<http://example.org/hostile#E1175> a owl:Thing .
+
+<http://example.org/hostile#E1176> a owl:NamedIndividual .
+<http://example.org/hostile#E1176> a owl:Thing .
+
+<http://example.org/hostile#E1177> a owl:NamedIndividual .
+<http://example.org/hostile#E1177> a owl:Thing .
+
+<http://example.org/hostile#E1178> a owl:NamedIndividual .
+<http://example.org/hostile#E1178> a owl:Thing .
+
+<http://example.org/hostile#E1179> a owl:NamedIndividual .
+<http://example.org/hostile#E1179> a owl:Thing .
+
+<http://example.org/hostile#E117> a owl:NamedIndividual .
+<http://example.org/hostile#E117> a owl:Thing .
+
+<http://example.org/hostile#E1180> a owl:NamedIndividual .
+<http://example.org/hostile#E1180> a owl:Thing .
+
+<http://example.org/hostile#E1181> a owl:NamedIndividual .
+<http://example.org/hostile#E1181> a owl:Thing .
+
+<http://example.org/hostile#E1182> a owl:NamedIndividual .
+<http://example.org/hostile#E1182> a owl:Thing .
+
+<http://example.org/hostile#E1183> a owl:NamedIndividual .
+<http://example.org/hostile#E1183> a owl:Thing .
+
+<http://example.org/hostile#E1184> a owl:NamedIndividual .
+<http://example.org/hostile#E1184> a owl:Thing .
+
+<http://example.org/hostile#E1185> a owl:NamedIndividual .
+<http://example.org/hostile#E1185> a owl:Thing .
+
+<http://example.org/hostile#E1186> a owl:NamedIndividual .
+<http://example.org/hostile#E1186> a owl:Thing .
+
+<http://example.org/hostile#E1187> a owl:NamedIndividual .
+<http://example.org/hostile#E1187> a owl:Thing .
+
+<http://example.org/hostile#E1188> a owl:NamedIndividual .
+<http://example.org/hostile#E1188> a owl:Thing .
+
+<http://example.org/hostile#E1189> a owl:NamedIndividual .
+<http://example.org/hostile#E1189> a owl:Thing .
+
+<http://example.org/hostile#E118> a owl:NamedIndividual .
+<http://example.org/hostile#E118> a owl:Thing .
+
+<http://example.org/hostile#E1190> a owl:NamedIndividual .
+<http://example.org/hostile#E1190> a owl:Thing .
+
+<http://example.org/hostile#E1191> a owl:NamedIndividual .
+<http://example.org/hostile#E1191> a owl:Thing .
+
+<http://example.org/hostile#E1192> a owl:NamedIndividual .
+<http://example.org/hostile#E1192> a owl:Thing .
+
+<http://example.org/hostile#E1193> a owl:NamedIndividual .
+<http://example.org/hostile#E1193> a owl:Thing .
+
+<http://example.org/hostile#E1194> a owl:NamedIndividual .
+<http://example.org/hostile#E1194> a owl:Thing .
+
+<http://example.org/hostile#E1195> a owl:NamedIndividual .
+<http://example.org/hostile#E1195> a owl:Thing .
+
+<http://example.org/hostile#E1196> a owl:NamedIndividual .
+<http://example.org/hostile#E1196> a owl:Thing .
+
+<http://example.org/hostile#E1197> a owl:NamedIndividual .
+<http://example.org/hostile#E1197> a owl:Thing .
+
+<http://example.org/hostile#E1198> a owl:NamedIndividual .
+<http://example.org/hostile#E1198> a owl:Thing .
+
+<http://example.org/hostile#E1199> a owl:NamedIndividual .
+<http://example.org/hostile#E1199> a owl:Thing .
+
+<http://example.org/hostile#E119> a owl:NamedIndividual .
+<http://example.org/hostile#E119> a owl:Thing .
+
+<http://example.org/hostile#E11> a owl:NamedIndividual .
+<http://example.org/hostile#E11> a owl:Thing .
+
+<http://example.org/hostile#E1200> a owl:NamedIndividual .
+<http://example.org/hostile#E1200> a owl:Thing .
+
+<http://example.org/hostile#E1201> a owl:NamedIndividual .
+<http://example.org/hostile#E1201> a owl:Thing .
+
+<http://example.org/hostile#E1202> a owl:NamedIndividual .
+<http://example.org/hostile#E1202> a owl:Thing .
+
+<http://example.org/hostile#E1203> a owl:NamedIndividual .
+<http://example.org/hostile#E1203> a owl:Thing .
+
+<http://example.org/hostile#E1204> a owl:NamedIndividual .
+<http://example.org/hostile#E1204> a owl:Thing .
+
+<http://example.org/hostile#E1205> a owl:NamedIndividual .
+<http://example.org/hostile#E1205> a owl:Thing .
+
+<http://example.org/hostile#E1206> a owl:NamedIndividual .
+<http://example.org/hostile#E1206> a owl:Thing .
+
+<http://example.org/hostile#E1207> a owl:NamedIndividual .
+<http://example.org/hostile#E1207> a owl:Thing .
+
+<http://example.org/hostile#E1208> a owl:NamedIndividual .
+<http://example.org/hostile#E1208> a owl:Thing .
+
+<http://example.org/hostile#E1209> a owl:NamedIndividual .
+<http://example.org/hostile#E1209> a owl:Thing .
+
+<http://example.org/hostile#E120> a owl:NamedIndividual .
+<http://example.org/hostile#E120> a owl:Thing .
+
+<http://example.org/hostile#E1210> a owl:NamedIndividual .
+<http://example.org/hostile#E1210> a owl:Thing .
+
+<http://example.org/hostile#E1211> a owl:NamedIndividual .
+<http://example.org/hostile#E1211> a owl:Thing .
+
+<http://example.org/hostile#E1212> a owl:NamedIndividual .
+<http://example.org/hostile#E1212> a owl:Thing .
+
+<http://example.org/hostile#E1213> a owl:NamedIndividual .
+<http://example.org/hostile#E1213> a owl:Thing .
+
+<http://example.org/hostile#E1214> a owl:NamedIndividual .
+<http://example.org/hostile#E1214> a owl:Thing .
+
+<http://example.org/hostile#E1215> a owl:NamedIndividual .
+<http://example.org/hostile#E1215> a owl:Thing .
+
+<http://example.org/hostile#E1216> a owl:NamedIndividual .
+<http://example.org/hostile#E1216> a owl:Thing .
+
+<http://example.org/hostile#E1217> a owl:NamedIndividual .
+<http://example.org/hostile#E1217> a owl:Thing .
+
+<http://example.org/hostile#E1218> a owl:NamedIndividual .
+<http://example.org/hostile#E1218> a owl:Thing .
+
+<http://example.org/hostile#E1219> a owl:NamedIndividual .
+<http://example.org/hostile#E1219> a owl:Thing .
+
+<http://example.org/hostile#E121> a owl:NamedIndividual .
+<http://example.org/hostile#E121> a owl:Thing .
+
+<http://example.org/hostile#E1220> a owl:NamedIndividual .
+<http://example.org/hostile#E1220> a owl:Thing .
+
+<http://example.org/hostile#E1221> a owl:NamedIndividual .
+<http://example.org/hostile#E1221> a owl:Thing .
+
+<http://example.org/hostile#E1222> a owl:NamedIndividual .
+<http://example.org/hostile#E1222> a owl:Thing .
+
+<http://example.org/hostile#E1223> a owl:NamedIndividual .
+<http://example.org/hostile#E1223> a owl:Thing .
+
+<http://example.org/hostile#E1224> a owl:NamedIndividual .
+<http://example.org/hostile#E1224> a owl:Thing .
+
+<http://example.org/hostile#E1225> a owl:NamedIndividual .
+<http://example.org/hostile#E1225> a owl:Thing .
+
+<http://example.org/hostile#E1226> a owl:NamedIndividual .
+<http://example.org/hostile#E1226> a owl:Thing .
+
+<http://example.org/hostile#E1227> a owl:NamedIndividual .
+<http://example.org/hostile#E1227> a owl:Thing .
+
+<http://example.org/hostile#E1228> a owl:NamedIndividual .
+<http://example.org/hostile#E1228> a owl:Thing .
+
+<http://example.org/hostile#E1229> a owl:NamedIndividual .
+<http://example.org/hostile#E1229> a owl:Thing .
+
+<http://example.org/hostile#E122> a owl:NamedIndividual .
+<http://example.org/hostile#E122> a owl:Thing .
+
+<http://example.org/hostile#E1230> a owl:NamedIndividual .
+<http://example.org/hostile#E1230> a owl:Thing .
+
+<http://example.org/hostile#E1231> a owl:NamedIndividual .
+<http://example.org/hostile#E1231> a owl:Thing .
+
+<http://example.org/hostile#E1232> a owl:NamedIndividual .
+<http://example.org/hostile#E1232> a owl:Thing .
+
+<http://example.org/hostile#E1233> a owl:NamedIndividual .
+<http://example.org/hostile#E1233> a owl:Thing .
+
+<http://example.org/hostile#E1234> a owl:NamedIndividual .
+<http://example.org/hostile#E1234> a owl:Thing .
+
+<http://example.org/hostile#E1235> a owl:NamedIndividual .
+<http://example.org/hostile#E1235> a owl:Thing .
+
+<http://example.org/hostile#E1236> a owl:NamedIndividual .
+<http://example.org/hostile#E1236> a owl:Thing .
+
+<http://example.org/hostile#E1237> a owl:NamedIndividual .
+<http://example.org/hostile#E1237> a owl:Thing .
+
+<http://example.org/hostile#E1238> a owl:NamedIndividual .
+<http://example.org/hostile#E1238> a owl:Thing .
+
+<http://example.org/hostile#E1239> a owl:NamedIndividual .
+<http://example.org/hostile#E1239> a owl:Thing .
+
+<http://example.org/hostile#E123> a owl:NamedIndividual .
+<http://example.org/hostile#E123> a owl:Thing .
+
+<http://example.org/hostile#E1240> a owl:NamedIndividual .
+<http://example.org/hostile#E1240> a owl:Thing .
+
+<http://example.org/hostile#E1241> a owl:NamedIndividual .
+<http://example.org/hostile#E1241> a owl:Thing .
+
+<http://example.org/hostile#E1242> a owl:NamedIndividual .
+<http://example.org/hostile#E1242> a owl:Thing .
+
+<http://example.org/hostile#E1243> a owl:NamedIndividual .
+<http://example.org/hostile#E1243> a owl:Thing .
+
+<http://example.org/hostile#E1244> a owl:NamedIndividual .
+<http://example.org/hostile#E1244> a owl:Thing .
+
+<http://example.org/hostile#E1245> a owl:NamedIndividual .
+<http://example.org/hostile#E1245> a owl:Thing .
+
+<http://example.org/hostile#E1246> a owl:NamedIndividual .
+<http://example.org/hostile#E1246> a owl:Thing .
+
+<http://example.org/hostile#E1247> a owl:NamedIndividual .
+<http://example.org/hostile#E1247> a owl:Thing .
+
+<http://example.org/hostile#E1248> a owl:NamedIndividual .
+<http://example.org/hostile#E1248> a owl:Thing .
+
+<http://example.org/hostile#E1249> a owl:NamedIndividual .
+<http://example.org/hostile#E1249> a owl:Thing .
+
+<http://example.org/hostile#E124> a owl:NamedIndividual .
+<http://example.org/hostile#E124> a owl:Thing .
+
+<http://example.org/hostile#E1250> a owl:NamedIndividual .
+<http://example.org/hostile#E1250> a owl:Thing .
+
+<http://example.org/hostile#E1251> a owl:NamedIndividual .
+<http://example.org/hostile#E1251> a owl:Thing .
+
+<http://example.org/hostile#E1252> a owl:NamedIndividual .
+<http://example.org/hostile#E1252> a owl:Thing .
+
+<http://example.org/hostile#E1253> a owl:NamedIndividual .
+<http://example.org/hostile#E1253> a owl:Thing .
+
+<http://example.org/hostile#E1254> a owl:NamedIndividual .
+<http://example.org/hostile#E1254> a owl:Thing .
+
+<http://example.org/hostile#E1255> a owl:NamedIndividual .
+<http://example.org/hostile#E1255> a owl:Thing .
+
+<http://example.org/hostile#E1256> a owl:NamedIndividual .
+<http://example.org/hostile#E1256> a owl:Thing .
+
+<http://example.org/hostile#E1257> a owl:NamedIndividual .
+<http://example.org/hostile#E1257> a owl:Thing .
+
+<http://example.org/hostile#E1258> a owl:NamedIndividual .
+<http://example.org/hostile#E1258> a owl:Thing .
+
+<http://example.org/hostile#E1259> a owl:NamedIndividual .
+<http://example.org/hostile#E1259> a owl:Thing .
+
+<http://example.org/hostile#E125> a owl:NamedIndividual .
+<http://example.org/hostile#E125> a owl:Thing .
+
+<http://example.org/hostile#E1260> a owl:NamedIndividual .
+<http://example.org/hostile#E1260> a owl:Thing .
+
+<http://example.org/hostile#E1261> a owl:NamedIndividual .
+<http://example.org/hostile#E1261> a owl:Thing .
+
+<http://example.org/hostile#E1262> a owl:NamedIndividual .
+<http://example.org/hostile#E1262> a owl:Thing .
+
+<http://example.org/hostile#E1263> a owl:NamedIndividual .
+<http://example.org/hostile#E1263> a owl:Thing .
+
+<http://example.org/hostile#E1264> a owl:NamedIndividual .
+<http://example.org/hostile#E1264> a owl:Thing .
+
+<http://example.org/hostile#E1265> a owl:NamedIndividual .
+<http://example.org/hostile#E1265> a owl:Thing .
+
+<http://example.org/hostile#E1266> a owl:NamedIndividual .
+<http://example.org/hostile#E1266> a owl:Thing .
+
+<http://example.org/hostile#E1267> a owl:NamedIndividual .
+<http://example.org/hostile#E1267> a owl:Thing .
+
+<http://example.org/hostile#E1268> a owl:NamedIndividual .
+<http://example.org/hostile#E1268> a owl:Thing .
+
+<http://example.org/hostile#E1269> a owl:NamedIndividual .
+<http://example.org/hostile#E1269> a owl:Thing .
+
+<http://example.org/hostile#E126> a owl:NamedIndividual .
+<http://example.org/hostile#E126> a owl:Thing .
+
+<http://example.org/hostile#E1270> a owl:NamedIndividual .
+<http://example.org/hostile#E1270> a owl:Thing .
+
+<http://example.org/hostile#E1271> a owl:NamedIndividual .
+<http://example.org/hostile#E1271> a owl:Thing .
+
+<http://example.org/hostile#E1272> a owl:NamedIndividual .
+<http://example.org/hostile#E1272> a owl:Thing .
+
+<http://example.org/hostile#E1273> a owl:NamedIndividual .
+<http://example.org/hostile#E1273> a owl:Thing .
+
+<http://example.org/hostile#E1274> a owl:NamedIndividual .
+<http://example.org/hostile#E1274> a owl:Thing .
+
+<http://example.org/hostile#E1275> a owl:NamedIndividual .
+<http://example.org/hostile#E1275> a owl:Thing .
+
+<http://example.org/hostile#E1276> a owl:NamedIndividual .
+<http://example.org/hostile#E1276> a owl:Thing .
+
+<http://example.org/hostile#E1277> a owl:NamedIndividual .
+<http://example.org/hostile#E1277> a owl:Thing .
+
+<http://example.org/hostile#E1278> a owl:NamedIndividual .
+<http://example.org/hostile#E1278> a owl:Thing .
+
+<http://example.org/hostile#E1279> a owl:NamedIndividual .
+<http://example.org/hostile#E1279> a owl:Thing .
+
+<http://example.org/hostile#E127> a owl:NamedIndividual .
+<http://example.org/hostile#E127> a owl:Thing .
+
+<http://example.org/hostile#E1280> a owl:NamedIndividual .
+<http://example.org/hostile#E1280> a owl:Thing .
+
+<http://example.org/hostile#E1281> a owl:NamedIndividual .
+<http://example.org/hostile#E1281> a owl:Thing .
+
+<http://example.org/hostile#E1282> a owl:NamedIndividual .
+<http://example.org/hostile#E1282> a owl:Thing .
+
+<http://example.org/hostile#E1283> a owl:NamedIndividual .
+<http://example.org/hostile#E1283> a owl:Thing .
+
+<http://example.org/hostile#E1284> a owl:NamedIndividual .
+<http://example.org/hostile#E1284> a owl:Thing .
+
+<http://example.org/hostile#E1285> a owl:NamedIndividual .
+<http://example.org/hostile#E1285> a owl:Thing .
+
+<http://example.org/hostile#E1286> a owl:NamedIndividual .
+<http://example.org/hostile#E1286> a owl:Thing .
+
+<http://example.org/hostile#E1287> a owl:NamedIndividual .
+<http://example.org/hostile#E1287> a owl:Thing .
+
+<http://example.org/hostile#E1288> a owl:NamedIndividual .
+<http://example.org/hostile#E1288> a owl:Thing .
+
+<http://example.org/hostile#E1289> a owl:NamedIndividual .
+<http://example.org/hostile#E1289> a owl:Thing .
+
+<http://example.org/hostile#E128> a owl:NamedIndividual .
+<http://example.org/hostile#E128> a owl:Thing .
+
+<http://example.org/hostile#E1290> a owl:NamedIndividual .
+<http://example.org/hostile#E1290> a owl:Thing .
+
+<http://example.org/hostile#E1291> a owl:NamedIndividual .
+<http://example.org/hostile#E1291> a owl:Thing .
+
+<http://example.org/hostile#E1292> a owl:NamedIndividual .
+<http://example.org/hostile#E1292> a owl:Thing .
+
+<http://example.org/hostile#E1293> a owl:NamedIndividual .
+<http://example.org/hostile#E1293> a owl:Thing .
+
+<http://example.org/hostile#E1294> a owl:NamedIndividual .
+<http://example.org/hostile#E1294> a owl:Thing .
+
+<http://example.org/hostile#E1295> a owl:NamedIndividual .
+<http://example.org/hostile#E1295> a owl:Thing .
+
+<http://example.org/hostile#E1296> a owl:NamedIndividual .
+<http://example.org/hostile#E1296> a owl:Thing .
+
+<http://example.org/hostile#E1297> a owl:NamedIndividual .
+<http://example.org/hostile#E1297> a owl:Thing .
+
+<http://example.org/hostile#E1298> a owl:NamedIndividual .
+<http://example.org/hostile#E1298> a owl:Thing .
+
+<http://example.org/hostile#E1299> a owl:NamedIndividual .
+<http://example.org/hostile#E1299> a owl:Thing .
+
+<http://example.org/hostile#E129> a owl:NamedIndividual .
+<http://example.org/hostile#E129> a owl:Thing .
+
+<http://example.org/hostile#E12> a owl:NamedIndividual .
+<http://example.org/hostile#E12> a owl:Thing .
+
+<http://example.org/hostile#E1300> a owl:NamedIndividual .
+<http://example.org/hostile#E1300> a owl:Thing .
+
+<http://example.org/hostile#E1301> a owl:NamedIndividual .
+<http://example.org/hostile#E1301> a owl:Thing .
+
+<http://example.org/hostile#E1302> a owl:NamedIndividual .
+<http://example.org/hostile#E1302> a owl:Thing .
+
+<http://example.org/hostile#E1303> a owl:NamedIndividual .
+<http://example.org/hostile#E1303> a owl:Thing .
+
+<http://example.org/hostile#E1304> a owl:NamedIndividual .
+<http://example.org/hostile#E1304> a owl:Thing .
+
+<http://example.org/hostile#E1305> a owl:NamedIndividual .
+<http://example.org/hostile#E1305> a owl:Thing .
+
+<http://example.org/hostile#E1306> a owl:NamedIndividual .
+<http://example.org/hostile#E1306> a owl:Thing .
+
+<http://example.org/hostile#E1307> a owl:NamedIndividual .
+<http://example.org/hostile#E1307> a owl:Thing .
+
+<http://example.org/hostile#E1308> a owl:NamedIndividual .
+<http://example.org/hostile#E1308> a owl:Thing .
+
+<http://example.org/hostile#E1309> a owl:NamedIndividual .
+<http://example.org/hostile#E1309> a owl:Thing .
+
+<http://example.org/hostile#E130> a owl:NamedIndividual .
+<http://example.org/hostile#E130> a owl:Thing .
+
+<http://example.org/hostile#E1310> a owl:NamedIndividual .
+<http://example.org/hostile#E1310> a owl:Thing .
+
+<http://example.org/hostile#E1311> a owl:NamedIndividual .
+<http://example.org/hostile#E1311> a owl:Thing .
+
+<http://example.org/hostile#E1312> a owl:NamedIndividual .
+<http://example.org/hostile#E1312> a owl:Thing .
+
+<http://example.org/hostile#E1313> a owl:NamedIndividual .
+<http://example.org/hostile#E1313> a owl:Thing .
+
+<http://example.org/hostile#E1314> a owl:NamedIndividual .
+<http://example.org/hostile#E1314> a owl:Thing .
+
+<http://example.org/hostile#E1315> a owl:NamedIndividual .
+<http://example.org/hostile#E1315> a owl:Thing .
+
+<http://example.org/hostile#E1316> a owl:NamedIndividual .
+<http://example.org/hostile#E1316> a owl:Thing .
+
+<http://example.org/hostile#E1317> a owl:NamedIndividual .
+<http://example.org/hostile#E1317> a owl:Thing .
+
+<http://example.org/hostile#E1318> a owl:NamedIndividual .
+<http://example.org/hostile#E1318> a owl:Thing .
+
+<http://example.org/hostile#E1319> a owl:NamedIndividual .
+<http://example.org/hostile#E1319> a owl:Thing .
+
+<http://example.org/hostile#E131> a owl:NamedIndividual .
+<http://example.org/hostile#E131> a owl:Thing .
+
+<http://example.org/hostile#E1320> a owl:NamedIndividual .
+<http://example.org/hostile#E1320> a owl:Thing .
+
+<http://example.org/hostile#E1321> a owl:NamedIndividual .
+<http://example.org/hostile#E1321> a owl:Thing .
+
+<http://example.org/hostile#E1322> a owl:NamedIndividual .
+<http://example.org/hostile#E1322> a owl:Thing .
+
+<http://example.org/hostile#E1323> a owl:NamedIndividual .
+<http://example.org/hostile#E1323> a owl:Thing .
+
+<http://example.org/hostile#E1324> a owl:NamedIndividual .
+<http://example.org/hostile#E1324> a owl:Thing .
+
+<http://example.org/hostile#E1325> a owl:NamedIndividual .
+<http://example.org/hostile#E1325> a owl:Thing .
+
+<http://example.org/hostile#E1326> a owl:NamedIndividual .
+<http://example.org/hostile#E1326> a owl:Thing .
+
+<http://example.org/hostile#E1327> a owl:NamedIndividual .
+<http://example.org/hostile#E1327> a owl:Thing .
+
+<http://example.org/hostile#E1328> a owl:NamedIndividual .
+<http://example.org/hostile#E1328> a owl:Thing .
+
+<http://example.org/hostile#E1329> a owl:NamedIndividual .
+<http://example.org/hostile#E1329> a owl:Thing .
+
+<http://example.org/hostile#E132> a owl:NamedIndividual .
+<http://example.org/hostile#E132> a owl:Thing .
+
+<http://example.org/hostile#E1330> a owl:NamedIndividual .
+<http://example.org/hostile#E1330> a owl:Thing .
+
+<http://example.org/hostile#E1331> a owl:NamedIndividual .
+<http://example.org/hostile#E1331> a owl:Thing .
+
+<http://example.org/hostile#E1332> a owl:NamedIndividual .
+<http://example.org/hostile#E1332> a owl:Thing .
+
+<http://example.org/hostile#E1333> a owl:NamedIndividual .
+<http://example.org/hostile#E1333> a owl:Thing .
+
+<http://example.org/hostile#E1334> a owl:NamedIndividual .
+<http://example.org/hostile#E1334> a owl:Thing .
+
+<http://example.org/hostile#E1335> a owl:NamedIndividual .
+<http://example.org/hostile#E1335> a owl:Thing .
+
+<http://example.org/hostile#E1336> a owl:NamedIndividual .
+<http://example.org/hostile#E1336> a owl:Thing .
+
+<http://example.org/hostile#E1337> a owl:NamedIndividual .
+<http://example.org/hostile#E1337> a owl:Thing .
+
+<http://example.org/hostile#E1338> a owl:NamedIndividual .
+<http://example.org/hostile#E1338> a owl:Thing .
+
+<http://example.org/hostile#E1339> a owl:NamedIndividual .
+<http://example.org/hostile#E1339> a owl:Thing .
+
+<http://example.org/hostile#E133> a owl:NamedIndividual .
+<http://example.org/hostile#E133> a owl:Thing .
+
+<http://example.org/hostile#E1340> a owl:NamedIndividual .
+<http://example.org/hostile#E1340> a owl:Thing .
+
+<http://example.org/hostile#E1341> a owl:NamedIndividual .
+<http://example.org/hostile#E1341> a owl:Thing .
+
+<http://example.org/hostile#E1342> a owl:NamedIndividual .
+<http://example.org/hostile#E1342> a owl:Thing .
+
+<http://example.org/hostile#E1343> a owl:NamedIndividual .
+<http://example.org/hostile#E1343> a owl:Thing .
+
+<http://example.org/hostile#E1344> a owl:NamedIndividual .
+<http://example.org/hostile#E1344> a owl:Thing .
+
+<http://example.org/hostile#E1345> a owl:NamedIndividual .
+<http://example.org/hostile#E1345> a owl:Thing .
+
+<http://example.org/hostile#E1346> a owl:NamedIndividual .
+<http://example.org/hostile#E1346> a owl:Thing .
+
+<http://example.org/hostile#E1347> a owl:NamedIndividual .
+<http://example.org/hostile#E1347> a owl:Thing .
+
+<http://example.org/hostile#E1348> a owl:NamedIndividual .
+<http://example.org/hostile#E1348> a owl:Thing .
+
+<http://example.org/hostile#E1349> a owl:NamedIndividual .
+<http://example.org/hostile#E1349> a owl:Thing .
+
+<http://example.org/hostile#E134> a owl:NamedIndividual .
+<http://example.org/hostile#E134> a owl:Thing .
+
+<http://example.org/hostile#E1350> a owl:NamedIndividual .
+<http://example.org/hostile#E1350> a owl:Thing .
+
+<http://example.org/hostile#E1351> a owl:NamedIndividual .
+<http://example.org/hostile#E1351> a owl:Thing .
+
+<http://example.org/hostile#E1352> a owl:NamedIndividual .
+<http://example.org/hostile#E1352> a owl:Thing .
+
+<http://example.org/hostile#E1353> a owl:NamedIndividual .
+<http://example.org/hostile#E1353> a owl:Thing .
+
+<http://example.org/hostile#E1354> a owl:NamedIndividual .
+<http://example.org/hostile#E1354> a owl:Thing .
+
+<http://example.org/hostile#E1355> a owl:NamedIndividual .
+<http://example.org/hostile#E1355> a owl:Thing .
+
+<http://example.org/hostile#E1356> a owl:NamedIndividual .
+<http://example.org/hostile#E1356> a owl:Thing .
+
+<http://example.org/hostile#E1357> a owl:NamedIndividual .
+<http://example.org/hostile#E1357> a owl:Thing .
+
+<http://example.org/hostile#E1358> a owl:NamedIndividual .
+<http://example.org/hostile#E1358> a owl:Thing .
+
+<http://example.org/hostile#E1359> a owl:NamedIndividual .
+<http://example.org/hostile#E1359> a owl:Thing .
+
+<http://example.org/hostile#E135> a owl:NamedIndividual .
+<http://example.org/hostile#E135> a owl:Thing .
+
+<http://example.org/hostile#E1360> a owl:NamedIndividual .
+<http://example.org/hostile#E1360> a owl:Thing .
+
+<http://example.org/hostile#E1361> a owl:NamedIndividual .
+<http://example.org/hostile#E1361> a owl:Thing .
+
+<http://example.org/hostile#E1362> a owl:NamedIndividual .
+<http://example.org/hostile#E1362> a owl:Thing .
+
+<http://example.org/hostile#E1363> a owl:NamedIndividual .
+<http://example.org/hostile#E1363> a owl:Thing .
+
+<http://example.org/hostile#E1364> a owl:NamedIndividual .
+<http://example.org/hostile#E1364> a owl:Thing .
+
+<http://example.org/hostile#E1365> a owl:NamedIndividual .
+<http://example.org/hostile#E1365> a owl:Thing .
+
+<http://example.org/hostile#E1366> a owl:NamedIndividual .
+<http://example.org/hostile#E1366> a owl:Thing .
+
+<http://example.org/hostile#E1367> a owl:NamedIndividual .
+<http://example.org/hostile#E1367> a owl:Thing .
+
+<http://example.org/hostile#E1368> a owl:NamedIndividual .
+<http://example.org/hostile#E1368> a owl:Thing .
+
+<http://example.org/hostile#E1369> a owl:NamedIndividual .
+<http://example.org/hostile#E1369> a owl:Thing .
+
+<http://example.org/hostile#E136> a owl:NamedIndividual .
+<http://example.org/hostile#E136> a owl:Thing .
+
+<http://example.org/hostile#E1370> a owl:NamedIndividual .
+<http://example.org/hostile#E1370> a owl:Thing .
+
+<http://example.org/hostile#E1371> a owl:NamedIndividual .
+<http://example.org/hostile#E1371> a owl:Thing .
+
+<http://example.org/hostile#E1372> a owl:NamedIndividual .
+<http://example.org/hostile#E1372> a owl:Thing .
+
+<http://example.org/hostile#E1373> a owl:NamedIndividual .
+<http://example.org/hostile#E1373> a owl:Thing .
+
+<http://example.org/hostile#E1374> a owl:NamedIndividual .
+<http://example.org/hostile#E1374> a owl:Thing .
+
+<http://example.org/hostile#E1375> a owl:NamedIndividual .
+<http://example.org/hostile#E1375> a owl:Thing .
+
+<http://example.org/hostile#E1376> a owl:NamedIndividual .
+<http://example.org/hostile#E1376> a owl:Thing .
+
+<http://example.org/hostile#E1377> a owl:NamedIndividual .
+<http://example.org/hostile#E1377> a owl:Thing .
+
+<http://example.org/hostile#E1378> a owl:NamedIndividual .
+<http://example.org/hostile#E1378> a owl:Thing .
+
+<http://example.org/hostile#E1379> a owl:NamedIndividual .
+<http://example.org/hostile#E1379> a owl:Thing .
+
+<http://example.org/hostile#E137> a owl:NamedIndividual .
+<http://example.org/hostile#E137> a owl:Thing .
+
+<http://example.org/hostile#E1380> a owl:NamedIndividual .
+<http://example.org/hostile#E1380> a owl:Thing .
+
+<http://example.org/hostile#E1381> a owl:NamedIndividual .
+<http://example.org/hostile#E1381> a owl:Thing .
+
+<http://example.org/hostile#E1382> a owl:NamedIndividual .
+<http://example.org/hostile#E1382> a owl:Thing .
+
+<http://example.org/hostile#E1383> a owl:NamedIndividual .
+<http://example.org/hostile#E1383> a owl:Thing .
+
+<http://example.org/hostile#E1384> a owl:NamedIndividual .
+<http://example.org/hostile#E1384> a owl:Thing .
+
+<http://example.org/hostile#E1385> a owl:NamedIndividual .
+<http://example.org/hostile#E1385> a owl:Thing .
+
+<http://example.org/hostile#E1386> a owl:NamedIndividual .
+<http://example.org/hostile#E1386> a owl:Thing .
+
+<http://example.org/hostile#E1387> a owl:NamedIndividual .
+<http://example.org/hostile#E1387> a owl:Thing .
+
+<http://example.org/hostile#E1388> a owl:NamedIndividual .
+<http://example.org/hostile#E1388> a owl:Thing .
+
+<http://example.org/hostile#E1389> a owl:NamedIndividual .
+<http://example.org/hostile#E1389> a owl:Thing .
+
+<http://example.org/hostile#E138> a owl:NamedIndividual .
+<http://example.org/hostile#E138> a owl:Thing .
+
+<http://example.org/hostile#E1390> a owl:NamedIndividual .
+<http://example.org/hostile#E1390> a owl:Thing .
+
+<http://example.org/hostile#E1391> a owl:NamedIndividual .
+<http://example.org/hostile#E1391> a owl:Thing .
+
+<http://example.org/hostile#E1392> a owl:NamedIndividual .
+<http://example.org/hostile#E1392> a owl:Thing .
+
+<http://example.org/hostile#E1393> a owl:NamedIndividual .
+<http://example.org/hostile#E1393> a owl:Thing .
+
+<http://example.org/hostile#E1394> a owl:NamedIndividual .
+<http://example.org/hostile#E1394> a owl:Thing .
+
+<http://example.org/hostile#E1395> a owl:NamedIndividual .
+<http://example.org/hostile#E1395> a owl:Thing .
+
+<http://example.org/hostile#E1396> a owl:NamedIndividual .
+<http://example.org/hostile#E1396> a owl:Thing .
+
+<http://example.org/hostile#E1397> a owl:NamedIndividual .
+<http://example.org/hostile#E1397> a owl:Thing .
+
+<http://example.org/hostile#E1398> a owl:NamedIndividual .
+<http://example.org/hostile#E1398> a owl:Thing .
+
+<http://example.org/hostile#E1399> a owl:NamedIndividual .
+<http://example.org/hostile#E1399> a owl:Thing .
+
+<http://example.org/hostile#E139> a owl:NamedIndividual .
+<http://example.org/hostile#E139> a owl:Thing .
+
+<http://example.org/hostile#E13> a owl:NamedIndividual .
+<http://example.org/hostile#E13> a owl:Thing .
+
+<http://example.org/hostile#E1400> a owl:NamedIndividual .
+<http://example.org/hostile#E1400> a owl:Thing .
+
+<http://example.org/hostile#E1401> a owl:NamedIndividual .
+<http://example.org/hostile#E1401> a owl:Thing .
+
+<http://example.org/hostile#E1402> a owl:NamedIndividual .
+<http://example.org/hostile#E1402> a owl:Thing .
+
+<http://example.org/hostile#E1403> a owl:NamedIndividual .
+<http://example.org/hostile#E1403> a owl:Thing .
+
+<http://example.org/hostile#E1404> a owl:NamedIndividual .
+<http://example.org/hostile#E1404> a owl:Thing .
+
+<http://example.org/hostile#E1405> a owl:NamedIndividual .
+<http://example.org/hostile#E1405> a owl:Thing .
+
+<http://example.org/hostile#E1406> a owl:NamedIndividual .
+<http://example.org/hostile#E1406> a owl:Thing .
+
+<http://example.org/hostile#E1407> a owl:NamedIndividual .
+<http://example.org/hostile#E1407> a owl:Thing .
+
+<http://example.org/hostile#E1408> a owl:NamedIndividual .
+<http://example.org/hostile#E1408> a owl:Thing .
+
+<http://example.org/hostile#E1409> a owl:NamedIndividual .
+<http://example.org/hostile#E1409> a owl:Thing .
+
+<http://example.org/hostile#E140> a owl:NamedIndividual .
+<http://example.org/hostile#E140> a owl:Thing .
+
+<http://example.org/hostile#E1410> a owl:NamedIndividual .
+<http://example.org/hostile#E1410> a owl:Thing .
+
+<http://example.org/hostile#E1411> a owl:NamedIndividual .
+<http://example.org/hostile#E1411> a owl:Thing .
+
+<http://example.org/hostile#E1412> a owl:NamedIndividual .
+<http://example.org/hostile#E1412> a owl:Thing .
+
+<http://example.org/hostile#E1413> a owl:NamedIndividual .
+<http://example.org/hostile#E1413> a owl:Thing .
+
+<http://example.org/hostile#E1414> a owl:NamedIndividual .
+<http://example.org/hostile#E1414> a owl:Thing .
+
+<http://example.org/hostile#E1415> a owl:NamedIndividual .
+<http://example.org/hostile#E1415> a owl:Thing .
+
+<http://example.org/hostile#E1416> a owl:NamedIndividual .
+<http://example.org/hostile#E1416> a owl:Thing .
+
+<http://example.org/hostile#E1417> a owl:NamedIndividual .
+<http://example.org/hostile#E1417> a owl:Thing .
+
+<http://example.org/hostile#E1418> a owl:NamedIndividual .
+<http://example.org/hostile#E1418> a owl:Thing .
+
+<http://example.org/hostile#E1419> a owl:NamedIndividual .
+<http://example.org/hostile#E1419> a owl:Thing .
+
+<http://example.org/hostile#E141> a owl:NamedIndividual .
+<http://example.org/hostile#E141> a owl:Thing .
+
+<http://example.org/hostile#E1420> a owl:NamedIndividual .
+<http://example.org/hostile#E1420> a owl:Thing .
+
+<http://example.org/hostile#E1421> a owl:NamedIndividual .
+<http://example.org/hostile#E1421> a owl:Thing .
+
+<http://example.org/hostile#E1422> a owl:NamedIndividual .
+<http://example.org/hostile#E1422> a owl:Thing .
+
+<http://example.org/hostile#E1423> a owl:NamedIndividual .
+<http://example.org/hostile#E1423> a owl:Thing .
+
+<http://example.org/hostile#E1424> a owl:NamedIndividual .
+<http://example.org/hostile#E1424> a owl:Thing .
+
+<http://example.org/hostile#E1425> a owl:NamedIndividual .
+<http://example.org/hostile#E1425> a owl:Thing .
+
+<http://example.org/hostile#E1426> a owl:NamedIndividual .
+<http://example.org/hostile#E1426> a owl:Thing .
+
+<http://example.org/hostile#E1427> a owl:NamedIndividual .
+<http://example.org/hostile#E1427> a owl:Thing .
+
+<http://example.org/hostile#E1428> a owl:NamedIndividual .
+<http://example.org/hostile#E1428> a owl:Thing .
+
+<http://example.org/hostile#E1429> a owl:NamedIndividual .
+<http://example.org/hostile#E1429> a owl:Thing .
+
+<http://example.org/hostile#E142> a owl:NamedIndividual .
+<http://example.org/hostile#E142> a owl:Thing .
+
+<http://example.org/hostile#E1430> a owl:NamedIndividual .
+<http://example.org/hostile#E1430> a owl:Thing .
+
+<http://example.org/hostile#E1431> a owl:NamedIndividual .
+<http://example.org/hostile#E1431> a owl:Thing .
+
+<http://example.org/hostile#E1432> a owl:NamedIndividual .
+<http://example.org/hostile#E1432> a owl:Thing .
+
+<http://example.org/hostile#E1433> a owl:NamedIndividual .
+<http://example.org/hostile#E1433> a owl:Thing .
+
+<http://example.org/hostile#E1434> a owl:NamedIndividual .
+<http://example.org/hostile#E1434> a owl:Thing .
+
+<http://example.org/hostile#E1435> a owl:NamedIndividual .
+<http://example.org/hostile#E1435> a owl:Thing .
+
+<http://example.org/hostile#E1436> a owl:NamedIndividual .
+<http://example.org/hostile#E1436> a owl:Thing .
+
+<http://example.org/hostile#E1437> a owl:NamedIndividual .
+<http://example.org/hostile#E1437> a owl:Thing .
+
+<http://example.org/hostile#E1438> a owl:NamedIndividual .
+<http://example.org/hostile#E1438> a owl:Thing .
+
+<http://example.org/hostile#E1439> a owl:NamedIndividual .
+<http://example.org/hostile#E1439> a owl:Thing .
+
+<http://example.org/hostile#E143> a owl:NamedIndividual .
+<http://example.org/hostile#E143> a owl:Thing .
+
+<http://example.org/hostile#E1440> a owl:NamedIndividual .
+<http://example.org/hostile#E1440> a owl:Thing .
+
+<http://example.org/hostile#E1441> a owl:NamedIndividual .
+<http://example.org/hostile#E1441> a owl:Thing .
+
+<http://example.org/hostile#E1442> a owl:NamedIndividual .
+<http://example.org/hostile#E1442> a owl:Thing .
+
+<http://example.org/hostile#E1443> a owl:NamedIndividual .
+<http://example.org/hostile#E1443> a owl:Thing .
+
+<http://example.org/hostile#E1444> a owl:NamedIndividual .
+<http://example.org/hostile#E1444> a owl:Thing .
+
+<http://example.org/hostile#E1445> a owl:NamedIndividual .
+<http://example.org/hostile#E1445> a owl:Thing .
+
+<http://example.org/hostile#E1446> a owl:NamedIndividual .
+<http://example.org/hostile#E1446> a owl:Thing .
+
+<http://example.org/hostile#E1447> a owl:NamedIndividual .
+<http://example.org/hostile#E1447> a owl:Thing .
+
+<http://example.org/hostile#E1448> a owl:NamedIndividual .
+<http://example.org/hostile#E1448> a owl:Thing .
+
+<http://example.org/hostile#E1449> a owl:NamedIndividual .
+<http://example.org/hostile#E1449> a owl:Thing .
+
+<http://example.org/hostile#E144> a owl:NamedIndividual .
+<http://example.org/hostile#E144> a owl:Thing .
+
+<http://example.org/hostile#E1450> a owl:NamedIndividual .
+<http://example.org/hostile#E1450> a owl:Thing .
+
+<http://example.org/hostile#E1451> a owl:NamedIndividual .
+<http://example.org/hostile#E1451> a owl:Thing .
+
+<http://example.org/hostile#E1452> a owl:NamedIndividual .
+<http://example.org/hostile#E1452> a owl:Thing .
+
+<http://example.org/hostile#E1453> a owl:NamedIndividual .
+<http://example.org/hostile#E1453> a owl:Thing .
+
+<http://example.org/hostile#E1454> a owl:NamedIndividual .
+<http://example.org/hostile#E1454> a owl:Thing .
+
+<http://example.org/hostile#E1455> a owl:NamedIndividual .
+<http://example.org/hostile#E1455> a owl:Thing .
+
+<http://example.org/hostile#E1456> a owl:NamedIndividual .
+<http://example.org/hostile#E1456> a owl:Thing .
+
+<http://example.org/hostile#E1457> a owl:NamedIndividual .
+<http://example.org/hostile#E1457> a owl:Thing .
+
+<http://example.org/hostile#E1458> a owl:NamedIndividual .
+<http://example.org/hostile#E1458> a owl:Thing .
+
+<http://example.org/hostile#E1459> a owl:NamedIndividual .
+<http://example.org/hostile#E1459> a owl:Thing .
+
+<http://example.org/hostile#E145> a owl:NamedIndividual .
+<http://example.org/hostile#E145> a owl:Thing .
+
+<http://example.org/hostile#E1460> a owl:NamedIndividual .
+<http://example.org/hostile#E1460> a owl:Thing .
+
+<http://example.org/hostile#E1461> a owl:NamedIndividual .
+<http://example.org/hostile#E1461> a owl:Thing .
+
+<http://example.org/hostile#E1462> a owl:NamedIndividual .
+<http://example.org/hostile#E1462> a owl:Thing .
+
+<http://example.org/hostile#E1463> a owl:NamedIndividual .
+<http://example.org/hostile#E1463> a owl:Thing .
+
+<http://example.org/hostile#E1464> a owl:NamedIndividual .
+<http://example.org/hostile#E1464> a owl:Thing .
+
+<http://example.org/hostile#E1465> a owl:NamedIndividual .
+<http://example.org/hostile#E1465> a owl:Thing .
+
+<http://example.org/hostile#E1466> a owl:NamedIndividual .
+<http://example.org/hostile#E1466> a owl:Thing .
+
+<http://example.org/hostile#E1467> a owl:NamedIndividual .
+<http://example.org/hostile#E1467> a owl:Thing .
+
+<http://example.org/hostile#E1468> a owl:NamedIndividual .
+<http://example.org/hostile#E1468> a owl:Thing .
+
+<http://example.org/hostile#E1469> a owl:NamedIndividual .
+<http://example.org/hostile#E1469> a owl:Thing .
+
+<http://example.org/hostile#E146> a owl:NamedIndividual .
+<http://example.org/hostile#E146> a owl:Thing .
+
+<http://example.org/hostile#E1470> a owl:NamedIndividual .
+<http://example.org/hostile#E1470> a owl:Thing .
+
+<http://example.org/hostile#E1471> a owl:NamedIndividual .
+<http://example.org/hostile#E1471> a owl:Thing .
+
+<http://example.org/hostile#E1472> a owl:NamedIndividual .
+<http://example.org/hostile#E1472> a owl:Thing .
+
+<http://example.org/hostile#E1473> a owl:NamedIndividual .
+<http://example.org/hostile#E1473> a owl:Thing .
+
+<http://example.org/hostile#E1474> a owl:NamedIndividual .
+<http://example.org/hostile#E1474> a owl:Thing .
+
+<http://example.org/hostile#E1475> a owl:NamedIndividual .
+<http://example.org/hostile#E1475> a owl:Thing .
+
+<http://example.org/hostile#E1476> a owl:NamedIndividual .
+<http://example.org/hostile#E1476> a owl:Thing .
+
+<http://example.org/hostile#E1477> a owl:NamedIndividual .
+<http://example.org/hostile#E1477> a owl:Thing .
+
+<http://example.org/hostile#E1478> a owl:NamedIndividual .
+<http://example.org/hostile#E1478> a owl:Thing .
+
+<http://example.org/hostile#E1479> a owl:NamedIndividual .
+<http://example.org/hostile#E1479> a owl:Thing .
+
+<http://example.org/hostile#E147> a owl:NamedIndividual .
+<http://example.org/hostile#E147> a owl:Thing .
+
+<http://example.org/hostile#E1480> a owl:NamedIndividual .
+<http://example.org/hostile#E1480> a owl:Thing .
+
+<http://example.org/hostile#E1481> a owl:NamedIndividual .
+<http://example.org/hostile#E1481> a owl:Thing .
+
+<http://example.org/hostile#E1482> a owl:NamedIndividual .
+<http://example.org/hostile#E1482> a owl:Thing .
+
+<http://example.org/hostile#E1483> a owl:NamedIndividual .
+<http://example.org/hostile#E1483> a owl:Thing .
+
+<http://example.org/hostile#E1484> a owl:NamedIndividual .
+<http://example.org/hostile#E1484> a owl:Thing .
+
+<http://example.org/hostile#E1485> a owl:NamedIndividual .
+<http://example.org/hostile#E1485> a owl:Thing .
+
+<http://example.org/hostile#E1486> a owl:NamedIndividual .
+<http://example.org/hostile#E1486> a owl:Thing .
+
+<http://example.org/hostile#E1487> a owl:NamedIndividual .
+<http://example.org/hostile#E1487> a owl:Thing .
+
+<http://example.org/hostile#E1488> a owl:NamedIndividual .
+<http://example.org/hostile#E1488> a owl:Thing .
+
+<http://example.org/hostile#E1489> a owl:NamedIndividual .
+<http://example.org/hostile#E1489> a owl:Thing .
+
+<http://example.org/hostile#E148> a owl:NamedIndividual .
+<http://example.org/hostile#E148> a owl:Thing .
+
+<http://example.org/hostile#E1490> a owl:NamedIndividual .
+<http://example.org/hostile#E1490> a owl:Thing .
+
+<http://example.org/hostile#E1491> a owl:NamedIndividual .
+<http://example.org/hostile#E1491> a owl:Thing .
+
+<http://example.org/hostile#E1492> a owl:NamedIndividual .
+<http://example.org/hostile#E1492> a owl:Thing .
+
+<http://example.org/hostile#E1493> a owl:NamedIndividual .
+<http://example.org/hostile#E1493> a owl:Thing .
+
+<http://example.org/hostile#E1494> a owl:NamedIndividual .
+<http://example.org/hostile#E1494> a owl:Thing .
+
+<http://example.org/hostile#E1495> a owl:NamedIndividual .
+<http://example.org/hostile#E1495> a owl:Thing .
+
+<http://example.org/hostile#E1496> a owl:NamedIndividual .
+<http://example.org/hostile#E1496> a owl:Thing .
+
+<http://example.org/hostile#E1497> a owl:NamedIndividual .
+<http://example.org/hostile#E1497> a owl:Thing .
+
+<http://example.org/hostile#E1498> a owl:NamedIndividual .
+<http://example.org/hostile#E1498> a owl:Thing .
+
+<http://example.org/hostile#E1499> a owl:NamedIndividual .
+<http://example.org/hostile#E1499> a owl:Thing .
+
+<http://example.org/hostile#E149> a owl:NamedIndividual .
+<http://example.org/hostile#E149> a owl:Thing .
+
+<http://example.org/hostile#E14> a owl:NamedIndividual .
+<http://example.org/hostile#E14> a owl:Thing .
+
+<http://example.org/hostile#E150> a owl:NamedIndividual .
+<http://example.org/hostile#E150> a owl:Thing .
+
+<http://example.org/hostile#E151> a owl:NamedIndividual .
+<http://example.org/hostile#E151> a owl:Thing .
+
+<http://example.org/hostile#E152> a owl:NamedIndividual .
+<http://example.org/hostile#E152> a owl:Thing .
+
+<http://example.org/hostile#E153> a owl:NamedIndividual .
+<http://example.org/hostile#E153> a owl:Thing .
+
+<http://example.org/hostile#E154> a owl:NamedIndividual .
+<http://example.org/hostile#E154> a owl:Thing .
+
+<http://example.org/hostile#E155> a owl:NamedIndividual .
+<http://example.org/hostile#E155> a owl:Thing .
+
+<http://example.org/hostile#E156> a owl:NamedIndividual .
+<http://example.org/hostile#E156> a owl:Thing .
+
+<http://example.org/hostile#E157> a owl:NamedIndividual .
+<http://example.org/hostile#E157> a owl:Thing .
+
+<http://example.org/hostile#E158> a owl:NamedIndividual .
+<http://example.org/hostile#E158> a owl:Thing .
+
+<http://example.org/hostile#E159> a owl:NamedIndividual .
+<http://example.org/hostile#E159> a owl:Thing .
+
+<http://example.org/hostile#E15> a owl:NamedIndividual .
+<http://example.org/hostile#E15> a owl:Thing .
+
+<http://example.org/hostile#E160> a owl:NamedIndividual .
+<http://example.org/hostile#E160> a owl:Thing .
+
+<http://example.org/hostile#E161> a owl:NamedIndividual .
+<http://example.org/hostile#E161> a owl:Thing .
+
+<http://example.org/hostile#E162> a owl:NamedIndividual .
+<http://example.org/hostile#E162> a owl:Thing .
+
+<http://example.org/hostile#E163> a owl:NamedIndividual .
+<http://example.org/hostile#E163> a owl:Thing .
+
+<http://example.org/hostile#E164> a owl:NamedIndividual .
+<http://example.org/hostile#E164> a owl:Thing .
+
+<http://example.org/hostile#E165> a owl:NamedIndividual .
+<http://example.org/hostile#E165> a owl:Thing .
+
+<http://example.org/hostile#E166> a owl:NamedIndividual .
+<http://example.org/hostile#E166> a owl:Thing .
+
+<http://example.org/hostile#E167> a owl:NamedIndividual .
+<http://example.org/hostile#E167> a owl:Thing .
+
+<http://example.org/hostile#E168> a owl:NamedIndividual .
+<http://example.org/hostile#E168> a owl:Thing .
+
+<http://example.org/hostile#E169> a owl:NamedIndividual .
+<http://example.org/hostile#E169> a owl:Thing .
+
+<http://example.org/hostile#E16> a owl:NamedIndividual .
+<http://example.org/hostile#E16> a owl:Thing .
+
+<http://example.org/hostile#E170> a owl:NamedIndividual .
+<http://example.org/hostile#E170> a owl:Thing .
+
+<http://example.org/hostile#E171> a owl:NamedIndividual .
+<http://example.org/hostile#E171> a owl:Thing .
+
+<http://example.org/hostile#E172> a owl:NamedIndividual .
+<http://example.org/hostile#E172> a owl:Thing .
+
+<http://example.org/hostile#E173> a owl:NamedIndividual .
+<http://example.org/hostile#E173> a owl:Thing .
+
+<http://example.org/hostile#E174> a owl:NamedIndividual .
+<http://example.org/hostile#E174> a owl:Thing .
+
+<http://example.org/hostile#E175> a owl:NamedIndividual .
+<http://example.org/hostile#E175> a owl:Thing .
+
+<http://example.org/hostile#E176> a owl:NamedIndividual .
+<http://example.org/hostile#E176> a owl:Thing .
+
+<http://example.org/hostile#E177> a owl:NamedIndividual .
+<http://example.org/hostile#E177> a owl:Thing .
+
+<http://example.org/hostile#E178> a owl:NamedIndividual .
+<http://example.org/hostile#E178> a owl:Thing .
+
+<http://example.org/hostile#E179> a owl:NamedIndividual .
+<http://example.org/hostile#E179> a owl:Thing .
+
+<http://example.org/hostile#E17> a owl:NamedIndividual .
+<http://example.org/hostile#E17> a owl:Thing .
+
+<http://example.org/hostile#E180> a owl:NamedIndividual .
+<http://example.org/hostile#E180> a owl:Thing .
+
+<http://example.org/hostile#E181> a owl:NamedIndividual .
+<http://example.org/hostile#E181> a owl:Thing .
+
+<http://example.org/hostile#E182> a owl:NamedIndividual .
+<http://example.org/hostile#E182> a owl:Thing .
+
+<http://example.org/hostile#E183> a owl:NamedIndividual .
+<http://example.org/hostile#E183> a owl:Thing .
+
+<http://example.org/hostile#E184> a owl:NamedIndividual .
+<http://example.org/hostile#E184> a owl:Thing .
+
+<http://example.org/hostile#E185> a owl:NamedIndividual .
+<http://example.org/hostile#E185> a owl:Thing .
+
+<http://example.org/hostile#E186> a owl:NamedIndividual .
+<http://example.org/hostile#E186> a owl:Thing .
+
+<http://example.org/hostile#E187> a owl:NamedIndividual .
+<http://example.org/hostile#E187> a owl:Thing .
+
+<http://example.org/hostile#E188> a owl:NamedIndividual .
+<http://example.org/hostile#E188> a owl:Thing .
+
+<http://example.org/hostile#E189> a owl:NamedIndividual .
+<http://example.org/hostile#E189> a owl:Thing .
+
+<http://example.org/hostile#E18> a owl:NamedIndividual .
+<http://example.org/hostile#E18> a owl:Thing .
+
+<http://example.org/hostile#E190> a owl:NamedIndividual .
+<http://example.org/hostile#E190> a owl:Thing .
+
+<http://example.org/hostile#E191> a owl:NamedIndividual .
+<http://example.org/hostile#E191> a owl:Thing .
+
+<http://example.org/hostile#E192> a owl:NamedIndividual .
+<http://example.org/hostile#E192> a owl:Thing .
+
+<http://example.org/hostile#E193> a owl:NamedIndividual .
+<http://example.org/hostile#E193> a owl:Thing .
+
+<http://example.org/hostile#E194> a owl:NamedIndividual .
+<http://example.org/hostile#E194> a owl:Thing .
+
+<http://example.org/hostile#E195> a owl:NamedIndividual .
+<http://example.org/hostile#E195> a owl:Thing .
+
+<http://example.org/hostile#E196> a owl:NamedIndividual .
+<http://example.org/hostile#E196> a owl:Thing .
+
+<http://example.org/hostile#E197> a owl:NamedIndividual .
+<http://example.org/hostile#E197> a owl:Thing .
+
+<http://example.org/hostile#E198> a owl:NamedIndividual .
+<http://example.org/hostile#E198> a owl:Thing .
+
+<http://example.org/hostile#E199> a owl:NamedIndividual .
+<http://example.org/hostile#E199> a owl:Thing .
+
+<http://example.org/hostile#E19> a owl:NamedIndividual .
+<http://example.org/hostile#E19> a owl:Thing .
+
+<http://example.org/hostile#E1> a owl:NamedIndividual .
+<http://example.org/hostile#E1> a owl:Thing .
+
+<http://example.org/hostile#E200> a owl:NamedIndividual .
+<http://example.org/hostile#E200> a owl:Thing .
+
+<http://example.org/hostile#E201> a owl:NamedIndividual .
+<http://example.org/hostile#E201> a owl:Thing .
+
+<http://example.org/hostile#E202> a owl:NamedIndividual .
+<http://example.org/hostile#E202> a owl:Thing .
+
+<http://example.org/hostile#E203> a owl:NamedIndividual .
+<http://example.org/hostile#E203> a owl:Thing .
+
+<http://example.org/hostile#E204> a owl:NamedIndividual .
+<http://example.org/hostile#E204> a owl:Thing .
+
+<http://example.org/hostile#E205> a owl:NamedIndividual .
+<http://example.org/hostile#E205> a owl:Thing .
+
+<http://example.org/hostile#E206> a owl:NamedIndividual .
+<http://example.org/hostile#E206> a owl:Thing .
+
+<http://example.org/hostile#E207> a owl:NamedIndividual .
+<http://example.org/hostile#E207> a owl:Thing .
+
+<http://example.org/hostile#E208> a owl:NamedIndividual .
+<http://example.org/hostile#E208> a owl:Thing .
+
+<http://example.org/hostile#E209> a owl:NamedIndividual .
+<http://example.org/hostile#E209> a owl:Thing .
+
+<http://example.org/hostile#E20> a owl:NamedIndividual .
+<http://example.org/hostile#E20> a owl:Thing .
+
+<http://example.org/hostile#E210> a owl:NamedIndividual .
+<http://example.org/hostile#E210> a owl:Thing .
+
+<http://example.org/hostile#E211> a owl:NamedIndividual .
+<http://example.org/hostile#E211> a owl:Thing .
+
+<http://example.org/hostile#E212> a owl:NamedIndividual .
+<http://example.org/hostile#E212> a owl:Thing .
+
+<http://example.org/hostile#E213> a owl:NamedIndividual .
+<http://example.org/hostile#E213> a owl:Thing .
+
+<http://example.org/hostile#E214> a owl:NamedIndividual .
+<http://example.org/hostile#E214> a owl:Thing .
+
+<http://example.org/hostile#E215> a owl:NamedIndividual .
+<http://example.org/hostile#E215> a owl:Thing .
+
+<http://example.org/hostile#E216> a owl:NamedIndividual .
+<http://example.org/hostile#E216> a owl:Thing .
+
+<http://example.org/hostile#E217> a owl:NamedIndividual .
+<http://example.org/hostile#E217> a owl:Thing .
+
+<http://example.org/hostile#E218> a owl:NamedIndividual .
+<http://example.org/hostile#E218> a owl:Thing .
+
+<http://example.org/hostile#E219> a owl:NamedIndividual .
+<http://example.org/hostile#E219> a owl:Thing .
+
+<http://example.org/hostile#E21> a owl:NamedIndividual .
+<http://example.org/hostile#E21> a owl:Thing .
+
+<http://example.org/hostile#E220> a owl:NamedIndividual .
+<http://example.org/hostile#E220> a owl:Thing .
+
+<http://example.org/hostile#E221> a owl:NamedIndividual .
+<http://example.org/hostile#E221> a owl:Thing .
+
+<http://example.org/hostile#E222> a owl:NamedIndividual .
+<http://example.org/hostile#E222> a owl:Thing .
+
+<http://example.org/hostile#E223> a owl:NamedIndividual .
+<http://example.org/hostile#E223> a owl:Thing .
+
+<http://example.org/hostile#E224> a owl:NamedIndividual .
+<http://example.org/hostile#E224> a owl:Thing .
+
+<http://example.org/hostile#E225> a owl:NamedIndividual .
+<http://example.org/hostile#E225> a owl:Thing .
+
+<http://example.org/hostile#E226> a owl:NamedIndividual .
+<http://example.org/hostile#E226> a owl:Thing .
+
+<http://example.org/hostile#E227> a owl:NamedIndividual .
+<http://example.org/hostile#E227> a owl:Thing .
+
+<http://example.org/hostile#E228> a owl:NamedIndividual .
+<http://example.org/hostile#E228> a owl:Thing .
+
+<http://example.org/hostile#E229> a owl:NamedIndividual .
+<http://example.org/hostile#E229> a owl:Thing .
+
+<http://example.org/hostile#E22> a owl:NamedIndividual .
+<http://example.org/hostile#E22> a owl:Thing .
+
+<http://example.org/hostile#E230> a owl:NamedIndividual .
+<http://example.org/hostile#E230> a owl:Thing .
+
+<http://example.org/hostile#E231> a owl:NamedIndividual .
+<http://example.org/hostile#E231> a owl:Thing .
+
+<http://example.org/hostile#E232> a owl:NamedIndividual .
+<http://example.org/hostile#E232> a owl:Thing .
+
+<http://example.org/hostile#E233> a owl:NamedIndividual .
+<http://example.org/hostile#E233> a owl:Thing .
+
+<http://example.org/hostile#E234> a owl:NamedIndividual .
+<http://example.org/hostile#E234> a owl:Thing .
+
+<http://example.org/hostile#E235> a owl:NamedIndividual .
+<http://example.org/hostile#E235> a owl:Thing .
+
+<http://example.org/hostile#E236> a owl:NamedIndividual .
+<http://example.org/hostile#E236> a owl:Thing .
+
+<http://example.org/hostile#E237> a owl:NamedIndividual .
+<http://example.org/hostile#E237> a owl:Thing .
+
+<http://example.org/hostile#E238> a owl:NamedIndividual .
+<http://example.org/hostile#E238> a owl:Thing .
+
+<http://example.org/hostile#E239> a owl:NamedIndividual .
+<http://example.org/hostile#E239> a owl:Thing .
+
+<http://example.org/hostile#E23> a owl:NamedIndividual .
+<http://example.org/hostile#E23> a owl:Thing .
+
+<http://example.org/hostile#E240> a owl:NamedIndividual .
+<http://example.org/hostile#E240> a owl:Thing .
+
+<http://example.org/hostile#E241> a owl:NamedIndividual .
+<http://example.org/hostile#E241> a owl:Thing .
+
+<http://example.org/hostile#E242> a owl:NamedIndividual .
+<http://example.org/hostile#E242> a owl:Thing .
+
+<http://example.org/hostile#E243> a owl:NamedIndividual .
+<http://example.org/hostile#E243> a owl:Thing .
+
+<http://example.org/hostile#E244> a owl:NamedIndividual .
+<http://example.org/hostile#E244> a owl:Thing .
+
+<http://example.org/hostile#E245> a owl:NamedIndividual .
+<http://example.org/hostile#E245> a owl:Thing .
+
+<http://example.org/hostile#E246> a owl:NamedIndividual .
+<http://example.org/hostile#E246> a owl:Thing .
+
+<http://example.org/hostile#E247> a owl:NamedIndividual .
+<http://example.org/hostile#E247> a owl:Thing .
+
+<http://example.org/hostile#E248> a owl:NamedIndividual .
+<http://example.org/hostile#E248> a owl:Thing .
+
+<http://example.org/hostile#E249> a owl:NamedIndividual .
+<http://example.org/hostile#E249> a owl:Thing .
+
+<http://example.org/hostile#E24> a owl:NamedIndividual .
+<http://example.org/hostile#E24> a owl:Thing .
+
+<http://example.org/hostile#E250> a owl:NamedIndividual .
+<http://example.org/hostile#E250> a owl:Thing .
+
+<http://example.org/hostile#E251> a owl:NamedIndividual .
+<http://example.org/hostile#E251> a owl:Thing .
+
+<http://example.org/hostile#E252> a owl:NamedIndividual .
+<http://example.org/hostile#E252> a owl:Thing .
+
+<http://example.org/hostile#E253> a owl:NamedIndividual .
+<http://example.org/hostile#E253> a owl:Thing .
+
+<http://example.org/hostile#E254> a owl:NamedIndividual .
+<http://example.org/hostile#E254> a owl:Thing .
+
+<http://example.org/hostile#E255> a owl:NamedIndividual .
+<http://example.org/hostile#E255> a owl:Thing .
+
+<http://example.org/hostile#E256> a owl:NamedIndividual .
+<http://example.org/hostile#E256> a owl:Thing .
+
+<http://example.org/hostile#E257> a owl:NamedIndividual .
+<http://example.org/hostile#E257> a owl:Thing .
+
+<http://example.org/hostile#E258> a owl:NamedIndividual .
+<http://example.org/hostile#E258> a owl:Thing .
+
+<http://example.org/hostile#E259> a owl:NamedIndividual .
+<http://example.org/hostile#E259> a owl:Thing .
+
+<http://example.org/hostile#E25> a owl:NamedIndividual .
+<http://example.org/hostile#E25> a owl:Thing .
+
+<http://example.org/hostile#E260> a owl:NamedIndividual .
+<http://example.org/hostile#E260> a owl:Thing .
+
+<http://example.org/hostile#E261> a owl:NamedIndividual .
+<http://example.org/hostile#E261> a owl:Thing .
+
+<http://example.org/hostile#E262> a owl:NamedIndividual .
+<http://example.org/hostile#E262> a owl:Thing .
+
+<http://example.org/hostile#E263> a owl:NamedIndividual .
+<http://example.org/hostile#E263> a owl:Thing .
+
+<http://example.org/hostile#E264> a owl:NamedIndividual .
+<http://example.org/hostile#E264> a owl:Thing .
+
+<http://example.org/hostile#E265> a owl:NamedIndividual .
+<http://example.org/hostile#E265> a owl:Thing .
+
+<http://example.org/hostile#E266> a owl:NamedIndividual .
+<http://example.org/hostile#E266> a owl:Thing .
+
+<http://example.org/hostile#E267> a owl:NamedIndividual .
+<http://example.org/hostile#E267> a owl:Thing .
+
+<http://example.org/hostile#E268> a owl:NamedIndividual .
+<http://example.org/hostile#E268> a owl:Thing .
+
+<http://example.org/hostile#E269> a owl:NamedIndividual .
+<http://example.org/hostile#E269> a owl:Thing .
+
+<http://example.org/hostile#E26> a owl:NamedIndividual .
+<http://example.org/hostile#E26> a owl:Thing .
+
+<http://example.org/hostile#E270> a owl:NamedIndividual .
+<http://example.org/hostile#E270> a owl:Thing .
+
+<http://example.org/hostile#E271> a owl:NamedIndividual .
+<http://example.org/hostile#E271> a owl:Thing .
+
+<http://example.org/hostile#E272> a owl:NamedIndividual .
+<http://example.org/hostile#E272> a owl:Thing .
+
+<http://example.org/hostile#E273> a owl:NamedIndividual .
+<http://example.org/hostile#E273> a owl:Thing .
+
+<http://example.org/hostile#E274> a owl:NamedIndividual .
+<http://example.org/hostile#E274> a owl:Thing .
+
+<http://example.org/hostile#E275> a owl:NamedIndividual .
+<http://example.org/hostile#E275> a owl:Thing .
+
+<http://example.org/hostile#E276> a owl:NamedIndividual .
+<http://example.org/hostile#E276> a owl:Thing .
+
+<http://example.org/hostile#E277> a owl:NamedIndividual .
+<http://example.org/hostile#E277> a owl:Thing .
+
+<http://example.org/hostile#E278> a owl:NamedIndividual .
+<http://example.org/hostile#E278> a owl:Thing .
+
+<http://example.org/hostile#E279> a owl:NamedIndividual .
+<http://example.org/hostile#E279> a owl:Thing .
+
+<http://example.org/hostile#E27> a owl:NamedIndividual .
+<http://example.org/hostile#E27> a owl:Thing .
+
+<http://example.org/hostile#E280> a owl:NamedIndividual .
+<http://example.org/hostile#E280> a owl:Thing .
+
+<http://example.org/hostile#E281> a owl:NamedIndividual .
+<http://example.org/hostile#E281> a owl:Thing .
+
+<http://example.org/hostile#E282> a owl:NamedIndividual .
+<http://example.org/hostile#E282> a owl:Thing .
+
+<http://example.org/hostile#E283> a owl:NamedIndividual .
+<http://example.org/hostile#E283> a owl:Thing .
+
+<http://example.org/hostile#E284> a owl:NamedIndividual .
+<http://example.org/hostile#E284> a owl:Thing .
+
+<http://example.org/hostile#E285> a owl:NamedIndividual .
+<http://example.org/hostile#E285> a owl:Thing .
+
+<http://example.org/hostile#E286> a owl:NamedIndividual .
+<http://example.org/hostile#E286> a owl:Thing .
+
+<http://example.org/hostile#E287> a owl:NamedIndividual .
+<http://example.org/hostile#E287> a owl:Thing .
+
+<http://example.org/hostile#E288> a owl:NamedIndividual .
+<http://example.org/hostile#E288> a owl:Thing .
+
+<http://example.org/hostile#E289> a owl:NamedIndividual .
+<http://example.org/hostile#E289> a owl:Thing .
+
+<http://example.org/hostile#E28> a owl:NamedIndividual .
+<http://example.org/hostile#E28> a owl:Thing .
+
+<http://example.org/hostile#E290> a owl:NamedIndividual .
+<http://example.org/hostile#E290> a owl:Thing .
+
+<http://example.org/hostile#E291> a owl:NamedIndividual .
+<http://example.org/hostile#E291> a owl:Thing .
+
+<http://example.org/hostile#E292> a owl:NamedIndividual .
+<http://example.org/hostile#E292> a owl:Thing .
+
+<http://example.org/hostile#E293> a owl:NamedIndividual .
+<http://example.org/hostile#E293> a owl:Thing .
+
+<http://example.org/hostile#E294> a owl:NamedIndividual .
+<http://example.org/hostile#E294> a owl:Thing .
+
+<http://example.org/hostile#E295> a owl:NamedIndividual .
+<http://example.org/hostile#E295> a owl:Thing .
+
+<http://example.org/hostile#E296> a owl:NamedIndividual .
+<http://example.org/hostile#E296> a owl:Thing .
+
+<http://example.org/hostile#E297> a owl:NamedIndividual .
+<http://example.org/hostile#E297> a owl:Thing .
+
+<http://example.org/hostile#E298> a owl:NamedIndividual .
+<http://example.org/hostile#E298> a owl:Thing .
+
+<http://example.org/hostile#E299> a owl:NamedIndividual .
+<http://example.org/hostile#E299> a owl:Thing .
+
+<http://example.org/hostile#E29> a owl:NamedIndividual .
+<http://example.org/hostile#E29> a owl:Thing .
+
+<http://example.org/hostile#E2> a owl:NamedIndividual .
+<http://example.org/hostile#E2> a owl:Thing .
+
+<http://example.org/hostile#E300> a owl:NamedIndividual .
+<http://example.org/hostile#E300> a owl:Thing .
+
+<http://example.org/hostile#E301> a owl:NamedIndividual .
+<http://example.org/hostile#E301> a owl:Thing .
+
+<http://example.org/hostile#E302> a owl:NamedIndividual .
+<http://example.org/hostile#E302> a owl:Thing .
+
+<http://example.org/hostile#E303> a owl:NamedIndividual .
+<http://example.org/hostile#E303> a owl:Thing .
+
+<http://example.org/hostile#E304> a owl:NamedIndividual .
+<http://example.org/hostile#E304> a owl:Thing .
+
+<http://example.org/hostile#E305> a owl:NamedIndividual .
+<http://example.org/hostile#E305> a owl:Thing .
+
+<http://example.org/hostile#E306> a owl:NamedIndividual .
+<http://example.org/hostile#E306> a owl:Thing .
+
+<http://example.org/hostile#E307> a owl:NamedIndividual .
+<http://example.org/hostile#E307> a owl:Thing .
+
+<http://example.org/hostile#E308> a owl:NamedIndividual .
+<http://example.org/hostile#E308> a owl:Thing .
+
+<http://example.org/hostile#E309> a owl:NamedIndividual .
+<http://example.org/hostile#E309> a owl:Thing .
+
+<http://example.org/hostile#E30> a owl:NamedIndividual .
+<http://example.org/hostile#E30> a owl:Thing .
+
+<http://example.org/hostile#E310> a owl:NamedIndividual .
+<http://example.org/hostile#E310> a owl:Thing .
+
+<http://example.org/hostile#E311> a owl:NamedIndividual .
+<http://example.org/hostile#E311> a owl:Thing .
+
+<http://example.org/hostile#E312> a owl:NamedIndividual .
+<http://example.org/hostile#E312> a owl:Thing .
+
+<http://example.org/hostile#E313> a owl:NamedIndividual .
+<http://example.org/hostile#E313> a owl:Thing .
+
+<http://example.org/hostile#E314> a owl:NamedIndividual .
+<http://example.org/hostile#E314> a owl:Thing .
+
+<http://example.org/hostile#E315> a owl:NamedIndividual .
+<http://example.org/hostile#E315> a owl:Thing .
+
+<http://example.org/hostile#E316> a owl:NamedIndividual .
+<http://example.org/hostile#E316> a owl:Thing .
+
+<http://example.org/hostile#E317> a owl:NamedIndividual .
+<http://example.org/hostile#E317> a owl:Thing .
+
+<http://example.org/hostile#E318> a owl:NamedIndividual .
+<http://example.org/hostile#E318> a owl:Thing .
+
+<http://example.org/hostile#E319> a owl:NamedIndividual .
+<http://example.org/hostile#E319> a owl:Thing .
+
+<http://example.org/hostile#E31> a owl:NamedIndividual .
+<http://example.org/hostile#E31> a owl:Thing .
+
+<http://example.org/hostile#E320> a owl:NamedIndividual .
+<http://example.org/hostile#E320> a owl:Thing .
+
+<http://example.org/hostile#E321> a owl:NamedIndividual .
+<http://example.org/hostile#E321> a owl:Thing .
+
+<http://example.org/hostile#E322> a owl:NamedIndividual .
+<http://example.org/hostile#E322> a owl:Thing .
+
+<http://example.org/hostile#E323> a owl:NamedIndividual .
+<http://example.org/hostile#E323> a owl:Thing .
+
+<http://example.org/hostile#E324> a owl:NamedIndividual .
+<http://example.org/hostile#E324> a owl:Thing .
+
+<http://example.org/hostile#E325> a owl:NamedIndividual .
+<http://example.org/hostile#E325> a owl:Thing .
+
+<http://example.org/hostile#E326> a owl:NamedIndividual .
+<http://example.org/hostile#E326> a owl:Thing .
+
+<http://example.org/hostile#E327> a owl:NamedIndividual .
+<http://example.org/hostile#E327> a owl:Thing .
+
+<http://example.org/hostile#E328> a owl:NamedIndividual .
+<http://example.org/hostile#E328> a owl:Thing .
+
+<http://example.org/hostile#E329> a owl:NamedIndividual .
+<http://example.org/hostile#E329> a owl:Thing .
+
+<http://example.org/hostile#E32> a owl:NamedIndividual .
+<http://example.org/hostile#E32> a owl:Thing .
+
+<http://example.org/hostile#E330> a owl:NamedIndividual .
+<http://example.org/hostile#E330> a owl:Thing .
+
+<http://example.org/hostile#E331> a owl:NamedIndividual .
+<http://example.org/hostile#E331> a owl:Thing .
+
+<http://example.org/hostile#E332> a owl:NamedIndividual .
+<http://example.org/hostile#E332> a owl:Thing .
+
+<http://example.org/hostile#E333> a owl:NamedIndividual .
+<http://example.org/hostile#E333> a owl:Thing .
+
+<http://example.org/hostile#E334> a owl:NamedIndividual .
+<http://example.org/hostile#E334> a owl:Thing .
+
+<http://example.org/hostile#E335> a owl:NamedIndividual .
+<http://example.org/hostile#E335> a owl:Thing .
+
+<http://example.org/hostile#E336> a owl:NamedIndividual .
+<http://example.org/hostile#E336> a owl:Thing .
+
+<http://example.org/hostile#E337> a owl:NamedIndividual .
+<http://example.org/hostile#E337> a owl:Thing .
+
+<http://example.org/hostile#E338> a owl:NamedIndividual .
+<http://example.org/hostile#E338> a owl:Thing .
+
+<http://example.org/hostile#E339> a owl:NamedIndividual .
+<http://example.org/hostile#E339> a owl:Thing .
+
+<http://example.org/hostile#E33> a owl:NamedIndividual .
+<http://example.org/hostile#E33> a owl:Thing .
+
+<http://example.org/hostile#E340> a owl:NamedIndividual .
+<http://example.org/hostile#E340> a owl:Thing .
+
+<http://example.org/hostile#E341> a owl:NamedIndividual .
+<http://example.org/hostile#E341> a owl:Thing .
+
+<http://example.org/hostile#E342> a owl:NamedIndividual .
+<http://example.org/hostile#E342> a owl:Thing .
+
+<http://example.org/hostile#E343> a owl:NamedIndividual .
+<http://example.org/hostile#E343> a owl:Thing .
+
+<http://example.org/hostile#E344> a owl:NamedIndividual .
+<http://example.org/hostile#E344> a owl:Thing .
+
+<http://example.org/hostile#E345> a owl:NamedIndividual .
+<http://example.org/hostile#E345> a owl:Thing .
+
+<http://example.org/hostile#E346> a owl:NamedIndividual .
+<http://example.org/hostile#E346> a owl:Thing .
+
+<http://example.org/hostile#E347> a owl:NamedIndividual .
+<http://example.org/hostile#E347> a owl:Thing .
+
+<http://example.org/hostile#E348> a owl:NamedIndividual .
+<http://example.org/hostile#E348> a owl:Thing .
+
+<http://example.org/hostile#E349> a owl:NamedIndividual .
+<http://example.org/hostile#E349> a owl:Thing .
+
+<http://example.org/hostile#E34> a owl:NamedIndividual .
+<http://example.org/hostile#E34> a owl:Thing .
+
+<http://example.org/hostile#E350> a owl:NamedIndividual .
+<http://example.org/hostile#E350> a owl:Thing .
+
+<http://example.org/hostile#E351> a owl:NamedIndividual .
+<http://example.org/hostile#E351> a owl:Thing .
+
+<http://example.org/hostile#E352> a owl:NamedIndividual .
+<http://example.org/hostile#E352> a owl:Thing .
+
+<http://example.org/hostile#E353> a owl:NamedIndividual .
+<http://example.org/hostile#E353> a owl:Thing .
+
+<http://example.org/hostile#E354> a owl:NamedIndividual .
+<http://example.org/hostile#E354> a owl:Thing .
+
+<http://example.org/hostile#E355> a owl:NamedIndividual .
+<http://example.org/hostile#E355> a owl:Thing .
+
+<http://example.org/hostile#E356> a owl:NamedIndividual .
+<http://example.org/hostile#E356> a owl:Thing .
+
+<http://example.org/hostile#E357> a owl:NamedIndividual .
+<http://example.org/hostile#E357> a owl:Thing .
+
+<http://example.org/hostile#E358> a owl:NamedIndividual .
+<http://example.org/hostile#E358> a owl:Thing .
+
+<http://example.org/hostile#E359> a owl:NamedIndividual .
+<http://example.org/hostile#E359> a owl:Thing .
+
+<http://example.org/hostile#E35> a owl:NamedIndividual .
+<http://example.org/hostile#E35> a owl:Thing .
+
+<http://example.org/hostile#E360> a owl:NamedIndividual .
+<http://example.org/hostile#E360> a owl:Thing .
+
+<http://example.org/hostile#E361> a owl:NamedIndividual .
+<http://example.org/hostile#E361> a owl:Thing .
+
+<http://example.org/hostile#E362> a owl:NamedIndividual .
+<http://example.org/hostile#E362> a owl:Thing .
+
+<http://example.org/hostile#E363> a owl:NamedIndividual .
+<http://example.org/hostile#E363> a owl:Thing .
+
+<http://example.org/hostile#E364> a owl:NamedIndividual .
+<http://example.org/hostile#E364> a owl:Thing .
+
+<http://example.org/hostile#E365> a owl:NamedIndividual .
+<http://example.org/hostile#E365> a owl:Thing .
+
+<http://example.org/hostile#E366> a owl:NamedIndividual .
+<http://example.org/hostile#E366> a owl:Thing .
+
+<http://example.org/hostile#E367> a owl:NamedIndividual .
+<http://example.org/hostile#E367> a owl:Thing .
+
+<http://example.org/hostile#E368> a owl:NamedIndividual .
+<http://example.org/hostile#E368> a owl:Thing .
+
+<http://example.org/hostile#E369> a owl:NamedIndividual .
+<http://example.org/hostile#E369> a owl:Thing .
+
+<http://example.org/hostile#E36> a owl:NamedIndividual .
+<http://example.org/hostile#E36> a owl:Thing .
+
+<http://example.org/hostile#E370> a owl:NamedIndividual .
+<http://example.org/hostile#E370> a owl:Thing .
+
+<http://example.org/hostile#E371> a owl:NamedIndividual .
+<http://example.org/hostile#E371> a owl:Thing .
+
+<http://example.org/hostile#E372> a owl:NamedIndividual .
+<http://example.org/hostile#E372> a owl:Thing .
+
+<http://example.org/hostile#E373> a owl:NamedIndividual .
+<http://example.org/hostile#E373> a owl:Thing .
+
+<http://example.org/hostile#E374> a owl:NamedIndividual .
+<http://example.org/hostile#E374> a owl:Thing .
+
+<http://example.org/hostile#E375> a owl:NamedIndividual .
+<http://example.org/hostile#E375> a owl:Thing .
+
+<http://example.org/hostile#E376> a owl:NamedIndividual .
+<http://example.org/hostile#E376> a owl:Thing .
+
+<http://example.org/hostile#E377> a owl:NamedIndividual .
+<http://example.org/hostile#E377> a owl:Thing .
+
+<http://example.org/hostile#E378> a owl:NamedIndividual .
+<http://example.org/hostile#E378> a owl:Thing .
+
+<http://example.org/hostile#E379> a owl:NamedIndividual .
+<http://example.org/hostile#E379> a owl:Thing .
+
+<http://example.org/hostile#E37> a owl:NamedIndividual .
+<http://example.org/hostile#E37> a owl:Thing .
+
+<http://example.org/hostile#E380> a owl:NamedIndividual .
+<http://example.org/hostile#E380> a owl:Thing .
+
+<http://example.org/hostile#E381> a owl:NamedIndividual .
+<http://example.org/hostile#E381> a owl:Thing .
+
+<http://example.org/hostile#E382> a owl:NamedIndividual .
+<http://example.org/hostile#E382> a owl:Thing .
+
+<http://example.org/hostile#E383> a owl:NamedIndividual .
+<http://example.org/hostile#E383> a owl:Thing .
+
+<http://example.org/hostile#E384> a owl:NamedIndividual .
+<http://example.org/hostile#E384> a owl:Thing .
+
+<http://example.org/hostile#E385> a owl:NamedIndividual .
+<http://example.org/hostile#E385> a owl:Thing .
+
+<http://example.org/hostile#E386> a owl:NamedIndividual .
+<http://example.org/hostile#E386> a owl:Thing .
+
+<http://example.org/hostile#E387> a owl:NamedIndividual .
+<http://example.org/hostile#E387> a owl:Thing .
+
+<http://example.org/hostile#E388> a owl:NamedIndividual .
+<http://example.org/hostile#E388> a owl:Thing .
+
+<http://example.org/hostile#E389> a owl:NamedIndividual .
+<http://example.org/hostile#E389> a owl:Thing .
+
+<http://example.org/hostile#E38> a owl:NamedIndividual .
+<http://example.org/hostile#E38> a owl:Thing .
+
+<http://example.org/hostile#E390> a owl:NamedIndividual .
+<http://example.org/hostile#E390> a owl:Thing .
+
+<http://example.org/hostile#E391> a owl:NamedIndividual .
+<http://example.org/hostile#E391> a owl:Thing .
+
+<http://example.org/hostile#E392> a owl:NamedIndividual .
+<http://example.org/hostile#E392> a owl:Thing .
+
+<http://example.org/hostile#E393> a owl:NamedIndividual .
+<http://example.org/hostile#E393> a owl:Thing .
+
+<http://example.org/hostile#E394> a owl:NamedIndividual .
+<http://example.org/hostile#E394> a owl:Thing .
+
+<http://example.org/hostile#E395> a owl:NamedIndividual .
+<http://example.org/hostile#E395> a owl:Thing .
+
+<http://example.org/hostile#E396> a owl:NamedIndividual .
+<http://example.org/hostile#E396> a owl:Thing .
+
+<http://example.org/hostile#E397> a owl:NamedIndividual .
+<http://example.org/hostile#E397> a owl:Thing .
+
+<http://example.org/hostile#E398> a owl:NamedIndividual .
+<http://example.org/hostile#E398> a owl:Thing .
+
+<http://example.org/hostile#E399> a owl:NamedIndividual .
+<http://example.org/hostile#E399> a owl:Thing .
+
+<http://example.org/hostile#E39> a owl:NamedIndividual .
+<http://example.org/hostile#E39> a owl:Thing .
+
+<http://example.org/hostile#E3> a owl:NamedIndividual .
+<http://example.org/hostile#E3> a owl:Thing .
+
+<http://example.org/hostile#E400> a owl:NamedIndividual .
+<http://example.org/hostile#E400> a owl:Thing .
+
+<http://example.org/hostile#E401> a owl:NamedIndividual .
+<http://example.org/hostile#E401> a owl:Thing .
+
+<http://example.org/hostile#E402> a owl:NamedIndividual .
+<http://example.org/hostile#E402> a owl:Thing .
+
+<http://example.org/hostile#E403> a owl:NamedIndividual .
+<http://example.org/hostile#E403> a owl:Thing .
+
+<http://example.org/hostile#E404> a owl:NamedIndividual .
+<http://example.org/hostile#E404> a owl:Thing .
+
+<http://example.org/hostile#E405> a owl:NamedIndividual .
+<http://example.org/hostile#E405> a owl:Thing .
+
+<http://example.org/hostile#E406> a owl:NamedIndividual .
+<http://example.org/hostile#E406> a owl:Thing .
+
+<http://example.org/hostile#E407> a owl:NamedIndividual .
+<http://example.org/hostile#E407> a owl:Thing .
+
+<http://example.org/hostile#E408> a owl:NamedIndividual .
+<http://example.org/hostile#E408> a owl:Thing .
+
+<http://example.org/hostile#E409> a owl:NamedIndividual .
+<http://example.org/hostile#E409> a owl:Thing .
+
+<http://example.org/hostile#E40> a owl:NamedIndividual .
+<http://example.org/hostile#E40> a owl:Thing .
+
+<http://example.org/hostile#E410> a owl:NamedIndividual .
+<http://example.org/hostile#E410> a owl:Thing .
+
+<http://example.org/hostile#E411> a owl:NamedIndividual .
+<http://example.org/hostile#E411> a owl:Thing .
+
+<http://example.org/hostile#E412> a owl:NamedIndividual .
+<http://example.org/hostile#E412> a owl:Thing .
+
+<http://example.org/hostile#E413> a owl:NamedIndividual .
+<http://example.org/hostile#E413> a owl:Thing .
+
+<http://example.org/hostile#E414> a owl:NamedIndividual .
+<http://example.org/hostile#E414> a owl:Thing .
+
+<http://example.org/hostile#E415> a owl:NamedIndividual .
+<http://example.org/hostile#E415> a owl:Thing .
+
+<http://example.org/hostile#E416> a owl:NamedIndividual .
+<http://example.org/hostile#E416> a owl:Thing .
+
+<http://example.org/hostile#E417> a owl:NamedIndividual .
+<http://example.org/hostile#E417> a owl:Thing .
+
+<http://example.org/hostile#E418> a owl:NamedIndividual .
+<http://example.org/hostile#E418> a owl:Thing .
+
+<http://example.org/hostile#E419> a owl:NamedIndividual .
+<http://example.org/hostile#E419> a owl:Thing .
+
+<http://example.org/hostile#E41> a owl:NamedIndividual .
+<http://example.org/hostile#E41> a owl:Thing .
+
+<http://example.org/hostile#E420> a owl:NamedIndividual .
+<http://example.org/hostile#E420> a owl:Thing .
+
+<http://example.org/hostile#E421> a owl:NamedIndividual .
+<http://example.org/hostile#E421> a owl:Thing .
+
+<http://example.org/hostile#E422> a owl:NamedIndividual .
+<http://example.org/hostile#E422> a owl:Thing .
+
+<http://example.org/hostile#E423> a owl:NamedIndividual .
+<http://example.org/hostile#E423> a owl:Thing .
+
+<http://example.org/hostile#E424> a owl:NamedIndividual .
+<http://example.org/hostile#E424> a owl:Thing .
+
+<http://example.org/hostile#E425> a owl:NamedIndividual .
+<http://example.org/hostile#E425> a owl:Thing .
+
+<http://example.org/hostile#E426> a owl:NamedIndividual .
+<http://example.org/hostile#E426> a owl:Thing .
+
+<http://example.org/hostile#E427> a owl:NamedIndividual .
+<http://example.org/hostile#E427> a owl:Thing .
+
+<http://example.org/hostile#E428> a owl:NamedIndividual .
+<http://example.org/hostile#E428> a owl:Thing .
+
+<http://example.org/hostile#E429> a owl:NamedIndividual .
+<http://example.org/hostile#E429> a owl:Thing .
+
+<http://example.org/hostile#E42> a owl:NamedIndividual .
+<http://example.org/hostile#E42> a owl:Thing .
+
+<http://example.org/hostile#E430> a owl:NamedIndividual .
+<http://example.org/hostile#E430> a owl:Thing .
+
+<http://example.org/hostile#E431> a owl:NamedIndividual .
+<http://example.org/hostile#E431> a owl:Thing .
+
+<http://example.org/hostile#E432> a owl:NamedIndividual .
+<http://example.org/hostile#E432> a owl:Thing .
+
+<http://example.org/hostile#E433> a owl:NamedIndividual .
+<http://example.org/hostile#E433> a owl:Thing .
+
+<http://example.org/hostile#E434> a owl:NamedIndividual .
+<http://example.org/hostile#E434> a owl:Thing .
+
+<http://example.org/hostile#E435> a owl:NamedIndividual .
+<http://example.org/hostile#E435> a owl:Thing .
+
+<http://example.org/hostile#E436> a owl:NamedIndividual .
+<http://example.org/hostile#E436> a owl:Thing .
+
+<http://example.org/hostile#E437> a owl:NamedIndividual .
+<http://example.org/hostile#E437> a owl:Thing .
+
+<http://example.org/hostile#E438> a owl:NamedIndividual .
+<http://example.org/hostile#E438> a owl:Thing .
+
+<http://example.org/hostile#E439> a owl:NamedIndividual .
+<http://example.org/hostile#E439> a owl:Thing .
+
+<http://example.org/hostile#E43> a owl:NamedIndividual .
+<http://example.org/hostile#E43> a owl:Thing .
+
+<http://example.org/hostile#E440> a owl:NamedIndividual .
+<http://example.org/hostile#E440> a owl:Thing .
+
+<http://example.org/hostile#E441> a owl:NamedIndividual .
+<http://example.org/hostile#E441> a owl:Thing .
+
+<http://example.org/hostile#E442> a owl:NamedIndividual .
+<http://example.org/hostile#E442> a owl:Thing .
+
+<http://example.org/hostile#E443> a owl:NamedIndividual .
+<http://example.org/hostile#E443> a owl:Thing .
+
+<http://example.org/hostile#E444> a owl:NamedIndividual .
+<http://example.org/hostile#E444> a owl:Thing .
+
+<http://example.org/hostile#E445> a owl:NamedIndividual .
+<http://example.org/hostile#E445> a owl:Thing .
+
+<http://example.org/hostile#E446> a owl:NamedIndividual .
+<http://example.org/hostile#E446> a owl:Thing .
+
+<http://example.org/hostile#E447> a owl:NamedIndividual .
+<http://example.org/hostile#E447> a owl:Thing .
+
+<http://example.org/hostile#E448> a owl:NamedIndividual .
+<http://example.org/hostile#E448> a owl:Thing .
+
+<http://example.org/hostile#E449> a owl:NamedIndividual .
+<http://example.org/hostile#E449> a owl:Thing .
+
+<http://example.org/hostile#E44> a owl:NamedIndividual .
+<http://example.org/hostile#E44> a owl:Thing .
+
+<http://example.org/hostile#E450> a owl:NamedIndividual .
+<http://example.org/hostile#E450> a owl:Thing .
+
+<http://example.org/hostile#E451> a owl:NamedIndividual .
+<http://example.org/hostile#E451> a owl:Thing .
+
+<http://example.org/hostile#E452> a owl:NamedIndividual .
+<http://example.org/hostile#E452> a owl:Thing .
+
+<http://example.org/hostile#E453> a owl:NamedIndividual .
+<http://example.org/hostile#E453> a owl:Thing .
+
+<http://example.org/hostile#E454> a owl:NamedIndividual .
+<http://example.org/hostile#E454> a owl:Thing .
+
+<http://example.org/hostile#E455> a owl:NamedIndividual .
+<http://example.org/hostile#E455> a owl:Thing .
+
+<http://example.org/hostile#E456> a owl:NamedIndividual .
+<http://example.org/hostile#E456> a owl:Thing .
+
+<http://example.org/hostile#E457> a owl:NamedIndividual .
+<http://example.org/hostile#E457> a owl:Thing .
+
+<http://example.org/hostile#E458> a owl:NamedIndividual .
+<http://example.org/hostile#E458> a owl:Thing .
+
+<http://example.org/hostile#E459> a owl:NamedIndividual .
+<http://example.org/hostile#E459> a owl:Thing .
+
+<http://example.org/hostile#E45> a owl:NamedIndividual .
+<http://example.org/hostile#E45> a owl:Thing .
+
+<http://example.org/hostile#E460> a owl:NamedIndividual .
+<http://example.org/hostile#E460> a owl:Thing .
+
+<http://example.org/hostile#E461> a owl:NamedIndividual .
+<http://example.org/hostile#E461> a owl:Thing .
+
+<http://example.org/hostile#E462> a owl:NamedIndividual .
+<http://example.org/hostile#E462> a owl:Thing .
+
+<http://example.org/hostile#E463> a owl:NamedIndividual .
+<http://example.org/hostile#E463> a owl:Thing .
+
+<http://example.org/hostile#E464> a owl:NamedIndividual .
+<http://example.org/hostile#E464> a owl:Thing .
+
+<http://example.org/hostile#E465> a owl:NamedIndividual .
+<http://example.org/hostile#E465> a owl:Thing .
+
+<http://example.org/hostile#E466> a owl:NamedIndividual .
+<http://example.org/hostile#E466> a owl:Thing .
+
+<http://example.org/hostile#E467> a owl:NamedIndividual .
+<http://example.org/hostile#E467> a owl:Thing .
+
+<http://example.org/hostile#E468> a owl:NamedIndividual .
+<http://example.org/hostile#E468> a owl:Thing .
+
+<http://example.org/hostile#E469> a owl:NamedIndividual .
+<http://example.org/hostile#E469> a owl:Thing .
+
+<http://example.org/hostile#E46> a owl:NamedIndividual .
+<http://example.org/hostile#E46> a owl:Thing .
+
+<http://example.org/hostile#E470> a owl:NamedIndividual .
+<http://example.org/hostile#E470> a owl:Thing .
+
+<http://example.org/hostile#E471> a owl:NamedIndividual .
+<http://example.org/hostile#E471> a owl:Thing .
+
+<http://example.org/hostile#E472> a owl:NamedIndividual .
+<http://example.org/hostile#E472> a owl:Thing .
+
+<http://example.org/hostile#E473> a owl:NamedIndividual .
+<http://example.org/hostile#E473> a owl:Thing .
+
+<http://example.org/hostile#E474> a owl:NamedIndividual .
+<http://example.org/hostile#E474> a owl:Thing .
+
+<http://example.org/hostile#E475> a owl:NamedIndividual .
+<http://example.org/hostile#E475> a owl:Thing .
+
+<http://example.org/hostile#E476> a owl:NamedIndividual .
+<http://example.org/hostile#E476> a owl:Thing .
+
+<http://example.org/hostile#E477> a owl:NamedIndividual .
+<http://example.org/hostile#E477> a owl:Thing .
+
+<http://example.org/hostile#E478> a owl:NamedIndividual .
+<http://example.org/hostile#E478> a owl:Thing .
+
+<http://example.org/hostile#E479> a owl:NamedIndividual .
+<http://example.org/hostile#E479> a owl:Thing .
+
+<http://example.org/hostile#E47> a owl:NamedIndividual .
+<http://example.org/hostile#E47> a owl:Thing .
+
+<http://example.org/hostile#E480> a owl:NamedIndividual .
+<http://example.org/hostile#E480> a owl:Thing .
+
+<http://example.org/hostile#E481> a owl:NamedIndividual .
+<http://example.org/hostile#E481> a owl:Thing .
+
+<http://example.org/hostile#E482> a owl:NamedIndividual .
+<http://example.org/hostile#E482> a owl:Thing .
+
+<http://example.org/hostile#E483> a owl:NamedIndividual .
+<http://example.org/hostile#E483> a owl:Thing .
+
+<http://example.org/hostile#E484> a owl:NamedIndividual .
+<http://example.org/hostile#E484> a owl:Thing .
+
+<http://example.org/hostile#E485> a owl:NamedIndividual .
+<http://example.org/hostile#E485> a owl:Thing .
+
+<http://example.org/hostile#E486> a owl:NamedIndividual .
+<http://example.org/hostile#E486> a owl:Thing .
+
+<http://example.org/hostile#E487> a owl:NamedIndividual .
+<http://example.org/hostile#E487> a owl:Thing .
+
+<http://example.org/hostile#E488> a owl:NamedIndividual .
+<http://example.org/hostile#E488> a owl:Thing .
+
+<http://example.org/hostile#E489> a owl:NamedIndividual .
+<http://example.org/hostile#E489> a owl:Thing .
+
+<http://example.org/hostile#E48> a owl:NamedIndividual .
+<http://example.org/hostile#E48> a owl:Thing .
+
+<http://example.org/hostile#E490> a owl:NamedIndividual .
+<http://example.org/hostile#E490> a owl:Thing .
+
+<http://example.org/hostile#E491> a owl:NamedIndividual .
+<http://example.org/hostile#E491> a owl:Thing .
+
+<http://example.org/hostile#E492> a owl:NamedIndividual .
+<http://example.org/hostile#E492> a owl:Thing .
+
+<http://example.org/hostile#E493> a owl:NamedIndividual .
+<http://example.org/hostile#E493> a owl:Thing .
+
+<http://example.org/hostile#E494> a owl:NamedIndividual .
+<http://example.org/hostile#E494> a owl:Thing .
+
+<http://example.org/hostile#E495> a owl:NamedIndividual .
+<http://example.org/hostile#E495> a owl:Thing .
+
+<http://example.org/hostile#E496> a owl:NamedIndividual .
+<http://example.org/hostile#E496> a owl:Thing .
+
+<http://example.org/hostile#E497> a owl:NamedIndividual .
+<http://example.org/hostile#E497> a owl:Thing .
+
+<http://example.org/hostile#E498> a owl:NamedIndividual .
+<http://example.org/hostile#E498> a owl:Thing .
+
+<http://example.org/hostile#E499> a owl:NamedIndividual .
+<http://example.org/hostile#E499> a owl:Thing .
+
+<http://example.org/hostile#E49> a owl:NamedIndividual .
+<http://example.org/hostile#E49> a owl:Thing .
+
+<http://example.org/hostile#E4> a owl:NamedIndividual .
+<http://example.org/hostile#E4> a owl:Thing .
+
+<http://example.org/hostile#E500> a owl:NamedIndividual .
+<http://example.org/hostile#E500> a owl:Thing .
+
+<http://example.org/hostile#E501> a owl:NamedIndividual .
+<http://example.org/hostile#E501> a owl:Thing .
+
+<http://example.org/hostile#E502> a owl:NamedIndividual .
+<http://example.org/hostile#E502> a owl:Thing .
+
+<http://example.org/hostile#E503> a owl:NamedIndividual .
+<http://example.org/hostile#E503> a owl:Thing .
+
+<http://example.org/hostile#E504> a owl:NamedIndividual .
+<http://example.org/hostile#E504> a owl:Thing .
+
+<http://example.org/hostile#E505> a owl:NamedIndividual .
+<http://example.org/hostile#E505> a owl:Thing .
+
+<http://example.org/hostile#E506> a owl:NamedIndividual .
+<http://example.org/hostile#E506> a owl:Thing .
+
+<http://example.org/hostile#E507> a owl:NamedIndividual .
+<http://example.org/hostile#E507> a owl:Thing .
+
+<http://example.org/hostile#E508> a owl:NamedIndividual .
+<http://example.org/hostile#E508> a owl:Thing .
+
+<http://example.org/hostile#E509> a owl:NamedIndividual .
+<http://example.org/hostile#E509> a owl:Thing .
+
+<http://example.org/hostile#E50> a owl:NamedIndividual .
+<http://example.org/hostile#E50> a owl:Thing .
+
+<http://example.org/hostile#E510> a owl:NamedIndividual .
+<http://example.org/hostile#E510> a owl:Thing .
+
+<http://example.org/hostile#E511> a owl:NamedIndividual .
+<http://example.org/hostile#E511> a owl:Thing .
+
+<http://example.org/hostile#E512> a owl:NamedIndividual .
+<http://example.org/hostile#E512> a owl:Thing .
+
+<http://example.org/hostile#E513> a owl:NamedIndividual .
+<http://example.org/hostile#E513> a owl:Thing .
+
+<http://example.org/hostile#E514> a owl:NamedIndividual .
+<http://example.org/hostile#E514> a owl:Thing .
+
+<http://example.org/hostile#E515> a owl:NamedIndividual .
+<http://example.org/hostile#E515> a owl:Thing .
+
+<http://example.org/hostile#E516> a owl:NamedIndividual .
+<http://example.org/hostile#E516> a owl:Thing .
+
+<http://example.org/hostile#E517> a owl:NamedIndividual .
+<http://example.org/hostile#E517> a owl:Thing .
+
+<http://example.org/hostile#E518> a owl:NamedIndividual .
+<http://example.org/hostile#E518> a owl:Thing .
+
+<http://example.org/hostile#E519> a owl:NamedIndividual .
+<http://example.org/hostile#E519> a owl:Thing .
+
+<http://example.org/hostile#E51> a owl:NamedIndividual .
+<http://example.org/hostile#E51> a owl:Thing .
+
+<http://example.org/hostile#E520> a owl:NamedIndividual .
+<http://example.org/hostile#E520> a owl:Thing .
+
+<http://example.org/hostile#E521> a owl:NamedIndividual .
+<http://example.org/hostile#E521> a owl:Thing .
+
+<http://example.org/hostile#E522> a owl:NamedIndividual .
+<http://example.org/hostile#E522> a owl:Thing .
+
+<http://example.org/hostile#E523> a owl:NamedIndividual .
+<http://example.org/hostile#E523> a owl:Thing .
+
+<http://example.org/hostile#E524> a owl:NamedIndividual .
+<http://example.org/hostile#E524> a owl:Thing .
+
+<http://example.org/hostile#E525> a owl:NamedIndividual .
+<http://example.org/hostile#E525> a owl:Thing .
+
+<http://example.org/hostile#E526> a owl:NamedIndividual .
+<http://example.org/hostile#E526> a owl:Thing .
+
+<http://example.org/hostile#E527> a owl:NamedIndividual .
+<http://example.org/hostile#E527> a owl:Thing .
+
+<http://example.org/hostile#E528> a owl:NamedIndividual .
+<http://example.org/hostile#E528> a owl:Thing .
+
+<http://example.org/hostile#E529> a owl:NamedIndividual .
+<http://example.org/hostile#E529> a owl:Thing .
+
+<http://example.org/hostile#E52> a owl:NamedIndividual .
+<http://example.org/hostile#E52> a owl:Thing .
+
+<http://example.org/hostile#E530> a owl:NamedIndividual .
+<http://example.org/hostile#E530> a owl:Thing .
+
+<http://example.org/hostile#E531> a owl:NamedIndividual .
+<http://example.org/hostile#E531> a owl:Thing .
+
+<http://example.org/hostile#E532> a owl:NamedIndividual .
+<http://example.org/hostile#E532> a owl:Thing .
+
+<http://example.org/hostile#E533> a owl:NamedIndividual .
+<http://example.org/hostile#E533> a owl:Thing .
+
+<http://example.org/hostile#E534> a owl:NamedIndividual .
+<http://example.org/hostile#E534> a owl:Thing .
+
+<http://example.org/hostile#E535> a owl:NamedIndividual .
+<http://example.org/hostile#E535> a owl:Thing .
+
+<http://example.org/hostile#E536> a owl:NamedIndividual .
+<http://example.org/hostile#E536> a owl:Thing .
+
+<http://example.org/hostile#E537> a owl:NamedIndividual .
+<http://example.org/hostile#E537> a owl:Thing .
+
+<http://example.org/hostile#E538> a owl:NamedIndividual .
+<http://example.org/hostile#E538> a owl:Thing .
+
+<http://example.org/hostile#E539> a owl:NamedIndividual .
+<http://example.org/hostile#E539> a owl:Thing .
+
+<http://example.org/hostile#E53> a owl:NamedIndividual .
+<http://example.org/hostile#E53> a owl:Thing .
+
+<http://example.org/hostile#E540> a owl:NamedIndividual .
+<http://example.org/hostile#E540> a owl:Thing .
+
+<http://example.org/hostile#E541> a owl:NamedIndividual .
+<http://example.org/hostile#E541> a owl:Thing .
+
+<http://example.org/hostile#E542> a owl:NamedIndividual .
+<http://example.org/hostile#E542> a owl:Thing .
+
+<http://example.org/hostile#E543> a owl:NamedIndividual .
+<http://example.org/hostile#E543> a owl:Thing .
+
+<http://example.org/hostile#E544> a owl:NamedIndividual .
+<http://example.org/hostile#E544> a owl:Thing .
+
+<http://example.org/hostile#E545> a owl:NamedIndividual .
+<http://example.org/hostile#E545> a owl:Thing .
+
+<http://example.org/hostile#E546> a owl:NamedIndividual .
+<http://example.org/hostile#E546> a owl:Thing .
+
+<http://example.org/hostile#E547> a owl:NamedIndividual .
+<http://example.org/hostile#E547> a owl:Thing .
+
+<http://example.org/hostile#E548> a owl:NamedIndividual .
+<http://example.org/hostile#E548> a owl:Thing .
+
+<http://example.org/hostile#E549> a owl:NamedIndividual .
+<http://example.org/hostile#E549> a owl:Thing .
+
+<http://example.org/hostile#E54> a owl:NamedIndividual .
+<http://example.org/hostile#E54> a owl:Thing .
+
+<http://example.org/hostile#E550> a owl:NamedIndividual .
+<http://example.org/hostile#E550> a owl:Thing .
+
+<http://example.org/hostile#E551> a owl:NamedIndividual .
+<http://example.org/hostile#E551> a owl:Thing .
+
+<http://example.org/hostile#E552> a owl:NamedIndividual .
+<http://example.org/hostile#E552> a owl:Thing .
+
+<http://example.org/hostile#E553> a owl:NamedIndividual .
+<http://example.org/hostile#E553> a owl:Thing .
+
+<http://example.org/hostile#E554> a owl:NamedIndividual .
+<http://example.org/hostile#E554> a owl:Thing .
+
+<http://example.org/hostile#E555> a owl:NamedIndividual .
+<http://example.org/hostile#E555> a owl:Thing .
+
+<http://example.org/hostile#E556> a owl:NamedIndividual .
+<http://example.org/hostile#E556> a owl:Thing .
+
+<http://example.org/hostile#E557> a owl:NamedIndividual .
+<http://example.org/hostile#E557> a owl:Thing .
+
+<http://example.org/hostile#E558> a owl:NamedIndividual .
+<http://example.org/hostile#E558> a owl:Thing .
+
+<http://example.org/hostile#E559> a owl:NamedIndividual .
+<http://example.org/hostile#E559> a owl:Thing .
+
+<http://example.org/hostile#E55> a owl:NamedIndividual .
+<http://example.org/hostile#E55> a owl:Thing .
+
+<http://example.org/hostile#E560> a owl:NamedIndividual .
+<http://example.org/hostile#E560> a owl:Thing .
+
+<http://example.org/hostile#E561> a owl:NamedIndividual .
+<http://example.org/hostile#E561> a owl:Thing .
+
+<http://example.org/hostile#E562> a owl:NamedIndividual .
+<http://example.org/hostile#E562> a owl:Thing .
+
+<http://example.org/hostile#E563> a owl:NamedIndividual .
+<http://example.org/hostile#E563> a owl:Thing .
+
+<http://example.org/hostile#E564> a owl:NamedIndividual .
+<http://example.org/hostile#E564> a owl:Thing .
+
+<http://example.org/hostile#E565> a owl:NamedIndividual .
+<http://example.org/hostile#E565> a owl:Thing .
+
+<http://example.org/hostile#E566> a owl:NamedIndividual .
+<http://example.org/hostile#E566> a owl:Thing .
+
+<http://example.org/hostile#E567> a owl:NamedIndividual .
+<http://example.org/hostile#E567> a owl:Thing .
+
+<http://example.org/hostile#E568> a owl:NamedIndividual .
+<http://example.org/hostile#E568> a owl:Thing .
+
+<http://example.org/hostile#E569> a owl:NamedIndividual .
+<http://example.org/hostile#E569> a owl:Thing .
+
+<http://example.org/hostile#E56> a owl:NamedIndividual .
+<http://example.org/hostile#E56> a owl:Thing .
+
+<http://example.org/hostile#E570> a owl:NamedIndividual .
+<http://example.org/hostile#E570> a owl:Thing .
+
+<http://example.org/hostile#E571> a owl:NamedIndividual .
+<http://example.org/hostile#E571> a owl:Thing .
+
+<http://example.org/hostile#E572> a owl:NamedIndividual .
+<http://example.org/hostile#E572> a owl:Thing .
+
+<http://example.org/hostile#E573> a owl:NamedIndividual .
+<http://example.org/hostile#E573> a owl:Thing .
+
+<http://example.org/hostile#E574> a owl:NamedIndividual .
+<http://example.org/hostile#E574> a owl:Thing .
+
+<http://example.org/hostile#E575> a owl:NamedIndividual .
+<http://example.org/hostile#E575> a owl:Thing .
+
+<http://example.org/hostile#E576> a owl:NamedIndividual .
+<http://example.org/hostile#E576> a owl:Thing .
+
+<http://example.org/hostile#E577> a owl:NamedIndividual .
+<http://example.org/hostile#E577> a owl:Thing .
+
+<http://example.org/hostile#E578> a owl:NamedIndividual .
+<http://example.org/hostile#E578> a owl:Thing .
+
+<http://example.org/hostile#E579> a owl:NamedIndividual .
+<http://example.org/hostile#E579> a owl:Thing .
+
+<http://example.org/hostile#E57> a owl:NamedIndividual .
+<http://example.org/hostile#E57> a owl:Thing .
+
+<http://example.org/hostile#E580> a owl:NamedIndividual .
+<http://example.org/hostile#E580> a owl:Thing .
+
+<http://example.org/hostile#E581> a owl:NamedIndividual .
+<http://example.org/hostile#E581> a owl:Thing .
+
+<http://example.org/hostile#E582> a owl:NamedIndividual .
+<http://example.org/hostile#E582> a owl:Thing .
+
+<http://example.org/hostile#E583> a owl:NamedIndividual .
+<http://example.org/hostile#E583> a owl:Thing .
+
+<http://example.org/hostile#E584> a owl:NamedIndividual .
+<http://example.org/hostile#E584> a owl:Thing .
+
+<http://example.org/hostile#E585> a owl:NamedIndividual .
+<http://example.org/hostile#E585> a owl:Thing .
+
+<http://example.org/hostile#E586> a owl:NamedIndividual .
+<http://example.org/hostile#E586> a owl:Thing .
+
+<http://example.org/hostile#E587> a owl:NamedIndividual .
+<http://example.org/hostile#E587> a owl:Thing .
+
+<http://example.org/hostile#E588> a owl:NamedIndividual .
+<http://example.org/hostile#E588> a owl:Thing .
+
+<http://example.org/hostile#E589> a owl:NamedIndividual .
+<http://example.org/hostile#E589> a owl:Thing .
+
+<http://example.org/hostile#E58> a owl:NamedIndividual .
+<http://example.org/hostile#E58> a owl:Thing .
+
+<http://example.org/hostile#E590> a owl:NamedIndividual .
+<http://example.org/hostile#E590> a owl:Thing .
+
+<http://example.org/hostile#E591> a owl:NamedIndividual .
+<http://example.org/hostile#E591> a owl:Thing .
+
+<http://example.org/hostile#E592> a owl:NamedIndividual .
+<http://example.org/hostile#E592> a owl:Thing .
+
+<http://example.org/hostile#E593> a owl:NamedIndividual .
+<http://example.org/hostile#E593> a owl:Thing .
+
+<http://example.org/hostile#E594> a owl:NamedIndividual .
+<http://example.org/hostile#E594> a owl:Thing .
+
+<http://example.org/hostile#E595> a owl:NamedIndividual .
+<http://example.org/hostile#E595> a owl:Thing .
+
+<http://example.org/hostile#E596> a owl:NamedIndividual .
+<http://example.org/hostile#E596> a owl:Thing .
+
+<http://example.org/hostile#E597> a owl:NamedIndividual .
+<http://example.org/hostile#E597> a owl:Thing .
+
+<http://example.org/hostile#E598> a owl:NamedIndividual .
+<http://example.org/hostile#E598> a owl:Thing .
+
+<http://example.org/hostile#E599> a owl:NamedIndividual .
+<http://example.org/hostile#E599> a owl:Thing .
+
+<http://example.org/hostile#E59> a owl:NamedIndividual .
+<http://example.org/hostile#E59> a owl:Thing .
+
+<http://example.org/hostile#E5> a owl:NamedIndividual .
+<http://example.org/hostile#E5> a owl:Thing .
+
+<http://example.org/hostile#E600> a owl:NamedIndividual .
+<http://example.org/hostile#E600> a owl:Thing .
+
+<http://example.org/hostile#E601> a owl:NamedIndividual .
+<http://example.org/hostile#E601> a owl:Thing .
+
+<http://example.org/hostile#E602> a owl:NamedIndividual .
+<http://example.org/hostile#E602> a owl:Thing .
+
+<http://example.org/hostile#E603> a owl:NamedIndividual .
+<http://example.org/hostile#E603> a owl:Thing .
+
+<http://example.org/hostile#E604> a owl:NamedIndividual .
+<http://example.org/hostile#E604> a owl:Thing .
+
+<http://example.org/hostile#E605> a owl:NamedIndividual .
+<http://example.org/hostile#E605> a owl:Thing .
+
+<http://example.org/hostile#E606> a owl:NamedIndividual .
+<http://example.org/hostile#E606> a owl:Thing .
+
+<http://example.org/hostile#E607> a owl:NamedIndividual .
+<http://example.org/hostile#E607> a owl:Thing .
+
+<http://example.org/hostile#E608> a owl:NamedIndividual .
+<http://example.org/hostile#E608> a owl:Thing .
+
+<http://example.org/hostile#E609> a owl:NamedIndividual .
+<http://example.org/hostile#E609> a owl:Thing .
+
+<http://example.org/hostile#E60> a owl:NamedIndividual .
+<http://example.org/hostile#E60> a owl:Thing .
+
+<http://example.org/hostile#E610> a owl:NamedIndividual .
+<http://example.org/hostile#E610> a owl:Thing .
+
+<http://example.org/hostile#E611> a owl:NamedIndividual .
+<http://example.org/hostile#E611> a owl:Thing .
+
+<http://example.org/hostile#E612> a owl:NamedIndividual .
+<http://example.org/hostile#E612> a owl:Thing .
+
+<http://example.org/hostile#E613> a owl:NamedIndividual .
+<http://example.org/hostile#E613> a owl:Thing .
+
+<http://example.org/hostile#E614> a owl:NamedIndividual .
+<http://example.org/hostile#E614> a owl:Thing .
+
+<http://example.org/hostile#E615> a owl:NamedIndividual .
+<http://example.org/hostile#E615> a owl:Thing .
+
+<http://example.org/hostile#E616> a owl:NamedIndividual .
+<http://example.org/hostile#E616> a owl:Thing .
+
+<http://example.org/hostile#E617> a owl:NamedIndividual .
+<http://example.org/hostile#E617> a owl:Thing .
+
+<http://example.org/hostile#E618> a owl:NamedIndividual .
+<http://example.org/hostile#E618> a owl:Thing .
+
+<http://example.org/hostile#E619> a owl:NamedIndividual .
+<http://example.org/hostile#E619> a owl:Thing .
+
+<http://example.org/hostile#E61> a owl:NamedIndividual .
+<http://example.org/hostile#E61> a owl:Thing .
+
+<http://example.org/hostile#E620> a owl:NamedIndividual .
+<http://example.org/hostile#E620> a owl:Thing .
+
+<http://example.org/hostile#E621> a owl:NamedIndividual .
+<http://example.org/hostile#E621> a owl:Thing .
+
+<http://example.org/hostile#E622> a owl:NamedIndividual .
+<http://example.org/hostile#E622> a owl:Thing .
+
+<http://example.org/hostile#E623> a owl:NamedIndividual .
+<http://example.org/hostile#E623> a owl:Thing .
+
+<http://example.org/hostile#E624> a owl:NamedIndividual .
+<http://example.org/hostile#E624> a owl:Thing .
+
+<http://example.org/hostile#E625> a owl:NamedIndividual .
+<http://example.org/hostile#E625> a owl:Thing .
+
+<http://example.org/hostile#E626> a owl:NamedIndividual .
+<http://example.org/hostile#E626> a owl:Thing .
+
+<http://example.org/hostile#E627> a owl:NamedIndividual .
+<http://example.org/hostile#E627> a owl:Thing .
+
+<http://example.org/hostile#E628> a owl:NamedIndividual .
+<http://example.org/hostile#E628> a owl:Thing .
+
+<http://example.org/hostile#E629> a owl:NamedIndividual .
+<http://example.org/hostile#E629> a owl:Thing .
+
+<http://example.org/hostile#E62> a owl:NamedIndividual .
+<http://example.org/hostile#E62> a owl:Thing .
+
+<http://example.org/hostile#E630> a owl:NamedIndividual .
+<http://example.org/hostile#E630> a owl:Thing .
+
+<http://example.org/hostile#E631> a owl:NamedIndividual .
+<http://example.org/hostile#E631> a owl:Thing .
+
+<http://example.org/hostile#E632> a owl:NamedIndividual .
+<http://example.org/hostile#E632> a owl:Thing .
+
+<http://example.org/hostile#E633> a owl:NamedIndividual .
+<http://example.org/hostile#E633> a owl:Thing .
+
+<http://example.org/hostile#E634> a owl:NamedIndividual .
+<http://example.org/hostile#E634> a owl:Thing .
+
+<http://example.org/hostile#E635> a owl:NamedIndividual .
+<http://example.org/hostile#E635> a owl:Thing .
+
+<http://example.org/hostile#E636> a owl:NamedIndividual .
+<http://example.org/hostile#E636> a owl:Thing .
+
+<http://example.org/hostile#E637> a owl:NamedIndividual .
+<http://example.org/hostile#E637> a owl:Thing .
+
+<http://example.org/hostile#E638> a owl:NamedIndividual .
+<http://example.org/hostile#E638> a owl:Thing .
+
+<http://example.org/hostile#E639> a owl:NamedIndividual .
+<http://example.org/hostile#E639> a owl:Thing .
+
+<http://example.org/hostile#E63> a owl:NamedIndividual .
+<http://example.org/hostile#E63> a owl:Thing .
+
+<http://example.org/hostile#E640> a owl:NamedIndividual .
+<http://example.org/hostile#E640> a owl:Thing .
+
+<http://example.org/hostile#E641> a owl:NamedIndividual .
+<http://example.org/hostile#E641> a owl:Thing .
+
+<http://example.org/hostile#E642> a owl:NamedIndividual .
+<http://example.org/hostile#E642> a owl:Thing .
+
+<http://example.org/hostile#E643> a owl:NamedIndividual .
+<http://example.org/hostile#E643> a owl:Thing .
+
+<http://example.org/hostile#E644> a owl:NamedIndividual .
+<http://example.org/hostile#E644> a owl:Thing .
+
+<http://example.org/hostile#E645> a owl:NamedIndividual .
+<http://example.org/hostile#E645> a owl:Thing .
+
+<http://example.org/hostile#E646> a owl:NamedIndividual .
+<http://example.org/hostile#E646> a owl:Thing .
+
+<http://example.org/hostile#E647> a owl:NamedIndividual .
+<http://example.org/hostile#E647> a owl:Thing .
+
+<http://example.org/hostile#E648> a owl:NamedIndividual .
+<http://example.org/hostile#E648> a owl:Thing .
+
+<http://example.org/hostile#E649> a owl:NamedIndividual .
+<http://example.org/hostile#E649> a owl:Thing .
+
+<http://example.org/hostile#E64> a owl:NamedIndividual .
+<http://example.org/hostile#E64> a owl:Thing .
+
+<http://example.org/hostile#E650> a owl:NamedIndividual .
+<http://example.org/hostile#E650> a owl:Thing .
+
+<http://example.org/hostile#E651> a owl:NamedIndividual .
+<http://example.org/hostile#E651> a owl:Thing .
+
+<http://example.org/hostile#E652> a owl:NamedIndividual .
+<http://example.org/hostile#E652> a owl:Thing .
+
+<http://example.org/hostile#E653> a owl:NamedIndividual .
+<http://example.org/hostile#E653> a owl:Thing .
+
+<http://example.org/hostile#E654> a owl:NamedIndividual .
+<http://example.org/hostile#E654> a owl:Thing .
+
+<http://example.org/hostile#E655> a owl:NamedIndividual .
+<http://example.org/hostile#E655> a owl:Thing .
+
+<http://example.org/hostile#E656> a owl:NamedIndividual .
+<http://example.org/hostile#E656> a owl:Thing .
+
+<http://example.org/hostile#E657> a owl:NamedIndividual .
+<http://example.org/hostile#E657> a owl:Thing .
+
+<http://example.org/hostile#E658> a owl:NamedIndividual .
+<http://example.org/hostile#E658> a owl:Thing .
+
+<http://example.org/hostile#E659> a owl:NamedIndividual .
+<http://example.org/hostile#E659> a owl:Thing .
+
+<http://example.org/hostile#E65> a owl:NamedIndividual .
+<http://example.org/hostile#E65> a owl:Thing .
+
+<http://example.org/hostile#E660> a owl:NamedIndividual .
+<http://example.org/hostile#E660> a owl:Thing .
+
+<http://example.org/hostile#E661> a owl:NamedIndividual .
+<http://example.org/hostile#E661> a owl:Thing .
+
+<http://example.org/hostile#E662> a owl:NamedIndividual .
+<http://example.org/hostile#E662> a owl:Thing .
+
+<http://example.org/hostile#E663> a owl:NamedIndividual .
+<http://example.org/hostile#E663> a owl:Thing .
+
+<http://example.org/hostile#E664> a owl:NamedIndividual .
+<http://example.org/hostile#E664> a owl:Thing .
+
+<http://example.org/hostile#E665> a owl:NamedIndividual .
+<http://example.org/hostile#E665> a owl:Thing .
+
+<http://example.org/hostile#E666> a owl:NamedIndividual .
+<http://example.org/hostile#E666> a owl:Thing .
+
+<http://example.org/hostile#E667> a owl:NamedIndividual .
+<http://example.org/hostile#E667> a owl:Thing .
+
+<http://example.org/hostile#E668> a owl:NamedIndividual .
+<http://example.org/hostile#E668> a owl:Thing .
+
+<http://example.org/hostile#E669> a owl:NamedIndividual .
+<http://example.org/hostile#E669> a owl:Thing .
+
+<http://example.org/hostile#E66> a owl:NamedIndividual .
+<http://example.org/hostile#E66> a owl:Thing .
+
+<http://example.org/hostile#E670> a owl:NamedIndividual .
+<http://example.org/hostile#E670> a owl:Thing .
+
+<http://example.org/hostile#E671> a owl:NamedIndividual .
+<http://example.org/hostile#E671> a owl:Thing .
+
+<http://example.org/hostile#E672> a owl:NamedIndividual .
+<http://example.org/hostile#E672> a owl:Thing .
+
+<http://example.org/hostile#E673> a owl:NamedIndividual .
+<http://example.org/hostile#E673> a owl:Thing .
+
+<http://example.org/hostile#E674> a owl:NamedIndividual .
+<http://example.org/hostile#E674> a owl:Thing .
+
+<http://example.org/hostile#E675> a owl:NamedIndividual .
+<http://example.org/hostile#E675> a owl:Thing .
+
+<http://example.org/hostile#E676> a owl:NamedIndividual .
+<http://example.org/hostile#E676> a owl:Thing .
+
+<http://example.org/hostile#E677> a owl:NamedIndividual .
+<http://example.org/hostile#E677> a owl:Thing .
+
+<http://example.org/hostile#E678> a owl:NamedIndividual .
+<http://example.org/hostile#E678> a owl:Thing .
+
+<http://example.org/hostile#E679> a owl:NamedIndividual .
+<http://example.org/hostile#E679> a owl:Thing .
+
+<http://example.org/hostile#E67> a owl:NamedIndividual .
+<http://example.org/hostile#E67> a owl:Thing .
+
+<http://example.org/hostile#E680> a owl:NamedIndividual .
+<http://example.org/hostile#E680> a owl:Thing .
+
+<http://example.org/hostile#E681> a owl:NamedIndividual .
+<http://example.org/hostile#E681> a owl:Thing .
+
+<http://example.org/hostile#E682> a owl:NamedIndividual .
+<http://example.org/hostile#E682> a owl:Thing .
+
+<http://example.org/hostile#E683> a owl:NamedIndividual .
+<http://example.org/hostile#E683> a owl:Thing .
+
+<http://example.org/hostile#E684> a owl:NamedIndividual .
+<http://example.org/hostile#E684> a owl:Thing .
+
+<http://example.org/hostile#E685> a owl:NamedIndividual .
+<http://example.org/hostile#E685> a owl:Thing .
+
+<http://example.org/hostile#E686> a owl:NamedIndividual .
+<http://example.org/hostile#E686> a owl:Thing .
+
+<http://example.org/hostile#E687> a owl:NamedIndividual .
+<http://example.org/hostile#E687> a owl:Thing .
+
+<http://example.org/hostile#E688> a owl:NamedIndividual .
+<http://example.org/hostile#E688> a owl:Thing .
+
+<http://example.org/hostile#E689> a owl:NamedIndividual .
+<http://example.org/hostile#E689> a owl:Thing .
+
+<http://example.org/hostile#E68> a owl:NamedIndividual .
+<http://example.org/hostile#E68> a owl:Thing .
+
+<http://example.org/hostile#E690> a owl:NamedIndividual .
+<http://example.org/hostile#E690> a owl:Thing .
+
+<http://example.org/hostile#E691> a owl:NamedIndividual .
+<http://example.org/hostile#E691> a owl:Thing .
+
+<http://example.org/hostile#E692> a owl:NamedIndividual .
+<http://example.org/hostile#E692> a owl:Thing .
+
+<http://example.org/hostile#E693> a owl:NamedIndividual .
+<http://example.org/hostile#E693> a owl:Thing .
+
+<http://example.org/hostile#E694> a owl:NamedIndividual .
+<http://example.org/hostile#E694> a owl:Thing .
+
+<http://example.org/hostile#E695> a owl:NamedIndividual .
+<http://example.org/hostile#E695> a owl:Thing .
+
+<http://example.org/hostile#E696> a owl:NamedIndividual .
+<http://example.org/hostile#E696> a owl:Thing .
+
+<http://example.org/hostile#E697> a owl:NamedIndividual .
+<http://example.org/hostile#E697> a owl:Thing .
+
+<http://example.org/hostile#E698> a owl:NamedIndividual .
+<http://example.org/hostile#E698> a owl:Thing .
+
+<http://example.org/hostile#E699> a owl:NamedIndividual .
+<http://example.org/hostile#E699> a owl:Thing .
+
+<http://example.org/hostile#E69> a owl:NamedIndividual .
+<http://example.org/hostile#E69> a owl:Thing .
+
+<http://example.org/hostile#E6> a owl:NamedIndividual .
+<http://example.org/hostile#E6> a owl:Thing .
+
+<http://example.org/hostile#E700> a owl:NamedIndividual .
+<http://example.org/hostile#E700> a owl:Thing .
+
+<http://example.org/hostile#E701> a owl:NamedIndividual .
+<http://example.org/hostile#E701> a owl:Thing .
+
+<http://example.org/hostile#E702> a owl:NamedIndividual .
+<http://example.org/hostile#E702> a owl:Thing .
+
+<http://example.org/hostile#E703> a owl:NamedIndividual .
+<http://example.org/hostile#E703> a owl:Thing .
+
+<http://example.org/hostile#E704> a owl:NamedIndividual .
+<http://example.org/hostile#E704> a owl:Thing .
+
+<http://example.org/hostile#E705> a owl:NamedIndividual .
+<http://example.org/hostile#E705> a owl:Thing .
+
+<http://example.org/hostile#E706> a owl:NamedIndividual .
+<http://example.org/hostile#E706> a owl:Thing .
+
+<http://example.org/hostile#E707> a owl:NamedIndividual .
+<http://example.org/hostile#E707> a owl:Thing .
+
+<http://example.org/hostile#E708> a owl:NamedIndividual .
+<http://example.org/hostile#E708> a owl:Thing .
+
+<http://example.org/hostile#E709> a owl:NamedIndividual .
+<http://example.org/hostile#E709> a owl:Thing .
+
+<http://example.org/hostile#E70> a owl:NamedIndividual .
+<http://example.org/hostile#E70> a owl:Thing .
+
+<http://example.org/hostile#E710> a owl:NamedIndividual .
+<http://example.org/hostile#E710> a owl:Thing .
+
+<http://example.org/hostile#E711> a owl:NamedIndividual .
+<http://example.org/hostile#E711> a owl:Thing .
+
+<http://example.org/hostile#E712> a owl:NamedIndividual .
+<http://example.org/hostile#E712> a owl:Thing .
+
+<http://example.org/hostile#E713> a owl:NamedIndividual .
+<http://example.org/hostile#E713> a owl:Thing .
+
+<http://example.org/hostile#E714> a owl:NamedIndividual .
+<http://example.org/hostile#E714> a owl:Thing .
+
+<http://example.org/hostile#E715> a owl:NamedIndividual .
+<http://example.org/hostile#E715> a owl:Thing .
+
+<http://example.org/hostile#E716> a owl:NamedIndividual .
+<http://example.org/hostile#E716> a owl:Thing .
+
+<http://example.org/hostile#E717> a owl:NamedIndividual .
+<http://example.org/hostile#E717> a owl:Thing .
+
+<http://example.org/hostile#E718> a owl:NamedIndividual .
+<http://example.org/hostile#E718> a owl:Thing .
+
+<http://example.org/hostile#E719> a owl:NamedIndividual .
+<http://example.org/hostile#E719> a owl:Thing .
+
+<http://example.org/hostile#E71> a owl:NamedIndividual .
+<http://example.org/hostile#E71> a owl:Thing .
+
+<http://example.org/hostile#E720> a owl:NamedIndividual .
+<http://example.org/hostile#E720> a owl:Thing .
+
+<http://example.org/hostile#E721> a owl:NamedIndividual .
+<http://example.org/hostile#E721> a owl:Thing .
+
+<http://example.org/hostile#E722> a owl:NamedIndividual .
+<http://example.org/hostile#E722> a owl:Thing .
+
+<http://example.org/hostile#E723> a owl:NamedIndividual .
+<http://example.org/hostile#E723> a owl:Thing .
+
+<http://example.org/hostile#E724> a owl:NamedIndividual .
+<http://example.org/hostile#E724> a owl:Thing .
+
+<http://example.org/hostile#E725> a owl:NamedIndividual .
+<http://example.org/hostile#E725> a owl:Thing .
+
+<http://example.org/hostile#E726> a owl:NamedIndividual .
+<http://example.org/hostile#E726> a owl:Thing .
+
+<http://example.org/hostile#E727> a owl:NamedIndividual .
+<http://example.org/hostile#E727> a owl:Thing .
+
+<http://example.org/hostile#E728> a owl:NamedIndividual .
+<http://example.org/hostile#E728> a owl:Thing .
+
+<http://example.org/hostile#E729> a owl:NamedIndividual .
+<http://example.org/hostile#E729> a owl:Thing .
+
+<http://example.org/hostile#E72> a owl:NamedIndividual .
+<http://example.org/hostile#E72> a owl:Thing .
+
+<http://example.org/hostile#E730> a owl:NamedIndividual .
+<http://example.org/hostile#E730> a owl:Thing .
+
+<http://example.org/hostile#E731> a owl:NamedIndividual .
+<http://example.org/hostile#E731> a owl:Thing .
+
+<http://example.org/hostile#E732> a owl:NamedIndividual .
+<http://example.org/hostile#E732> a owl:Thing .
+
+<http://example.org/hostile#E733> a owl:NamedIndividual .
+<http://example.org/hostile#E733> a owl:Thing .
+
+<http://example.org/hostile#E734> a owl:NamedIndividual .
+<http://example.org/hostile#E734> a owl:Thing .
+
+<http://example.org/hostile#E735> a owl:NamedIndividual .
+<http://example.org/hostile#E735> a owl:Thing .
+
+<http://example.org/hostile#E736> a owl:NamedIndividual .
+<http://example.org/hostile#E736> a owl:Thing .
+
+<http://example.org/hostile#E737> a owl:NamedIndividual .
+<http://example.org/hostile#E737> a owl:Thing .
+
+<http://example.org/hostile#E738> a owl:NamedIndividual .
+<http://example.org/hostile#E738> a owl:Thing .
+
+<http://example.org/hostile#E739> a owl:NamedIndividual .
+<http://example.org/hostile#E739> a owl:Thing .
+
+<http://example.org/hostile#E73> a owl:NamedIndividual .
+<http://example.org/hostile#E73> a owl:Thing .
+
+<http://example.org/hostile#E740> a owl:NamedIndividual .
+<http://example.org/hostile#E740> a owl:Thing .
+
+<http://example.org/hostile#E741> a owl:NamedIndividual .
+<http://example.org/hostile#E741> a owl:Thing .
+
+<http://example.org/hostile#E742> a owl:NamedIndividual .
+<http://example.org/hostile#E742> a owl:Thing .
+
+<http://example.org/hostile#E743> a owl:NamedIndividual .
+<http://example.org/hostile#E743> a owl:Thing .
+
+<http://example.org/hostile#E744> a owl:NamedIndividual .
+<http://example.org/hostile#E744> a owl:Thing .
+
+<http://example.org/hostile#E745> a owl:NamedIndividual .
+<http://example.org/hostile#E745> a owl:Thing .
+
+<http://example.org/hostile#E746> a owl:NamedIndividual .
+<http://example.org/hostile#E746> a owl:Thing .
+
+<http://example.org/hostile#E747> a owl:NamedIndividual .
+<http://example.org/hostile#E747> a owl:Thing .
+
+<http://example.org/hostile#E748> a owl:NamedIndividual .
+<http://example.org/hostile#E748> a owl:Thing .
+
+<http://example.org/hostile#E749> a owl:NamedIndividual .
+<http://example.org/hostile#E749> a owl:Thing .
+
+<http://example.org/hostile#E74> a owl:NamedIndividual .
+<http://example.org/hostile#E74> a owl:Thing .
+
+<http://example.org/hostile#E750> a owl:NamedIndividual .
+<http://example.org/hostile#E750> a owl:Thing .
+
+<http://example.org/hostile#E751> a owl:NamedIndividual .
+<http://example.org/hostile#E751> a owl:Thing .
+
+<http://example.org/hostile#E752> a owl:NamedIndividual .
+<http://example.org/hostile#E752> a owl:Thing .
+
+<http://example.org/hostile#E753> a owl:NamedIndividual .
+<http://example.org/hostile#E753> a owl:Thing .
+
+<http://example.org/hostile#E754> a owl:NamedIndividual .
+<http://example.org/hostile#E754> a owl:Thing .
+
+<http://example.org/hostile#E755> a owl:NamedIndividual .
+<http://example.org/hostile#E755> a owl:Thing .
+
+<http://example.org/hostile#E756> a owl:NamedIndividual .
+<http://example.org/hostile#E756> a owl:Thing .
+
+<http://example.org/hostile#E757> a owl:NamedIndividual .
+<http://example.org/hostile#E757> a owl:Thing .
+
+<http://example.org/hostile#E758> a owl:NamedIndividual .
+<http://example.org/hostile#E758> a owl:Thing .
+
+<http://example.org/hostile#E759> a owl:NamedIndividual .
+<http://example.org/hostile#E759> a owl:Thing .
+
+<http://example.org/hostile#E75> a owl:NamedIndividual .
+<http://example.org/hostile#E75> a owl:Thing .
+
+<http://example.org/hostile#E760> a owl:NamedIndividual .
+<http://example.org/hostile#E760> a owl:Thing .
+
+<http://example.org/hostile#E761> a owl:NamedIndividual .
+<http://example.org/hostile#E761> a owl:Thing .
+
+<http://example.org/hostile#E762> a owl:NamedIndividual .
+<http://example.org/hostile#E762> a owl:Thing .
+
+<http://example.org/hostile#E763> a owl:NamedIndividual .
+<http://example.org/hostile#E763> a owl:Thing .
+
+<http://example.org/hostile#E764> a owl:NamedIndividual .
+<http://example.org/hostile#E764> a owl:Thing .
+
+<http://example.org/hostile#E765> a owl:NamedIndividual .
+<http://example.org/hostile#E765> a owl:Thing .
+
+<http://example.org/hostile#E766> a owl:NamedIndividual .
+<http://example.org/hostile#E766> a owl:Thing .
+
+<http://example.org/hostile#E767> a owl:NamedIndividual .
+<http://example.org/hostile#E767> a owl:Thing .
+
+<http://example.org/hostile#E768> a owl:NamedIndividual .
+<http://example.org/hostile#E768> a owl:Thing .
+
+<http://example.org/hostile#E769> a owl:NamedIndividual .
+<http://example.org/hostile#E769> a owl:Thing .
+
+<http://example.org/hostile#E76> a owl:NamedIndividual .
+<http://example.org/hostile#E76> a owl:Thing .
+
+<http://example.org/hostile#E770> a owl:NamedIndividual .
+<http://example.org/hostile#E770> a owl:Thing .
+
+<http://example.org/hostile#E771> a owl:NamedIndividual .
+<http://example.org/hostile#E771> a owl:Thing .
+
+<http://example.org/hostile#E772> a owl:NamedIndividual .
+<http://example.org/hostile#E772> a owl:Thing .
+
+<http://example.org/hostile#E773> a owl:NamedIndividual .
+<http://example.org/hostile#E773> a owl:Thing .
+
+<http://example.org/hostile#E774> a owl:NamedIndividual .
+<http://example.org/hostile#E774> a owl:Thing .
+
+<http://example.org/hostile#E775> a owl:NamedIndividual .
+<http://example.org/hostile#E775> a owl:Thing .
+
+<http://example.org/hostile#E776> a owl:NamedIndividual .
+<http://example.org/hostile#E776> a owl:Thing .
+
+<http://example.org/hostile#E777> a owl:NamedIndividual .
+<http://example.org/hostile#E777> a owl:Thing .
+
+<http://example.org/hostile#E778> a owl:NamedIndividual .
+<http://example.org/hostile#E778> a owl:Thing .
+
+<http://example.org/hostile#E779> a owl:NamedIndividual .
+<http://example.org/hostile#E779> a owl:Thing .
+
+<http://example.org/hostile#E77> a owl:NamedIndividual .
+<http://example.org/hostile#E77> a owl:Thing .
+
+<http://example.org/hostile#E780> a owl:NamedIndividual .
+<http://example.org/hostile#E780> a owl:Thing .
+
+<http://example.org/hostile#E781> a owl:NamedIndividual .
+<http://example.org/hostile#E781> a owl:Thing .
+
+<http://example.org/hostile#E782> a owl:NamedIndividual .
+<http://example.org/hostile#E782> a owl:Thing .
+
+<http://example.org/hostile#E783> a owl:NamedIndividual .
+<http://example.org/hostile#E783> a owl:Thing .
+
+<http://example.org/hostile#E784> a owl:NamedIndividual .
+<http://example.org/hostile#E784> a owl:Thing .
+
+<http://example.org/hostile#E785> a owl:NamedIndividual .
+<http://example.org/hostile#E785> a owl:Thing .
+
+<http://example.org/hostile#E786> a owl:NamedIndividual .
+<http://example.org/hostile#E786> a owl:Thing .
+
+<http://example.org/hostile#E787> a owl:NamedIndividual .
+<http://example.org/hostile#E787> a owl:Thing .
+
+<http://example.org/hostile#E788> a owl:NamedIndividual .
+<http://example.org/hostile#E788> a owl:Thing .
+
+<http://example.org/hostile#E789> a owl:NamedIndividual .
+<http://example.org/hostile#E789> a owl:Thing .
+
+<http://example.org/hostile#E78> a owl:NamedIndividual .
+<http://example.org/hostile#E78> a owl:Thing .
+
+<http://example.org/hostile#E790> a owl:NamedIndividual .
+<http://example.org/hostile#E790> a owl:Thing .
+
+<http://example.org/hostile#E791> a owl:NamedIndividual .
+<http://example.org/hostile#E791> a owl:Thing .
+
+<http://example.org/hostile#E792> a owl:NamedIndividual .
+<http://example.org/hostile#E792> a owl:Thing .
+
+<http://example.org/hostile#E793> a owl:NamedIndividual .
+<http://example.org/hostile#E793> a owl:Thing .
+
+<http://example.org/hostile#E794> a owl:NamedIndividual .
+<http://example.org/hostile#E794> a owl:Thing .
+
+<http://example.org/hostile#E795> a owl:NamedIndividual .
+<http://example.org/hostile#E795> a owl:Thing .
+
+<http://example.org/hostile#E796> a owl:NamedIndividual .
+<http://example.org/hostile#E796> a owl:Thing .
+
+<http://example.org/hostile#E797> a owl:NamedIndividual .
+<http://example.org/hostile#E797> a owl:Thing .
+
+<http://example.org/hostile#E798> a owl:NamedIndividual .
+<http://example.org/hostile#E798> a owl:Thing .
+
+<http://example.org/hostile#E799> a owl:NamedIndividual .
+<http://example.org/hostile#E799> a owl:Thing .
+
+<http://example.org/hostile#E79> a owl:NamedIndividual .
+<http://example.org/hostile#E79> a owl:Thing .
+
+<http://example.org/hostile#E7> a owl:NamedIndividual .
+<http://example.org/hostile#E7> a owl:Thing .
+
+<http://example.org/hostile#E800> a owl:NamedIndividual .
+<http://example.org/hostile#E800> a owl:Thing .
+
+<http://example.org/hostile#E801> a owl:NamedIndividual .
+<http://example.org/hostile#E801> a owl:Thing .
+
+<http://example.org/hostile#E802> a owl:NamedIndividual .
+<http://example.org/hostile#E802> a owl:Thing .
+
+<http://example.org/hostile#E803> a owl:NamedIndividual .
+<http://example.org/hostile#E803> a owl:Thing .
+
+<http://example.org/hostile#E804> a owl:NamedIndividual .
+<http://example.org/hostile#E804> a owl:Thing .
+
+<http://example.org/hostile#E805> a owl:NamedIndividual .
+<http://example.org/hostile#E805> a owl:Thing .
+
+<http://example.org/hostile#E806> a owl:NamedIndividual .
+<http://example.org/hostile#E806> a owl:Thing .
+
+<http://example.org/hostile#E807> a owl:NamedIndividual .
+<http://example.org/hostile#E807> a owl:Thing .
+
+<http://example.org/hostile#E808> a owl:NamedIndividual .
+<http://example.org/hostile#E808> a owl:Thing .
+
+<http://example.org/hostile#E809> a owl:NamedIndividual .
+<http://example.org/hostile#E809> a owl:Thing .
+
+<http://example.org/hostile#E80> a owl:NamedIndividual .
+<http://example.org/hostile#E80> a owl:Thing .
+
+<http://example.org/hostile#E810> a owl:NamedIndividual .
+<http://example.org/hostile#E810> a owl:Thing .
+
+<http://example.org/hostile#E811> a owl:NamedIndividual .
+<http://example.org/hostile#E811> a owl:Thing .
+
+<http://example.org/hostile#E812> a owl:NamedIndividual .
+<http://example.org/hostile#E812> a owl:Thing .
+
+<http://example.org/hostile#E813> a owl:NamedIndividual .
+<http://example.org/hostile#E813> a owl:Thing .
+
+<http://example.org/hostile#E814> a owl:NamedIndividual .
+<http://example.org/hostile#E814> a owl:Thing .
+
+<http://example.org/hostile#E815> a owl:NamedIndividual .
+<http://example.org/hostile#E815> a owl:Thing .
+
+<http://example.org/hostile#E816> a owl:NamedIndividual .
+<http://example.org/hostile#E816> a owl:Thing .
+
+<http://example.org/hostile#E817> a owl:NamedIndividual .
+<http://example.org/hostile#E817> a owl:Thing .
+
+<http://example.org/hostile#E818> a owl:NamedIndividual .
+<http://example.org/hostile#E818> a owl:Thing .
+
+<http://example.org/hostile#E819> a owl:NamedIndividual .
+<http://example.org/hostile#E819> a owl:Thing .
+
+<http://example.org/hostile#E81> a owl:NamedIndividual .
+<http://example.org/hostile#E81> a owl:Thing .
+
+<http://example.org/hostile#E820> a owl:NamedIndividual .
+<http://example.org/hostile#E820> a owl:Thing .
+
+<http://example.org/hostile#E821> a owl:NamedIndividual .
+<http://example.org/hostile#E821> a owl:Thing .
+
+<http://example.org/hostile#E822> a owl:NamedIndividual .
+<http://example.org/hostile#E822> a owl:Thing .
+
+<http://example.org/hostile#E823> a owl:NamedIndividual .
+<http://example.org/hostile#E823> a owl:Thing .
+
+<http://example.org/hostile#E824> a owl:NamedIndividual .
+<http://example.org/hostile#E824> a owl:Thing .
+
+<http://example.org/hostile#E825> a owl:NamedIndividual .
+<http://example.org/hostile#E825> a owl:Thing .
+
+<http://example.org/hostile#E826> a owl:NamedIndividual .
+<http://example.org/hostile#E826> a owl:Thing .
+
+<http://example.org/hostile#E827> a owl:NamedIndividual .
+<http://example.org/hostile#E827> a owl:Thing .
+
+<http://example.org/hostile#E828> a owl:NamedIndividual .
+<http://example.org/hostile#E828> a owl:Thing .
+
+<http://example.org/hostile#E829> a owl:NamedIndividual .
+<http://example.org/hostile#E829> a owl:Thing .
+
+<http://example.org/hostile#E82> a owl:NamedIndividual .
+<http://example.org/hostile#E82> a owl:Thing .
+
+<http://example.org/hostile#E830> a owl:NamedIndividual .
+<http://example.org/hostile#E830> a owl:Thing .
+
+<http://example.org/hostile#E831> a owl:NamedIndividual .
+<http://example.org/hostile#E831> a owl:Thing .
+
+<http://example.org/hostile#E832> a owl:NamedIndividual .
+<http://example.org/hostile#E832> a owl:Thing .
+
+<http://example.org/hostile#E833> a owl:NamedIndividual .
+<http://example.org/hostile#E833> a owl:Thing .
+
+<http://example.org/hostile#E834> a owl:NamedIndividual .
+<http://example.org/hostile#E834> a owl:Thing .
+
+<http://example.org/hostile#E835> a owl:NamedIndividual .
+<http://example.org/hostile#E835> a owl:Thing .
+
+<http://example.org/hostile#E836> a owl:NamedIndividual .
+<http://example.org/hostile#E836> a owl:Thing .
+
+<http://example.org/hostile#E837> a owl:NamedIndividual .
+<http://example.org/hostile#E837> a owl:Thing .
+
+<http://example.org/hostile#E838> a owl:NamedIndividual .
+<http://example.org/hostile#E838> a owl:Thing .
+
+<http://example.org/hostile#E839> a owl:NamedIndividual .
+<http://example.org/hostile#E839> a owl:Thing .
+
+<http://example.org/hostile#E83> a owl:NamedIndividual .
+<http://example.org/hostile#E83> a owl:Thing .
+
+<http://example.org/hostile#E840> a owl:NamedIndividual .
+<http://example.org/hostile#E840> a owl:Thing .
+
+<http://example.org/hostile#E841> a owl:NamedIndividual .
+<http://example.org/hostile#E841> a owl:Thing .
+
+<http://example.org/hostile#E842> a owl:NamedIndividual .
+<http://example.org/hostile#E842> a owl:Thing .
+
+<http://example.org/hostile#E843> a owl:NamedIndividual .
+<http://example.org/hostile#E843> a owl:Thing .
+
+<http://example.org/hostile#E844> a owl:NamedIndividual .
+<http://example.org/hostile#E844> a owl:Thing .
+
+<http://example.org/hostile#E845> a owl:NamedIndividual .
+<http://example.org/hostile#E845> a owl:Thing .
+
+<http://example.org/hostile#E846> a owl:NamedIndividual .
+<http://example.org/hostile#E846> a owl:Thing .
+
+<http://example.org/hostile#E847> a owl:NamedIndividual .
+<http://example.org/hostile#E847> a owl:Thing .
+
+<http://example.org/hostile#E848> a owl:NamedIndividual .
+<http://example.org/hostile#E848> a owl:Thing .
+
+<http://example.org/hostile#E849> a owl:NamedIndividual .
+<http://example.org/hostile#E849> a owl:Thing .
+
+<http://example.org/hostile#E84> a owl:NamedIndividual .
+<http://example.org/hostile#E84> a owl:Thing .
+
+<http://example.org/hostile#E850> a owl:NamedIndividual .
+<http://example.org/hostile#E850> a owl:Thing .
+
+<http://example.org/hostile#E851> a owl:NamedIndividual .
+<http://example.org/hostile#E851> a owl:Thing .
+
+<http://example.org/hostile#E852> a owl:NamedIndividual .
+<http://example.org/hostile#E852> a owl:Thing .
+
+<http://example.org/hostile#E853> a owl:NamedIndividual .
+<http://example.org/hostile#E853> a owl:Thing .
+
+<http://example.org/hostile#E854> a owl:NamedIndividual .
+<http://example.org/hostile#E854> a owl:Thing .
+
+<http://example.org/hostile#E855> a owl:NamedIndividual .
+<http://example.org/hostile#E855> a owl:Thing .
+
+<http://example.org/hostile#E856> a owl:NamedIndividual .
+<http://example.org/hostile#E856> a owl:Thing .
+
+<http://example.org/hostile#E857> a owl:NamedIndividual .
+<http://example.org/hostile#E857> a owl:Thing .
+
+<http://example.org/hostile#E858> a owl:NamedIndividual .
+<http://example.org/hostile#E858> a owl:Thing .
+
+<http://example.org/hostile#E859> a owl:NamedIndividual .
+<http://example.org/hostile#E859> a owl:Thing .
+
+<http://example.org/hostile#E85> a owl:NamedIndividual .
+<http://example.org/hostile#E85> a owl:Thing .
+
+<http://example.org/hostile#E860> a owl:NamedIndividual .
+<http://example.org/hostile#E860> a owl:Thing .
+
+<http://example.org/hostile#E861> a owl:NamedIndividual .
+<http://example.org/hostile#E861> a owl:Thing .
+
+<http://example.org/hostile#E862> a owl:NamedIndividual .
+<http://example.org/hostile#E862> a owl:Thing .
+
+<http://example.org/hostile#E863> a owl:NamedIndividual .
+<http://example.org/hostile#E863> a owl:Thing .
+
+<http://example.org/hostile#E864> a owl:NamedIndividual .
+<http://example.org/hostile#E864> a owl:Thing .
+
+<http://example.org/hostile#E865> a owl:NamedIndividual .
+<http://example.org/hostile#E865> a owl:Thing .
+
+<http://example.org/hostile#E866> a owl:NamedIndividual .
+<http://example.org/hostile#E866> a owl:Thing .
+
+<http://example.org/hostile#E867> a owl:NamedIndividual .
+<http://example.org/hostile#E867> a owl:Thing .
+
+<http://example.org/hostile#E868> a owl:NamedIndividual .
+<http://example.org/hostile#E868> a owl:Thing .
+
+<http://example.org/hostile#E869> a owl:NamedIndividual .
+<http://example.org/hostile#E869> a owl:Thing .
+
+<http://example.org/hostile#E86> a owl:NamedIndividual .
+<http://example.org/hostile#E86> a owl:Thing .
+
+<http://example.org/hostile#E870> a owl:NamedIndividual .
+<http://example.org/hostile#E870> a owl:Thing .
+
+<http://example.org/hostile#E871> a owl:NamedIndividual .
+<http://example.org/hostile#E871> a owl:Thing .
+
+<http://example.org/hostile#E872> a owl:NamedIndividual .
+<http://example.org/hostile#E872> a owl:Thing .
+
+<http://example.org/hostile#E873> a owl:NamedIndividual .
+<http://example.org/hostile#E873> a owl:Thing .
+
+<http://example.org/hostile#E874> a owl:NamedIndividual .
+<http://example.org/hostile#E874> a owl:Thing .
+
+<http://example.org/hostile#E875> a owl:NamedIndividual .
+<http://example.org/hostile#E875> a owl:Thing .
+
+<http://example.org/hostile#E876> a owl:NamedIndividual .
+<http://example.org/hostile#E876> a owl:Thing .
+
+<http://example.org/hostile#E877> a owl:NamedIndividual .
+<http://example.org/hostile#E877> a owl:Thing .
+
+<http://example.org/hostile#E878> a owl:NamedIndividual .
+<http://example.org/hostile#E878> a owl:Thing .
+
+<http://example.org/hostile#E879> a owl:NamedIndividual .
+<http://example.org/hostile#E879> a owl:Thing .
+
+<http://example.org/hostile#E87> a owl:NamedIndividual .
+<http://example.org/hostile#E87> a owl:Thing .
+
+<http://example.org/hostile#E880> a owl:NamedIndividual .
+<http://example.org/hostile#E880> a owl:Thing .
+
+<http://example.org/hostile#E881> a owl:NamedIndividual .
+<http://example.org/hostile#E881> a owl:Thing .
+
+<http://example.org/hostile#E882> a owl:NamedIndividual .
+<http://example.org/hostile#E882> a owl:Thing .
+
+<http://example.org/hostile#E883> a owl:NamedIndividual .
+<http://example.org/hostile#E883> a owl:Thing .
+
+<http://example.org/hostile#E884> a owl:NamedIndividual .
+<http://example.org/hostile#E884> a owl:Thing .
+
+<http://example.org/hostile#E885> a owl:NamedIndividual .
+<http://example.org/hostile#E885> a owl:Thing .
+
+<http://example.org/hostile#E886> a owl:NamedIndividual .
+<http://example.org/hostile#E886> a owl:Thing .
+
+<http://example.org/hostile#E887> a owl:NamedIndividual .
+<http://example.org/hostile#E887> a owl:Thing .
+
+<http://example.org/hostile#E888> a owl:NamedIndividual .
+<http://example.org/hostile#E888> a owl:Thing .
+
+<http://example.org/hostile#E889> a owl:NamedIndividual .
+<http://example.org/hostile#E889> a owl:Thing .
+
+<http://example.org/hostile#E88> a owl:NamedIndividual .
+<http://example.org/hostile#E88> a owl:Thing .
+
+<http://example.org/hostile#E890> a owl:NamedIndividual .
+<http://example.org/hostile#E890> a owl:Thing .
+
+<http://example.org/hostile#E891> a owl:NamedIndividual .
+<http://example.org/hostile#E891> a owl:Thing .
+
+<http://example.org/hostile#E892> a owl:NamedIndividual .
+<http://example.org/hostile#E892> a owl:Thing .
+
+<http://example.org/hostile#E893> a owl:NamedIndividual .
+<http://example.org/hostile#E893> a owl:Thing .
+
+<http://example.org/hostile#E894> a owl:NamedIndividual .
+<http://example.org/hostile#E894> a owl:Thing .
+
+<http://example.org/hostile#E895> a owl:NamedIndividual .
+<http://example.org/hostile#E895> a owl:Thing .
+
+<http://example.org/hostile#E896> a owl:NamedIndividual .
+<http://example.org/hostile#E896> a owl:Thing .
+
+<http://example.org/hostile#E897> a owl:NamedIndividual .
+<http://example.org/hostile#E897> a owl:Thing .
+
+<http://example.org/hostile#E898> a owl:NamedIndividual .
+<http://example.org/hostile#E898> a owl:Thing .
+
+<http://example.org/hostile#E899> a owl:NamedIndividual .
+<http://example.org/hostile#E899> a owl:Thing .
+
+<http://example.org/hostile#E89> a owl:NamedIndividual .
+<http://example.org/hostile#E89> a owl:Thing .
+
+<http://example.org/hostile#E8> a owl:NamedIndividual .
+<http://example.org/hostile#E8> a owl:Thing .
+
+<http://example.org/hostile#E900> a owl:NamedIndividual .
+<http://example.org/hostile#E900> a owl:Thing .
+
+<http://example.org/hostile#E901> a owl:NamedIndividual .
+<http://example.org/hostile#E901> a owl:Thing .
+
+<http://example.org/hostile#E902> a owl:NamedIndividual .
+<http://example.org/hostile#E902> a owl:Thing .
+
+<http://example.org/hostile#E903> a owl:NamedIndividual .
+<http://example.org/hostile#E903> a owl:Thing .
+
+<http://example.org/hostile#E904> a owl:NamedIndividual .
+<http://example.org/hostile#E904> a owl:Thing .
+
+<http://example.org/hostile#E905> a owl:NamedIndividual .
+<http://example.org/hostile#E905> a owl:Thing .
+
+<http://example.org/hostile#E906> a owl:NamedIndividual .
+<http://example.org/hostile#E906> a owl:Thing .
+
+<http://example.org/hostile#E907> a owl:NamedIndividual .
+<http://example.org/hostile#E907> a owl:Thing .
+
+<http://example.org/hostile#E908> a owl:NamedIndividual .
+<http://example.org/hostile#E908> a owl:Thing .
+
+<http://example.org/hostile#E909> a owl:NamedIndividual .
+<http://example.org/hostile#E909> a owl:Thing .
+
+<http://example.org/hostile#E90> a owl:NamedIndividual .
+<http://example.org/hostile#E90> a owl:Thing .
+
+<http://example.org/hostile#E910> a owl:NamedIndividual .
+<http://example.org/hostile#E910> a owl:Thing .
+
+<http://example.org/hostile#E911> a owl:NamedIndividual .
+<http://example.org/hostile#E911> a owl:Thing .
+
+<http://example.org/hostile#E912> a owl:NamedIndividual .
+<http://example.org/hostile#E912> a owl:Thing .
+
+<http://example.org/hostile#E913> a owl:NamedIndividual .
+<http://example.org/hostile#E913> a owl:Thing .
+
+<http://example.org/hostile#E914> a owl:NamedIndividual .
+<http://example.org/hostile#E914> a owl:Thing .
+
+<http://example.org/hostile#E915> a owl:NamedIndividual .
+<http://example.org/hostile#E915> a owl:Thing .
+
+<http://example.org/hostile#E916> a owl:NamedIndividual .
+<http://example.org/hostile#E916> a owl:Thing .
+
+<http://example.org/hostile#E917> a owl:NamedIndividual .
+<http://example.org/hostile#E917> a owl:Thing .
+
+<http://example.org/hostile#E918> a owl:NamedIndividual .
+<http://example.org/hostile#E918> a owl:Thing .
+
+<http://example.org/hostile#E919> a owl:NamedIndividual .
+<http://example.org/hostile#E919> a owl:Thing .
+
+<http://example.org/hostile#E91> a owl:NamedIndividual .
+<http://example.org/hostile#E91> a owl:Thing .
+
+<http://example.org/hostile#E920> a owl:NamedIndividual .
+<http://example.org/hostile#E920> a owl:Thing .
+
+<http://example.org/hostile#E921> a owl:NamedIndividual .
+<http://example.org/hostile#E921> a owl:Thing .
+
+<http://example.org/hostile#E922> a owl:NamedIndividual .
+<http://example.org/hostile#E922> a owl:Thing .
+
+<http://example.org/hostile#E923> a owl:NamedIndividual .
+<http://example.org/hostile#E923> a owl:Thing .
+
+<http://example.org/hostile#E924> a owl:NamedIndividual .
+<http://example.org/hostile#E924> a owl:Thing .
+
+<http://example.org/hostile#E925> a owl:NamedIndividual .
+<http://example.org/hostile#E925> a owl:Thing .
+
+<http://example.org/hostile#E926> a owl:NamedIndividual .
+<http://example.org/hostile#E926> a owl:Thing .
+
+<http://example.org/hostile#E927> a owl:NamedIndividual .
+<http://example.org/hostile#E927> a owl:Thing .
+
+<http://example.org/hostile#E928> a owl:NamedIndividual .
+<http://example.org/hostile#E928> a owl:Thing .
+
+<http://example.org/hostile#E929> a owl:NamedIndividual .
+<http://example.org/hostile#E929> a owl:Thing .
+
+<http://example.org/hostile#E92> a owl:NamedIndividual .
+<http://example.org/hostile#E92> a owl:Thing .
+
+<http://example.org/hostile#E930> a owl:NamedIndividual .
+<http://example.org/hostile#E930> a owl:Thing .
+
+<http://example.org/hostile#E931> a owl:NamedIndividual .
+<http://example.org/hostile#E931> a owl:Thing .
+
+<http://example.org/hostile#E932> a owl:NamedIndividual .
+<http://example.org/hostile#E932> a owl:Thing .
+
+<http://example.org/hostile#E933> a owl:NamedIndividual .
+<http://example.org/hostile#E933> a owl:Thing .
+
+<http://example.org/hostile#E934> a owl:NamedIndividual .
+<http://example.org/hostile#E934> a owl:Thing .
+
+<http://example.org/hostile#E935> a owl:NamedIndividual .
+<http://example.org/hostile#E935> a owl:Thing .
+
+<http://example.org/hostile#E936> a owl:NamedIndividual .
+<http://example.org/hostile#E936> a owl:Thing .
+
+<http://example.org/hostile#E937> a owl:NamedIndividual .
+<http://example.org/hostile#E937> a owl:Thing .
+
+<http://example.org/hostile#E938> a owl:NamedIndividual .
+<http://example.org/hostile#E938> a owl:Thing .
+
+<http://example.org/hostile#E939> a owl:NamedIndividual .
+<http://example.org/hostile#E939> a owl:Thing .
+
+<http://example.org/hostile#E93> a owl:NamedIndividual .
+<http://example.org/hostile#E93> a owl:Thing .
+
+<http://example.org/hostile#E940> a owl:NamedIndividual .
+<http://example.org/hostile#E940> a owl:Thing .
+
+<http://example.org/hostile#E941> a owl:NamedIndividual .
+<http://example.org/hostile#E941> a owl:Thing .
+
+<http://example.org/hostile#E942> a owl:NamedIndividual .
+<http://example.org/hostile#E942> a owl:Thing .
+
+<http://example.org/hostile#E943> a owl:NamedIndividual .
+<http://example.org/hostile#E943> a owl:Thing .
+
+<http://example.org/hostile#E944> a owl:NamedIndividual .
+<http://example.org/hostile#E944> a owl:Thing .
+
+<http://example.org/hostile#E945> a owl:NamedIndividual .
+<http://example.org/hostile#E945> a owl:Thing .
+
+<http://example.org/hostile#E946> a owl:NamedIndividual .
+<http://example.org/hostile#E946> a owl:Thing .
+
+<http://example.org/hostile#E947> a owl:NamedIndividual .
+<http://example.org/hostile#E947> a owl:Thing .
+
+<http://example.org/hostile#E948> a owl:NamedIndividual .
+<http://example.org/hostile#E948> a owl:Thing .
+
+<http://example.org/hostile#E949> a owl:NamedIndividual .
+<http://example.org/hostile#E949> a owl:Thing .
+
+<http://example.org/hostile#E94> a owl:NamedIndividual .
+<http://example.org/hostile#E94> a owl:Thing .
+
+<http://example.org/hostile#E950> a owl:NamedIndividual .
+<http://example.org/hostile#E950> a owl:Thing .
+
+<http://example.org/hostile#E951> a owl:NamedIndividual .
+<http://example.org/hostile#E951> a owl:Thing .
+
+<http://example.org/hostile#E952> a owl:NamedIndividual .
+<http://example.org/hostile#E952> a owl:Thing .
+
+<http://example.org/hostile#E953> a owl:NamedIndividual .
+<http://example.org/hostile#E953> a owl:Thing .
+
+<http://example.org/hostile#E954> a owl:NamedIndividual .
+<http://example.org/hostile#E954> a owl:Thing .
+
+<http://example.org/hostile#E955> a owl:NamedIndividual .
+<http://example.org/hostile#E955> a owl:Thing .
+
+<http://example.org/hostile#E956> a owl:NamedIndividual .
+<http://example.org/hostile#E956> a owl:Thing .
+
+<http://example.org/hostile#E957> a owl:NamedIndividual .
+<http://example.org/hostile#E957> a owl:Thing .
+
+<http://example.org/hostile#E958> a owl:NamedIndividual .
+<http://example.org/hostile#E958> a owl:Thing .
+
+<http://example.org/hostile#E959> a owl:NamedIndividual .
+<http://example.org/hostile#E959> a owl:Thing .
+
+<http://example.org/hostile#E95> a owl:NamedIndividual .
+<http://example.org/hostile#E95> a owl:Thing .
+
+<http://example.org/hostile#E960> a owl:NamedIndividual .
+<http://example.org/hostile#E960> a owl:Thing .
+
+<http://example.org/hostile#E961> a owl:NamedIndividual .
+<http://example.org/hostile#E961> a owl:Thing .
+
+<http://example.org/hostile#E962> a owl:NamedIndividual .
+<http://example.org/hostile#E962> a owl:Thing .
+
+<http://example.org/hostile#E963> a owl:NamedIndividual .
+<http://example.org/hostile#E963> a owl:Thing .
+
+<http://example.org/hostile#E964> a owl:NamedIndividual .
+<http://example.org/hostile#E964> a owl:Thing .
+
+<http://example.org/hostile#E965> a owl:NamedIndividual .
+<http://example.org/hostile#E965> a owl:Thing .
+
+<http://example.org/hostile#E966> a owl:NamedIndividual .
+<http://example.org/hostile#E966> a owl:Thing .
+
+<http://example.org/hostile#E967> a owl:NamedIndividual .
+<http://example.org/hostile#E967> a owl:Thing .
+
+<http://example.org/hostile#E968> a owl:NamedIndividual .
+<http://example.org/hostile#E968> a owl:Thing .
+
+<http://example.org/hostile#E969> a owl:NamedIndividual .
+<http://example.org/hostile#E969> a owl:Thing .
+
+<http://example.org/hostile#E96> a owl:NamedIndividual .
+<http://example.org/hostile#E96> a owl:Thing .
+
+<http://example.org/hostile#E970> a owl:NamedIndividual .
+<http://example.org/hostile#E970> a owl:Thing .
+
+<http://example.org/hostile#E971> a owl:NamedIndividual .
+<http://example.org/hostile#E971> a owl:Thing .
+
+<http://example.org/hostile#E972> a owl:NamedIndividual .
+<http://example.org/hostile#E972> a owl:Thing .
+
+<http://example.org/hostile#E973> a owl:NamedIndividual .
+<http://example.org/hostile#E973> a owl:Thing .
+
+<http://example.org/hostile#E974> a owl:NamedIndividual .
+<http://example.org/hostile#E974> a owl:Thing .
+
+<http://example.org/hostile#E975> a owl:NamedIndividual .
+<http://example.org/hostile#E975> a owl:Thing .
+
+<http://example.org/hostile#E976> a owl:NamedIndividual .
+<http://example.org/hostile#E976> a owl:Thing .
+
+<http://example.org/hostile#E977> a owl:NamedIndividual .
+<http://example.org/hostile#E977> a owl:Thing .
+
+<http://example.org/hostile#E978> a owl:NamedIndividual .
+<http://example.org/hostile#E978> a owl:Thing .
+
+<http://example.org/hostile#E979> a owl:NamedIndividual .
+<http://example.org/hostile#E979> a owl:Thing .
+
+<http://example.org/hostile#E97> a owl:NamedIndividual .
+<http://example.org/hostile#E97> a owl:Thing .
+
+<http://example.org/hostile#E980> a owl:NamedIndividual .
+<http://example.org/hostile#E980> a owl:Thing .
+
+<http://example.org/hostile#E981> a owl:NamedIndividual .
+<http://example.org/hostile#E981> a owl:Thing .
+
+<http://example.org/hostile#E982> a owl:NamedIndividual .
+<http://example.org/hostile#E982> a owl:Thing .
+
+<http://example.org/hostile#E983> a owl:NamedIndividual .
+<http://example.org/hostile#E983> a owl:Thing .
+
+<http://example.org/hostile#E984> a owl:NamedIndividual .
+<http://example.org/hostile#E984> a owl:Thing .
+
+<http://example.org/hostile#E985> a owl:NamedIndividual .
+<http://example.org/hostile#E985> a owl:Thing .
+
+<http://example.org/hostile#E986> a owl:NamedIndividual .
+<http://example.org/hostile#E986> a owl:Thing .
+
+<http://example.org/hostile#E987> a owl:NamedIndividual .
+<http://example.org/hostile#E987> a owl:Thing .
+
+<http://example.org/hostile#E988> a owl:NamedIndividual .
+<http://example.org/hostile#E988> a owl:Thing .
+
+<http://example.org/hostile#E989> a owl:NamedIndividual .
+<http://example.org/hostile#E989> a owl:Thing .
+
+<http://example.org/hostile#E98> a owl:NamedIndividual .
+<http://example.org/hostile#E98> a owl:Thing .
+
+<http://example.org/hostile#E990> a owl:NamedIndividual .
+<http://example.org/hostile#E990> a owl:Thing .
+
+<http://example.org/hostile#E991> a owl:NamedIndividual .
+<http://example.org/hostile#E991> a owl:Thing .
+
+<http://example.org/hostile#E992> a owl:NamedIndividual .
+<http://example.org/hostile#E992> a owl:Thing .
+
+<http://example.org/hostile#E993> a owl:NamedIndividual .
+<http://example.org/hostile#E993> a owl:Thing .
+
+<http://example.org/hostile#E994> a owl:NamedIndividual .
+<http://example.org/hostile#E994> a owl:Thing .
+
+<http://example.org/hostile#E995> a owl:NamedIndividual .
+<http://example.org/hostile#E995> a owl:Thing .
+
+<http://example.org/hostile#E996> a owl:NamedIndividual .
+<http://example.org/hostile#E996> a owl:Thing .
+
+<http://example.org/hostile#E997> a owl:NamedIndividual .
+<http://example.org/hostile#E997> a owl:Thing .
+
+<http://example.org/hostile#E998> a owl:NamedIndividual .
+<http://example.org/hostile#E998> a owl:Thing .
+
+<http://example.org/hostile#E999> a owl:NamedIndividual .
+<http://example.org/hostile#E999> a owl:Thing .
+
+<http://example.org/hostile#E99> a owl:NamedIndividual .
+<http://example.org/hostile#E99> a owl:Thing .
+
+<http://example.org/hostile#E9> a owl:NamedIndividual .
+<http://example.org/hostile#E9> a owl:Thing .

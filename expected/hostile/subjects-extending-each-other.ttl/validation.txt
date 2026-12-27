@@ -1,0 +1,4 @@
+WARNING receive-without-send http://example.org/hostile#AnswerReceived | Transition 'AnswerReceived': receives MessageSpecification 'Answer' from Subject 'A', whose behaviors never send it to Subject 'Caller'
+WARNING receive-without-send http://example.org/hostile#NewsReceived | Transition 'NewsReceived': receives MessageSpecification 'News' from Subject 'B', whose behaviors never send it to Subject 'Caller'
+WARNING send-without-receive http://example.org/hostile#QuestionSent | Transition 'QuestionSent': sends MessageSpecification 'Question' to Subject 'A', whose behaviors never receive it from Subject 'Caller'
+INFO model-without-start-subject http://example.org/hostile#Model | ProcessModel 'Model': has no start subject

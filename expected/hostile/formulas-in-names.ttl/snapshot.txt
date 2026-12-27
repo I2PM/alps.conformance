@@ -1,0 +1,36 @@
+snapshot http://example.org/hostile#Model size=35 start=[]
+  subject http://example.org/hostile#S0 kind=FULLY_SPECIFIED base=http://example.org/hostile#SBD_S0 behaviors=[http://example.org/hostile#SBD_S0] in=[] out=[] refs=-
+    behavior http://example.org/hostile#SBD_S0 initial=http://example.org/hostile#S0_0 ends=[http://example.org/hostile#S0_1] states=2 transitions=1
+      state http://example.org/hostile#S0_0 containing=- inner=[] initialInner=- out=[http://example.org/hostile#S0_1_a] in=[]
+      state http://example.org/hostile#S0_1 containing=- inner=[] initialInner=- out=[] in=[http://example.org/hostile#S0_1_a]
+      transition http://example.org/hostile#S0_1_a source=http://example.org/hostile#S0_0 target=http://example.org/hostile#S0_1 message=- partner=- exchange=- duration=-
+  subject http://example.org/hostile#S1 kind=FULLY_SPECIFIED base=http://example.org/hostile#SBD_S1 behaviors=[http://example.org/hostile#SBD_S1] in=[] out=[] refs=-
+    behavior http://example.org/hostile#SBD_S1 initial=http://example.org/hostile#S1_0 ends=[http://example.org/hostile#S1_1] states=2 transitions=1
+      state http://example.org/hostile#S1_0 containing=- inner=[] initialInner=- out=[http://example.org/hostile#S1_1_a] in=[]
+      state http://example.org/hostile#S1_1 containing=- inner=[] initialInner=- out=[] in=[http://example.org/hostile#S1_1_a]
+      transition http://example.org/hostile#S1_1_a source=http://example.org/hostile#S1_0 target=http://example.org/hostile#S1_1 message=- partner=- exchange=- duration=-
+  subject http://example.org/hostile#S2 kind=FULLY_SPECIFIED base=http://example.org/hostile#SBD_S2 behaviors=[http://example.org/hostile#SBD_S2] in=[] out=[] refs=-
+    behavior http://example.org/hostile#SBD_S2 initial=http://example.org/hostile#S2_0 ends=[http://example.org/hostile#S2_1] states=2 transitions=1
+      state http://example.org/hostile#S2_0 containing=- inner=[] initialInner=- out=[http://example.org/hostile#S2_1_a] in=[]
+      state http://example.org/hostile#S2_1 containing=- inner=[] initialInner=- out=[] in=[http://example.org/hostile#S2_1_a]
+      transition http://example.org/hostile#S2_1_a source=http://example.org/hostile#S2_0 target=http://example.org/hostile#S2_1 message=- partner=- exchange=- duration=-
+  subject http://example.org/hostile#S3 kind=FULLY_SPECIFIED base=http://example.org/hostile#SBD_S3 behaviors=[http://example.org/hostile#SBD_S3] in=[] out=[] refs=-
+    behavior http://example.org/hostile#SBD_S3 initial=http://example.org/hostile#S3_0 ends=[http://example.org/hostile#S3_1] states=2 transitions=1
+      state http://example.org/hostile#S3_0 containing=- inner=[] initialInner=- out=[http://example.org/hostile#S3_1_a] in=[]
+      state http://example.org/hostile#S3_1 containing=- inner=[] initialInner=- out=[] in=[http://example.org/hostile#S3_1_a]
+      transition http://example.org/hostile#S3_1_a source=http://example.org/hostile#S3_0 target=http://example.org/hostile#S3_1 message=- partner=- exchange=- duration=-
+  subject http://example.org/hostile#S4 kind=FULLY_SPECIFIED base=http://example.org/hostile#SBD_S4 behaviors=[http://example.org/hostile#SBD_S4] in=[] out=[] refs=-
+    behavior http://example.org/hostile#SBD_S4 initial=http://example.org/hostile#S4_0 ends=[http://example.org/hostile#S4_1] states=2 transitions=1
+      state http://example.org/hostile#S4_0 containing=- inner=[] initialInner=- out=[http://example.org/hostile#S4_1_a] in=[]
+      state http://example.org/hostile#S4_1 containing=- inner=[] initialInner=- out=[] in=[http://example.org/hostile#S4_1_a]
+      transition http://example.org/hostile#S4_1_a source=http://example.org/hostile#S4_0 target=http://example.org/hostile#S4_1 message=- partner=- exchange=- duration=-
+  subject http://example.org/hostile#S5 kind=FULLY_SPECIFIED base=http://example.org/hostile#SBD_S5 behaviors=[http://example.org/hostile#SBD_S5] in=[] out=[] refs=-
+    behavior http://example.org/hostile#SBD_S5 initial=http://example.org/hostile#S5_0 ends=[http://example.org/hostile#S5_1] states=2 transitions=1
+      state http://example.org/hostile#S5_0 containing=- inner=[] initialInner=- out=[http://example.org/hostile#S5_1_a] in=[]
+      state http://example.org/hostile#S5_1 containing=- inner=[] initialInner=- out=[] in=[http://example.org/hostile#S5_1_a]
+      transition http://example.org/hostile#S5_1_a source=http://example.org/hostile#S5_0 target=http://example.org/hostile#S5_1 message=- partner=- exchange=- duration=-
+  subject http://example.org/hostile#S6 kind=FULLY_SPECIFIED base=http://example.org/hostile#SBD_S6 behaviors=[http://example.org/hostile#SBD_S6] in=[] out=[] refs=-
+    behavior http://example.org/hostile#SBD_S6 initial=http://example.org/hostile#S6_0 ends=[http://example.org/hostile#S6_1] states=2 transitions=1
+      state http://example.org/hostile#S6_0 containing=- inner=[] initialInner=- out=[http://example.org/hostile#S6_1_a] in=[]
+      state http://example.org/hostile#S6_1 containing=- inner=[] initialInner=- out=[] in=[http://example.org/hostile#S6_1_a]
+      transition http://example.org/hostile#S6_1_a source=http://example.org/hostile#S6_0 target=http://example.org/hostile#S6_1 message=- partner=- exchange=- duration=-

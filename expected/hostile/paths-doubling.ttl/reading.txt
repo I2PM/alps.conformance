@@ -1,0 +1,141 @@
+model http://example.org/hostile#Model
+  layer http://example.org/hostile#Layer kind=STANDARD priority=1 extends=[]
+  subject http://example.org/hostile#Before kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_Before kind=BASE initial=http://example.org/hostile#Before_0 ends=[http://example.org/hostile#Before_2]
+      state http://example.org/hostile#Before_0 kind=DO initial=true end=false out=[http://example.org/hostile#Before_1_a,http://example.org/hostile#Before_1_b]
+      state http://example.org/hostile#Before_1 kind=DO initial=false end=false out=[http://example.org/hostile#Before_2_a,http://example.org/hostile#Before_2_b]
+      state http://example.org/hostile#Before_2 kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#Before_1_a kind=DO alps=NONE source=http://example.org/hostile#Before_0 target=http://example.org/hostile#Before_1 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Before_1_b kind=DO alps=NONE source=http://example.org/hostile#Before_0 target=http://example.org/hostile#Before_1 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Before_2_a kind=DO alps=NONE source=http://example.org/hostile#Before_1 target=http://example.org/hostile#Before_2 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Before_2_b kind=DO alps=NONE source=http://example.org/hostile#Before_1 target=http://example.org/hostile#Before_2 condition=- message=- partner=- timeout=-
+  subject http://example.org/hostile#Choices kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_Choices kind=BASE initial=http://example.org/hostile#Choices_0 ends=[http://example.org/hostile#Choices_40]
+      state http://example.org/hostile#Choices_0 kind=DO initial=true end=false out=[http://example.org/hostile#Choices_1_a,http://example.org/hostile#Choices_1_b]
+      state http://example.org/hostile#Choices_1 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_2_a,http://example.org/hostile#Choices_2_b]
+      state http://example.org/hostile#Choices_10 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_11_a,http://example.org/hostile#Choices_11_b]
+      state http://example.org/hostile#Choices_11 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_12_a,http://example.org/hostile#Choices_12_b]
+      state http://example.org/hostile#Choices_12 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_13_a,http://example.org/hostile#Choices_13_b]
+      state http://example.org/hostile#Choices_13 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_14_a,http://example.org/hostile#Choices_14_b]
+      state http://example.org/hostile#Choices_14 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_15_a,http://example.org/hostile#Choices_15_b]
+      state http://example.org/hostile#Choices_15 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_16_a,http://example.org/hostile#Choices_16_b]
+      state http://example.org/hostile#Choices_16 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_17_a,http://example.org/hostile#Choices_17_b]
+      state http://example.org/hostile#Choices_17 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_18_a,http://example.org/hostile#Choices_18_b]
+      state http://example.org/hostile#Choices_18 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_19_a,http://example.org/hostile#Choices_19_b]
+      state http://example.org/hostile#Choices_19 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_20_a,http://example.org/hostile#Choices_20_b]
+      state http://example.org/hostile#Choices_2 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_3_a,http://example.org/hostile#Choices_3_b]
+      state http://example.org/hostile#Choices_20 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_21_a,http://example.org/hostile#Choices_21_b]
+      state http://example.org/hostile#Choices_21 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_22_a,http://example.org/hostile#Choices_22_b]
+      state http://example.org/hostile#Choices_22 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_23_a,http://example.org/hostile#Choices_23_b]
+      state http://example.org/hostile#Choices_23 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_24_a,http://example.org/hostile#Choices_24_b]
+      state http://example.org/hostile#Choices_24 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_25_a,http://example.org/hostile#Choices_25_b]
+      state http://example.org/hostile#Choices_25 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_26_a,http://example.org/hostile#Choices_26_b]
+      state http://example.org/hostile#Choices_26 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_27_a,http://example.org/hostile#Choices_27_b]
+      state http://example.org/hostile#Choices_27 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_28_a,http://example.org/hostile#Choices_28_b]
+      state http://example.org/hostile#Choices_28 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_29_a,http://example.org/hostile#Choices_29_b]
+      state http://example.org/hostile#Choices_29 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_30_a,http://example.org/hostile#Choices_30_b]
+      state http://example.org/hostile#Choices_3 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_4_a,http://example.org/hostile#Choices_4_b]
+      state http://example.org/hostile#Choices_30 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_31_a,http://example.org/hostile#Choices_31_b]
+      state http://example.org/hostile#Choices_31 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_32_a,http://example.org/hostile#Choices_32_b]
+      state http://example.org/hostile#Choices_32 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_33_a,http://example.org/hostile#Choices_33_b]
+      state http://example.org/hostile#Choices_33 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_34_a,http://example.org/hostile#Choices_34_b]
+      state http://example.org/hostile#Choices_34 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_35_a,http://example.org/hostile#Choices_35_b]
+      state http://example.org/hostile#Choices_35 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_36_a,http://example.org/hostile#Choices_36_b]
+      state http://example.org/hostile#Choices_36 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_37_a,http://example.org/hostile#Choices_37_b]
+      state http://example.org/hostile#Choices_37 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_38_a,http://example.org/hostile#Choices_38_b]
+      state http://example.org/hostile#Choices_38 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_39_a,http://example.org/hostile#Choices_39_b]
+      state http://example.org/hostile#Choices_39 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_40_a,http://example.org/hostile#Choices_40_b]
+      state http://example.org/hostile#Choices_4 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_5_a,http://example.org/hostile#Choices_5_b]
+      state http://example.org/hostile#Choices_40 kind=DO initial=false end=true out=[]
+      state http://example.org/hostile#Choices_5 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_6_a,http://example.org/hostile#Choices_6_b]
+      state http://example.org/hostile#Choices_6 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_7_a,http://example.org/hostile#Choices_7_b]
+      state http://example.org/hostile#Choices_7 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_8_a,http://example.org/hostile#Choices_8_b]
+      state http://example.org/hostile#Choices_8 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_9_a,http://example.org/hostile#Choices_9_b]
+      state http://example.org/hostile#Choices_9 kind=DO initial=false end=false out=[http://example.org/hostile#Choices_10_a,http://example.org/hostile#Choices_10_b]
+      transition http://example.org/hostile#Choices_10_a kind=DO alps=NONE source=http://example.org/hostile#Choices_9 target=http://example.org/hostile#Choices_10 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_10_b kind=DO alps=NONE source=http://example.org/hostile#Choices_9 target=http://example.org/hostile#Choices_10 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_11_a kind=DO alps=NONE source=http://example.org/hostile#Choices_10 target=http://example.org/hostile#Choices_11 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_11_b kind=DO alps=NONE source=http://example.org/hostile#Choices_10 target=http://example.org/hostile#Choices_11 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_12_a kind=DO alps=NONE source=http://example.org/hostile#Choices_11 target=http://example.org/hostile#Choices_12 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_12_b kind=DO alps=NONE source=http://example.org/hostile#Choices_11 target=http://example.org/hostile#Choices_12 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_13_a kind=DO alps=NONE source=http://example.org/hostile#Choices_12 target=http://example.org/hostile#Choices_13 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_13_b kind=DO alps=NONE source=http://example.org/hostile#Choices_12 target=http://example.org/hostile#Choices_13 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_14_a kind=DO alps=NONE source=http://example.org/hostile#Choices_13 target=http://example.org/hostile#Choices_14 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_14_b kind=DO alps=NONE source=http://example.org/hostile#Choices_13 target=http://example.org/hostile#Choices_14 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_15_a kind=DO alps=NONE source=http://example.org/hostile#Choices_14 target=http://example.org/hostile#Choices_15 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_15_b kind=DO alps=NONE source=http://example.org/hostile#Choices_14 target=http://example.org/hostile#Choices_15 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_16_a kind=DO alps=NONE source=http://example.org/hostile#Choices_15 target=http://example.org/hostile#Choices_16 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_16_b kind=DO alps=NONE source=http://example.org/hostile#Choices_15 target=http://example.org/hostile#Choices_16 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_17_a kind=DO alps=NONE source=http://example.org/hostile#Choices_16 target=http://example.org/hostile#Choices_17 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_17_b kind=DO alps=NONE source=http://example.org/hostile#Choices_16 target=http://example.org/hostile#Choices_17 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_18_a kind=DO alps=NONE source=http://example.org/hostile#Choices_17 target=http://example.org/hostile#Choices_18 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_18_b kind=DO alps=NONE source=http://example.org/hostile#Choices_17 target=http://example.org/hostile#Choices_18 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_19_a kind=DO alps=NONE source=http://example.org/hostile#Choices_18 target=http://example.org/hostile#Choices_19 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_19_b kind=DO alps=NONE source=http://example.org/hostile#Choices_18 target=http://example.org/hostile#Choices_19 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_1_a kind=DO alps=NONE source=http://example.org/hostile#Choices_0 target=http://example.org/hostile#Choices_1 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_1_b kind=DO alps=NONE source=http://example.org/hostile#Choices_0 target=http://example.org/hostile#Choices_1 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_20_a kind=DO alps=NONE source=http://example.org/hostile#Choices_19 target=http://example.org/hostile#Choices_20 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_20_b kind=DO alps=NONE source=http://example.org/hostile#Choices_19 target=http://example.org/hostile#Choices_20 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_21_a kind=DO alps=NONE source=http://example.org/hostile#Choices_20 target=http://example.org/hostile#Choices_21 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_21_b kind=DO alps=NONE source=http://example.org/hostile#Choices_20 target=http://example.org/hostile#Choices_21 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_22_a kind=DO alps=NONE source=http://example.org/hostile#Choices_21 target=http://example.org/hostile#Choices_22 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_22_b kind=DO alps=NONE source=http://example.org/hostile#Choices_21 target=http://example.org/hostile#Choices_22 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_23_a kind=DO alps=NONE source=http://example.org/hostile#Choices_22 target=http://example.org/hostile#Choices_23 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_23_b kind=DO alps=NONE source=http://example.org/hostile#Choices_22 target=http://example.org/hostile#Choices_23 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_24_a kind=DO alps=NONE source=http://example.org/hostile#Choices_23 target=http://example.org/hostile#Choices_24 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_24_b kind=DO alps=NONE source=http://example.org/hostile#Choices_23 target=http://example.org/hostile#Choices_24 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_25_a kind=DO alps=NONE source=http://example.org/hostile#Choices_24 target=http://example.org/hostile#Choices_25 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_25_b kind=DO alps=NONE source=http://example.org/hostile#Choices_24 target=http://example.org/hostile#Choices_25 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_26_a kind=DO alps=NONE source=http://example.org/hostile#Choices_25 target=http://example.org/hostile#Choices_26 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_26_b kind=DO alps=NONE source=http://example.org/hostile#Choices_25 target=http://example.org/hostile#Choices_26 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_27_a kind=DO alps=NONE source=http://example.org/hostile#Choices_26 target=http://example.org/hostile#Choices_27 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_27_b kind=DO alps=NONE source=http://example.org/hostile#Choices_26 target=http://example.org/hostile#Choices_27 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_28_a kind=DO alps=NONE source=http://example.org/hostile#Choices_27 target=http://example.org/hostile#Choices_28 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_28_b kind=DO alps=NONE source=http://example.org/hostile#Choices_27 target=http://example.org/hostile#Choices_28 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_29_a kind=DO alps=NONE source=http://example.org/hostile#Choices_28 target=http://example.org/hostile#Choices_29 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_29_b kind=DO alps=NONE source=http://example.org/hostile#Choices_28 target=http://example.org/hostile#Choices_29 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_2_a kind=DO alps=NONE source=http://example.org/hostile#Choices_1 target=http://example.org/hostile#Choices_2 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_2_b kind=DO alps=NONE source=http://example.org/hostile#Choices_1 target=http://example.org/hostile#Choices_2 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_30_a kind=DO alps=NONE source=http://example.org/hostile#Choices_29 target=http://example.org/hostile#Choices_30 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_30_b kind=DO alps=NONE source=http://example.org/hostile#Choices_29 target=http://example.org/hostile#Choices_30 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_31_a kind=DO alps=NONE source=http://example.org/hostile#Choices_30 target=http://example.org/hostile#Choices_31 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_31_b kind=DO alps=NONE source=http://example.org/hostile#Choices_30 target=http://example.org/hostile#Choices_31 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_32_a kind=DO alps=NONE source=http://example.org/hostile#Choices_31 target=http://example.org/hostile#Choices_32 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_32_b kind=DO alps=NONE source=http://example.org/hostile#Choices_31 target=http://example.org/hostile#Choices_32 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_33_a kind=DO alps=NONE source=http://example.org/hostile#Choices_32 target=http://example.org/hostile#Choices_33 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_33_b kind=DO alps=NONE source=http://example.org/hostile#Choices_32 target=http://example.org/hostile#Choices_33 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_34_a kind=DO alps=NONE source=http://example.org/hostile#Choices_33 target=http://example.org/hostile#Choices_34 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_34_b kind=DO alps=NONE source=http://example.org/hostile#Choices_33 target=http://example.org/hostile#Choices_34 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_35_a kind=DO alps=NONE source=http://example.org/hostile#Choices_34 target=http://example.org/hostile#Choices_35 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_35_b kind=DO alps=NONE source=http://example.org/hostile#Choices_34 target=http://example.org/hostile#Choices_35 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_36_a kind=DO alps=NONE source=http://example.org/hostile#Choices_35 target=http://example.org/hostile#Choices_36 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_36_b kind=DO alps=NONE source=http://example.org/hostile#Choices_35 target=http://example.org/hostile#Choices_36 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_37_a kind=DO alps=NONE source=http://example.org/hostile#Choices_36 target=http://example.org/hostile#Choices_37 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_37_b kind=DO alps=NONE source=http://example.org/hostile#Choices_36 target=http://example.org/hostile#Choices_37 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_38_a kind=DO alps=NONE source=http://example.org/hostile#Choices_37 target=http://example.org/hostile#Choices_38 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_38_b kind=DO alps=NONE source=http://example.org/hostile#Choices_37 target=http://example.org/hostile#Choices_38 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_39_a kind=DO alps=NONE source=http://example.org/hostile#Choices_38 target=http://example.org/hostile#Choices_39 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_39_b kind=DO alps=NONE source=http://example.org/hostile#Choices_38 target=http://example.org/hostile#Choices_39 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_3_a kind=DO alps=NONE source=http://example.org/hostile#Choices_2 target=http://example.org/hostile#Choices_3 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_3_b kind=DO alps=NONE source=http://example.org/hostile#Choices_2 target=http://example.org/hostile#Choices_3 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_40_a kind=DO alps=NONE source=http://example.org/hostile#Choices_39 target=http://example.org/hostile#Choices_40 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_40_b kind=DO alps=NONE source=http://example.org/hostile#Choices_39 target=http://example.org/hostile#Choices_40 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_4_a kind=DO alps=NONE source=http://example.org/hostile#Choices_3 target=http://example.org/hostile#Choices_4 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_4_b kind=DO alps=NONE source=http://example.org/hostile#Choices_3 target=http://example.org/hostile#Choices_4 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_5_a kind=DO alps=NONE source=http://example.org/hostile#Choices_4 target=http://example.org/hostile#Choices_5 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_5_b kind=DO alps=NONE source=http://example.org/hostile#Choices_4 target=http://example.org/hostile#Choices_5 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_6_a kind=DO alps=NONE source=http://example.org/hostile#Choices_5 target=http://example.org/hostile#Choices_6 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_6_b kind=DO alps=NONE source=http://example.org/hostile#Choices_5 target=http://example.org/hostile#Choices_6 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_7_a kind=DO alps=NONE source=http://example.org/hostile#Choices_6 target=http://example.org/hostile#Choices_7 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_7_b kind=DO alps=NONE source=http://example.org/hostile#Choices_6 target=http://example.org/hostile#Choices_7 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_8_a kind=DO alps=NONE source=http://example.org/hostile#Choices_7 target=http://example.org/hostile#Choices_8 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_8_b kind=DO alps=NONE source=http://example.org/hostile#Choices_7 target=http://example.org/hostile#Choices_8 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_9_a kind=DO alps=NONE source=http://example.org/hostile#Choices_8 target=http://example.org/hostile#Choices_9 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Choices_9_b kind=DO alps=NONE source=http://example.org/hostile#Choices_8 target=http://example.org/hostile#Choices_9 condition=- message=- partner=- timeout=-
+  subject http://example.org/hostile#Later kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/hostile#SBD_Later kind=BASE initial=http://example.org/hostile#Later_0 ends=[http://example.org/hostile#Later_2]
+      state http://example.org/hostile#Later_0 kind=DO initial=true end=false out=[http://example.org/hostile#Later_1_a]
+      state http://example.org/hostile#Later_1 kind=DO initial=false end=false out=[http://example.org/hostile#Later_2_a]
+      state http://example.org/hostile#Later_2 kind=DO initial=false end=true out=[]
+      transition http://example.org/hostile#Later_1_a kind=DO alps=NONE source=http://example.org/hostile#Later_0 target=http://example.org/hostile#Later_1 condition=- message=- partner=- timeout=-
+      transition http://example.org/hostile#Later_2_a kind=DO alps=NONE source=http://example.org/hostile#Later_1 target=http://example.org/hostile#Later_2 condition=- message=- partner=- timeout=-

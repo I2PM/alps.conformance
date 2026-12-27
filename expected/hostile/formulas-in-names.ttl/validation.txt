@@ -1,0 +1,1 @@
+INFO model-without-start-subject http://example.org/hostile#Model | ProcessModel 'Model': has no start subject

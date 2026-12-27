@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE rdf:RDF [
+<!ENTITY a0 "x">
+<!ENTITY a1 "&a0;">
+<!ENTITY a2 "&a1;">
+<!ENTITY a3 "&a2;">
+<!ENTITY a4 "&a3;">
+<!ENTITY a5 "&a4;">
+<!ENTITY a6 "&a5;">
+<!ENTITY a7 "&a6;">
+<!ENTITY a8 "&a7;">
+<!ENTITY a9 "&a8;">
+<!ENTITY a10 "&a9;">
+<!ENTITY a11 "&a10;">
+<!ENTITY a12 "&a11;">
+<!ENTITY a13 "&a12;">
+<!ENTITY a14 "&a13;">
+<!ENTITY a15 "&a14;">
+<!ENTITY a16 "&a15;">
+<!ENTITY a17 "&a16;">
+<!ENTITY a18 "&a17;">
+<!ENTITY a19 "&a18;">
+<!ENTITY a20 "&a19;">
+]>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:x="http://example.org/x#" xml:base="http://example.org/hostile">
+<rdf:Description rdf:about="#A"><rdfs:label>&a20;</rdfs:label></rdf:Description>
+</rdf:RDF>

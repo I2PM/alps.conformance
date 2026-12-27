@@ -1,0 +1,15 @@
+{
+  "model": "http://example.org/hostile#Model",
+  "depth": 2,
+  "validation": null,
+  "simulated": true,
+  "counts": {"construction": 3, "additional": 2, "runtimeChance": 0},
+  "advice": "Fix the construction problems first (structure: messages of the SID that a behavior never sends or receives, missing start states, transitions without partner or message), then check again. The other findings are often consequences of them: ignore them until there are no construction problems.",
+  "findings": [
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "A", "element": "http://example.org/hostile#A", "message": "The message > Answer < is defined to be send in the SID but never send in SBD"},
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "A", "element": "http://example.org/hostile#A", "message": "The message > Question < is defined to be received in the SID but never received in SBD"},
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "B", "element": "http://example.org/hostile#B", "message": "The message > News < is defined to be send in the SID but never send in SBD"},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "Caller", "element": "http://example.org/hostile#AnswerReceived", "message": "receive transition: AnswerReceived - could not get a response from: A asking for message: Answer - in response to message: Question"},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "Caller", "element": "http://example.org/hostile#Wait", "message": "initial receive state: Wait - could not get a first send time from: B asking for message: News (May not be send?)"}
+  ]
+}

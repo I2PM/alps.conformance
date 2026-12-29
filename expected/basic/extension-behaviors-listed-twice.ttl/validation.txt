@@ -1,0 +1,2 @@
+WARNING send-without-receive http://example.org/extension-behaviors-listed-twice#T_Card | Transition 'T_Card': sends MessageSpecification 'Card' to Subject 'Customer', whose behaviors never receive it from Subject 'Z_Extension'
+WARNING send-without-receive http://example.org/extension-behaviors-listed-twice#T_Gift | Transition 'T_Gift': sends MessageSpecification 'Gift' to Subject 'Customer', whose behaviors never receive it from Subject 'A_Extension'

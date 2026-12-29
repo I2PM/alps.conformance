@@ -1,0 +1,4 @@
+section;severity;subject;element;message
+ADDITIONAL;NOTE;Shop;http://example.org/standard-pass-without-layers#Shop;Note: SBD_Cancelling is a guard behavior of Shop. Its runtime is not part of the runtime of the subject.
+ADDITIONAL;WARNING;;;Warning: the model contains guard behaviors (interrupts at an unknown point in time). SimpleSim does not consider them in the runtimes - with guards the calculated runtimes are debatable.
+ADDITIONAL;WARNING;Customer;http://example.org/standard-pass-without-layers#T_Refunded;receive transition: T_Refunded - could not get a response from: Shop asking for message: Refund - in response to message: Cancellation

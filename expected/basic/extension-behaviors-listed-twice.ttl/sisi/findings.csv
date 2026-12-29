@@ -1,0 +1,8 @@
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;Customer;http://example.org/extension-behaviors-listed-twice#Customer;The message > Card < is defined to be received in the SID but never received in SBD
+CONSTRUCTION;WARNING;Customer;http://example.org/extension-behaviors-listed-twice#Customer;The message > Gift < is defined to be received in the SID but never received in SBD
+ADDITIONAL;NOTE;A_Extension;http://example.org/extension-behaviors-listed-twice#A_Extension;Note: A_Extension is an extension behavior. It is checked from all its entry points (state extensions with outgoing transitions), but its runtime is not meaningful. For a simulation, change the base behavior instead.
+ADDITIONAL;NOTE;Z_Extension;http://example.org/extension-behaviors-listed-twice#Z_Extension;Note: Z_Extension is an extension behavior. It is checked from all its entry points (state extensions with outgoing transitions), but its runtime is not meaningful. For a simulation, change the base behavior instead.
+ADDITIONAL;NOTE;Z_Guard;http://example.org/extension-behaviors-listed-twice#Z_Guard;Note: Z_Guard is a guard behavior. Its runtime (once it is triggered) is listed separately, but it is not part of the runtime of the guarded subject.
+ADDITIONAL;WARNING;;;Warning: the model contains guard behaviors (interrupts at an unknown point in time). SimpleSim does not consider them in the runtimes - with guards the calculated runtimes are debatable.
+ADDITIONAL;WARNING;Z_Guard;http://example.org/extension-behaviors-listed-twice#AwaitCancellation;initial receive state: AwaitCancellation - could not get a first send time from: Customer asking for message: Cancellation (May not be send?)

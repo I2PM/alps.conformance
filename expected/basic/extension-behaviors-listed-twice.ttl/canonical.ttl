@@ -1,0 +1,603 @@
+@prefix : <http://example.org/extension-behaviors-listed-twice#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:A_Extension pass:belongsTo :ExtensionLayer .
+:A_Extension pass:contains :SBD_Card .
+:A_Extension pass:contains :SBD_Gift .
+:A_Extension pass:containsBehavior :SBD_Card .
+:A_Extension pass:containsBehavior :SBD_Gift .
+:A_Extension pass:hasModelComponentID "A_Extension" .
+:A_Extension pass:isReferencedBy :Z_Extension .
+:A_Extension pass:references :Shop .
+:A_Extension alps:extends :Shop .
+:A_Extension alps:isExtendedBy :Z_Extension .
+:A_Extension a alps:SubjectExtension .
+:A_Extension a owl:NamedIndividual .
+
+:AwaitCancellation pass:belongsTo :SBD_Cancelling .
+:AwaitCancellation pass:hasModelComponentID "AwaitCancellation" .
+:AwaitCancellation pass:hasOutgoingTransition :T_Cancelled .
+:AwaitCancellation pass:isInitialStateOf :SBD_Cancelling .
+:AwaitCancellation a pass:InitialStateOfBehavior .
+:AwaitCancellation a pass:ReceiveState .
+:AwaitCancellation a owl:NamedIndividual .
+
+:AwaitOrder pass:belongsTo :SBD_Shop .
+:AwaitOrder pass:hasModelComponentID "AwaitOrder" .
+:AwaitOrder pass:hasOutgoingTransition :T_Ordered .
+:AwaitOrder pass:isInitialStateOf :SBD_Shop .
+:AwaitOrder a pass:InitialStateOfBehavior .
+:AwaitOrder a pass:ReceiveState .
+:AwaitOrder a owl:NamedIndividual .
+
+:AwaitRefund pass:belongsTo :SBD_Customer .
+:AwaitRefund pass:hasIncomingTransition :T_Cancel .
+:AwaitRefund pass:hasModelComponentID "AwaitRefund" .
+:AwaitRefund pass:hasOutgoingTransition :T_Refunded .
+:AwaitRefund a pass:ReceiveState .
+:AwaitRefund a owl:NamedIndividual .
+
+:BaseLayer pass:belongsTo :Model .
+:BaseLayer pass:contains :Cancellation .
+:BaseLayer pass:contains :CancellationExchange .
+:BaseLayer pass:contains :Customer .
+:BaseLayer pass:contains :Order .
+:BaseLayer pass:contains :OrderExchange .
+:BaseLayer pass:contains :Refund .
+:BaseLayer pass:contains :RefundExchange .
+:BaseLayer pass:contains :SBD_Customer .
+:BaseLayer pass:contains :SBD_Shop .
+:BaseLayer pass:contains :Shop .
+:BaseLayer pass:hasModelComponentID "BaseLayer" .
+:BaseLayer pass:hasPriorityNumber "4"^^xsd:positiveInteger .
+:BaseLayer pass:isReferencedBy :GuardLayer .
+:BaseLayer pass:isReferencedBy :MacroLayer .
+:BaseLayer alps:isExtendedBy :GuardLayer .
+:BaseLayer alps:isExtendedBy :MacroLayer .
+:BaseLayer a alps:BaseLayer .
+:BaseLayer a owl:NamedIndividual .
+
+:Cancel pass:belongsTo :SBD_Customer .
+:Cancel pass:hasIncomingTransition :T_Order .
+:Cancel pass:hasModelComponentID "Cancel" .
+:Cancel pass:hasOutgoingTransition :T_Cancel .
+:Cancel a pass:SendState .
+:Cancel a owl:NamedIndividual .
+
+:Cancellation pass:belongsTo :BaseLayer .
+:Cancellation pass:hasModelComponentID "Cancellation" .
+:Cancellation a pass:MessageSpecification .
+:Cancellation a owl:NamedIndividual .
+
+:CancellationExchange pass:belongsTo :BaseLayer .
+:CancellationExchange pass:hasCorrespondent :Customer .
+:CancellationExchange pass:hasCorrespondent :Shop .
+:CancellationExchange pass:hasMessageType :Cancellation .
+:CancellationExchange pass:hasModelComponentID "CancellationExchange" .
+:CancellationExchange pass:hasReceiver :Shop .
+:CancellationExchange pass:hasSender :Customer .
+:CancellationExchange a pass:MessageExchange .
+:CancellationExchange a owl:NamedIndividual .
+
+:Cancelled pass:belongsTo :SBD_Cancelling .
+:Cancelled pass:hasIncomingTransition :T_PayBack .
+:Cancelled pass:hasModelComponentID "Cancelled" .
+:Cancelled pass:isEndStateOf :SBD_Cancelling .
+:Cancelled a pass:DoState .
+:Cancelled a pass:EndState .
+:Cancelled a owl:NamedIndividual .
+
+:Card pass:belongsTo :ExtensionLayer .
+:Card pass:hasModelComponentID "Card" .
+:Card a pass:MessageSpecification .
+:Card a owl:NamedIndividual .
+
+:CardExchange pass:belongsTo :ExtensionLayer .
+:CardExchange pass:hasCorrespondent :Customer .
+:CardExchange pass:hasCorrespondent :Shop .
+:CardExchange pass:hasMessageType :Card .
+:CardExchange pass:hasModelComponentID "CardExchange" .
+:CardExchange pass:hasReceiver :Customer .
+:CardExchange pass:hasSender :Shop .
+:CardExchange a pass:MessageExchange .
+:CardExchange a owl:NamedIndividual .
+
+:CardSent pass:belongsTo :SBD_Card .
+:CardSent pass:hasIncomingTransition :T_Card .
+:CardSent pass:hasModelComponentID "CardSent" .
+:CardSent pass:isEndStateOf :SBD_Card .
+:CardSent a pass:DoState .
+:CardSent a pass:EndState .
+:CardSent a owl:NamedIndividual .
+
+:Customer pass:belongsTo :BaseLayer .
+:Customer pass:contains :SBD_Customer .
+:Customer pass:containsBaseBehavior :SBD_Customer .
+:Customer pass:containsBehavior :SBD_Customer .
+:Customer pass:hasIncomingMessageExchange :CardExchange .
+:Customer pass:hasIncomingMessageExchange :GiftExchange .
+:Customer pass:hasIncomingMessageExchange :RefundExchange .
+:Customer pass:hasMessageExchange :CancellationExchange .
+:Customer pass:hasMessageExchange :CardExchange .
+:Customer pass:hasMessageExchange :GiftExchange .
+:Customer pass:hasMessageExchange :OrderExchange .
+:Customer pass:hasMessageExchange :RefundExchange .
+:Customer pass:hasModelComponentID "Customer" .
+:Customer pass:hasOutgoingMessageExchange :CancellationExchange .
+:Customer pass:hasOutgoingMessageExchange :OrderExchange .
+:Customer a pass:FullySpecifiedSubject .
+:Customer a pass:StartSubject .
+:Customer a owl:NamedIndividual .
+
+:ExtensionLayer pass:belongsTo :Model .
+:ExtensionLayer pass:contains :A_Extension .
+:ExtensionLayer pass:contains :Card .
+:ExtensionLayer pass:contains :CardExchange .
+:ExtensionLayer pass:contains :Gift .
+:ExtensionLayer pass:contains :GiftExchange .
+:ExtensionLayer pass:contains :SBD_Card .
+:ExtensionLayer pass:contains :SBD_Gift .
+:ExtensionLayer pass:contains :Z_Extension .
+:ExtensionLayer pass:hasModelComponentID "ExtensionLayer" .
+:ExtensionLayer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:ExtensionLayer pass:references :MacroLayer .
+:ExtensionLayer alps:extends :MacroLayer .
+:ExtensionLayer a alps:ExtensionLayer .
+:ExtensionLayer a owl:NamedIndividual .
+
+:Finished pass:belongsTo :SBD_Customer .
+:Finished pass:hasIncomingTransition :T_Refunded .
+:Finished pass:hasModelComponentID "Finished" .
+:Finished pass:isEndStateOf :SBD_Customer .
+:Finished a pass:DoState .
+:Finished a pass:EndState .
+:Finished a owl:NamedIndividual .
+
+:Gift pass:belongsTo :ExtensionLayer .
+:Gift pass:hasModelComponentID "Gift" .
+:Gift a pass:MessageSpecification .
+:Gift a owl:NamedIndividual .
+
+:GiftExchange pass:belongsTo :ExtensionLayer .
+:GiftExchange pass:hasCorrespondent :Customer .
+:GiftExchange pass:hasCorrespondent :Shop .
+:GiftExchange pass:hasMessageType :Gift .
+:GiftExchange pass:hasModelComponentID "GiftExchange" .
+:GiftExchange pass:hasReceiver :Customer .
+:GiftExchange pass:hasSender :Shop .
+:GiftExchange a pass:MessageExchange .
+:GiftExchange a owl:NamedIndividual .
+
+:GiftSent pass:belongsTo :SBD_Gift .
+:GiftSent pass:hasIncomingTransition :T_Gift .
+:GiftSent pass:hasModelComponentID "GiftSent" .
+:GiftSent pass:isEndStateOf :SBD_Gift .
+:GiftSent a pass:DoState .
+:GiftSent a pass:EndState .
+:GiftSent a owl:NamedIndividual .
+
+:GuardLayer pass:belongsTo :Model .
+:GuardLayer pass:contains :SBD_Cancelling .
+:GuardLayer pass:contains :Z_Guard .
+:GuardLayer pass:hasModelComponentID "GuardLayer" .
+:GuardLayer pass:hasPriorityNumber "2"^^xsd:positiveInteger .
+:GuardLayer pass:references :BaseLayer .
+:GuardLayer alps:extends :BaseLayer .
+:GuardLayer a alps:GuardLayer .
+:GuardLayer a owl:NamedIndividual .
+
+:MacroLayer pass:belongsTo :Model .
+:MacroLayer pass:contains :SBD_Packing .
+:MacroLayer pass:contains :Z_Macro .
+:MacroLayer pass:hasModelComponentID "MacroLayer" .
+:MacroLayer pass:hasPriorityNumber "3"^^xsd:positiveInteger .
+:MacroLayer pass:isReferencedBy :ExtensionLayer .
+:MacroLayer pass:references :BaseLayer .
+:MacroLayer alps:extends :BaseLayer .
+:MacroLayer alps:isExtendedBy :ExtensionLayer .
+:MacroLayer a alps:MacroLayer .
+:MacroLayer a owl:NamedIndividual .
+
+:Model pass:contains :BaseLayer .
+:Model pass:contains :ExtensionLayer .
+:Model pass:contains :GuardLayer .
+:Model pass:contains :MacroLayer .
+:Model pass:hasModelComponentID "Model" .
+:Model pass:hasStartSubject :Customer .
+:Model a pass:PASSProcessModel .
+:Model a owl:NamedIndividual .
+
+:Order pass:belongsTo :BaseLayer .
+:Order pass:hasModelComponentID "Order" .
+:Order a pass:MessageSpecification .
+:Order a owl:NamedIndividual .
+
+:OrderExchange pass:belongsTo :BaseLayer .
+:OrderExchange pass:hasCorrespondent :Customer .
+:OrderExchange pass:hasCorrespondent :Shop .
+:OrderExchange pass:hasMessageType :Order .
+:OrderExchange pass:hasModelComponentID "OrderExchange" .
+:OrderExchange pass:hasReceiver :Shop .
+:OrderExchange pass:hasSender :Customer .
+:OrderExchange a pass:MessageExchange .
+:OrderExchange a owl:NamedIndividual .
+
+:Pack pass:belongsTo :SBD_Shop .
+:Pack pass:hasIncomingTransition :T_Ordered .
+:Pack pass:hasModelComponentID "Pack" .
+:Pack pass:hasOutgoingTransition :T_Packed .
+:Pack pass:references :SBD_Packing .
+:Pack pass:referencesMacroBehavior :SBD_Packing .
+:Pack a pass:MacroState .
+:Pack a owl:NamedIndividual .
+
+:PayBack pass:belongsTo :SBD_Cancelling .
+:PayBack pass:hasIncomingTransition :T_Cancelled .
+:PayBack pass:hasModelComponentID "PayBack" .
+:PayBack pass:hasOutgoingTransition :T_PayBack .
+:PayBack a pass:SendState .
+:PayBack a owl:NamedIndividual .
+
+:PlaceOrder pass:belongsTo :SBD_Customer .
+:PlaceOrder pass:hasModelComponentID "PlaceOrder" .
+:PlaceOrder pass:hasOutgoingTransition :T_Order .
+:PlaceOrder pass:isInitialStateOf :SBD_Customer .
+:PlaceOrder a pass:InitialStateOfBehavior .
+:PlaceOrder a pass:SendState .
+:PlaceOrder a owl:NamedIndividual .
+
+:Refund pass:belongsTo :BaseLayer .
+:Refund pass:hasModelComponentID "Refund" .
+:Refund a pass:MessageSpecification .
+:Refund a owl:NamedIndividual .
+
+:RefundExchange pass:belongsTo :BaseLayer .
+:RefundExchange pass:hasCorrespondent :Customer .
+:RefundExchange pass:hasCorrespondent :Shop .
+:RefundExchange pass:hasMessageType :Refund .
+:RefundExchange pass:hasModelComponentID "RefundExchange" .
+:RefundExchange pass:hasReceiver :Customer .
+:RefundExchange pass:hasSender :Shop .
+:RefundExchange a pass:MessageExchange .
+:RefundExchange a owl:NamedIndividual .
+
+:SBD_Cancelling pass:belongsTo :GuardLayer .
+:SBD_Cancelling pass:belongsTo :Shop .
+:SBD_Cancelling pass:belongsTo :Z_Guard .
+:SBD_Cancelling pass:contains :AwaitCancellation .
+:SBD_Cancelling pass:contains :Cancelled .
+:SBD_Cancelling pass:contains :PayBack .
+:SBD_Cancelling pass:contains :T_Cancelled .
+:SBD_Cancelling pass:contains :T_PayBack .
+:SBD_Cancelling pass:guardsBehavior :SBD_Shop .
+:SBD_Cancelling pass:hasEndState :Cancelled .
+:SBD_Cancelling pass:hasInitialState :AwaitCancellation .
+:SBD_Cancelling pass:hasModelComponentID "SBD_Cancelling" .
+:SBD_Cancelling pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Cancelling a pass:GuardBehavior .
+:SBD_Cancelling a owl:NamedIndividual .
+
+:SBD_Card pass:belongsTo :A_Extension .
+:SBD_Card pass:belongsTo :ExtensionLayer .
+:SBD_Card pass:belongsTo :Shop .
+:SBD_Card pass:belongsTo :Z_Extension .
+:SBD_Card pass:contains :CardSent .
+:SBD_Card pass:contains :SendCard .
+:SBD_Card pass:contains :T_Card .
+:SBD_Card pass:hasEndState :CardSent .
+:SBD_Card pass:hasInitialState :SendCard .
+:SBD_Card pass:hasModelComponentID "SBD_Card" .
+:SBD_Card pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Card a pass:SubjectBehavior .
+:SBD_Card a owl:NamedIndividual .
+
+:SBD_Customer pass:belongsTo :BaseLayer .
+:SBD_Customer pass:belongsTo :Customer .
+:SBD_Customer pass:contains :AwaitRefund .
+:SBD_Customer pass:contains :Cancel .
+:SBD_Customer pass:contains :Finished .
+:SBD_Customer pass:contains :PlaceOrder .
+:SBD_Customer pass:contains :T_Cancel .
+:SBD_Customer pass:contains :T_Order .
+:SBD_Customer pass:contains :T_Refunded .
+:SBD_Customer pass:hasEndState :Finished .
+:SBD_Customer pass:hasInitialState :PlaceOrder .
+:SBD_Customer pass:hasModelComponentID "SBD_Customer" .
+:SBD_Customer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Customer pass:isBaseBehaviorOf :Customer .
+:SBD_Customer a pass:SubjectBaseBehavior .
+:SBD_Customer a owl:NamedIndividual .
+
+:SBD_Gift pass:belongsTo :A_Extension .
+:SBD_Gift pass:belongsTo :ExtensionLayer .
+:SBD_Gift pass:belongsTo :Shop .
+:SBD_Gift pass:contains :GiftSent .
+:SBD_Gift pass:contains :SendGift .
+:SBD_Gift pass:contains :T_Gift .
+:SBD_Gift pass:hasEndState :GiftSent .
+:SBD_Gift pass:hasInitialState :SendGift .
+:SBD_Gift pass:hasModelComponentID "SBD_Gift" .
+:SBD_Gift pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Gift a pass:SubjectBehavior .
+:SBD_Gift a owl:NamedIndividual .
+
+:SBD_Packing pass:belongsTo :MacroLayer .
+:SBD_Packing pass:belongsTo :Shop .
+:SBD_Packing pass:belongsTo :Z_Macro .
+:SBD_Packing pass:contains :T_Wrap .
+:SBD_Packing pass:contains :Wrap .
+:SBD_Packing pass:contains :Wrapped .
+:SBD_Packing pass:hasEndState :Wrapped .
+:SBD_Packing pass:hasInitialState :Wrap .
+:SBD_Packing pass:hasModelComponentID "SBD_Packing" .
+:SBD_Packing pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Packing pass:isReferencedBy :Pack .
+:SBD_Packing a pass:MacroBehavior .
+:SBD_Packing a owl:NamedIndividual .
+
+:SBD_Shop pass:belongsTo :BaseLayer .
+:SBD_Shop pass:belongsTo :Shop .
+:SBD_Shop pass:contains :AwaitOrder .
+:SBD_Shop pass:contains :Pack .
+:SBD_Shop pass:contains :Shipped .
+:SBD_Shop pass:contains :T_Ordered .
+:SBD_Shop pass:contains :T_Packed .
+:SBD_Shop pass:hasEndState :Shipped .
+:SBD_Shop pass:hasInitialState :AwaitOrder .
+:SBD_Shop pass:hasModelComponentID "SBD_Shop" .
+:SBD_Shop pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Shop pass:isBaseBehaviorOf :Shop .
+:SBD_Shop a pass:SubjectBaseBehavior .
+:SBD_Shop a owl:NamedIndividual .
+
+:SendCard pass:belongsTo :SBD_Card .
+:SendCard pass:hasModelComponentID "SendCard" .
+:SendCard pass:hasOutgoingTransition :T_Card .
+:SendCard pass:isInitialStateOf :SBD_Card .
+:SendCard a pass:InitialStateOfBehavior .
+:SendCard a pass:SendState .
+:SendCard a owl:NamedIndividual .
+
+:SendGift pass:belongsTo :SBD_Gift .
+:SendGift pass:hasModelComponentID "SendGift" .
+:SendGift pass:hasOutgoingTransition :T_Gift .
+:SendGift pass:isInitialStateOf :SBD_Gift .
+:SendGift a pass:InitialStateOfBehavior .
+:SendGift a pass:SendState .
+:SendGift a owl:NamedIndividual .
+
+:Shipped pass:belongsTo :SBD_Shop .
+:Shipped pass:hasIncomingTransition :T_Packed .
+:Shipped pass:hasModelComponentID "Shipped" .
+:Shipped pass:isEndStateOf :SBD_Shop .
+:Shipped a pass:DoState .
+:Shipped a pass:EndState .
+:Shipped a owl:NamedIndividual .
+
+:Shop pass:belongsTo :BaseLayer .
+:Shop pass:contains :SBD_Cancelling .
+:Shop pass:contains :SBD_Card .
+:Shop pass:contains :SBD_Gift .
+:Shop pass:contains :SBD_Packing .
+:Shop pass:contains :SBD_Shop .
+:Shop pass:containsBaseBehavior :SBD_Shop .
+:Shop pass:containsBehavior :SBD_Cancelling .
+:Shop pass:containsBehavior :SBD_Card .
+:Shop pass:containsBehavior :SBD_Gift .
+:Shop pass:containsBehavior :SBD_Packing .
+:Shop pass:containsBehavior :SBD_Shop .
+:Shop pass:hasIncomingMessageExchange :CancellationExchange .
+:Shop pass:hasIncomingMessageExchange :OrderExchange .
+:Shop pass:hasMessageExchange :CancellationExchange .
+:Shop pass:hasMessageExchange :CardExchange .
+:Shop pass:hasMessageExchange :GiftExchange .
+:Shop pass:hasMessageExchange :OrderExchange .
+:Shop pass:hasMessageExchange :RefundExchange .
+:Shop pass:hasModelComponentID "Shop" .
+:Shop pass:hasOutgoingMessageExchange :CardExchange .
+:Shop pass:hasOutgoingMessageExchange :GiftExchange .
+:Shop pass:hasOutgoingMessageExchange :RefundExchange .
+:Shop pass:isReferencedBy :A_Extension .
+:Shop pass:isReferencedBy :Z_Guard .
+:Shop pass:isReferencedBy :Z_Macro .
+:Shop alps:isExtendedBy :A_Extension .
+:Shop alps:isExtendedBy :Z_Guard .
+:Shop alps:isExtendedBy :Z_Macro .
+:Shop a pass:FullySpecifiedSubject .
+:Shop a owl:NamedIndividual .
+
+:T_Cancel pass:belongsTo :SBD_Customer .
+:T_Cancel pass:hasModelComponentID "T_Cancel" .
+:T_Cancel pass:hasSourceState :Cancel .
+:T_Cancel pass:hasTargetState :AwaitRefund .
+:T_Cancel pass:hasTransitionCondition :T_Cancel_condition .
+:T_Cancel a pass:SendTransition .
+:T_Cancel a owl:NamedIndividual .
+
+:T_Cancel_condition pass:hasModelComponentID "T_Cancel_condition" .
+:T_Cancel_condition pass:requiresMessageSentTo :Shop .
+:T_Cancel_condition pass:requiresPerformedMessageExchange :CancellationExchange .
+:T_Cancel_condition pass:requiresSendingOfMessage :Cancellation .
+:T_Cancel_condition a pass:SendTransitionCondition .
+:T_Cancel_condition a owl:NamedIndividual .
+
+:T_Cancelled pass:belongsTo :SBD_Cancelling .
+:T_Cancelled pass:hasModelComponentID "T_Cancelled" .
+:T_Cancelled pass:hasSourceState :AwaitCancellation .
+:T_Cancelled pass:hasTargetState :PayBack .
+:T_Cancelled pass:hasTransitionCondition :T_Cancelled_condition .
+:T_Cancelled a pass:ReceiveTransition .
+:T_Cancelled a owl:NamedIndividual .
+
+:T_Cancelled_condition pass:hasModelComponentID "T_Cancelled_condition" .
+:T_Cancelled_condition pass:requiresMessageSentFrom :Customer .
+:T_Cancelled_condition pass:requiresPerformedMessageExchange :CancellationExchange .
+:T_Cancelled_condition pass:requiresReceptionOfMessage :Cancellation .
+:T_Cancelled_condition a pass:ReceiveTransitionCondition .
+:T_Cancelled_condition a owl:NamedIndividual .
+
+:T_Card pass:belongsTo :SBD_Card .
+:T_Card pass:hasModelComponentID "T_Card" .
+:T_Card pass:hasSourceState :SendCard .
+:T_Card pass:hasTargetState :CardSent .
+:T_Card pass:hasTransitionCondition :T_Card_condition .
+:T_Card a pass:SendTransition .
+:T_Card a owl:NamedIndividual .
+
+:T_Card_condition pass:hasModelComponentID "T_Card_condition" .
+:T_Card_condition pass:requiresMessageSentTo :Customer .
+:T_Card_condition pass:requiresPerformedMessageExchange :CardExchange .
+:T_Card_condition pass:requiresSendingOfMessage :Card .
+:T_Card_condition a pass:SendTransitionCondition .
+:T_Card_condition a owl:NamedIndividual .
+
+:T_Gift pass:belongsTo :SBD_Gift .
+:T_Gift pass:hasModelComponentID "T_Gift" .
+:T_Gift pass:hasSourceState :SendGift .
+:T_Gift pass:hasTargetState :GiftSent .
+:T_Gift pass:hasTransitionCondition :T_Gift_condition .
+:T_Gift a pass:SendTransition .
+:T_Gift a owl:NamedIndividual .
+
+:T_Gift_condition pass:hasModelComponentID "T_Gift_condition" .
+:T_Gift_condition pass:requiresMessageSentTo :Customer .
+:T_Gift_condition pass:requiresPerformedMessageExchange :GiftExchange .
+:T_Gift_condition pass:requiresSendingOfMessage :Gift .
+:T_Gift_condition a pass:SendTransitionCondition .
+:T_Gift_condition a owl:NamedIndividual .
+
+:T_Order pass:belongsTo :SBD_Customer .
+:T_Order pass:hasModelComponentID "T_Order" .
+:T_Order pass:hasSourceState :PlaceOrder .
+:T_Order pass:hasTargetState :Cancel .
+:T_Order pass:hasTransitionCondition :T_Order_condition .
+:T_Order a pass:SendTransition .
+:T_Order a owl:NamedIndividual .
+
+:T_Order_condition pass:hasModelComponentID "T_Order_condition" .
+:T_Order_condition pass:requiresMessageSentTo :Shop .
+:T_Order_condition pass:requiresPerformedMessageExchange :OrderExchange .
+:T_Order_condition pass:requiresSendingOfMessage :Order .
+:T_Order_condition a pass:SendTransitionCondition .
+:T_Order_condition a owl:NamedIndividual .
+
+:T_Ordered pass:belongsTo :SBD_Shop .
+:T_Ordered pass:hasModelComponentID "T_Ordered" .
+:T_Ordered pass:hasSourceState :AwaitOrder .
+:T_Ordered pass:hasTargetState :Pack .
+:T_Ordered pass:hasTransitionCondition :T_Ordered_condition .
+:T_Ordered a pass:ReceiveTransition .
+:T_Ordered a owl:NamedIndividual .
+
+:T_Ordered_condition pass:hasModelComponentID "T_Ordered_condition" .
+:T_Ordered_condition pass:requiresMessageSentFrom :Customer .
+:T_Ordered_condition pass:requiresPerformedMessageExchange :OrderExchange .
+:T_Ordered_condition pass:requiresReceptionOfMessage :Order .
+:T_Ordered_condition a pass:ReceiveTransitionCondition .
+:T_Ordered_condition a owl:NamedIndividual .
+
+:T_Packed pass:belongsTo :SBD_Shop .
+:T_Packed pass:hasModelComponentID "T_Packed" .
+:T_Packed pass:hasSourceState :Pack .
+:T_Packed pass:hasTargetState :Shipped .
+:T_Packed pass:hasTransitionCondition :T_Packed_condition .
+:T_Packed a pass:DoTransition .
+:T_Packed a owl:NamedIndividual .
+
+:T_Packed_condition pass:hasModelComponentID "T_Packed_condition" .
+:T_Packed_condition a pass:DoTransitionCondition .
+:T_Packed_condition a owl:NamedIndividual .
+
+:T_PayBack pass:belongsTo :SBD_Cancelling .
+:T_PayBack pass:hasModelComponentID "T_PayBack" .
+:T_PayBack pass:hasSourceState :PayBack .
+:T_PayBack pass:hasTargetState :Cancelled .
+:T_PayBack pass:hasTransitionCondition :T_PayBack_condition .
+:T_PayBack a pass:SendTransition .
+:T_PayBack a owl:NamedIndividual .
+
+:T_PayBack_condition pass:hasModelComponentID "T_PayBack_condition" .
+:T_PayBack_condition pass:requiresMessageSentTo :Customer .
+:T_PayBack_condition pass:requiresPerformedMessageExchange :RefundExchange .
+:T_PayBack_condition pass:requiresSendingOfMessage :Refund .
+:T_PayBack_condition a pass:SendTransitionCondition .
+:T_PayBack_condition a owl:NamedIndividual .
+
+:T_Refunded pass:belongsTo :SBD_Customer .
+:T_Refunded pass:hasModelComponentID "T_Refunded" .
+:T_Refunded pass:hasSourceState :AwaitRefund .
+:T_Refunded pass:hasTargetState :Finished .
+:T_Refunded pass:hasTransitionCondition :T_Refunded_condition .
+:T_Refunded a pass:ReceiveTransition .
+:T_Refunded a owl:NamedIndividual .
+
+:T_Refunded_condition pass:hasModelComponentID "T_Refunded_condition" .
+:T_Refunded_condition pass:requiresMessageSentFrom :Shop .
+:T_Refunded_condition pass:requiresPerformedMessageExchange :RefundExchange .
+:T_Refunded_condition pass:requiresReceptionOfMessage :Refund .
+:T_Refunded_condition a pass:ReceiveTransitionCondition .
+:T_Refunded_condition a owl:NamedIndividual .
+
+:T_Wrap pass:belongsTo :SBD_Packing .
+:T_Wrap pass:hasModelComponentID "T_Wrap" .
+:T_Wrap pass:hasSourceState :Wrap .
+:T_Wrap pass:hasTargetState :Wrapped .
+:T_Wrap pass:hasTransitionCondition :T_Wrap_condition .
+:T_Wrap a pass:DoTransition .
+:T_Wrap a owl:NamedIndividual .
+
+:T_Wrap_condition pass:hasModelComponentID "T_Wrap_condition" .
+:T_Wrap_condition a pass:DoTransitionCondition .
+:T_Wrap_condition a owl:NamedIndividual .
+
+:Wrap pass:belongsTo :SBD_Packing .
+:Wrap pass:hasModelComponentID "Wrap" .
+:Wrap pass:hasOutgoingTransition :T_Wrap .
+:Wrap pass:isInitialStateOf :SBD_Packing .
+:Wrap a pass:DoState .
+:Wrap a pass:InitialStateOfBehavior .
+:Wrap a owl:NamedIndividual .
+
+:Wrapped pass:belongsTo :SBD_Packing .
+:Wrapped pass:hasIncomingTransition :T_Wrap .
+:Wrapped pass:hasModelComponentID "Wrapped" .
+:Wrapped pass:isEndStateOf :SBD_Packing .
+:Wrapped a pass:DoState .
+:Wrapped a pass:EndState .
+:Wrapped a owl:NamedIndividual .
+
+:Z_Extension pass:belongsTo :ExtensionLayer .
+:Z_Extension pass:contains :SBD_Card .
+:Z_Extension pass:containsBehavior :SBD_Card .
+:Z_Extension pass:hasModelComponentID "Z_Extension" .
+:Z_Extension pass:references :A_Extension .
+:Z_Extension alps:extends :A_Extension .
+:Z_Extension a alps:SubjectExtension .
+:Z_Extension a owl:NamedIndividual .
+
+:Z_Guard pass:belongsTo :GuardLayer .
+:Z_Guard pass:contains :SBD_Cancelling .
+:Z_Guard pass:containsBehavior :SBD_Cancelling .
+:Z_Guard pass:hasModelComponentID "Z_Guard" .
+:Z_Guard pass:references :Shop .
+:Z_Guard alps:extends :Shop .
+:Z_Guard a alps:GuardExtension .
+:Z_Guard a owl:NamedIndividual .
+
+:Z_Macro pass:belongsTo :MacroLayer .
+:Z_Macro pass:contains :SBD_Packing .
+:Z_Macro pass:containsBehavior :SBD_Packing .
+:Z_Macro pass:hasModelComponentID "Z_Macro" .
+:Z_Macro pass:references :Shop .
+:Z_Macro alps:extends :Shop .
+:Z_Macro a alps:MacroExtension .
+:Z_Macro a owl:NamedIndividual .
+
+<http://example.org/extension-behaviors-listed-twice> a owl:Ontology .
+<http://example.org/extension-behaviors-listed-twice> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/extension-behaviors-listed-twice> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

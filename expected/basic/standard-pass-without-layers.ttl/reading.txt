@@ -1,0 +1,33 @@
+model http://example.org/standard-pass-without-layers#Model
+  subject http://example.org/standard-pass-without-layers#Customer kind=FULLY_SPECIFIED start=true extends=- max=-
+    behavior http://example.org/standard-pass-without-layers#SBD_Customer kind=BASE initial=http://example.org/standard-pass-without-layers#PlaceOrder ends=[http://example.org/standard-pass-without-layers#Finished]
+      state http://example.org/standard-pass-without-layers#AwaitRefund kind=RECEIVE initial=false end=false out=[http://example.org/standard-pass-without-layers#T_Refunded]
+      state http://example.org/standard-pass-without-layers#Cancel kind=SEND initial=false end=false out=[http://example.org/standard-pass-without-layers#T_Cancel]
+      state http://example.org/standard-pass-without-layers#Finished kind=DO initial=false end=true out=[]
+      state http://example.org/standard-pass-without-layers#PlaceOrder kind=SEND initial=true end=false out=[http://example.org/standard-pass-without-layers#T_Order]
+      transition http://example.org/standard-pass-without-layers#T_Cancel kind=SEND alps=NONE source=http://example.org/standard-pass-without-layers#Cancel target=http://example.org/standard-pass-without-layers#AwaitRefund condition=SEND message=http://example.org/standard-pass-without-layers#Cancellation partner=http://example.org/standard-pass-without-layers#Shop timeout=-
+      transition http://example.org/standard-pass-without-layers#T_Order kind=SEND alps=NONE source=http://example.org/standard-pass-without-layers#PlaceOrder target=http://example.org/standard-pass-without-layers#Cancel condition=SEND message=http://example.org/standard-pass-without-layers#Order partner=http://example.org/standard-pass-without-layers#Shop timeout=-
+      transition http://example.org/standard-pass-without-layers#T_Refunded kind=RECEIVE alps=NONE source=http://example.org/standard-pass-without-layers#AwaitRefund target=http://example.org/standard-pass-without-layers#Finished condition=RECEIVE message=http://example.org/standard-pass-without-layers#Refund partner=http://example.org/standard-pass-without-layers#Shop timeout=-
+  subject http://example.org/standard-pass-without-layers#Shop kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/standard-pass-without-layers#SBD_Cancelling kind=GUARD initial=http://example.org/standard-pass-without-layers#AwaitCancellation ends=[http://example.org/standard-pass-without-layers#Cancelled]
+      state http://example.org/standard-pass-without-layers#AwaitCancellation kind=RECEIVE initial=true end=false out=[http://example.org/standard-pass-without-layers#T_Cancelled]
+      state http://example.org/standard-pass-without-layers#Cancelled kind=DO initial=false end=true out=[]
+      state http://example.org/standard-pass-without-layers#PayBack kind=SEND initial=false end=false out=[http://example.org/standard-pass-without-layers#T_PayBack]
+      transition http://example.org/standard-pass-without-layers#T_Cancelled kind=RECEIVE alps=NONE source=http://example.org/standard-pass-without-layers#AwaitCancellation target=http://example.org/standard-pass-without-layers#PayBack condition=RECEIVE message=http://example.org/standard-pass-without-layers#Cancellation partner=http://example.org/standard-pass-without-layers#Customer timeout=-
+      transition http://example.org/standard-pass-without-layers#T_PayBack kind=SEND alps=NONE source=http://example.org/standard-pass-without-layers#PayBack target=http://example.org/standard-pass-without-layers#Cancelled condition=SEND message=http://example.org/standard-pass-without-layers#Refund partner=http://example.org/standard-pass-without-layers#Customer timeout=-
+    behavior http://example.org/standard-pass-without-layers#SBD_Packing kind=MACRO initial=http://example.org/standard-pass-without-layers#Wrap ends=[http://example.org/standard-pass-without-layers#Wrapped]
+      state http://example.org/standard-pass-without-layers#Wrap kind=DO initial=true end=false out=[http://example.org/standard-pass-without-layers#T_Wrap]
+      state http://example.org/standard-pass-without-layers#Wrapped kind=DO initial=false end=true out=[]
+      transition http://example.org/standard-pass-without-layers#T_Wrap kind=DO alps=NONE source=http://example.org/standard-pass-without-layers#Wrap target=http://example.org/standard-pass-without-layers#Wrapped condition=DO message=- partner=- timeout=-
+    behavior http://example.org/standard-pass-without-layers#SBD_Shop kind=BASE initial=http://example.org/standard-pass-without-layers#AwaitOrder ends=[http://example.org/standard-pass-without-layers#Shipped]
+      state http://example.org/standard-pass-without-layers#AwaitOrder kind=RECEIVE initial=true end=false out=[http://example.org/standard-pass-without-layers#T_Ordered]
+      state http://example.org/standard-pass-without-layers#Pack kind=MACRO initial=false end=false out=[http://example.org/standard-pass-without-layers#T_Packed]
+      state http://example.org/standard-pass-without-layers#Shipped kind=DO initial=false end=true out=[]
+      transition http://example.org/standard-pass-without-layers#T_Ordered kind=RECEIVE alps=NONE source=http://example.org/standard-pass-without-layers#AwaitOrder target=http://example.org/standard-pass-without-layers#Pack condition=RECEIVE message=http://example.org/standard-pass-without-layers#Order partner=http://example.org/standard-pass-without-layers#Customer timeout=-
+      transition http://example.org/standard-pass-without-layers#T_Packed kind=DO alps=NONE source=http://example.org/standard-pass-without-layers#Pack target=http://example.org/standard-pass-without-layers#Shipped condition=DO message=- partner=- timeout=-
+  message http://example.org/standard-pass-without-layers#Cancellation
+  message http://example.org/standard-pass-without-layers#Order
+  message http://example.org/standard-pass-without-layers#Refund
+  exchange http://example.org/standard-pass-without-layers#CancellationExchange sender=http://example.org/standard-pass-without-layers#Customer receiver=http://example.org/standard-pass-without-layers#Shop message=http://example.org/standard-pass-without-layers#Cancellation
+  exchange http://example.org/standard-pass-without-layers#OrderExchange sender=http://example.org/standard-pass-without-layers#Customer receiver=http://example.org/standard-pass-without-layers#Shop message=http://example.org/standard-pass-without-layers#Order
+  exchange http://example.org/standard-pass-without-layers#RefundExchange sender=http://example.org/standard-pass-without-layers#Shop receiver=http://example.org/standard-pass-without-layers#Customer message=http://example.org/standard-pass-without-layers#Refund

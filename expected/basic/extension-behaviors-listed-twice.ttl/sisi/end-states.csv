@@ -1,0 +1,7 @@
+subject;endState;chance
+A_Extension;CardSent;1.0000
+Customer;Finished;1.0000
+Shop;Shipped;1.0000
+Z_Extension;CardSent;1.0000
+Z_Guard;Cancelled;1.0000
+SBD_Packing;Wrapped;2.0000

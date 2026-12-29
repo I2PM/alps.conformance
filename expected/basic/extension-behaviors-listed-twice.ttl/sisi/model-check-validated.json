@@ -1,0 +1,20 @@
+{
+  "model": "http://example.org/extension-behaviors-listed-twice#Model",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 0, "warnings": 2, "issues": [
+    {"severity": "WARNING", "rule": "send-without-receive", "check": "INTERACTION", "element": "http://example.org/extension-behaviors-listed-twice#T_Card", "message": "Transition 'T_Card': sends MessageSpecification 'Card' to Subject 'Customer', whose behaviors never receive it from Subject 'Z_Extension'"},
+    {"severity": "WARNING", "rule": "send-without-receive", "check": "INTERACTION", "element": "http://example.org/extension-behaviors-listed-twice#T_Gift", "message": "Transition 'T_Gift': sends MessageSpecification 'Gift' to Subject 'Customer', whose behaviors never receive it from Subject 'A_Extension'"}
+  ]},
+  "simulated": true,
+  "counts": {"construction": 2, "additional": 5, "runtimeChance": 0},
+  "advice": "Fix the construction problems first (structure: messages of the SID that a behavior never sends or receives, missing start states, transitions without partner or message), then check again. The other findings are often consequences of them: ignore them until there are no construction problems.",
+  "findings": [
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "Customer", "element": "http://example.org/extension-behaviors-listed-twice#Customer", "message": "The message > Card < is defined to be received in the SID but never received in SBD"},
+    {"section": "CONSTRUCTION", "severity": "WARNING", "subject": "Customer", "element": "http://example.org/extension-behaviors-listed-twice#Customer", "message": "The message > Gift < is defined to be received in the SID but never received in SBD"},
+    {"section": "ADDITIONAL", "severity": "NOTE", "subject": "A_Extension", "element": "http://example.org/extension-behaviors-listed-twice#A_Extension", "message": "Note: A_Extension is an extension behavior. It is checked from all its entry points (state extensions with outgoing transitions), but its runtime is not meaningful. For a simulation, change the base behavior instead."},
+    {"section": "ADDITIONAL", "severity": "NOTE", "subject": "Z_Extension", "element": "http://example.org/extension-behaviors-listed-twice#Z_Extension", "message": "Note: Z_Extension is an extension behavior. It is checked from all its entry points (state extensions with outgoing transitions), but its runtime is not meaningful. For a simulation, change the base behavior instead."},
+    {"section": "ADDITIONAL", "severity": "NOTE", "subject": "Z_Guard", "element": "http://example.org/extension-behaviors-listed-twice#Z_Guard", "message": "Note: Z_Guard is a guard behavior. Its runtime (once it is triggered) is listed separately, but it is not part of the runtime of the guarded subject."},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "", "element": "", "message": "Warning: the model contains guard behaviors (interrupts at an unknown point in time). SimpleSim does not consider them in the runtimes - with guards the calculated runtimes are debatable."},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "Z_Guard", "element": "http://example.org/extension-behaviors-listed-twice#AwaitCancellation", "message": "initial receive state: AwaitCancellation - could not get a first send time from: Customer asking for message: Cancellation (May not be send?)"}
+  ]
+}

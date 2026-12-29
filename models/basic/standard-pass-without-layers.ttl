@@ -1,0 +1,208 @@
+# Standard PASS: no layers, and the macro and the guard belong to the subject directly.
+@prefix : <http://example.org/standard-pass-without-layers#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/standard-pass-without-layers> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel, owl:NamedIndividual ;
+    pass:hasModelComponentID "Model" ;
+    pass:contains :Customer, :Shop, :Order, :Cancellation, :Refund, :OrderExchange, :CancellationExchange, :RefundExchange ;
+    pass:hasStartSubject :Customer .
+
+:Customer a pass:FullySpecifiedSubject, pass:StartSubject, owl:NamedIndividual ;
+    pass:hasModelComponentID "Customer" ;
+    pass:containsBaseBehavior :SBD_Customer ;
+    pass:containsBehavior :SBD_Customer .
+
+:Shop a pass:FullySpecifiedSubject, owl:NamedIndividual ;
+    pass:hasModelComponentID "Shop" ;
+    pass:containsBaseBehavior :SBD_Shop ;
+    pass:containsBehavior :SBD_Shop, :SBD_Packing, :SBD_Cancelling .
+
+:Order a pass:MessageSpecification, owl:NamedIndividual ;
+    pass:hasModelComponentID "Order" .
+
+:Cancellation a pass:MessageSpecification, owl:NamedIndividual ;
+    pass:hasModelComponentID "Cancellation" .
+
+:Refund a pass:MessageSpecification, owl:NamedIndividual ;
+    pass:hasModelComponentID "Refund" .
+
+:OrderExchange a pass:MessageExchange, owl:NamedIndividual ;
+    pass:hasModelComponentID "OrderExchange" ;
+    pass:hasSender :Customer ;
+    pass:hasReceiver :Shop ;
+    pass:hasMessageType :Order .
+
+:CancellationExchange a pass:MessageExchange, owl:NamedIndividual ;
+    pass:hasModelComponentID "CancellationExchange" ;
+    pass:hasSender :Customer ;
+    pass:hasReceiver :Shop ;
+    pass:hasMessageType :Cancellation .
+
+:RefundExchange a pass:MessageExchange, owl:NamedIndividual ;
+    pass:hasModelComponentID "RefundExchange" ;
+    pass:hasSender :Shop ;
+    pass:hasReceiver :Customer ;
+    pass:hasMessageType :Refund .
+
+:SBD_Customer a pass:SubjectBaseBehavior, owl:NamedIndividual ;
+    pass:hasModelComponentID "SBD_Customer" ;
+    pass:hasPriorityNumber "1"^^xsd:positiveInteger ;
+    pass:contains :PlaceOrder, :Cancel, :AwaitRefund, :Finished, :T_Order, :T_Cancel, :T_Refunded ;
+    pass:hasInitialState :PlaceOrder ;
+    pass:hasEndState :Finished .
+
+:PlaceOrder a pass:SendState, pass:InitialStateOfBehavior, owl:NamedIndividual ;
+    pass:hasModelComponentID "PlaceOrder" .
+
+:Cancel a pass:SendState, owl:NamedIndividual ;
+    pass:hasModelComponentID "Cancel" .
+
+:AwaitRefund a pass:ReceiveState, owl:NamedIndividual ;
+    pass:hasModelComponentID "AwaitRefund" .
+
+:Finished a pass:DoState, pass:EndState, owl:NamedIndividual ;
+    pass:hasModelComponentID "Finished" .
+
+:T_Order a pass:SendTransition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Order" ;
+    pass:hasSourceState :PlaceOrder ;
+    pass:hasTargetState :Cancel ;
+    pass:hasTransitionCondition :T_Order_condition .
+
+:T_Order_condition a pass:SendTransitionCondition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Order_condition" ;
+    pass:requiresSendingOfMessage :Order ;
+    pass:requiresMessageSentTo :Shop ;
+    pass:requiresPerformedMessageExchange :OrderExchange .
+
+:T_Cancel a pass:SendTransition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Cancel" ;
+    pass:hasSourceState :Cancel ;
+    pass:hasTargetState :AwaitRefund ;
+    pass:hasTransitionCondition :T_Cancel_condition .
+
+:T_Cancel_condition a pass:SendTransitionCondition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Cancel_condition" ;
+    pass:requiresSendingOfMessage :Cancellation ;
+    pass:requiresMessageSentTo :Shop ;
+    pass:requiresPerformedMessageExchange :CancellationExchange .
+
+:T_Refunded a pass:ReceiveTransition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Refunded" ;
+    pass:hasSourceState :AwaitRefund ;
+    pass:hasTargetState :Finished ;
+    pass:hasTransitionCondition :T_Refunded_condition .
+
+:T_Refunded_condition a pass:ReceiveTransitionCondition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Refunded_condition" ;
+    pass:requiresReceptionOfMessage :Refund ;
+    pass:requiresMessageSentFrom :Shop ;
+    pass:requiresPerformedMessageExchange :RefundExchange .
+
+:SBD_Shop a pass:SubjectBaseBehavior, owl:NamedIndividual ;
+    pass:hasModelComponentID "SBD_Shop" ;
+    pass:hasPriorityNumber "1"^^xsd:positiveInteger ;
+    pass:contains :AwaitOrder, :Pack, :Shipped, :T_Ordered, :T_Packed ;
+    pass:hasInitialState :AwaitOrder ;
+    pass:hasEndState :Shipped .
+
+:AwaitOrder a pass:ReceiveState, pass:InitialStateOfBehavior, owl:NamedIndividual ;
+    pass:hasModelComponentID "AwaitOrder" .
+
+:Pack a pass:MacroState, owl:NamedIndividual ;
+    pass:hasModelComponentID "Pack" ;
+    pass:referencesMacroBehavior :SBD_Packing .
+
+:Shipped a pass:DoState, pass:EndState, owl:NamedIndividual ;
+    pass:hasModelComponentID "Shipped" .
+
+:T_Ordered a pass:ReceiveTransition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Ordered" ;
+    pass:hasSourceState :AwaitOrder ;
+    pass:hasTargetState :Pack ;
+    pass:hasTransitionCondition :T_Ordered_condition .
+
+:T_Ordered_condition a pass:ReceiveTransitionCondition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Ordered_condition" ;
+    pass:requiresReceptionOfMessage :Order ;
+    pass:requiresMessageSentFrom :Customer ;
+    pass:requiresPerformedMessageExchange :OrderExchange .
+
+:T_Packed a pass:DoTransition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Packed" ;
+    pass:hasSourceState :Pack ;
+    pass:hasTargetState :Shipped ;
+    pass:hasTransitionCondition :T_Packed_condition .
+
+:T_Packed_condition a pass:DoTransitionCondition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Packed_condition" .
+
+:SBD_Packing a pass:MacroBehavior, owl:NamedIndividual ;
+    pass:hasModelComponentID "SBD_Packing" ;
+    pass:hasPriorityNumber "1"^^xsd:positiveInteger ;
+    pass:contains :Wrap, :Wrapped, :T_Wrap ;
+    pass:hasInitialState :Wrap ;
+    pass:hasEndState :Wrapped .
+
+:Wrap a pass:DoState, pass:InitialStateOfBehavior, owl:NamedIndividual ;
+    pass:hasModelComponentID "Wrap" .
+
+:Wrapped a pass:DoState, pass:EndState, owl:NamedIndividual ;
+    pass:hasModelComponentID "Wrapped" .
+
+:T_Wrap a pass:DoTransition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Wrap" ;
+    pass:hasSourceState :Wrap ;
+    pass:hasTargetState :Wrapped ;
+    pass:hasTransitionCondition :T_Wrap_condition .
+
+:T_Wrap_condition a pass:DoTransitionCondition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Wrap_condition" .
+
+:SBD_Cancelling a pass:GuardBehavior, owl:NamedIndividual ;
+    pass:hasModelComponentID "SBD_Cancelling" ;
+    pass:hasPriorityNumber "1"^^xsd:positiveInteger ;
+    pass:contains :AwaitCancellation, :PayBack, :Cancelled, :T_Cancelled, :T_PayBack ;
+    pass:hasInitialState :AwaitCancellation ;
+    pass:hasEndState :Cancelled ;
+    pass:guardsBehavior :SBD_Shop .
+
+:AwaitCancellation a pass:ReceiveState, pass:InitialStateOfBehavior, owl:NamedIndividual ;
+    pass:hasModelComponentID "AwaitCancellation" .
+
+:PayBack a pass:SendState, owl:NamedIndividual ;
+    pass:hasModelComponentID "PayBack" .
+
+:Cancelled a pass:DoState, pass:EndState, owl:NamedIndividual ;
+    pass:hasModelComponentID "Cancelled" .
+
+:T_Cancelled a pass:ReceiveTransition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Cancelled" ;
+    pass:hasSourceState :AwaitCancellation ;
+    pass:hasTargetState :PayBack ;
+    pass:hasTransitionCondition :T_Cancelled_condition .
+
+:T_Cancelled_condition a pass:ReceiveTransitionCondition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_Cancelled_condition" ;
+    pass:requiresReceptionOfMessage :Cancellation ;
+    pass:requiresMessageSentFrom :Customer ;
+    pass:requiresPerformedMessageExchange :CancellationExchange .
+
+:T_PayBack a pass:SendTransition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_PayBack" ;
+    pass:hasSourceState :PayBack ;
+    pass:hasTargetState :Cancelled ;
+    pass:hasTransitionCondition :T_PayBack_condition .
+
+:T_PayBack_condition a pass:SendTransitionCondition, owl:NamedIndividual ;
+    pass:hasModelComponentID "T_PayBack_condition" ;
+    pass:requiresSendingOfMessage :Refund ;
+    pass:requiresMessageSentTo :Customer ;
+    pass:requiresPerformedMessageExchange :RefundExchange .

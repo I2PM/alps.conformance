@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Two new models (83 in all): standard-pass-without-layers.ttl (a macro and a guard belonging to a subject directly)
+  and extension-behaviors-listed-twice.ttl (behaviors listed in an extension and in the subject it extends belong to the
+  extension).
+- sisi/an-extension-answers-for-its-base-subject.ttl no longer expects a false warning: its extension sends the message.
+
 ## 1.1.0 (2026-12-27)
 
 For version 1.2.0 of the libraries. 81 models, 8 merge cases and 3 editing scenarios.

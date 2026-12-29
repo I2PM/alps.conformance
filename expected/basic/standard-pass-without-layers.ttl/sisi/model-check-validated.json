@@ -1,0 +1,13 @@
+{
+  "model": "http://example.org/standard-pass-without-layers#Model",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 0, "warnings": 0, "issues": []},
+  "simulated": true,
+  "counts": {"construction": 0, "additional": 3, "runtimeChance": 0},
+  "advice": "No construction problems. The other findings are hints of the simulation (responses that never come, chances of paths and end states); for more reliable runtime chances check again with depth 3 (slower). Fix those that point to a real modelling error (e.g. subjects waiting for each other). A sum of chances to reach an end state of 0 is normal for a behavior that runs in a cycle.",
+  "findings": [
+    {"section": "ADDITIONAL", "severity": "NOTE", "subject": "Shop", "element": "http://example.org/standard-pass-without-layers#Shop", "message": "Note: SBD_Cancelling is a guard behavior of Shop. Its runtime is not part of the runtime of the subject."},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "", "element": "", "message": "Warning: the model contains guard behaviors (interrupts at an unknown point in time). SimpleSim does not consider them in the runtimes - with guards the calculated runtimes are debatable."},
+    {"section": "ADDITIONAL", "severity": "WARNING", "subject": "Customer", "element": "http://example.org/standard-pass-without-layers#T_Refunded", "message": "receive transition: T_Refunded - could not get a response from: Shop asking for message: Refund - in response to message: Cancellation"}
+  ]
+}

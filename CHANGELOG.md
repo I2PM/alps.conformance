@@ -6,6 +6,7 @@
   and extension-behaviors-listed-twice.ttl (behaviors listed in an extension and in the subject it extends belong to the
   extension).
 - sisi/an-extension-answers-for-its-base-subject.ttl no longer expects a false warning: its extension sends the message.
+- The libraries bundle the ALPS ontology 0.9.1 now, and the validation message about unknown classes names it.
 
 ## 1.1.0 (2026-12-27)
 

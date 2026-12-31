@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B9] After leaving "A" by "T3" the process can end without "B". Example: S -> D0 -> A -> B -> D -> E
+  error [B9] "B" can come without "A" before it. Example: S -> D0 -> B
+  error [B9] The final transition "t1" ("A" to "B") must lead directly to "B". Example: A -> D

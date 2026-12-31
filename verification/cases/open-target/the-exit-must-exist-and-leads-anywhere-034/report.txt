@@ -1,0 +1,2 @@
+"Y" implements "X": valid (open world)
+  note [B15] The advice "t1" ("A" to "Z") is not followed.

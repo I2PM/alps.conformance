@@ -1,0 +1,25 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Behavior: S>C A>P1 C>E
+y:Y a s:PASSProcessModel ; s:contains y:P .
+y:P a s:FullySpecifiedSubject ; a:implements x:P ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior ; s:hasInitialState y:S ; s:contains y:A , y:C , y:E , y:P1 , y:S , y:T0 , y:T1 , y:T2 .
+y:S a s:DoState , s:InitialStateOfBehavior .
+y:C a:implements x:C .
+y:T0 a s:DoTransition .
+y:T0 s:hasSourceState y:S ; s:hasTargetState y:C .
+y:A a s:DoState  .
+y:A a:implements x:A .
+y:T1 a s:DoTransition .
+y:T1 s:hasSourceState y:A ; s:hasTargetState y:P1 .
+y:E a s:DoState , s:EndState .
+y:T2 a s:DoTransition .
+y:T2 s:hasSourceState y:C ; s:hasTargetState y:E .
+y:C a s:ChoiceSegment ; s:contains y:P1 , y:P2 . y:PB s:contains y:C .
+y:P1 a s:ChoiceSegmentPath ; s:contains y:A ; s:hasInitialState y:A .
+y:P2 a s:ChoiceSegmentPath ; s:contains y:B ; s:hasInitialState y:B .
+y:B a s:DoState ; a:implements x:B . y:t2 a s:DoTransition ; a:implements x:t2 ; s:hasSourceState y:B ; s:hasTargetState y:P2 . y:PB s:contains y:B , y:t2 .
+y:C a:implements x:C . y:P1 a:implements x:P1 . y:P2 a:implements x:P2 .

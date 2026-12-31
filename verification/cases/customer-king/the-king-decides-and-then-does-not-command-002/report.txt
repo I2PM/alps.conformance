@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B5] After leaving "Decide" by "done" the process can end without "SendOrder". Example: Decide -> GoodTime
+  warning [M2] "GiveCommand" implements "SendOrder", but no run ever gets there.
+  warning [M2] "Await" implements "Wait", but no run ever gets there.

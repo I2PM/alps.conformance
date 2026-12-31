@@ -1,0 +1,3 @@
+"Y" implements "X": not fully checked (open world)
+  not checked [-] Specification: The transition "t1" leaves its behavior.
+  warning [M5] "A" implements <http://example.org/x#A>, which does not exist in the specification.

@@ -1,0 +1,5 @@
+report http://example.org/x#X http://example.org/y#Y
+result not-valid
+finding error B5 http://example.org/x#done http://example.org/y#Decide
+finding warning M2 http://example.org/x#SendOrder http://example.org/y#GiveCommand
+finding warning M2 http://example.org/x#Wait http://example.org/y#Await

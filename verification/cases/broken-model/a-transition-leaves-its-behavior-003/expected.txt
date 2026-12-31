@@ -1,0 +1,4 @@
+report http://example.org/x#X http://example.org/y#Y
+result not-fully-checked
+finding not-checked - http://example.org/x#t1 -
+finding warning M5 - http://example.org/y#B

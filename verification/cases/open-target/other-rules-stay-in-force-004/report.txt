@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "B" by "T2" the process can end without "C". Example: S -> A -> B -> E
+  warning [M2] "C" implements "C", but no run ever gets there.

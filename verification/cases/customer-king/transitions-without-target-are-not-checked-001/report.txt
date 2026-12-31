@@ -1,2 +1,0 @@
-"Y" implements "X": not fully checked (open world)
-  not checked [-] Specification: The transition "receiveConfirmation" has no origin or no target.

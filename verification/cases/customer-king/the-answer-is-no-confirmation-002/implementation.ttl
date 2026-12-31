@@ -1,0 +1,45 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+y:Y a s:PASSProcessModel ; rdfs:label "Customer Is King" ; a:implements x:X ;
+    s:contains y:King , y:Butler , y:Command , y:Acknowledgment , y:Republic , y:Commanding , y:Acknowledging , y:Declaring .
+y:King a s:FullySpecifiedSubject ; rdfs:label "King" ; a:implements x:Customer ; s:containsBaseBehavior y:KingBehavior .
+y:Butler a s:FullySpecifiedSubject ; rdfs:label "Butler" ; s:containsBaseBehavior y:ButlerBehavior .
+y:Command a s:MessageSpecification ; rdfs:label "Command" ; a:implements x:Order .
+y:Acknowledgment a s:MessageSpecification ; rdfs:label "Acknowledgment" .
+y:Republic a s:MessageSpecification ; rdfs:label "Declaration of the Republic" ; a:implements x:Rejection .
+y:Commanding a s:MessageExchange ; s:hasSender y:King ; s:hasReceiver y:Butler ; s:hasMessageType y:Command .
+y:Acknowledging a s:MessageExchange ; s:hasSender y:Butler ; s:hasReceiver y:King ; s:hasMessageType y:Acknowledgment .
+y:Declaring a s:MessageExchange ; s:hasSender y:Butler ; s:hasReceiver y:King ; s:hasMessageType y:Republic .
+y:KingBehavior a s:SubjectBaseBehavior ; s:hasInitialState y:Decide ; s:contains y:Decide , y:GiveCommand , y:Await ,
+    y:GoodTime , y:LoseHead , y:done , y:command , y:receiveAcknowledgment , y:receiveDeclaration .
+y:Decide a s:DoState , s:InitialStateOfBehavior ; rdfs:label "Decide upon something" ; a:implements x:FillOut .
+y:GiveCommand a s:SendState ; rdfs:label "Give Command" ; a:implements x:SendOrder .
+y:Await a s:ReceiveState ; rdfs:label "Wait for fulfillment" ; a:implements x:Wait .
+y:GoodTime a s:DoState , s:EndState ; rdfs:label "It's good to be king" .
+y:LoseHead a s:DoState , s:EndState ; rdfs:label "Lose your head" .
+y:done a s:DoTransition ; s:hasSourceState y:Decide ; s:hasTargetState y:GiveCommand ; a:implements x:done .
+y:command a s:SendTransition ; s:hasSourceState y:GiveCommand ; s:hasTargetState y:Await ; s:hasTransitionCondition y:c1 ; a:implements x:sendOrder .
+y:c1 a s:SendTransitionCondition ; s:requiresMessageSentTo y:Butler ; s:requiresSendingOfMessage y:Command .
+y:receiveAcknowledgment a s:ReceiveTransition ; s:hasSourceState y:Await ; s:hasTargetState y:GoodTime ; s:hasTransitionCondition y:c2 ; a:implements x:receiveConfirmation .
+y:c2 a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom y:Butler ; s:requiresReceptionOfMessage y:Acknowledgment .
+y:receiveDeclaration a s:ReceiveTransition ; s:hasSourceState y:Await ; s:hasTargetState y:LoseHead ; s:hasTransitionCondition y:c3 ; a:implements x:receiveRejection .
+y:c3 a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom y:Butler ; s:requiresReceptionOfMessage y:Republic .
+y:ButlerBehavior a s:SubjectBaseBehavior ; s:hasInitialState y:AwaitCommand ; s:contains y:AwaitCommand , y:Choose , y:Acknowledge ,
+    y:Execute , y:Refuse , y:Behead , y:receiveCommand , y:fulfill , y:acknowledge , y:noMore , y:declare .
+y:AwaitCommand a s:ReceiveState , s:InitialStateOfBehavior ; rdfs:label "Wait for Command" .
+y:Choose a s:DoState ; rdfs:label "Decide how to proceed" .
+y:Acknowledge a s:SendState ; rdfs:label "Acknowledge" .
+y:Execute a s:DoState , s:EndState ; rdfs:label "Execute the command" .
+y:Refuse a s:SendState ; rdfs:label "Refuse the command" .
+y:Behead a s:DoState , s:EndState ; rdfs:label "Go on and behead the king" .
+y:receiveCommand a s:ReceiveTransition ; s:hasSourceState y:AwaitCommand ; s:hasTargetState y:Choose ; s:hasTransitionCondition y:c4 .
+y:c4 a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom y:King ; s:requiresReceptionOfMessage y:Command .
+y:fulfill a s:DoTransition ; s:hasSourceState y:Choose ; s:hasTargetState y:Acknowledge .
+y:acknowledge a s:SendTransition ; s:hasSourceState y:Acknowledge ; s:hasTargetState y:Execute ; s:hasTransitionCondition y:c5 .
+y:c5 a s:SendTransitionCondition ; s:requiresMessageSentTo y:King ; s:requiresSendingOfMessage y:Acknowledgment .
+y:noMore a s:DoTransition ; s:hasSourceState y:Choose ; s:hasTargetState y:Refuse .
+y:declare a s:SendTransition ; s:hasSourceState y:Refuse ; s:hasTargetState y:Behead ; s:hasTransitionCondition y:c6 .
+y:c6 a s:SendTransitionCondition ; s:requiresMessageSentTo y:King ; s:requiresSendingOfMessage y:Republic .

@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B4] No exit of "D" implements the transition "t2" ("Z" to "B").
+  error [B7] After leaving "D" by "T2" the process can end without "B". Example: S -> A -> D -> E
+  warning [M2] "B" implements "B", but no run ever gets there.

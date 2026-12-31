@@ -21,8 +21,7 @@ x:Wait a a:AbstractReceiveState ; rdfs:label "Wait for Answer" .
 x:done a a:TriggerDoTransition ; rdfs:label "done" ; s:hasSourceState x:FillOut ; s:hasTargetState x:SendOrder .
 x:sendOrder a s:SendTransition ; s:hasSourceState x:SendOrder ; s:hasTargetState x:Wait ; s:hasTransitionCondition x:c1 .
 x:c1 a s:SendTransitionCondition ; s:requiresMessageSentTo x:Somebody ; s:requiresSendingOfMessage x:Order .
-x:receiveRejection a s:ReceiveTransition ; s:hasSourceState x:Wait ; s:hasTargetState x:Anything ; s:hasTransitionCondition x:c2 .
+x:receiveRejection a s:ReceiveTransition ; s:hasSourceState x:Wait ; s:hasTransitionCondition x:c2 .
 x:c2 a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom x:Somebody ; s:requiresReceptionOfMessage x:Rejection .
-x:receiveConfirmation a s:ReceiveTransition ; s:hasSourceState x:Wait ; s:hasTargetState x:Anything ; s:hasTransitionCondition x:c3 .
+x:receiveConfirmation a s:ReceiveTransition ; s:hasSourceState x:Wait ; s:hasTransitionCondition x:c3 .
 x:c3 a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom x:Somebody ; s:requiresReceptionOfMessage x:Confirmation .
-x:CustomerBehavior s:contains x:Anything . x:Anything a a:StatePlaceHolder .

@@ -13,8 +13,8 @@
 :Model a pass:PASSProcessModel ;
     pass:hasModelComponentID "Model", "A second ID", :Order ;
     pass:contains :Order, :Customer,
-        :L_LinkSecond, :L_LinkFirst, :L_BlankFirst, :L_OnlyLink, :L_TenNine, :L_NineTen, :L_NumberWord, :L_WordNumber, :L_EmptyNumber, :L_Many, :L_Decimal, :L_Double, :L_Exponent, :L_Boolean, :L_Plus, :L_Negative, :L_Zeros, :L_Spaces, :L_NoBreakSpace, :L_NextLine, :L_Underscore, :L_ArabicDigit, :L_WideDigit, :L_Largest, :L_TooLarge, :L_Smallest, :L_TooSmall, :L_Huge,
-        :S_LinkSecond, :S_LinkFirst, :S_BlankFirst, :S_OnlyLink, :S_TenNine, :S_NineTen, :S_NumberWord, :S_WordNumber, :S_EmptyNumber, :S_Many, :S_Decimal, :S_Double, :S_Exponent, :S_Boolean, :S_Plus, :S_Negative, :S_Zeros, :S_Spaces, :S_NoBreakSpace, :S_NextLine, :S_Underscore, :S_ArabicDigit, :S_WideDigit, :S_Largest, :S_TooLarge, :S_Smallest, :S_TooSmall, :S_Huge .
+        :L_LinkSecond, :L_LinkFirst, :L_BlankFirst, :L_OnlyLink, :L_TenNine, :L_NineTen, :L_NumberWord, :L_WordNumber, :L_EmptyNumber, :L_Many, :L_Decimal, :L_Double, :L_Exponent, :L_Boolean, :L_Plus, :L_Negative, :L_Zeros, :L_Spaces, :L_NoBreakSpace, :L_NextLine, :L_Underscore, :L_ArabicDigit, :L_WideDigit, :L_Largest, :L_TooLarge, :L_Smallest, :L_TooSmall, :L_Huge, :L_Unlimited, :L_OnlyBlank,
+        :S_LinkSecond, :S_LinkFirst, :S_BlankFirst, :S_OnlyLink, :S_TenNine, :S_NineTen, :S_NumberWord, :S_WordNumber, :S_EmptyNumber, :S_Many, :S_Decimal, :S_Double, :S_Exponent, :S_Boolean, :S_Plus, :S_Negative, :S_Zeros, :S_Spaces, :S_NoBreakSpace, :S_NextLine, :S_Underscore, :S_ArabicDigit, :S_WideDigit, :S_Largest, :S_TooLarge, :S_Smallest, :S_TooSmall, :S_Huge, :S_Unlimited, :S_OnlyBlank .
 
 :Order a pass:MessageSpecification ;
     pass:hasModelComponentID "Order" .
@@ -27,7 +27,7 @@
 :SBD_Customer a pass:SubjectBaseBehavior ;
     pass:hasModelComponentID "SBD_Customer" ;
     pass:hasPriorityNumber "1"^^xsd:positiveInteger ;
-    pass:contains :Wait, :Late, :T_LinkSecond, :T_LinkFirst, :T_TwoOneHour, :T_OneTwoHours ;
+    pass:contains :Wait, :Late, :Emoji, :T_Priority, :T_Bounds, :T_LinkSecond, :T_LinkFirst, :T_TwoOneHour, :T_OneTwoHours ;
     pass:hasInitialState :Wait ;
     pass:hasEndState :Late .
 
@@ -36,6 +36,36 @@
 
 :Late a pass:DoState, pass:EndState ;
     pass:hasModelComponentID "Late", :Order .
+
+# in UTF-16 the second text comes first, in Unicode code points the first one
+:Emoji a pass:DoState, pass:EndState ;
+    pass:hasModelComponentID "\uFF21 (U+FF21)", "\U0001F600 (U+1F600)" .
+
+:SBD_Second a pass:MacroBehavior ;
+    pass:hasModelComponentID "SBD_Second" ;
+    pass:hasPriorityNumber "first" .
+
+:T_Priority a pass:DoTransition ;
+    pass:hasModelComponentID "T_Priority" ;
+    pass:hasPriorityNumber "*" ;
+    pass:hasSourceState :Late ;
+    pass:hasTargetState :Emoji .
+
+:T_Bounds a pass:ReceiveTransition ;
+    pass:hasModelComponentID "T_Bounds" ;
+    pass:hasSourceState :Wait ;
+    pass:hasTargetState :Emoji ;
+    pass:hasTransitionCondition :C_Receive .
+
+:C_Receive a pass:ReceiveTransitionCondition ;
+    pass:hasModelComponentID "C_Receive" ;
+    pass:hasMultiReceiveLowerBound "*" ;
+    pass:hasMultiReceiveUpperBound " * " .
+
+:C_Send a pass:SendTransitionCondition ;
+    pass:hasModelComponentID "C_Send" ;
+    pass:hasMultiSendLowerBound "none" ;
+    pass:hasMultiSendUpperBound "all" .
 
 :T_LinkSecond a pass:DayTimeTimerTransition ;
     pass:hasModelComponentID "T_LinkSecond" ;
@@ -134,3 +164,7 @@
 :S_Smallest a pass:InterfaceSubject ; pass:hasModelComponentID "S_Smallest" ; pass:hasMaximumSubjectInstanceRestriction "-2147483648"^^xsd:integer .
 :S_TooSmall a pass:InterfaceSubject ; pass:hasModelComponentID "S_TooSmall" ; pass:hasMaximumSubjectInstanceRestriction "-2147483649"^^xsd:integer .
 :S_Huge a pass:InterfaceSubject ; pass:hasModelComponentID "S_Huge" ; pass:hasMaximumSubjectInstanceRestriction "99999999999999999999999"^^xsd:integer .
+:L_Unlimited a alps:ModelLayer ; pass:hasModelComponentID "L_Unlimited" ; pass:hasPriorityNumber "*" .
+:L_OnlyBlank a alps:ModelLayer ; pass:hasModelComponentID "L_OnlyBlank" ; pass:hasPriorityNumber [] .
+:S_Unlimited a pass:InterfaceSubject ; pass:hasModelComponentID "S_Unlimited" ; pass:hasMaximumSubjectInstanceRestriction "*" .
+:S_OnlyBlank a pass:InterfaceSubject ; pass:hasModelComponentID "S_OnlyBlank" ; pass:hasMaximumSubjectInstanceRestriction [] .

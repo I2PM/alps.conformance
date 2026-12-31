@@ -84,6 +84,14 @@ are all those it contains, directly or through layers.
   `trim` removes), and lie between -2,147,483,648 and 2,147,483,647. Anything else is no number (`-`), also `1.0`, `1e2`,
   `1_000` and other scripts' digits. The smallest text is chosen first: if it is no number, there is none, even if
   another value is one.
+- **Ignored numbers are reported.** The validation has the rule `ignored-number` (WARNING, group `STRUCTURE`): an element has
+  a value for one of these properties, but no number results. The properties are `hasPriorityNumber` of layers, behaviors
+  and transitions, `hasMaximumSubjectInstanceRestriction` of subjects, and `hasMultiSendLowerBound`,
+  `hasMultiSendUpperBound`, `hasMultiReceiveLowerBound` and `hasMultiReceiveUpperBound` of transition conditions, each on its
+  own. `*` (with white space around it as above) means "unlimited", as the Visio stencils write it: for the maximum and the
+  two upper bounds it is no finding, but no number either. The message is `<property> is ignored: <value> is not a whole
+  number in the digits 0-9 that fits into 32 bits`; the value is the chosen text in double quotes, without any literal the
+  smallest IRI in `<` and `>`, else `a blank node`.
 
 ### `snapshot.txt`
 

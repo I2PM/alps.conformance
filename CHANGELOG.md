@@ -10,6 +10,9 @@
 - Two more models (85 in all) and their rules in FORMAT.md, "Faulty elements": elements-with-two-types.ttl (the container
   wins, e.g. a behavior that is also typed as a state stays a behavior) and several-values.ttl (only literals count, the
   smallest text wins, numbers are plain digits in the range of 32 bits).
+- New validation rule `ignored-number` (FORMAT.md, "Faulty elements"): a warning for a value that should be a number but is
+  read as none. Five models with an invalid value get it (invalid-literals.*, literal-lines.*).
+- New verification cases behavior-rules/bounds-in-plain-digits-*: bounds in other digits than 0-9 are no bounds.
 - sisi/an-extension-answers-for-its-base-subject.ttl no longer expects a false warning: its extension sends the message.
 - The libraries bundle the ALPS ontology 0.9.1 now, and the validation message about unknown classes names it.
 

@@ -1,7 +1,8 @@
 {
   "model": "http://example.org/alps-test/lines-xml#Model",
   "depth": 2,
-  "validation": {"reused": true, "errors": 0, "warnings": 1, "issues": [
+  "validation": {"reused": true, "errors": 0, "warnings": 2, "issues": [
+    {"severity": "WARNING", "rule": "ignored-number", "check": "STRUCTURE", "element": "http://example.org/alps-test/lines-xml#S", "message": "Subject 'S': hasMaximumSubjectInstanceRestriction is ignored: \"six\n    \" is not a whole number in the digits 0-9 that fits into 32 bits"},
     {"severity": "WARNING", "rule": "subject-without-behavior", "check": "BEHAVIOR", "element": "http://example.org/alps-test/lines-xml#S", "message": "Subject 'S': is fully specified but has no behavior"},
     {"severity": "INFO", "rule": "model-without-start-subject", "check": "INTERACTION", "element": "http://example.org/alps-test/lines-xml#Model", "message": "ProcessModel 'Model': has no start subject"}
   ]},

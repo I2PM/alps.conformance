@@ -1,7 +1,8 @@
 {
   "model": "http://example.org/alps-test/lines#Model",
   "depth": 2,
-  "validation": {"reused": true, "errors": 0, "warnings": 3, "issues": [
+  "validation": {"reused": true, "errors": 0, "warnings": 4, "issues": [
+    {"severity": "WARNING", "rule": "ignored-number", "check": "STRUCTURE", "element": "http://example.org/alps-test/lines#S1", "message": "Subject 'S1': hasMaximumSubjectInstanceRestriction is ignored: \"two\" is not a whole number in the digits 0-9 that fits into 32 bits"},
     {"severity": "WARNING", "rule": "subject-without-behavior", "check": "BEHAVIOR", "element": "http://example.org/alps-test/lines#P7X", "message": "Subject 'P7X': is fully specified but has no behavior"},
     {"severity": "WARNING", "rule": "subject-without-behavior", "check": "BEHAVIOR", "element": "http://example.org/alps-test/lines#S1", "message": "Subject 'S1': is fully specified but has no behavior"},
     {"severity": "WARNING", "rule": "subject-without-behavior", "check": "BEHAVIOR", "element": "http://example.org/alps-test/lines#S2", "message": "Subject 'S2': is fully specified but has no behavior"},

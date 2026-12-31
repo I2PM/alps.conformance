@@ -6,12 +6,30 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+:C_Receive pass:hasModelComponentID "C_Receive" .
+:C_Receive pass:hasMultiReceiveLowerBound "*" .
+:C_Receive pass:hasMultiReceiveUpperBound " * " .
+:C_Receive a pass:ReceiveTransitionCondition .
+
+:C_Send pass:hasModelComponentID "C_Send" .
+:C_Send pass:hasMultiSendLowerBound "none" .
+:C_Send pass:hasMultiSendUpperBound "all" .
+:C_Send a pass:SendTransitionCondition .
+
 :Customer pass:belongsTo :Model .
 :Customer pass:contains :SBD_Customer .
 :Customer pass:containsBaseBehavior :SBD_Customer .
 :Customer pass:containsBehavior :SBD_Customer .
 :Customer pass:hasModelComponentID "Customer" .
 :Customer a pass:FullySpecifiedSubject .
+
+:Emoji pass:belongsTo :SBD_Customer .
+:Emoji pass:hasIncomingTransition :T_Bounds .
+:Emoji pass:hasIncomingTransition :T_Priority .
+:Emoji pass:hasModelComponentID "😀 (U+1F600)" .
+:Emoji pass:hasModelComponentID "Ａ (U+FF21)" .
+:Emoji a pass:DoState .
+:Emoji a pass:EndState .
 
 :L_ArabicDigit pass:belongsTo :Model .
 :L_ArabicDigit pass:hasModelComponentID "L_ArabicDigit" .
@@ -114,6 +132,11 @@
 :L_NumberWord pass:hasPriorityNumber "abc" .
 :L_NumberWord a alps:ModelLayer .
 
+:L_OnlyBlank pass:belongsTo :Model .
+:L_OnlyBlank pass:hasModelComponentID "L_OnlyBlank" .
+:L_OnlyBlank pass:hasPriorityNumber _:bd3d91aae08089a60 .
+:L_OnlyBlank a alps:ModelLayer .
+
 :L_OnlyLink pass:belongsTo :Model .
 :L_OnlyLink pass:hasModelComponentID "L_OnlyLink" .
 :L_OnlyLink pass:hasPriorityNumber :Order .
@@ -155,6 +178,11 @@
 :L_Underscore pass:hasPriorityNumber "1_000" .
 :L_Underscore a alps:ModelLayer .
 
+:L_Unlimited pass:belongsTo :Model .
+:L_Unlimited pass:hasModelComponentID "L_Unlimited" .
+:L_Unlimited pass:hasPriorityNumber "*" .
+:L_Unlimited a alps:ModelLayer .
+
 :L_WideDigit pass:belongsTo :Model .
 :L_WideDigit pass:hasModelComponentID "L_WideDigit" .
 :L_WideDigit pass:hasPriorityNumber "５" .
@@ -178,6 +206,7 @@
 :Late pass:hasIncomingTransition :T_TwoOneHour .
 :Late pass:hasModelComponentID "Late" .
 :Late pass:hasModelComponentID :Order .
+:Late pass:hasOutgoingTransition :T_Priority .
 :Late pass:isEndStateOf :SBD_Customer .
 :Late a pass:DoState .
 :Late a pass:EndState .
@@ -200,6 +229,7 @@
 :Model pass:contains :L_NineTen .
 :Model pass:contains :L_NoBreakSpace .
 :Model pass:contains :L_NumberWord .
+:Model pass:contains :L_OnlyBlank .
 :Model pass:contains :L_OnlyLink .
 :Model pass:contains :L_Plus .
 :Model pass:contains :L_Smallest .
@@ -208,6 +238,7 @@
 :Model pass:contains :L_TooLarge .
 :Model pass:contains :L_TooSmall .
 :Model pass:contains :L_Underscore .
+:Model pass:contains :L_Unlimited .
 :Model pass:contains :L_WideDigit .
 :Model pass:contains :L_WordNumber .
 :Model pass:contains :L_Zeros .
@@ -229,6 +260,7 @@
 :Model pass:contains :S_NineTen .
 :Model pass:contains :S_NoBreakSpace .
 :Model pass:contains :S_NumberWord .
+:Model pass:contains :S_OnlyBlank .
 :Model pass:contains :S_OnlyLink .
 :Model pass:contains :S_Plus .
 :Model pass:contains :S_Smallest .
@@ -237,6 +269,7 @@
 :Model pass:contains :S_TooLarge .
 :Model pass:contains :S_TooSmall .
 :Model pass:contains :S_Underscore .
+:Model pass:contains :S_Unlimited .
 :Model pass:contains :S_WideDigit .
 :Model pass:contains :S_WordNumber .
 :Model pass:contains :S_Zeros .
@@ -250,10 +283,13 @@
 :Order a pass:MessageSpecification .
 
 :SBD_Customer pass:belongsTo :Customer .
+:SBD_Customer pass:contains :Emoji .
 :SBD_Customer pass:contains :Late .
+:SBD_Customer pass:contains :T_Bounds .
 :SBD_Customer pass:contains :T_LinkFirst .
 :SBD_Customer pass:contains :T_LinkSecond .
 :SBD_Customer pass:contains :T_OneTwoHours .
+:SBD_Customer pass:contains :T_Priority .
 :SBD_Customer pass:contains :T_TwoOneHour .
 :SBD_Customer pass:contains :Wait .
 :SBD_Customer pass:hasEndState :Late .
@@ -262,6 +298,10 @@
 :SBD_Customer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
 :SBD_Customer pass:isBaseBehaviorOf :Customer .
 :SBD_Customer a pass:SubjectBaseBehavior .
+
+:SBD_Second pass:hasModelComponentID "SBD_Second" .
+:SBD_Second pass:hasPriorityNumber "first" .
+:SBD_Second a pass:MacroBehavior .
 
 :S_ArabicDigit pass:belongsTo :Model .
 :S_ArabicDigit pass:hasMaximumSubjectInstanceRestriction "٥" .
@@ -364,6 +404,11 @@
 :S_NumberWord pass:hasModelComponentID "S_NumberWord" .
 :S_NumberWord a pass:InterfaceSubject .
 
+:S_OnlyBlank pass:belongsTo :Model .
+:S_OnlyBlank pass:hasMaximumSubjectInstanceRestriction _:b89146d510454193d .
+:S_OnlyBlank pass:hasModelComponentID "S_OnlyBlank" .
+:S_OnlyBlank a pass:InterfaceSubject .
+
 :S_OnlyLink pass:belongsTo :Model .
 :S_OnlyLink pass:hasMaximumSubjectInstanceRestriction :Order .
 :S_OnlyLink pass:hasModelComponentID "S_OnlyLink" .
@@ -405,6 +450,11 @@
 :S_Underscore pass:hasModelComponentID "S_Underscore" .
 :S_Underscore a pass:InterfaceSubject .
 
+:S_Unlimited pass:belongsTo :Model .
+:S_Unlimited pass:hasMaximumSubjectInstanceRestriction "*" .
+:S_Unlimited pass:hasModelComponentID "S_Unlimited" .
+:S_Unlimited a pass:InterfaceSubject .
+
 :S_WideDigit pass:belongsTo :Model .
 :S_WideDigit pass:hasMaximumSubjectInstanceRestriction "５" .
 :S_WideDigit pass:hasModelComponentID "S_WideDigit" .
@@ -420,6 +470,13 @@
 :S_Zeros pass:hasMaximumSubjectInstanceRestriction "0000000000000000005" .
 :S_Zeros pass:hasModelComponentID "S_Zeros" .
 :S_Zeros a pass:InterfaceSubject .
+
+:T_Bounds pass:belongsTo :SBD_Customer .
+:T_Bounds pass:hasModelComponentID "T_Bounds" .
+:T_Bounds pass:hasSourceState :Wait .
+:T_Bounds pass:hasTargetState :Emoji .
+:T_Bounds pass:hasTransitionCondition :C_Receive .
+:T_Bounds a pass:ReceiveTransition .
 
 :T_LinkFirst pass:belongsTo :SBD_Customer .
 :T_LinkFirst pass:hasModelComponentID "T_LinkFirst" .
@@ -457,6 +514,13 @@
 :T_OneTwoHours_condition pass:hasModelComponentID "T_OneTwoHours_condition" .
 :T_OneTwoHours_condition a pass:DayTimeTimerTransitionCondition .
 
+:T_Priority pass:belongsTo :SBD_Customer .
+:T_Priority pass:hasModelComponentID "T_Priority" .
+:T_Priority pass:hasPriorityNumber "*" .
+:T_Priority pass:hasSourceState :Late .
+:T_Priority pass:hasTargetState :Emoji .
+:T_Priority a pass:DoTransition .
+
 :T_TwoOneHour pass:belongsTo :SBD_Customer .
 :T_TwoOneHour pass:hasModelComponentID "T_TwoOneHour" .
 :T_TwoOneHour pass:hasSourceState :Wait .
@@ -472,6 +536,7 @@
 :Wait pass:belongsTo :SBD_Customer .
 :Wait pass:hasModelComponentID "Wait" .
 :Wait pass:hasModelComponentID :Order .
+:Wait pass:hasOutgoingTransition :T_Bounds .
 :Wait pass:hasOutgoingTransition :T_LinkFirst .
 :Wait pass:hasOutgoingTransition :T_LinkSecond .
 :Wait pass:hasOutgoingTransition :T_OneTwoHours .

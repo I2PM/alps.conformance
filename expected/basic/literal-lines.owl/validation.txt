@@ -1,2 +1,3 @@
+WARNING ignored-number http://example.org/alps-test/lines-xml#S | Subject 'S': hasMaximumSubjectInstanceRestriction is ignored: "six     " is not a whole number in the digits 0-9 that fits into 32 bits
 WARNING subject-without-behavior http://example.org/alps-test/lines-xml#S | Subject 'S': is fully specified but has no behavior
 INFO model-without-start-subject http://example.org/alps-test/lines-xml#Model | ProcessModel 'Model': has no start subject

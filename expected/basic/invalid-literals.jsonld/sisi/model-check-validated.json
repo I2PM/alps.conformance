@@ -1,7 +1,8 @@
 {
   "model": "http://example.org/models/json%20literals#Model",
   "depth": 2,
-  "validation": {"reused": true, "errors": 0, "warnings": 2, "issues": [
+  "validation": {"reused": true, "errors": 0, "warnings": 3, "issues": [
+    {"severity": "WARNING", "rule": "ignored-number", "check": "STRUCTURE", "element": "http://example.org/models/json%20literals#S2", "message": "Subject 'S2': hasMaximumSubjectInstanceRestriction is ignored: \"many\" is not a whole number in the digits 0-9 that fits into 32 bits"},
     {"severity": "WARNING", "rule": "subject-without-behavior", "check": "BEHAVIOR", "element": "http://example.org/models/json%20literals#S1", "message": "Subject 'S1': is fully specified but has no behavior"},
     {"severity": "WARNING", "rule": "subject-without-behavior", "check": "BEHAVIOR", "element": "http://example.org/models/json%20literals#S2", "message": "Subject 'S2': is fully specified but has no behavior"},
     {"severity": "INFO", "rule": "model-without-start-subject", "check": "INTERACTION", "element": "http://example.org/models/json%20literals#Model", "message": "ProcessModel 'Model': has no start subject"}

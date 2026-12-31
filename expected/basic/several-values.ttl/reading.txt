@@ -16,6 +16,7 @@ model http://example.org/several-values#Model
   layer http://example.org/several-values#L_NineTen kind=STANDARD priority=10 extends=[]
   layer http://example.org/several-values#L_NoBreakSpace kind=STANDARD priority=5 extends=[]
   layer http://example.org/several-values#L_NumberWord kind=STANDARD priority=5 extends=[]
+  layer http://example.org/several-values#L_OnlyBlank kind=STANDARD priority=- extends=[]
   layer http://example.org/several-values#L_OnlyLink kind=STANDARD priority=- extends=[]
   layer http://example.org/several-values#L_Plus kind=STANDARD priority=7 extends=[]
   layer http://example.org/several-values#L_Smallest kind=STANDARD priority=-2147483648 extends=[]
@@ -24,16 +25,20 @@ model http://example.org/several-values#Model
   layer http://example.org/several-values#L_TooLarge kind=STANDARD priority=- extends=[]
   layer http://example.org/several-values#L_TooSmall kind=STANDARD priority=- extends=[]
   layer http://example.org/several-values#L_Underscore kind=STANDARD priority=- extends=[]
+  layer http://example.org/several-values#L_Unlimited kind=STANDARD priority=- extends=[]
   layer http://example.org/several-values#L_WideDigit kind=STANDARD priority=- extends=[]
   layer http://example.org/several-values#L_WordNumber kind=STANDARD priority=5 extends=[]
   layer http://example.org/several-values#L_Zeros kind=STANDARD priority=5 extends=[]
   subject http://example.org/several-values#Customer kind=FULLY_SPECIFIED start=false extends=- max=-
-    behavior http://example.org/several-values#SBD_Customer kind=BASE initial=http://example.org/several-values#Wait ends=[http://example.org/several-values#Late]
-      state http://example.org/several-values#Late kind=DO initial=false end=true out=[]
-      state http://example.org/several-values#Wait kind=RECEIVE initial=true end=false out=[http://example.org/several-values#T_LinkFirst,http://example.org/several-values#T_LinkSecond,http://example.org/several-values#T_OneTwoHours,http://example.org/several-values#T_TwoOneHour]
+    behavior http://example.org/several-values#SBD_Customer kind=BASE initial=http://example.org/several-values#Wait ends=[http://example.org/several-values#Emoji,http://example.org/several-values#Late]
+      state http://example.org/several-values#Emoji kind=DO initial=false end=true out=[]
+      state http://example.org/several-values#Late kind=DO initial=false end=true out=[http://example.org/several-values#T_Priority]
+      state http://example.org/several-values#Wait kind=RECEIVE initial=true end=false out=[http://example.org/several-values#T_Bounds,http://example.org/several-values#T_LinkFirst,http://example.org/several-values#T_LinkSecond,http://example.org/several-values#T_OneTwoHours,http://example.org/several-values#T_TwoOneHour]
+      transition http://example.org/several-values#T_Bounds kind=RECEIVE alps=NONE source=http://example.org/several-values#Wait target=http://example.org/several-values#Emoji condition=RECEIVE message=- partner=- timeout=-
       transition http://example.org/several-values#T_LinkFirst kind=TIME alps=NONE source=http://example.org/several-values#Wait target=http://example.org/several-values#Late condition=TIME message=- partner=- timeout=PT1H
       transition http://example.org/several-values#T_LinkSecond kind=TIME alps=NONE source=http://example.org/several-values#Wait target=http://example.org/several-values#Late condition=TIME message=- partner=- timeout=PT1H
       transition http://example.org/several-values#T_OneTwoHours kind=TIME alps=NONE source=http://example.org/several-values#Wait target=http://example.org/several-values#Late condition=TIME message=- partner=- timeout=PT1H
+      transition http://example.org/several-values#T_Priority kind=DO alps=NONE source=http://example.org/several-values#Late target=http://example.org/several-values#Emoji condition=- message=- partner=- timeout=-
       transition http://example.org/several-values#T_TwoOneHour kind=TIME alps=NONE source=http://example.org/several-values#Wait target=http://example.org/several-values#Late condition=TIME message=- partner=- timeout=PT1H
   subject http://example.org/several-values#S_ArabicDigit kind=INTERFACE start=false extends=- max=-
   subject http://example.org/several-values#S_BlankFirst kind=INTERFACE start=false extends=- max=5
@@ -52,6 +57,7 @@ model http://example.org/several-values#Model
   subject http://example.org/several-values#S_NineTen kind=INTERFACE start=false extends=- max=10
   subject http://example.org/several-values#S_NoBreakSpace kind=INTERFACE start=false extends=- max=5
   subject http://example.org/several-values#S_NumberWord kind=INTERFACE start=false extends=- max=5
+  subject http://example.org/several-values#S_OnlyBlank kind=INTERFACE start=false extends=- max=-
   subject http://example.org/several-values#S_OnlyLink kind=INTERFACE start=false extends=- max=-
   subject http://example.org/several-values#S_Plus kind=INTERFACE start=false extends=- max=7
   subject http://example.org/several-values#S_Smallest kind=INTERFACE start=false extends=- max=-2147483648
@@ -60,6 +66,7 @@ model http://example.org/several-values#Model
   subject http://example.org/several-values#S_TooLarge kind=INTERFACE start=false extends=- max=-
   subject http://example.org/several-values#S_TooSmall kind=INTERFACE start=false extends=- max=-
   subject http://example.org/several-values#S_Underscore kind=INTERFACE start=false extends=- max=-
+  subject http://example.org/several-values#S_Unlimited kind=INTERFACE start=false extends=- max=-
   subject http://example.org/several-values#S_WideDigit kind=INTERFACE start=false extends=- max=-
   subject http://example.org/several-values#S_WordNumber kind=INTERFACE start=false extends=- max=5
   subject http://example.org/several-values#S_Zeros kind=INTERFACE start=false extends=- max=5

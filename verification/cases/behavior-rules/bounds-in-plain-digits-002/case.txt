@@ -1,0 +1,4 @@
+test BehaviorRulesTest.boundsInPlainDigits
+mode open-world
+specification specification.ttl http://example.org/x#X
+implementation implementation.ttl http://example.org/y#Y

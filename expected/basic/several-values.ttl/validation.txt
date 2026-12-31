@@ -1,6 +1,9 @@
+ERROR element-id http://example.org/several-values#Emoji | State '😀 (U+1F600)': An element has at most one model component ID
 ERROR element-id http://example.org/several-values#Late | State 'Late': An element has at most one model component ID
 ERROR element-id http://example.org/several-values#Model | ProcessModel 'A second ID': An element has at most one model component ID
 ERROR element-id http://example.org/several-values#Wait | State 'Wait': An element has at most one model component ID
+ERROR receive-condition-message http://example.org/several-values#C_Receive | TransitionCondition 'C_Receive': A receive condition needs exactly one message to receive
+ERROR send-condition-message http://example.org/several-values#C_Send | TransitionCondition 'C_Send': A send condition needs exactly one message to send
 ERROR subject-instances http://example.org/several-values#S_BlankFirst | Subject 'S_BlankFirst': A subject has at most one maximum number of instances
 ERROR subject-instances http://example.org/several-values#S_EmptyNumber | Subject 'S_EmptyNumber': A subject has at most one maximum number of instances
 ERROR subject-instances http://example.org/several-values#S_LinkFirst | Subject 'S_LinkFirst': A subject has at most one maximum number of instances
@@ -10,6 +13,40 @@ ERROR subject-instances http://example.org/several-values#S_NineTen | Subject 'S
 ERROR subject-instances http://example.org/several-values#S_NumberWord | Subject 'S_NumberWord': A subject has at most one maximum number of instances
 ERROR subject-instances http://example.org/several-values#S_TenNine | Subject 'S_TenNine': A subject has at most one maximum number of instances
 ERROR subject-instances http://example.org/several-values#S_WordNumber | Subject 'S_WordNumber': A subject has at most one maximum number of instances
+WARNING ignored-number http://example.org/several-values#C_Receive | TransitionCondition 'C_Receive': hasMultiReceiveLowerBound is ignored: "*" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#C_Send | TransitionCondition 'C_Send': hasMultiSendLowerBound is ignored: "none" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#C_Send | TransitionCondition 'C_Send': hasMultiSendUpperBound is ignored: "all" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_ArabicDigit | ModelLayer 'L_ArabicDigit': hasPriorityNumber is ignored: "٥" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_Boolean | ModelLayer 'L_Boolean': hasPriorityNumber is ignored: "true" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_Decimal | ModelLayer 'L_Decimal': hasPriorityNumber is ignored: "1.0" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_Double | ModelLayer 'L_Double': hasPriorityNumber is ignored: "3.7" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_EmptyNumber | ModelLayer 'L_EmptyNumber': hasPriorityNumber is ignored: "" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_Exponent | ModelLayer 'L_Exponent': hasPriorityNumber is ignored: "1e2" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_Huge | ModelLayer 'L_Huge': hasPriorityNumber is ignored: "99999999999999999999999" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_NextLine | ModelLayer 'L_NextLine': hasPriorityNumber is ignored: "5" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_OnlyBlank | ModelLayer 'L_OnlyBlank': hasPriorityNumber is ignored: a blank node is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_OnlyLink | ModelLayer 'L_OnlyLink': hasPriorityNumber is ignored: <http://example.org/several-values#Order> is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_TooLarge | ModelLayer 'L_TooLarge': hasPriorityNumber is ignored: "2147483648" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_TooSmall | ModelLayer 'L_TooSmall': hasPriorityNumber is ignored: "-2147483649" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_Underscore | ModelLayer 'L_Underscore': hasPriorityNumber is ignored: "1_000" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_Unlimited | ModelLayer 'L_Unlimited': hasPriorityNumber is ignored: "*" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#L_WideDigit | ModelLayer 'L_WideDigit': hasPriorityNumber is ignored: "５" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#SBD_Second | SubjectBehavior 'SBD_Second': hasPriorityNumber is ignored: "first" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_ArabicDigit | Subject 'S_ArabicDigit': hasMaximumSubjectInstanceRestriction is ignored: "٥" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_Boolean | Subject 'S_Boolean': hasMaximumSubjectInstanceRestriction is ignored: "true" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_Decimal | Subject 'S_Decimal': hasMaximumSubjectInstanceRestriction is ignored: "1.0" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_Double | Subject 'S_Double': hasMaximumSubjectInstanceRestriction is ignored: "3.7" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_EmptyNumber | Subject 'S_EmptyNumber': hasMaximumSubjectInstanceRestriction is ignored: "" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_Exponent | Subject 'S_Exponent': hasMaximumSubjectInstanceRestriction is ignored: "1e2" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_Huge | Subject 'S_Huge': hasMaximumSubjectInstanceRestriction is ignored: "99999999999999999999999" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_NextLine | Subject 'S_NextLine': hasMaximumSubjectInstanceRestriction is ignored: "5" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_OnlyBlank | Subject 'S_OnlyBlank': hasMaximumSubjectInstanceRestriction is ignored: a blank node is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_OnlyLink | Subject 'S_OnlyLink': hasMaximumSubjectInstanceRestriction is ignored: <http://example.org/several-values#Order> is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_TooLarge | Subject 'S_TooLarge': hasMaximumSubjectInstanceRestriction is ignored: "2147483648" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_TooSmall | Subject 'S_TooSmall': hasMaximumSubjectInstanceRestriction is ignored: "-2147483649" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_Underscore | Subject 'S_Underscore': hasMaximumSubjectInstanceRestriction is ignored: "1_000" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#S_WideDigit | Subject 'S_WideDigit': hasMaximumSubjectInstanceRestriction is ignored: "５" is not a whole number in the digits 0-9 that fits into 32 bits
+WARNING ignored-number http://example.org/several-values#T_Priority | Transition 'T_Priority': hasPriorityNumber is ignored: "*" is not a whole number in the digits 0-9 that fits into 32 bits
 WARNING layer-priority http://example.org/several-values#L_BlankFirst | ModelLayer 'L_BlankFirst': A model layer should have exactly one priority number
 WARNING layer-priority http://example.org/several-values#L_EmptyNumber | ModelLayer 'L_EmptyNumber': A model layer should have exactly one priority number
 WARNING layer-priority http://example.org/several-values#L_LinkFirst | ModelLayer 'L_LinkFirst': A model layer should have exactly one priority number
@@ -19,4 +56,8 @@ WARNING layer-priority http://example.org/several-values#L_NineTen | ModelLayer 
 WARNING layer-priority http://example.org/several-values#L_NumberWord | ModelLayer 'L_NumberWord': A model layer should have exactly one priority number
 WARNING layer-priority http://example.org/several-values#L_TenNine | ModelLayer 'L_TenNine': A model layer should have exactly one priority number
 WARNING layer-priority http://example.org/several-values#L_WordNumber | ModelLayer 'L_WordNumber': A model layer should have exactly one priority number
+WARNING receive-condition-sender http://example.org/several-values#C_Receive | TransitionCondition 'C_Receive': A receive condition should name exactly one sender
+WARNING send-condition-receiver http://example.org/several-values#C_Send | TransitionCondition 'C_Send': A send condition should name exactly one receiver
+INFO condition-message-exchange http://example.org/several-values#C_Receive | TransitionCondition 'C_Receive': A send or receive condition should refer to exactly one message exchange
+INFO condition-message-exchange http://example.org/several-values#C_Send | TransitionCondition 'C_Send': A send or receive condition should refer to exactly one message exchange
 INFO model-without-start-subject http://example.org/several-values#Model | ProcessModel 'A second ID': has no start subject

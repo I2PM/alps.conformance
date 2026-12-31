@@ -30,7 +30,8 @@ saved as stated and with links in both directions: `expected/scenarios/<name>.*.
 Turtle: `<name>.canonical.ttl`.
 
 The folder [verification](verification/README.md) is separate: cases for checking whether one model keeps the rules of
-the abstract model it implements. Only the Java library can do that so far, in its module alps-verification.
+the abstract model it implements. All five libraries can do that; Java is the
+reference, with its module alps-verification.
 
 [FORMAT.md](FORMAT.md) specifies every file exactly, and the operations of the scenarios, so that a library can be
 checked without reading the reference's code.

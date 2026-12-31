@@ -1,0 +1,15 @@
+model http://example.org/elements-with-two-types#Model
+  layer http://example.org/elements-with-two-types#Layer kind=STANDARD priority=1 extends=[]
+  subject http://example.org/elements-with-two-types#Clerk kind=INTERFACE start=false extends=- max=-
+  subject http://example.org/elements-with-two-types#Customer kind=FULLY_SPECIFIED start=false extends=- max=-
+    behavior http://example.org/elements-with-two-types#SBD_Customer kind=BASE initial=http://example.org/elements-with-two-types#Send ends=[http://example.org/elements-with-two-types#Done]
+      state http://example.org/elements-with-two-types#Done kind=DO initial=false end=true out=[]
+      state http://example.org/elements-with-two-types#Send kind=SEND initial=true end=false out=[http://example.org/elements-with-two-types#T_Send]
+      state http://example.org/elements-with-two-types#Wait kind=RECEIVE initial=false end=false out=[http://example.org/elements-with-two-types#T_Receive]
+      transition http://example.org/elements-with-two-types#T_Receive kind=RECEIVE alps=NONE source=http://example.org/elements-with-two-types#Wait target=http://example.org/elements-with-two-types#Done condition=RECEIVE message=http://example.org/elements-with-two-types#Bill partner=http://example.org/elements-with-two-types#Shop timeout=-
+      transition http://example.org/elements-with-two-types#T_Send kind=SEND alps=NONE source=http://example.org/elements-with-two-types#Send target=http://example.org/elements-with-two-types#Wait condition=SEND message=http://example.org/elements-with-two-types#Order partner=http://example.org/elements-with-two-types#Shop timeout=-
+  subject http://example.org/elements-with-two-types#Shop kind=INTERFACE start=false extends=- max=-
+  message http://example.org/elements-with-two-types#Bill
+  message http://example.org/elements-with-two-types#Order
+  exchange http://example.org/elements-with-two-types#BillExchange sender=http://example.org/elements-with-two-types#Shop receiver=http://example.org/elements-with-two-types#Customer message=http://example.org/elements-with-two-types#Bill
+  exchange http://example.org/elements-with-two-types#OrderExchange sender=http://example.org/elements-with-two-types#Customer receiver=http://example.org/elements-with-two-types#Shop message=http://example.org/elements-with-two-types#Order

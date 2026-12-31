@@ -38,7 +38,7 @@ checked without reading the reference's code.
 The models: `models/basic/` (an order process, a broken variant, Example5 from the SimpleSim examples, and the
 corners where libraries went wrong: invalid IRIs in RDF/XML and JSON-LD, invalid literals and their lines, duration
 literals and timeouts at Java's limits, encodings, JSON-LD named graphs, ties in validation and Jena's namespace
-split, the canonical Turtle form) and `models/sisi/` (22 small models for SiSi: sequences, choices,
+split, the canonical Turtle form, elements with two unrelated types or several values) and `models/sisi/` (22 small models for SiSi: sequences, choices,
 loops, timeouts, communication, interface subjects, choice segments, extensions, guards, value stream and
 categories), and `models/hostile/` (37 files made to use up memory, crash a parser or contact another computer, and
 files that just stay within the limits).

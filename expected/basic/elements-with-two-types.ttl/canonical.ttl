@@ -1,0 +1,151 @@
+@prefix : <http://example.org/elements-with-two-types#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Bill pass:belongsTo :Model .
+:Bill pass:hasModelComponentID "Bill" .
+:Bill a pass:MessageSpecification .
+
+:BillExchange pass:belongsTo :Model .
+:BillExchange pass:hasCorrespondent :Customer .
+:BillExchange pass:hasCorrespondent :Shop .
+:BillExchange pass:hasMessageType :Bill .
+:BillExchange pass:hasModelComponentID "BillExchange" .
+:BillExchange pass:hasReceiver :Customer .
+:BillExchange pass:hasSender :Shop .
+:BillExchange a pass:MessageExchange .
+
+:Clerk pass:belongsTo :Layer .
+:Clerk pass:belongsTo :Model .
+:Clerk pass:hasModelComponentID "Clerk" .
+:Clerk a pass:DoTransition .
+:Clerk a pass:InterfaceSubject .
+
+:Customer pass:belongsTo :Layer .
+:Customer pass:belongsTo :Model .
+:Customer pass:contains :SBD_Customer .
+:Customer pass:containsBaseBehavior :SBD_Customer .
+:Customer pass:containsBehavior :SBD_Customer .
+:Customer pass:hasIncomingMessageExchange :BillExchange .
+:Customer pass:hasMessageExchange :BillExchange .
+:Customer pass:hasMessageExchange :OrderExchange .
+:Customer pass:hasModelComponentID "Customer" .
+:Customer pass:hasOutgoingMessageExchange :OrderExchange .
+:Customer a pass:FullySpecifiedSubject .
+:Customer a pass:SubjectBaseBehavior .
+
+:Done pass:belongsTo :SBD_Customer .
+:Done pass:hasIncomingTransition :T_Receive .
+:Done pass:hasModelComponentID "Done" .
+:Done pass:isEndStateOf :SBD_Customer .
+:Done a pass:DoState .
+:Done a pass:EndState .
+:Done a pass:MessageSpecification .
+
+:Layer pass:belongsTo :Model .
+:Layer pass:contains :Clerk .
+:Layer pass:contains :Customer .
+:Layer pass:contains :Shop .
+:Layer pass:hasModelComponentID "Layer" .
+:Layer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:Layer a pass:MessageSpecification .
+:Layer a alps:ModelLayer .
+
+:Model pass:contains :Bill .
+:Model pass:contains :BillExchange .
+:Model pass:contains :Clerk .
+:Model pass:contains :Customer .
+:Model pass:contains :Layer .
+:Model pass:contains :Order .
+:Model pass:contains :OrderExchange .
+:Model pass:contains :Shop .
+:Model pass:hasModelComponentID "Model" .
+:Model a pass:DoState .
+:Model a pass:PASSProcessModel .
+
+:Order pass:belongsTo :Model .
+:Order pass:hasModelComponentID "Order" .
+:Order a pass:MessageSpecification .
+
+:OrderExchange pass:belongsTo :Model .
+:OrderExchange pass:hasCorrespondent :Customer .
+:OrderExchange pass:hasCorrespondent :Shop .
+:OrderExchange pass:hasMessageType :Order .
+:OrderExchange pass:hasModelComponentID "OrderExchange" .
+:OrderExchange pass:hasReceiver :Shop .
+:OrderExchange pass:hasSender :Customer .
+:OrderExchange a pass:MessageExchange .
+:OrderExchange a pass:MessageSpecification .
+
+:SBD_Customer pass:belongsTo :Customer .
+:SBD_Customer pass:contains :Done .
+:SBD_Customer pass:contains :Send .
+:SBD_Customer pass:contains :T_Receive .
+:SBD_Customer pass:contains :T_Send .
+:SBD_Customer pass:contains :Wait .
+:SBD_Customer pass:hasEndState :Done .
+:SBD_Customer pass:hasInitialState :Send .
+:SBD_Customer pass:hasModelComponentID "SBD_Customer" .
+:SBD_Customer pass:hasPriorityNumber "1"^^xsd:positiveInteger .
+:SBD_Customer pass:isBaseBehaviorOf :Customer .
+:SBD_Customer a pass:DoState .
+:SBD_Customer a pass:SubjectBaseBehavior .
+
+:Send pass:belongsTo :SBD_Customer .
+:Send pass:hasModelComponentID "Send" .
+:Send pass:hasOutgoingTransition :T_Send .
+:Send pass:isInitialStateOf :SBD_Customer .
+:Send a pass:InitialStateOfBehavior .
+:Send a pass:MessageExchange .
+:Send a pass:SendState .
+
+:Shop pass:belongsTo :Layer .
+:Shop pass:belongsTo :Model .
+:Shop pass:hasIncomingMessageExchange :OrderExchange .
+:Shop pass:hasMessageExchange :BillExchange .
+:Shop pass:hasMessageExchange :OrderExchange .
+:Shop pass:hasModelComponentID "Shop" .
+:Shop pass:hasOutgoingMessageExchange :BillExchange .
+:Shop a pass:InterfaceSubject .
+
+:T_Receive pass:belongsTo :SBD_Customer .
+:T_Receive pass:hasModelComponentID "T_Receive" .
+:T_Receive pass:hasSourceState :Wait .
+:T_Receive pass:hasTargetState :Done .
+:T_Receive pass:hasTransitionCondition :T_Receive_condition .
+:T_Receive a pass:ReceiveTransition .
+
+:T_Receive_condition pass:hasModelComponentID "T_Receive_condition" .
+:T_Receive_condition pass:requiresMessageSentFrom :Shop .
+:T_Receive_condition pass:requiresReceptionOfMessage :Bill .
+:T_Receive_condition a pass:MessageSpecification .
+:T_Receive_condition a pass:ReceiveTransitionCondition .
+
+:T_Send pass:belongsTo :SBD_Customer .
+:T_Send pass:hasModelComponentID "T_Send" .
+:T_Send pass:hasSourceState :Send .
+:T_Send pass:hasTargetState :Wait .
+:T_Send pass:hasTransitionCondition :T_Send_condition .
+:T_Send a pass:SendTransition .
+:T_Send a pass:SendTransitionCondition .
+
+:T_Send_condition pass:hasModelComponentID "T_Send_condition" .
+:T_Send_condition pass:requiresMessageSentTo :Shop .
+:T_Send_condition pass:requiresSendingOfMessage :Order .
+:T_Send_condition a pass:MessageExchange .
+:T_Send_condition a pass:SendTransitionCondition .
+
+:Wait pass:belongsTo :SBD_Customer .
+:Wait pass:hasIncomingTransition :T_Send .
+:Wait pass:hasModelComponentID "Wait" .
+:Wait pass:hasOutgoingTransition :T_Receive .
+:Wait a pass:ReceiveState .
+:Wait a pass:ReceiveTransition .
+
+<http://example.org/elements-with-two-types> a owl:Ontology .
+<http://example.org/elements-with-two-types> owl:imports <http://www.i2pm.net/standard-pass-ont> .
+<http://example.org/elements-with-two-types> owl:imports <http://www.imi.kit.edu/abstract-pass-ont> .

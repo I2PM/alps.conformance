@@ -1,0 +1,136 @@
+# Properties that should have one value, with several (some of them links), and unusual numbers. Only literals count, the
+# smallest text wins, and a number is a sign and the digits 0-9 in the range of 32 bits (FORMAT.md, "Faulty elements").
+@prefix : <http://example.org/several-values#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/several-values> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel ;
+    pass:hasModelComponentID "Model", "A second ID", :Order ;
+    pass:contains :Order, :Customer,
+        :L_LinkSecond, :L_LinkFirst, :L_BlankFirst, :L_OnlyLink, :L_TenNine, :L_NineTen, :L_NumberWord, :L_WordNumber, :L_EmptyNumber, :L_Many, :L_Decimal, :L_Double, :L_Exponent, :L_Boolean, :L_Plus, :L_Negative, :L_Zeros, :L_Spaces, :L_NoBreakSpace, :L_NextLine, :L_Underscore, :L_ArabicDigit, :L_WideDigit, :L_Largest, :L_TooLarge, :L_Smallest, :L_TooSmall, :L_Huge,
+        :S_LinkSecond, :S_LinkFirst, :S_BlankFirst, :S_OnlyLink, :S_TenNine, :S_NineTen, :S_NumberWord, :S_WordNumber, :S_EmptyNumber, :S_Many, :S_Decimal, :S_Double, :S_Exponent, :S_Boolean, :S_Plus, :S_Negative, :S_Zeros, :S_Spaces, :S_NoBreakSpace, :S_NextLine, :S_Underscore, :S_ArabicDigit, :S_WideDigit, :S_Largest, :S_TooLarge, :S_Smallest, :S_TooSmall, :S_Huge .
+
+:Order a pass:MessageSpecification ;
+    pass:hasModelComponentID "Order" .
+
+:Customer a pass:FullySpecifiedSubject ;
+    pass:hasModelComponentID "Customer" ;
+    pass:containsBaseBehavior :SBD_Customer ;
+    pass:containsBehavior :SBD_Customer .
+
+:SBD_Customer a pass:SubjectBaseBehavior ;
+    pass:hasModelComponentID "SBD_Customer" ;
+    pass:hasPriorityNumber "1"^^xsd:positiveInteger ;
+    pass:contains :Wait, :Late, :T_LinkSecond, :T_LinkFirst, :T_TwoOneHour, :T_OneTwoHours ;
+    pass:hasInitialState :Wait ;
+    pass:hasEndState :Late .
+
+:Wait a pass:ReceiveState, pass:InitialStateOfBehavior ;
+    pass:hasModelComponentID :Order, "Wait" .
+
+:Late a pass:DoState, pass:EndState ;
+    pass:hasModelComponentID "Late", :Order .
+
+:T_LinkSecond a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "T_LinkSecond" ;
+    pass:hasSourceState :Wait ;
+    pass:hasTargetState :Late ;
+    pass:hasTransitionCondition :T_LinkSecond_condition .
+
+:T_LinkSecond_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "T_LinkSecond_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "PT1H", :Order .
+
+:T_LinkFirst a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "T_LinkFirst" ;
+    pass:hasSourceState :Wait ;
+    pass:hasTargetState :Late ;
+    pass:hasTransitionCondition :T_LinkFirst_condition .
+
+:T_LinkFirst_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "T_LinkFirst_condition" ;
+    pass:hasDayTimeDurationTimeOutTime :Order, "PT1H" .
+
+:T_TwoOneHour a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "T_TwoOneHour" ;
+    pass:hasSourceState :Wait ;
+    pass:hasTargetState :Late ;
+    pass:hasTransitionCondition :T_TwoOneHour_condition .
+
+:T_TwoOneHour_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "T_TwoOneHour_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "PT2H", "PT1H" .
+
+:T_OneTwoHours a pass:DayTimeTimerTransition ;
+    pass:hasModelComponentID "T_OneTwoHours" ;
+    pass:hasSourceState :Wait ;
+    pass:hasTargetState :Late ;
+    pass:hasTransitionCondition :T_OneTwoHours_condition .
+
+:T_OneTwoHours_condition a pass:DayTimeTimerTransitionCondition ;
+    pass:hasModelComponentID "T_OneTwoHours_condition" ;
+    pass:hasDayTimeDurationTimeOutTime "PT1H", "PT2H" .
+
+:L_LinkSecond a alps:ModelLayer ; pass:hasModelComponentID "L_LinkSecond" ; pass:hasPriorityNumber "5", :Order .
+:L_LinkFirst a alps:ModelLayer ; pass:hasModelComponentID "L_LinkFirst" ; pass:hasPriorityNumber :Order, "5" .
+:L_BlankFirst a alps:ModelLayer ; pass:hasModelComponentID "L_BlankFirst" ; pass:hasPriorityNumber [], "5" .
+:L_OnlyLink a alps:ModelLayer ; pass:hasModelComponentID "L_OnlyLink" ; pass:hasPriorityNumber :Order .
+:L_TenNine a alps:ModelLayer ; pass:hasModelComponentID "L_TenNine" ; pass:hasPriorityNumber "10", "9" .
+:L_NineTen a alps:ModelLayer ; pass:hasModelComponentID "L_NineTen" ; pass:hasPriorityNumber "9", "10" .
+:L_NumberWord a alps:ModelLayer ; pass:hasModelComponentID "L_NumberWord" ; pass:hasPriorityNumber "5", "abc" .
+:L_WordNumber a alps:ModelLayer ; pass:hasModelComponentID "L_WordNumber" ; pass:hasPriorityNumber "abc", "5" .
+:L_EmptyNumber a alps:ModelLayer ; pass:hasModelComponentID "L_EmptyNumber" ; pass:hasPriorityNumber "", "5" .
+:L_Many a alps:ModelLayer ; pass:hasModelComponentID "L_Many" ; pass:hasPriorityNumber "8", "3", "6", :Order, "4", "7", "9", "12", "2", "11", "15" .
+:L_Decimal a alps:ModelLayer ; pass:hasModelComponentID "L_Decimal" ; pass:hasPriorityNumber "1.0"^^xsd:decimal .
+:L_Double a alps:ModelLayer ; pass:hasModelComponentID "L_Double" ; pass:hasPriorityNumber "3.7"^^xsd:double .
+:L_Exponent a alps:ModelLayer ; pass:hasModelComponentID "L_Exponent" ; pass:hasPriorityNumber "1e2"^^xsd:double .
+:L_Boolean a alps:ModelLayer ; pass:hasModelComponentID "L_Boolean" ; pass:hasPriorityNumber "true"^^xsd:boolean .
+:L_Plus a alps:ModelLayer ; pass:hasModelComponentID "L_Plus" ; pass:hasPriorityNumber "+7" .
+:L_Negative a alps:ModelLayer ; pass:hasModelComponentID "L_Negative" ; pass:hasPriorityNumber "-3"^^xsd:integer .
+:L_Zeros a alps:ModelLayer ; pass:hasModelComponentID "L_Zeros" ; pass:hasPriorityNumber "0000000000000000005" .
+:L_Spaces a alps:ModelLayer ; pass:hasModelComponentID "L_Spaces" ; pass:hasPriorityNumber " \t5\r\n" .
+:L_NoBreakSpace a alps:ModelLayer ; pass:hasModelComponentID "L_NoBreakSpace" ; pass:hasPriorityNumber "\u00A05\uFEFF" .
+:L_NextLine a alps:ModelLayer ; pass:hasModelComponentID "L_NextLine" ; pass:hasPriorityNumber "\u00855" .
+:L_Underscore a alps:ModelLayer ; pass:hasModelComponentID "L_Underscore" ; pass:hasPriorityNumber "1_000" .
+:L_ArabicDigit a alps:ModelLayer ; pass:hasModelComponentID "L_ArabicDigit" ; pass:hasPriorityNumber "\u0665" .
+:L_WideDigit a alps:ModelLayer ; pass:hasModelComponentID "L_WideDigit" ; pass:hasPriorityNumber "\uFF15" .
+:L_Largest a alps:ModelLayer ; pass:hasModelComponentID "L_Largest" ; pass:hasPriorityNumber "2147483647"^^xsd:integer .
+:L_TooLarge a alps:ModelLayer ; pass:hasModelComponentID "L_TooLarge" ; pass:hasPriorityNumber "2147483648"^^xsd:integer .
+:L_Smallest a alps:ModelLayer ; pass:hasModelComponentID "L_Smallest" ; pass:hasPriorityNumber "-2147483648"^^xsd:integer .
+:L_TooSmall a alps:ModelLayer ; pass:hasModelComponentID "L_TooSmall" ; pass:hasPriorityNumber "-2147483649"^^xsd:integer .
+:L_Huge a alps:ModelLayer ; pass:hasModelComponentID "L_Huge" ; pass:hasPriorityNumber "99999999999999999999999"^^xsd:integer .
+
+:S_LinkSecond a pass:InterfaceSubject ; pass:hasModelComponentID "S_LinkSecond" ; pass:hasMaximumSubjectInstanceRestriction "5", :Order .
+:S_LinkFirst a pass:InterfaceSubject ; pass:hasModelComponentID "S_LinkFirst" ; pass:hasMaximumSubjectInstanceRestriction :Order, "5" .
+:S_BlankFirst a pass:InterfaceSubject ; pass:hasModelComponentID "S_BlankFirst" ; pass:hasMaximumSubjectInstanceRestriction [], "5" .
+:S_OnlyLink a pass:InterfaceSubject ; pass:hasModelComponentID "S_OnlyLink" ; pass:hasMaximumSubjectInstanceRestriction :Order .
+:S_TenNine a pass:InterfaceSubject ; pass:hasModelComponentID "S_TenNine" ; pass:hasMaximumSubjectInstanceRestriction "10", "9" .
+:S_NineTen a pass:InterfaceSubject ; pass:hasModelComponentID "S_NineTen" ; pass:hasMaximumSubjectInstanceRestriction "9", "10" .
+:S_NumberWord a pass:InterfaceSubject ; pass:hasModelComponentID "S_NumberWord" ; pass:hasMaximumSubjectInstanceRestriction "5", "abc" .
+:S_WordNumber a pass:InterfaceSubject ; pass:hasModelComponentID "S_WordNumber" ; pass:hasMaximumSubjectInstanceRestriction "abc", "5" .
+:S_EmptyNumber a pass:InterfaceSubject ; pass:hasModelComponentID "S_EmptyNumber" ; pass:hasMaximumSubjectInstanceRestriction "", "5" .
+:S_Many a pass:InterfaceSubject ; pass:hasModelComponentID "S_Many" ; pass:hasMaximumSubjectInstanceRestriction "8", "3", "6", :Order, "4", "7", "9", "12", "2", "11", "15" .
+:S_Decimal a pass:InterfaceSubject ; pass:hasModelComponentID "S_Decimal" ; pass:hasMaximumSubjectInstanceRestriction "1.0"^^xsd:decimal .
+:S_Double a pass:InterfaceSubject ; pass:hasModelComponentID "S_Double" ; pass:hasMaximumSubjectInstanceRestriction "3.7"^^xsd:double .
+:S_Exponent a pass:InterfaceSubject ; pass:hasModelComponentID "S_Exponent" ; pass:hasMaximumSubjectInstanceRestriction "1e2"^^xsd:double .
+:S_Boolean a pass:InterfaceSubject ; pass:hasModelComponentID "S_Boolean" ; pass:hasMaximumSubjectInstanceRestriction "true"^^xsd:boolean .
+:S_Plus a pass:InterfaceSubject ; pass:hasModelComponentID "S_Plus" ; pass:hasMaximumSubjectInstanceRestriction "+7" .
+:S_Negative a pass:InterfaceSubject ; pass:hasModelComponentID "S_Negative" ; pass:hasMaximumSubjectInstanceRestriction "-3"^^xsd:integer .
+:S_Zeros a pass:InterfaceSubject ; pass:hasModelComponentID "S_Zeros" ; pass:hasMaximumSubjectInstanceRestriction "0000000000000000005" .
+:S_Spaces a pass:InterfaceSubject ; pass:hasModelComponentID "S_Spaces" ; pass:hasMaximumSubjectInstanceRestriction " \t5\r\n" .
+:S_NoBreakSpace a pass:InterfaceSubject ; pass:hasModelComponentID "S_NoBreakSpace" ; pass:hasMaximumSubjectInstanceRestriction "\u00A05\uFEFF" .
+:S_NextLine a pass:InterfaceSubject ; pass:hasModelComponentID "S_NextLine" ; pass:hasMaximumSubjectInstanceRestriction "\u00855" .
+:S_Underscore a pass:InterfaceSubject ; pass:hasModelComponentID "S_Underscore" ; pass:hasMaximumSubjectInstanceRestriction "1_000" .
+:S_ArabicDigit a pass:InterfaceSubject ; pass:hasModelComponentID "S_ArabicDigit" ; pass:hasMaximumSubjectInstanceRestriction "\u0665" .
+:S_WideDigit a pass:InterfaceSubject ; pass:hasModelComponentID "S_WideDigit" ; pass:hasMaximumSubjectInstanceRestriction "\uFF15" .
+:S_Largest a pass:InterfaceSubject ; pass:hasModelComponentID "S_Largest" ; pass:hasMaximumSubjectInstanceRestriction "2147483647"^^xsd:integer .
+:S_TooLarge a pass:InterfaceSubject ; pass:hasModelComponentID "S_TooLarge" ; pass:hasMaximumSubjectInstanceRestriction "2147483648"^^xsd:integer .
+:S_Smallest a pass:InterfaceSubject ; pass:hasModelComponentID "S_Smallest" ; pass:hasMaximumSubjectInstanceRestriction "-2147483648"^^xsd:integer .
+:S_TooSmall a pass:InterfaceSubject ; pass:hasModelComponentID "S_TooSmall" ; pass:hasMaximumSubjectInstanceRestriction "-2147483649"^^xsd:integer .
+:S_Huge a pass:InterfaceSubject ; pass:hasModelComponentID "S_Huge" ; pass:hasMaximumSubjectInstanceRestriction "99999999999999999999999"^^xsd:integer .

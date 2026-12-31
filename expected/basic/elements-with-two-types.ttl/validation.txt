@@ -1,0 +1,18 @@
+ERROR exchange-message-type http://example.org/elements-with-two-types#Send | State 'Send': A message exchange needs exactly one message type
+ERROR exchange-message-type http://example.org/elements-with-two-types#T_Send_condition | TransitionCondition 'T_Send_condition': A message exchange needs exactly one message type
+ERROR exchange-receiver http://example.org/elements-with-two-types#Send | State 'Send': A message exchange needs exactly one receiver
+ERROR exchange-receiver http://example.org/elements-with-two-types#T_Send_condition | TransitionCondition 'T_Send_condition': A message exchange needs exactly one receiver
+ERROR exchange-sender http://example.org/elements-with-two-types#Send | State 'Send': A message exchange needs exactly one sender
+ERROR exchange-sender http://example.org/elements-with-two-types#T_Send_condition | TransitionCondition 'T_Send_condition': A message exchange needs exactly one sender
+ERROR receive-transition-condition http://example.org/elements-with-two-types#Wait | State 'Wait': A receive transition needs a receive transition condition (naming the message and sender)
+ERROR send-condition-message http://example.org/elements-with-two-types#T_Send | Transition 'T_Send': A send condition needs exactly one message to send
+ERROR transition-source http://example.org/elements-with-two-types#Clerk | Subject 'Clerk': A transition needs exactly one source state
+ERROR transition-source http://example.org/elements-with-two-types#Wait | State 'Wait': A transition needs exactly one source state
+ERROR transition-target http://example.org/elements-with-two-types#Clerk | Subject 'Clerk': A transition needs exactly one target state
+ERROR transition-target http://example.org/elements-with-two-types#Wait | State 'Wait': A transition needs exactly one target state
+WARNING send-condition-receiver http://example.org/elements-with-two-types#T_Send | Transition 'T_Send': A send condition should name exactly one receiver
+INFO behavior-priority http://example.org/elements-with-two-types#Customer | Subject 'Customer': A behavior should have exactly one priority number
+INFO condition-message-exchange http://example.org/elements-with-two-types#T_Receive_condition | TransitionCondition 'T_Receive_condition': A send or receive condition should refer to exactly one message exchange
+INFO condition-message-exchange http://example.org/elements-with-two-types#T_Send | Transition 'T_Send': A send or receive condition should refer to exactly one message exchange
+INFO condition-message-exchange http://example.org/elements-with-two-types#T_Send_condition | TransitionCondition 'T_Send_condition': A send or receive condition should refer to exactly one message exchange
+INFO model-without-start-subject http://example.org/elements-with-two-types#Model | ProcessModel 'Model': has no start subject

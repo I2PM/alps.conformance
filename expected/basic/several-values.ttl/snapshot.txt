@@ -1,0 +1,37 @@
+snapshot http://example.org/several-values#Model size=37 start=[]
+  subject http://example.org/several-values#Customer kind=FULLY_SPECIFIED base=http://example.org/several-values#SBD_Customer behaviors=[http://example.org/several-values#SBD_Customer] in=[] out=[] refs=-
+    behavior http://example.org/several-values#SBD_Customer initial=http://example.org/several-values#Wait ends=[http://example.org/several-values#Late] states=2 transitions=4
+      state http://example.org/several-values#Late containing=- inner=[] initialInner=- out=[] in=[http://example.org/several-values#T_LinkFirst,http://example.org/several-values#T_LinkSecond,http://example.org/several-values#T_OneTwoHours,http://example.org/several-values#T_TwoOneHour]
+      state http://example.org/several-values#Wait containing=- inner=[] initialInner=- out=[http://example.org/several-values#T_LinkFirst,http://example.org/several-values#T_LinkSecond,http://example.org/several-values#T_OneTwoHours,http://example.org/several-values#T_TwoOneHour] in=[]
+      transition http://example.org/several-values#T_LinkFirst source=http://example.org/several-values#Wait target=http://example.org/several-values#Late message=- partner=- exchange=- duration=PT1H
+      transition http://example.org/several-values#T_LinkSecond source=http://example.org/several-values#Wait target=http://example.org/several-values#Late message=- partner=- exchange=- duration=PT1H
+      transition http://example.org/several-values#T_OneTwoHours source=http://example.org/several-values#Wait target=http://example.org/several-values#Late message=- partner=- exchange=- duration=PT1H
+      transition http://example.org/several-values#T_TwoOneHour source=http://example.org/several-values#Wait target=http://example.org/several-values#Late message=- partner=- exchange=- duration=PT1H
+  subject http://example.org/several-values#S_ArabicDigit kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_BlankFirst kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Boolean kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Decimal kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Double kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_EmptyNumber kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Exponent kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Huge kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Largest kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_LinkFirst kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_LinkSecond kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Many kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Negative kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_NextLine kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_NineTen kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_NoBreakSpace kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_NumberWord kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_OnlyLink kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Plus kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Smallest kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Spaces kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_TenNine kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_TooLarge kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_TooSmall kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Underscore kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_WideDigit kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_WordNumber kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/several-values#S_Zeros kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-

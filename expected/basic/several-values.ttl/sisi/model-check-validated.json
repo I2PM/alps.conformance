@@ -1,0 +1,32 @@
+{
+  "model": "http://example.org/several-values#Model",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 12, "warnings": 9, "issues": [
+    {"severity": "ERROR", "rule": "element-id", "check": "STRUCTURE", "element": "http://example.org/several-values#Late", "message": "State 'Late': An element has at most one model component ID"},
+    {"severity": "ERROR", "rule": "element-id", "check": "STRUCTURE", "element": "http://example.org/several-values#Model", "message": "ProcessModel 'A second ID': An element has at most one model component ID"},
+    {"severity": "ERROR", "rule": "element-id", "check": "STRUCTURE", "element": "http://example.org/several-values#Wait", "message": "State 'Wait': An element has at most one model component ID"},
+    {"severity": "ERROR", "rule": "subject-instances", "check": "STRUCTURE", "element": "http://example.org/several-values#S_BlankFirst", "message": "Subject 'S_BlankFirst': A subject has at most one maximum number of instances"},
+    {"severity": "ERROR", "rule": "subject-instances", "check": "STRUCTURE", "element": "http://example.org/several-values#S_EmptyNumber", "message": "Subject 'S_EmptyNumber': A subject has at most one maximum number of instances"},
+    {"severity": "ERROR", "rule": "subject-instances", "check": "STRUCTURE", "element": "http://example.org/several-values#S_LinkFirst", "message": "Subject 'S_LinkFirst': A subject has at most one maximum number of instances"},
+    {"severity": "ERROR", "rule": "subject-instances", "check": "STRUCTURE", "element": "http://example.org/several-values#S_LinkSecond", "message": "Subject 'S_LinkSecond': A subject has at most one maximum number of instances"},
+    {"severity": "ERROR", "rule": "subject-instances", "check": "STRUCTURE", "element": "http://example.org/several-values#S_Many", "message": "Subject 'S_Many': A subject has at most one maximum number of instances"},
+    {"severity": "ERROR", "rule": "subject-instances", "check": "STRUCTURE", "element": "http://example.org/several-values#S_NineTen", "message": "Subject 'S_NineTen': A subject has at most one maximum number of instances"},
+    {"severity": "ERROR", "rule": "subject-instances", "check": "STRUCTURE", "element": "http://example.org/several-values#S_NumberWord", "message": "Subject 'S_NumberWord': A subject has at most one maximum number of instances"},
+    {"severity": "ERROR", "rule": "subject-instances", "check": "STRUCTURE", "element": "http://example.org/several-values#S_TenNine", "message": "Subject 'S_TenNine': A subject has at most one maximum number of instances"},
+    {"severity": "ERROR", "rule": "subject-instances", "check": "STRUCTURE", "element": "http://example.org/several-values#S_WordNumber", "message": "Subject 'S_WordNumber': A subject has at most one maximum number of instances"},
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/several-values#L_BlankFirst", "message": "ModelLayer 'L_BlankFirst': A model layer should have exactly one priority number"},
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/several-values#L_EmptyNumber", "message": "ModelLayer 'L_EmptyNumber': A model layer should have exactly one priority number"},
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/several-values#L_LinkFirst", "message": "ModelLayer 'L_LinkFirst': A model layer should have exactly one priority number"},
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/several-values#L_LinkSecond", "message": "ModelLayer 'L_LinkSecond': A model layer should have exactly one priority number"},
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/several-values#L_Many", "message": "ModelLayer 'L_Many': A model layer should have exactly one priority number"},
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/several-values#L_NineTen", "message": "ModelLayer 'L_NineTen': A model layer should have exactly one priority number"},
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/several-values#L_NumberWord", "message": "ModelLayer 'L_NumberWord': A model layer should have exactly one priority number"},
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/several-values#L_TenNine", "message": "ModelLayer 'L_TenNine': A model layer should have exactly one priority number"},
+    {"severity": "WARNING", "rule": "layer-priority", "check": "STRUCTURE", "element": "http://example.org/several-values#L_WordNumber", "message": "ModelLayer 'L_WordNumber': A model layer should have exactly one priority number"},
+    {"severity": "INFO", "rule": "model-without-start-subject", "check": "INTERACTION", "element": "http://example.org/several-values#Model", "message": "ProcessModel 'A second ID': has no start subject"}
+  ]},
+  "simulated": false,
+  "counts": {"construction": 0, "additional": 0, "runtimeChance": 0},
+  "advice": "The ontology validation found 12 error(s), so SiSi did not run: its results would not be meaningful. Fix the validation errors first, then check again.",
+  "findings": []
+}

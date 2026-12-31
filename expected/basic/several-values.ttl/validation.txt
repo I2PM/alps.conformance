@@ -1,0 +1,22 @@
+ERROR element-id http://example.org/several-values#Late | State 'Late': An element has at most one model component ID
+ERROR element-id http://example.org/several-values#Model | ProcessModel 'A second ID': An element has at most one model component ID
+ERROR element-id http://example.org/several-values#Wait | State 'Wait': An element has at most one model component ID
+ERROR subject-instances http://example.org/several-values#S_BlankFirst | Subject 'S_BlankFirst': A subject has at most one maximum number of instances
+ERROR subject-instances http://example.org/several-values#S_EmptyNumber | Subject 'S_EmptyNumber': A subject has at most one maximum number of instances
+ERROR subject-instances http://example.org/several-values#S_LinkFirst | Subject 'S_LinkFirst': A subject has at most one maximum number of instances
+ERROR subject-instances http://example.org/several-values#S_LinkSecond | Subject 'S_LinkSecond': A subject has at most one maximum number of instances
+ERROR subject-instances http://example.org/several-values#S_Many | Subject 'S_Many': A subject has at most one maximum number of instances
+ERROR subject-instances http://example.org/several-values#S_NineTen | Subject 'S_NineTen': A subject has at most one maximum number of instances
+ERROR subject-instances http://example.org/several-values#S_NumberWord | Subject 'S_NumberWord': A subject has at most one maximum number of instances
+ERROR subject-instances http://example.org/several-values#S_TenNine | Subject 'S_TenNine': A subject has at most one maximum number of instances
+ERROR subject-instances http://example.org/several-values#S_WordNumber | Subject 'S_WordNumber': A subject has at most one maximum number of instances
+WARNING layer-priority http://example.org/several-values#L_BlankFirst | ModelLayer 'L_BlankFirst': A model layer should have exactly one priority number
+WARNING layer-priority http://example.org/several-values#L_EmptyNumber | ModelLayer 'L_EmptyNumber': A model layer should have exactly one priority number
+WARNING layer-priority http://example.org/several-values#L_LinkFirst | ModelLayer 'L_LinkFirst': A model layer should have exactly one priority number
+WARNING layer-priority http://example.org/several-values#L_LinkSecond | ModelLayer 'L_LinkSecond': A model layer should have exactly one priority number
+WARNING layer-priority http://example.org/several-values#L_Many | ModelLayer 'L_Many': A model layer should have exactly one priority number
+WARNING layer-priority http://example.org/several-values#L_NineTen | ModelLayer 'L_NineTen': A model layer should have exactly one priority number
+WARNING layer-priority http://example.org/several-values#L_NumberWord | ModelLayer 'L_NumberWord': A model layer should have exactly one priority number
+WARNING layer-priority http://example.org/several-values#L_TenNine | ModelLayer 'L_TenNine': A model layer should have exactly one priority number
+WARNING layer-priority http://example.org/several-values#L_WordNumber | ModelLayer 'L_WordNumber': A model layer should have exactly one priority number
+INFO model-without-start-subject http://example.org/several-values#Model | ProcessModel 'A second ID': has no start subject

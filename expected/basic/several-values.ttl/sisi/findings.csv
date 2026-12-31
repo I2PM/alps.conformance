@@ -1,0 +1,4 @@
+section;severity;subject;element;message
+CONSTRUCTION;WARNING;Customer;http://example.org/several-values#Wait;state: Wait - Note: for usefull simulation only duration based timeOut Transition possible 
+RUNTIME_CHANCE;WARNING;Customer;http://example.org/several-values#Late;Warning: 0% chance to reach end state: Late(ID: Late). -> Possible errors in process model!
+RUNTIME_CHANCE;NOTE;Customer;http://example.org/several-values#Customer;Note: Sum of chances to reach an end states in subject Customer is: 0.0 . -> This could be an indicator for errors if the behavior is linear (should be close to 1,0) . However, if your behavior is cyclic, this is relatively normal.

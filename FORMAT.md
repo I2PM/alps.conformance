@@ -68,6 +68,23 @@ behaviors, each with its states and then its transitions; then the model's messa
 message=<message|->`). Indentation: two spaces per level, as shown. `subjects`, `messages` and `exchanges` of a model
 are all those it contains, directly or through layers.
 
+**Faulty elements.** Models with these mistakes are read, not refused, and the same way everywhere
+(`models/basic/elements-with-two-types.ttl` and `several-values.ttl`); most of them are also validation findings.
+
+- **Two unrelated types.** An element gets the view of its most specific type. If two of its types are unrelated, such as
+  `DoState` and `SubjectBaseBehavior`, the first of this order wins, whatever the order of the statements: process
+  model, model layer, subject, subject behavior, state, transition, transition condition, message exchange, message
+  specification. Containers come before what they contain, so a model or a behavior does not lose its contents.
+- **Several values** of a property read as one value (ID, comment, priority number, timeout, ...): only literals count,
+  links and blank nodes are ignored. Of several literals the one with the smallest text wins (UTF-16 code units; so `"10"`
+  comes before `"9"`, and an empty text before all others). Lists of values are sorted the same way. Labels have their
+  own rule (above).
+- **Numbers** (priority numbers, maximum instances, bounds of multi sends and receives): the text of that value,
+  whatever its datatype, must be an optional `+` or `-` and digits `0`-`9`, with white space around it (what JavaScript's
+  `trim` removes), and lie between -2,147,483,648 and 2,147,483,647. Anything else is no number (`-`), also `1.0`, `1e2`,
+  `1_000` and other scripts' digits. The smallest text is chosen first: if it is no number, there is none, even if
+  another value is one.
+
 ### `snapshot.txt`
 
 The model's snapshot (`model.snapshot()`):

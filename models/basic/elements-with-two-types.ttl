@@ -1,0 +1,88 @@
+# Elements with two unrelated types, a mistake in the model. Every library reads them as the same one of the two: the
+# first in the order process model, layer, subject, behavior, state, transition, condition, message exchange, message
+# specification (FORMAT.md, "Faulty elements").
+@prefix : <http://example.org/elements-with-two-types#> .
+@prefix alps: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pass: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/elements-with-two-types> a owl:Ontology ;
+    owl:imports <http://www.i2pm.net/standard-pass-ont>,
+        <http://www.imi.kit.edu/abstract-pass-ont> .
+
+:Model a pass:PASSProcessModel, pass:DoState ;
+    pass:hasModelComponentID "Model" ;
+    pass:contains :Layer, :Customer, :Shop, :Clerk, :Order, :Bill, :OrderExchange, :BillExchange .
+
+:Layer a alps:ModelLayer, pass:MessageSpecification ;
+    pass:hasModelComponentID "Layer" ;
+    pass:hasPriorityNumber "1"^^xsd:positiveInteger ;
+    pass:contains :Customer, :Shop, :Clerk .
+
+:Customer a pass:FullySpecifiedSubject, pass:SubjectBaseBehavior ;
+    pass:hasModelComponentID "Customer" ;
+    pass:containsBaseBehavior :SBD_Customer ;
+    pass:containsBehavior :SBD_Customer .
+
+:Shop a pass:InterfaceSubject ;
+    pass:hasModelComponentID "Shop" .
+
+:Clerk a pass:InterfaceSubject, pass:DoTransition ;
+    pass:hasModelComponentID "Clerk" .
+
+:Order a pass:MessageSpecification ;
+    pass:hasModelComponentID "Order" .
+
+:Bill a pass:MessageSpecification ;
+    pass:hasModelComponentID "Bill" .
+
+:OrderExchange a pass:MessageExchange, pass:MessageSpecification ;
+    pass:hasModelComponentID "OrderExchange" ;
+    pass:hasSender :Customer ;
+    pass:hasReceiver :Shop ;
+    pass:hasMessageType :Order .
+
+:BillExchange a pass:MessageExchange ;
+    pass:hasModelComponentID "BillExchange" ;
+    pass:hasSender :Shop ;
+    pass:hasReceiver :Customer ;
+    pass:hasMessageType :Bill .
+
+:SBD_Customer a pass:DoState, pass:SubjectBaseBehavior ;
+    pass:hasModelComponentID "SBD_Customer" ;
+    pass:hasPriorityNumber "1"^^xsd:positiveInteger ;
+    pass:contains :Send, :Wait, :Done, :T_Send, :T_Receive ;
+    pass:hasInitialState :Send ;
+    pass:hasEndState :Done .
+
+:Send a pass:SendState, pass:InitialStateOfBehavior, pass:MessageExchange ;
+    pass:hasModelComponentID "Send" .
+
+:Wait a pass:ReceiveState, pass:ReceiveTransition ;
+    pass:hasModelComponentID "Wait" .
+
+:Done a pass:MessageSpecification, pass:DoState, pass:EndState ;
+    pass:hasModelComponentID "Done" .
+
+:T_Send a pass:SendTransitionCondition, pass:SendTransition ;
+    pass:hasModelComponentID "T_Send" ;
+    pass:hasSourceState :Send ;
+    pass:hasTargetState :Wait ;
+    pass:hasTransitionCondition :T_Send_condition .
+
+:T_Send_condition a pass:MessageExchange, pass:SendTransitionCondition ;
+    pass:hasModelComponentID "T_Send_condition" ;
+    pass:requiresSendingOfMessage :Order ;
+    pass:requiresMessageSentTo :Shop .
+
+:T_Receive a pass:ReceiveTransition ;
+    pass:hasModelComponentID "T_Receive" ;
+    pass:hasSourceState :Wait ;
+    pass:hasTargetState :Done ;
+    pass:hasTransitionCondition :T_Receive_condition .
+
+:T_Receive_condition a pass:ReceiveTransitionCondition, pass:MessageSpecification ;
+    pass:hasModelComponentID "T_Receive_condition" ;
+    pass:requiresReceptionOfMessage :Bill ;
+    pass:requiresMessageSentFrom :Shop .

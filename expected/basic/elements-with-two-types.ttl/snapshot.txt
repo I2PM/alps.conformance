@@ -1,0 +1,12 @@
+snapshot http://example.org/elements-with-two-types#Model size=13 start=[]
+  subject http://example.org/elements-with-two-types#Clerk kind=INTERFACE base=- behaviors=[] in=[] out=[] refs=-
+  subject http://example.org/elements-with-two-types#Customer kind=FULLY_SPECIFIED base=http://example.org/elements-with-two-types#SBD_Customer behaviors=[http://example.org/elements-with-two-types#SBD_Customer] in=[http://example.org/elements-with-two-types#BillExchange] out=[http://example.org/elements-with-two-types#OrderExchange] refs=-
+    behavior http://example.org/elements-with-two-types#SBD_Customer initial=http://example.org/elements-with-two-types#Send ends=[http://example.org/elements-with-two-types#Done] states=3 transitions=2
+      state http://example.org/elements-with-two-types#Done containing=- inner=[] initialInner=- out=[] in=[http://example.org/elements-with-two-types#T_Receive]
+      state http://example.org/elements-with-two-types#Send containing=- inner=[] initialInner=- out=[http://example.org/elements-with-two-types#T_Send] in=[]
+      state http://example.org/elements-with-two-types#Wait containing=- inner=[] initialInner=- out=[http://example.org/elements-with-two-types#T_Receive] in=[http://example.org/elements-with-two-types#T_Send]
+      transition http://example.org/elements-with-two-types#T_Receive source=http://example.org/elements-with-two-types#Wait target=http://example.org/elements-with-two-types#Done message=http://example.org/elements-with-two-types#Bill partner=http://example.org/elements-with-two-types#Shop exchange=- duration=-
+        sends=[]
+      transition http://example.org/elements-with-two-types#T_Send source=http://example.org/elements-with-two-types#Send target=http://example.org/elements-with-two-types#Wait message=http://example.org/elements-with-two-types#Order partner=http://example.org/elements-with-two-types#Shop exchange=- duration=-
+        receives=[]
+  subject http://example.org/elements-with-two-types#Shop kind=INTERFACE base=- behaviors=[] in=[http://example.org/elements-with-two-types#OrderExchange] out=[http://example.org/elements-with-two-types#BillExchange] refs=-

@@ -1,0 +1,28 @@
+{
+  "model": "http://example.org/elements-with-two-types#Model",
+  "depth": 2,
+  "validation": {"reused": true, "errors": 12, "warnings": 1, "issues": [
+    {"severity": "ERROR", "rule": "exchange-message-type", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#Send", "message": "State 'Send': A message exchange needs exactly one message type"},
+    {"severity": "ERROR", "rule": "exchange-message-type", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#T_Send_condition", "message": "TransitionCondition 'T_Send_condition': A message exchange needs exactly one message type"},
+    {"severity": "ERROR", "rule": "exchange-receiver", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#Send", "message": "State 'Send': A message exchange needs exactly one receiver"},
+    {"severity": "ERROR", "rule": "exchange-receiver", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#T_Send_condition", "message": "TransitionCondition 'T_Send_condition': A message exchange needs exactly one receiver"},
+    {"severity": "ERROR", "rule": "exchange-sender", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#Send", "message": "State 'Send': A message exchange needs exactly one sender"},
+    {"severity": "ERROR", "rule": "exchange-sender", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#T_Send_condition", "message": "TransitionCondition 'T_Send_condition': A message exchange needs exactly one sender"},
+    {"severity": "ERROR", "rule": "receive-transition-condition", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#Wait", "message": "State 'Wait': A receive transition needs a receive transition condition (naming the message and sender)"},
+    {"severity": "ERROR", "rule": "send-condition-message", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#T_Send", "message": "Transition 'T_Send': A send condition needs exactly one message to send"},
+    {"severity": "ERROR", "rule": "transition-source", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#Clerk", "message": "Subject 'Clerk': A transition needs exactly one source state"},
+    {"severity": "ERROR", "rule": "transition-source", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#Wait", "message": "State 'Wait': A transition needs exactly one source state"},
+    {"severity": "ERROR", "rule": "transition-target", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#Clerk", "message": "Subject 'Clerk': A transition needs exactly one target state"},
+    {"severity": "ERROR", "rule": "transition-target", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#Wait", "message": "State 'Wait': A transition needs exactly one target state"},
+    {"severity": "WARNING", "rule": "send-condition-receiver", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#T_Send", "message": "Transition 'T_Send': A send condition should name exactly one receiver"},
+    {"severity": "INFO", "rule": "behavior-priority", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#Customer", "message": "Subject 'Customer': A behavior should have exactly one priority number"},
+    {"severity": "INFO", "rule": "condition-message-exchange", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#T_Receive_condition", "message": "TransitionCondition 'T_Receive_condition': A send or receive condition should refer to exactly one message exchange"},
+    {"severity": "INFO", "rule": "condition-message-exchange", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#T_Send", "message": "Transition 'T_Send': A send or receive condition should refer to exactly one message exchange"},
+    {"severity": "INFO", "rule": "condition-message-exchange", "check": "STRUCTURE", "element": "http://example.org/elements-with-two-types#T_Send_condition", "message": "TransitionCondition 'T_Send_condition': A send or receive condition should refer to exactly one message exchange"},
+    {"severity": "INFO", "rule": "model-without-start-subject", "check": "INTERACTION", "element": "http://example.org/elements-with-two-types#Model", "message": "ProcessModel 'Model': has no start subject"}
+  ]},
+  "simulated": false,
+  "counts": {"construction": 0, "additional": 0, "runtimeChance": 0},
+  "advice": "The ontology validation found 12 error(s), so SiSi did not run: its results would not be meaningful. Fix the validation errors first, then check again.",
+  "findings": []
+}

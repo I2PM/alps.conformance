@@ -1,0 +1,77 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+x:X a s:PASSProcessModel ; s:contains x:Agency , x:AirlineService , x:BookingConfirmation , x:BookingConfirmationExchange , x:BookingFailure , x:BookingFailureExchange , x:BookingRequest , x:BookingRequestExchange , x:Customer , x:FlightConfirmation , x:FlightConfirmationExchange , x:FlightRejection , x:FlightRejectionExchange , x:FlightRequest , x:FlightRequestExchange , x:HotelConfirmation , x:HotelConfirmationExchange , x:HotelRejection , x:HotelRejectionExchange , x:HotelRequest , x:HotelRequestExchange , x:HotelService .
+x:Agency a a:AbstractSubject ; s:containsBaseBehavior x:Behavior .
+x:Customer a s:InterfaceSubject .
+x:BookingRequest a s:MessageSpecification .
+x:BookingRequestExchange a s:MessageExchange ; s:hasSender x:Customer ; s:hasReceiver x:Agency ; s:hasMessageType x:BookingRequest .
+x:HotelService a s:InterfaceSubject .
+x:HotelRequest a s:MessageSpecification .
+x:HotelRequestExchange a s:MessageExchange ; s:hasSender x:Agency ; s:hasReceiver x:HotelService ; s:hasMessageType x:HotelRequest .
+x:AirlineService a s:InterfaceSubject .
+x:FlightRequest a s:MessageSpecification .
+x:FlightRequestExchange a s:MessageExchange ; s:hasSender x:Agency ; s:hasReceiver x:AirlineService ; s:hasMessageType x:FlightRequest .
+x:HotelConfirmation a s:MessageSpecification .
+x:HotelConfirmationExchange a s:MessageExchange ; s:hasSender x:HotelService ; s:hasReceiver x:Agency ; s:hasMessageType x:HotelConfirmation .
+x:HotelRejection a s:MessageSpecification .
+x:HotelRejectionExchange a s:MessageExchange ; s:hasSender x:HotelService ; s:hasReceiver x:Agency ; s:hasMessageType x:HotelRejection .
+x:FlightConfirmation a s:MessageSpecification .
+x:FlightConfirmationExchange a s:MessageExchange ; s:hasSender x:AirlineService ; s:hasReceiver x:Agency ; s:hasMessageType x:FlightConfirmation .
+x:FlightRejection a s:MessageSpecification .
+x:FlightRejectionExchange a s:MessageExchange ; s:hasSender x:AirlineService ; s:hasReceiver x:Agency ; s:hasMessageType x:FlightRejection .
+x:BookingConfirmation a s:MessageSpecification .
+x:BookingConfirmationExchange a s:MessageExchange ; s:hasSender x:Agency ; s:hasReceiver x:Customer ; s:hasMessageType x:BookingConfirmation .
+x:BookingFailure a s:MessageSpecification .
+x:BookingFailureExchange a s:MessageExchange ; s:hasSender x:Agency ; s:hasReceiver x:Customer ; s:hasMessageType x:BookingFailure .
+x:ReceiveRequest a a:AbstractReceiveState , s:InitialStateOfBehavior ; a:implementationLowerBound 1 ; a:implementationUpperBound 1 ; a:cycleAllowed false .
+x:ChooseBookings a a:AbstractDoState .
+x:CheckItinerary a a:AbstractDoState .
+x:RequestHotel a a:AbstractSendState .
+x:RequestFlight a a:AbstractSendState .
+x:WaitForHotel a a:AbstractReceiveState .
+x:WaitForFlight a a:AbstractReceiveState .
+x:HotelBooked a a:AbstractDoState .
+x:HotelFailed a a:AbstractDoState .
+x:FlightFailed a a:AbstractDoState .
+x:FlightBooked a a:AbstractDoState .
+x:Compensate a a:AbstractDoState ; a:implementationLowerBound 1 ; a:implementationUpperBound 1 ; a:cycleAllowed false .
+x:NotifyFailure a a:AbstractSendState ; a:implementationLowerBound 1 ; a:implementationUpperBound 1 ; a:cycleAllowed false .
+x:ChargeCreditCard a a:AbstractDoState ; a:implementationLowerBound 1 ; a:implementationUpperBound 1 ; a:cycleAllowed false .
+x:NotifyBooked a a:AbstractSendState ; a:implementationLowerBound 1 ; a:implementationUpperBound 1 ; a:cycleAllowed false .
+x:BookingConcluded a a:AbstractDoState , s:EndState .
+x:t1Condition a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom x:Customer ; s:requiresReceptionOfMessage x:BookingRequest .
+x:t1 a s:ReceiveTransition ; s:hasSourceState x:ReceiveRequest ; s:hasTargetState x:Preparation ; s:hasTransitionCondition x:t1Condition .
+x:t2 a s:DoTransition ; s:hasSourceState x:ChooseBookings ; s:hasTargetState x:RequestHotel .
+x:t3 a s:DoTransition ; s:hasSourceState x:ChooseBookings ; s:hasTargetState x:RequestFlight .
+x:t4Condition a s:SendTransitionCondition ; s:requiresMessageSentTo x:HotelService ; s:requiresSendingOfMessage x:HotelRequest .
+x:t4 a s:SendTransition ; s:hasSourceState x:RequestHotel ; s:hasTargetState x:WaitForHotel ; s:hasTransitionCondition x:t4Condition .
+x:t5Condition a s:SendTransitionCondition ; s:requiresMessageSentTo x:AirlineService ; s:requiresSendingOfMessage x:FlightRequest .
+x:t5 a s:SendTransition ; s:hasSourceState x:RequestFlight ; s:hasTargetState x:WaitForFlight ; s:hasTransitionCondition x:t5Condition .
+x:t6Condition a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom x:HotelService ; s:requiresReceptionOfMessage x:HotelConfirmation .
+x:t6 a s:ReceiveTransition ; s:hasSourceState x:WaitForHotel ; s:hasTargetState x:HotelBooked ; s:hasTransitionCondition x:t6Condition .
+x:t7Condition a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom x:HotelService ; s:requiresReceptionOfMessage x:HotelRejection .
+x:t7 a s:ReceiveTransition ; s:hasSourceState x:WaitForHotel ; s:hasTargetState x:HotelFailed ; s:hasTransitionCondition x:t7Condition .
+x:t8Condition a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom x:AirlineService ; s:requiresReceptionOfMessage x:FlightConfirmation .
+x:t8 a s:ReceiveTransition ; s:hasSourceState x:WaitForFlight ; s:hasTargetState x:FlightBooked ; s:hasTransitionCondition x:t8Condition .
+x:t9Condition a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom x:AirlineService ; s:requiresReceptionOfMessage x:FlightRejection .
+x:t9 a s:ReceiveTransition ; s:hasSourceState x:WaitForFlight ; s:hasTargetState x:FlightFailed ; s:hasTransitionCondition x:t9Condition .
+x:t10 a a:PrecedenceDoTransition ; s:hasSourceState x:HotelFailed ; s:hasTargetState x:Compensate .
+x:t11 a a:PrecedenceDoTransition ; s:hasSourceState x:FlightFailed ; s:hasTargetState x:Compensate .
+x:t12 a a:PrecedenceDoTransition ; s:hasSourceState x:HotelBooked ; s:hasTargetState x:ChargeCreditCard .
+x:t13 a a:PrecedenceDoTransition ; s:hasSourceState x:FlightBooked ; s:hasTargetState x:ChargeCreditCard .
+x:t14 a a:PrecedenceDoTransition ; s:hasSourceState x:Compensate ; s:hasTargetState x:NotifyFailure .
+x:t15 a s:DoTransition ; s:hasSourceState x:ChargeCreditCard ; s:hasTargetState x:NotifyBooked .
+x:t16Condition a s:SendTransitionCondition ; s:requiresMessageSentTo x:Customer ; s:requiresSendingOfMessage x:BookingConfirmation .
+x:t16 a a:PrecedenceSendTransition ; s:hasSourceState x:NotifyBooked ; s:hasTargetState x:BookingConcluded ; s:hasTransitionCondition x:t16Condition .
+x:t17Condition a s:SendTransitionCondition ; s:requiresMessageSentTo x:Customer ; s:requiresSendingOfMessage x:BookingFailure .
+x:t17 a a:PrecedenceSendTransition ; s:hasSourceState x:NotifyFailure ; s:hasTargetState x:BookingConcluded ; s:hasTransitionCondition x:t17Condition .
+x:t18 a a:TriggerDoTransition ; s:hasSourceState x:CheckItinerary ; s:hasTargetState x:BookingConcluded .
+x:Preparation a a:GroupState ; s:contains x:ChooseBookings , x:CheckItinerary .
+x:Requests a a:GroupState ; s:contains x:RequestHotel , x:RequestFlight .
+x:r1 a a:FlowRestrictor ; s:hasSourceState x:Compensate ; s:hasTargetState x:Requests .
+x:r2 a a:FlowRestrictor ; s:hasSourceState x:ChargeCreditCard ; s:hasTargetState x:Requests .
+x:r3 a a:FlowRestrictor ; s:hasSourceState x:ChargeCreditCard ; s:hasTargetState x:NotifyFailure ; a:isBiDirectional true .
+x:Behavior a s:SubjectBaseBehavior ; s:hasInitialState x:ReceiveRequest ; s:contains x:Preparation , x:Requests , x:r1 , x:r2 , x:r3 , x:ReceiveRequest , x:ChooseBookings , x:CheckItinerary , x:RequestHotel , x:RequestFlight , x:WaitForHotel , x:WaitForFlight , x:HotelBooked , x:HotelFailed , x:FlightFailed , x:FlightBooked , x:Compensate , x:NotifyFailure , x:ChargeCreditCard , x:NotifyBooked , x:BookingConcluded , x:t1 , x:t2 , x:t3 , x:t4 , x:t5 , x:t6 , x:t7 , x:t8 , x:t9 , x:t10 , x:t11 , x:t12 , x:t13 , x:t14 , x:t15 , x:t16 , x:t17 , x:t18 .

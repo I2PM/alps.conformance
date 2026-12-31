@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "AskHotel" by "u4" the process can end without "WaitForHotel". Example: Receive -> Check -> Choose -> AskHotel -> Ask -> ChargeCard -> SendDocuments -> End
+  error [B6] "ChargeCard" can come without "HotelBooked" or "FlightBooked" before it. Example: Receive -> Check -> Choose -> AskHotel -> Ask -> ChargeCard

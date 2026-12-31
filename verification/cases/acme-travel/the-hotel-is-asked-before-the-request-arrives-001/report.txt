@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B4] No exit of "First" implements the transition "t4" ("RequestHotel" to "WaitForHotel").
+  error [B7] After leaving "First" by "q1" the process can end without "WaitForHotel". Example: First -> Receive -> Check -> Choose -> AskAirline -> AwaitAirline -> NoteFlight -> ChargeCard -> SendDocuments -> End
+  error [B7] "First" can come without "ChooseBookings" before it. Example: First

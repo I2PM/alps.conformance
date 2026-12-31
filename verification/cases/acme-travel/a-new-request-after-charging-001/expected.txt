@@ -1,0 +1,6 @@
+report http://example.org/x#X http://example.org/y#Y
+result not-valid
+finding error B10 http://example.org/x#r2 http://example.org/y#ChargeCard
+finding error B10 http://example.org/x#r3 http://example.org/y#ChargeCard
+finding error B3 http://example.org/x#ChargeCreditCard http://example.org/y#ChargeCard
+finding error B7 http://example.org/x#t15 http://example.org/y#ChargeCard

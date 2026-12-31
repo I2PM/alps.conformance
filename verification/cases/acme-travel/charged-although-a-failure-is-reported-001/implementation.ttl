@@ -1,0 +1,79 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Changes: Ask Do -; u17 ReportProblem Ask Customer:BookingFailure t17; q1 Ask End - -; q2 Ask ChargeCard - -
+y:Y a s:PASSProcessModel ; a:implements x:X ; s:contains y:Agency , y:AirlineService , y:BookingConfirmation , y:BookingConfirmationExchange , y:BookingFailure , y:BookingFailureExchange , y:BookingRequest , y:BookingRequestExchange , y:Customer , y:FlightConfirmation , y:FlightConfirmationExchange , y:FlightRejection , y:FlightRejectionExchange , y:FlightRequest , y:FlightRequestExchange , y:HotelConfirmation , y:HotelConfirmationExchange , y:HotelRejection , y:HotelRejectionExchange , y:HotelRequest , y:HotelRequestExchange , y:HotelService .
+y:Agency a s:FullySpecifiedSubject ; s:containsBaseBehavior y:Behavior ; a:implements x:Agency .
+y:Customer a s:InterfaceSubject ; a:implements x:Customer .
+y:BookingRequest a s:MessageSpecification ; a:implements x:BookingRequest .
+y:BookingRequestExchange a s:MessageExchange ; s:hasSender y:Customer ; s:hasReceiver y:Agency ; s:hasMessageType y:BookingRequest .
+y:HotelService a s:InterfaceSubject ; a:implements x:HotelService .
+y:HotelRequest a s:MessageSpecification ; a:implements x:HotelRequest .
+y:HotelRequestExchange a s:MessageExchange ; s:hasSender y:Agency ; s:hasReceiver y:HotelService ; s:hasMessageType y:HotelRequest .
+y:AirlineService a s:InterfaceSubject ; a:implements x:AirlineService .
+y:FlightRequest a s:MessageSpecification ; a:implements x:FlightRequest .
+y:FlightRequestExchange a s:MessageExchange ; s:hasSender y:Agency ; s:hasReceiver y:AirlineService ; s:hasMessageType y:FlightRequest .
+y:HotelConfirmation a s:MessageSpecification ; a:implements x:HotelConfirmation .
+y:HotelConfirmationExchange a s:MessageExchange ; s:hasSender y:HotelService ; s:hasReceiver y:Agency ; s:hasMessageType y:HotelConfirmation .
+y:HotelRejection a s:MessageSpecification ; a:implements x:HotelRejection .
+y:HotelRejectionExchange a s:MessageExchange ; s:hasSender y:HotelService ; s:hasReceiver y:Agency ; s:hasMessageType y:HotelRejection .
+y:FlightConfirmation a s:MessageSpecification ; a:implements x:FlightConfirmation .
+y:FlightConfirmationExchange a s:MessageExchange ; s:hasSender y:AirlineService ; s:hasReceiver y:Agency ; s:hasMessageType y:FlightConfirmation .
+y:FlightRejection a s:MessageSpecification ; a:implements x:FlightRejection .
+y:FlightRejectionExchange a s:MessageExchange ; s:hasSender y:AirlineService ; s:hasReceiver y:Agency ; s:hasMessageType y:FlightRejection .
+y:BookingConfirmation a s:MessageSpecification ; a:implements x:BookingConfirmation .
+y:BookingConfirmationExchange a s:MessageExchange ; s:hasSender y:Agency ; s:hasReceiver y:Customer ; s:hasMessageType y:BookingConfirmation .
+y:BookingFailure a s:MessageSpecification ; a:implements x:BookingFailure .
+y:BookingFailureExchange a s:MessageExchange ; s:hasSender y:Agency ; s:hasReceiver y:Customer ; s:hasMessageType y:BookingFailure .
+y:Receive a s:ReceiveState , s:InitialStateOfBehavior ; a:implements x:ReceiveRequest .
+y:Check a s:DoState ; a:implements x:CheckItinerary .
+y:Choose a s:DoState ; a:implements x:ChooseBookings .
+y:AskHotel a s:SendState ; a:implements x:RequestHotel .
+y:AwaitHotel a s:ReceiveState ; a:implements x:WaitForHotel .
+y:NoteHotel a s:DoState ; a:implements x:HotelBooked .
+y:NoteMissingHotel a s:DoState ; a:implements x:HotelFailed .
+y:FlightNeededToo a s:DoState .
+y:AskAirline a s:SendState ; a:implements x:RequestFlight .
+y:AwaitAirline a s:ReceiveState ; a:implements x:WaitForFlight .
+y:NoteFlight a s:DoState ; a:implements x:FlightBooked .
+y:NoteMissingFlight a s:DoState ; a:implements x:FlightFailed .
+y:CancelEverything a s:DoState ; a:implements x:Compensate .
+y:ReportProblem a s:SendState ; a:implements x:NotifyFailure .
+y:ChargeCard a s:DoState ; a:implements x:ChargeCreditCard .
+y:SendDocuments a s:SendState ; a:implements x:NotifyBooked .
+y:End a s:DoState , s:EndState ; a:implements x:BookingConcluded .
+y:Ask a s:DoState .
+y:u1Condition a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom y:Customer ; s:requiresReceptionOfMessage y:BookingRequest .
+y:u1 a s:ReceiveTransition ; s:hasSourceState y:Receive ; s:hasTargetState y:Check ; s:hasTransitionCondition y:u1Condition ; a:implements x:t1 .
+y:u2 a s:DoTransition ; s:hasSourceState y:Choose ; s:hasTargetState y:AskHotel ; a:implements x:t2 .
+y:u3 a s:DoTransition ; s:hasSourceState y:Choose ; s:hasTargetState y:AskAirline ; a:implements x:t3 .
+y:u4Condition a s:SendTransitionCondition ; s:requiresMessageSentTo y:HotelService ; s:requiresSendingOfMessage y:HotelRequest .
+y:u4 a s:SendTransition ; s:hasSourceState y:AskHotel ; s:hasTargetState y:AwaitHotel ; s:hasTransitionCondition y:u4Condition ; a:implements x:t4 .
+y:u5Condition a s:SendTransitionCondition ; s:requiresMessageSentTo y:AirlineService ; s:requiresSendingOfMessage y:FlightRequest .
+y:u5 a s:SendTransition ; s:hasSourceState y:AskAirline ; s:hasTargetState y:AwaitAirline ; s:hasTransitionCondition y:u5Condition ; a:implements x:t5 .
+y:u6Condition a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom y:HotelService ; s:requiresReceptionOfMessage y:HotelConfirmation .
+y:u6 a s:ReceiveTransition ; s:hasSourceState y:AwaitHotel ; s:hasTargetState y:NoteHotel ; s:hasTransitionCondition y:u6Condition ; a:implements x:t6 .
+y:u7Condition a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom y:HotelService ; s:requiresReceptionOfMessage y:HotelRejection .
+y:u7 a s:ReceiveTransition ; s:hasSourceState y:AwaitHotel ; s:hasTargetState y:NoteMissingHotel ; s:hasTransitionCondition y:u7Condition ; a:implements x:t7 .
+y:u8Condition a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom y:AirlineService ; s:requiresReceptionOfMessage y:FlightConfirmation .
+y:u8 a s:ReceiveTransition ; s:hasSourceState y:AwaitAirline ; s:hasTargetState y:NoteFlight ; s:hasTransitionCondition y:u8Condition ; a:implements x:t8 .
+y:u9Condition a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom y:AirlineService ; s:requiresReceptionOfMessage y:FlightRejection .
+y:u9 a s:ReceiveTransition ; s:hasSourceState y:AwaitAirline ; s:hasTargetState y:NoteMissingFlight ; s:hasTransitionCondition y:u9Condition ; a:implements x:t9 .
+y:u10 a s:DoTransition ; s:hasSourceState y:NoteMissingHotel ; s:hasTargetState y:CancelEverything ; a:implements x:t10 .
+y:u11 a s:DoTransition ; s:hasSourceState y:NoteMissingFlight ; s:hasTargetState y:CancelEverything ; a:implements x:t11 .
+y:u12 a s:DoTransition ; s:hasSourceState y:NoteHotel ; s:hasTargetState y:FlightNeededToo ; a:implements x:t12 .
+y:u13 a s:DoTransition ; s:hasSourceState y:NoteFlight ; s:hasTargetState y:ChargeCard ; a:implements x:t13 .
+y:u14 a s:DoTransition ; s:hasSourceState y:CancelEverything ; s:hasTargetState y:ReportProblem ; a:implements x:t14 .
+y:u15 a s:DoTransition ; s:hasSourceState y:ChargeCard ; s:hasTargetState y:SendDocuments ; a:implements x:t15 .
+y:u16Condition a s:SendTransitionCondition ; s:requiresMessageSentTo y:Customer ; s:requiresSendingOfMessage y:BookingConfirmation .
+y:u16 a s:SendTransition ; s:hasSourceState y:SendDocuments ; s:hasTargetState y:End ; s:hasTransitionCondition y:u16Condition ; a:implements x:t16 .
+y:u17Condition a s:SendTransitionCondition ; s:requiresMessageSentTo y:Customer ; s:requiresSendingOfMessage y:BookingFailure .
+y:u17 a s:SendTransition ; s:hasSourceState y:ReportProblem ; s:hasTargetState y:Ask ; s:hasTransitionCondition y:u17Condition ; a:implements x:t17 .
+y:u18 a s:DoTransition ; s:hasSourceState y:Check ; s:hasTargetState y:Choose ; a:implements x:t18 .
+y:n1 a s:DoTransition ; s:hasSourceState y:FlightNeededToo ; s:hasTargetState y:AskAirline .
+y:n2 a s:DoTransition ; s:hasSourceState y:FlightNeededToo ; s:hasTargetState y:ChargeCard .
+y:q1 a s:DoTransition ; s:hasSourceState y:Ask ; s:hasTargetState y:End .
+y:q2 a s:DoTransition ; s:hasSourceState y:Ask ; s:hasTargetState y:ChargeCard .
+y:Behavior a s:SubjectBaseBehavior ; s:hasInitialState y:Receive ; s:contains y:Receive , y:Check , y:Choose , y:AskHotel , y:AwaitHotel , y:NoteHotel , y:NoteMissingHotel , y:FlightNeededToo , y:AskAirline , y:AwaitAirline , y:NoteFlight , y:NoteMissingFlight , y:CancelEverything , y:ReportProblem , y:ChargeCard , y:SendDocuments , y:End , y:Ask , y:u1 , y:u2 , y:u3 , y:u4 , y:u5 , y:u6 , y:u7 , y:u8 , y:u9 , y:u10 , y:u11 , y:u12 , y:u13 , y:u14 , y:u15 , y:u16 , y:u17 , y:u18 , y:n1 , y:n2 , y:q1 , y:q2 .

@@ -1,0 +1,4 @@
+report http://example.org/x#X http://example.org/y#Y
+result not-valid
+finding error B10 http://example.org/x#r1 http://example.org/y#CancelEverything
+finding error B3 http://example.org/x#Compensate http://example.org/y#CancelEverything

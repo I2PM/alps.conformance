@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [B3] The process can come back to "ChargeCard", which "ChargeCreditCard" does not allow.
+  error [B7] After leaving "ChargeCard" by "q1" the process can end without "NotifyBooked". Example: Receive -> Check -> Choose -> AskAirline -> AwaitAirline -> NoteFlight -> ChargeCard -> AskAirline -> AwaitAirline -> NoteMissingFlight -> CancelEverything -> ReportProblem -> End
+  error [B10] "AskAirline" can come after "ChargeCard", which a flow restrictor forbids. Example: Receive -> Check -> Choose -> AskAirline -> AwaitAirline -> NoteFlight -> ChargeCard -> AskAirline
+  error [B10] "ReportProblem" can come after "ChargeCard", which a flow restrictor forbids. Example: Receive -> Check -> Choose -> AskAirline -> AwaitAirline -> NoteFlight -> ChargeCard -> AskAirline -> AwaitAirline -> NoteMissingFlight -> CancelEverything -> ReportProblem

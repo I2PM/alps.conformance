@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [S3] "Clerk" does not send "Result" to the subject that implements "Approver".
+  error [S3] "Boss" does not receive "Result" from the subject that implements "Checker".
+  error [M2] No state of "Clerk" implements "Send".

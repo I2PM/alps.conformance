@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [M5] "Command" (message) cannot implement "A" (subject).
+  error [S2] "P" does not send "Request" to the subject that implements "B".
+  error [S2] "Q" does not receive "Request" from the subject that implements "A".

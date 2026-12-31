@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [S2] "K" does not send "Order" to the subject that implements "Company".
+  error [S2] "C" does not receive "Order" from the subject that implements "Customer".

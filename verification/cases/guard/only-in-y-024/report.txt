@@ -1,0 +1,3 @@
+"Y" implements "X": valid (open world)
+  note [B16] After interrupting "A" by the guard M, "B" can never be reached. Example: S -> A -> guard M
+  note [B16] After leaving "A" by "T1" the process can get to where "B" can no longer be reached. Example: S -> A -> D -> guard M

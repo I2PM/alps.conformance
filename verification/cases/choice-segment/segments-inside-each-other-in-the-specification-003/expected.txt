@@ -1,0 +1,3 @@
+report http://example.org/x#X http://example.org/y#Y
+result not-valid
+finding error H10 http://example.org/x#N http://example.org/y#N

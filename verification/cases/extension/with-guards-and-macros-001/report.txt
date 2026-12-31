@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "A" by "PXBT0" the process can end without "B". Example: S -> A -> D1 -> guard G
+  warning [M5] "G1" implements <http://example.org/x#G>, which does not exist in the specification.
+  warning [M5] "GK" implements <http://example.org/x#GK>, which does not exist in the specification.
+  note [E1] The extension "PX" was combined with "P".

@@ -1,0 +1,2 @@
+"Y" implements "X": valid (open world)
+  warning [M5] "FK" implements <http://example.org/x#FK>, which does not exist in the specification.

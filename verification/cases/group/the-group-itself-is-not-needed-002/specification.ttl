@@ -1,0 +1,15 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+x:X a s:PASSProcessModel ; s:contains x:L , x:A , x:G , x:B , x:C , x:Order , x:E0 .
+x:L a a:ModelLayer .
+x:A a s:FullySpecifiedSubject .
+x:G a a:SubjectGroup .
+x:B a s:FullySpecifiedSubject .
+x:C a s:FullySpecifiedSubject .
+x:E0 a s:MessageExchange ; s:hasSender x:A ; s:hasReceiver x:B ; s:hasMessageType x:Order .
+x:Order a s:MessageSpecification .
+x:G s:contains x:B .
+x:G s:contains x:C .

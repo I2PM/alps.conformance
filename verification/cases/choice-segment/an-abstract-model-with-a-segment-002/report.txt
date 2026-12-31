@@ -1,0 +1,3 @@
+"X" implements "X": not valid (open world)
+  error [H4] The path "Q2" is mandatory to start, but "Q2" is not.
+  note [C2] The behavior "PB" is a specification itself. What it leaves open is no error; the rules of "X" stay in force for the models that implement it.

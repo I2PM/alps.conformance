@@ -1,0 +1,53 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Behavior: S>Z A-t1>D D>B B-t2>D2 D2>Q1 C-t3>Q2 Z-t4>F F>E
+y:Y a s:PASSProcessModel ; s:contains y:P .
+y:P a s:FullySpecifiedSubject ; a:implements x:P ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior ; s:hasInitialState y:S ; s:contains y:A , y:B , y:C , y:D , y:D2 , y:E , y:F , y:Q1 , y:Q2 , y:S , y:T0 , y:T1 , y:T2 , y:T3 , y:T4 , y:T5 , y:T6 , y:T7 , y:Z .
+y:S a s:DoState , s:InitialStateOfBehavior .
+y:T0 a s:DoTransition .
+y:T0 s:hasSourceState y:S ; s:hasTargetState y:Z .
+y:A a s:DoState  .
+y:A a:implements x:A .
+y:D a s:DoState  .
+y:T1 a s:DoTransition .
+y:T1 s:hasSourceState y:A ; s:hasTargetState y:D .
+y:T1 a:implements x:t1 .
+y:B a s:DoState  .
+y:B a:implements x:B .
+y:T2 a s:DoTransition .
+y:T2 s:hasSourceState y:D ; s:hasTargetState y:B .
+y:D2 a s:DoState  .
+y:T3 a s:DoTransition .
+y:T3 s:hasSourceState y:B ; s:hasTargetState y:D2 .
+y:T3 a:implements x:t2 .
+y:T4 a s:DoTransition .
+y:T4 s:hasSourceState y:D2 ; s:hasTargetState y:Q1 .
+y:C a s:DoState  .
+y:C a:implements x:C .
+y:T5 a s:DoTransition .
+y:T5 s:hasSourceState y:C ; s:hasTargetState y:Q2 .
+y:T5 a:implements x:t3 .
+y:F a s:DoState  .
+y:F a:implements x:F .
+y:T6 a s:DoTransition .
+y:T6 s:hasSourceState y:Z ; s:hasTargetState y:F .
+y:T6 a:implements x:t4 .
+y:E a s:DoState , s:EndState .
+y:T7 a s:DoTransition .
+y:T7 s:hasSourceState y:F ; s:hasTargetState y:E .
+y:Z a s:ChoiceSegment .
+y:Z s:contains y:Q1 .
+y:Q1 a s:ChoiceSegmentPath ; s:hasInitialState y:A .
+y:Q1 s:contains y:A .
+y:Q1 s:contains y:D .
+y:Q1 s:contains y:B .
+y:Q1 s:contains y:D2 .
+y:Z s:contains y:Q2 .
+y:Q2 a s:ChoiceSegmentPath ; s:hasInitialState y:C .
+y:Q2 s:contains y:C .
+y:Q2 s:isOptionalToStartChoiceSegmentPath true .
+y:Z a:implements x:Z . y:Q1 a:implements x:Q1 . y:Q2 a:implements x:Q2 .

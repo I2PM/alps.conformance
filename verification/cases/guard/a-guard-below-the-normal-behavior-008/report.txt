@@ -1,0 +1,5 @@
+"Y" implements "X": valid (open world)
+  warning [M5] "A" implements <http://example.org/x#A>, which does not exist in the specification.
+  warning [M5] "B" implements <http://example.org/x#B>, which does not exist in the specification.
+  warning [M5] "T1" implements <http://example.org/x#t1>, which does not exist in the specification.
+  warning [B27] The guard "W" is deactivated, because its layer has a lower priority (a greater number) than the normal behavior of "P". So it was ignored.

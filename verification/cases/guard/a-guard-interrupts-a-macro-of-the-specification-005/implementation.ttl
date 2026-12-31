@@ -1,0 +1,42 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Behavior: S>A A-t1>B B>E
+y:Y a s:PASSProcessModel ; s:contains y:P .
+y:P a s:FullySpecifiedSubject ; a:implements x:P ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior ; s:hasInitialState y:S ; s:contains y:A , y:B , y:E , y:S , y:T0 , y:T1 , y:T2 .
+y:S a s:DoState , s:InitialStateOfBehavior .
+y:A a s:DoState  .
+y:A a:implements x:A .
+y:T0 a s:DoTransition .
+y:T0 s:hasSourceState y:S ; s:hasTargetState y:A .
+y:B a s:DoState  .
+y:B a:implements x:B .
+y:T1 a s:DoTransition .
+y:T1 s:hasSourceState y:A ; s:hasTargetState y:B .
+y:T1 a:implements x:t1 .
+y:E a s:DoState , s:EndState .
+y:T2 a s:DoTransition .
+y:T2 s:hasSourceState y:B ; s:hasTargetState y:E .
+y:P s:containsBehavior y:M .
+y:M a s:MacroBehavior ; s:hasInitialState y:C1 ; s:contains y:C1 , y:D1 , y:MT0 , y:MT1 , y:R .
+y:C1 a s:DoState  .
+y:C1 a:implements x:C .
+y:D1 a s:DoState  .
+y:MT0 a s:DoTransition .
+y:MT0 s:hasSourceState y:C1 ; s:hasTargetState y:D1 .
+y:MT0 a:implements x:t8 .
+y:R a s:GenericReturnToOriginReference  .
+y:MT1 a s:DoTransition .
+y:MT1 s:hasSourceState y:D1 ; s:hasTargetState y:R .
+y:A s:referencesMacroBehavior y:M .
+y:M a:implements x:M . y:D1 a:implements x:D .
+y:P s:containsBehavior y:W .
+y:W a s:GuardBehavior ; s:hasInitialState y:W1 ; s:contains y:JS , y:W1 , y:WT0 .
+y:W1 a s:DoState  .
+y:JS a s:StateReference ; s:references y:S  .
+y:WT0 a s:DoTransition .
+y:WT0 s:hasSourceState y:W1 ; s:hasTargetState y:JS .
+y:W s:guardsState y:A .

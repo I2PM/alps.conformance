@@ -1,0 +1,2 @@
+"Y" implements "X": not fully checked (open world)
+  not checked [-] Implementing model: The behavior "M" uses references to a state that is not available, which are not supported yet. Its behavior rules were not checked.

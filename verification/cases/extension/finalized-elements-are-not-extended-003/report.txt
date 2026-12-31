@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [M2] No state of "P" implements "D1".
+  specification error [E5] The extension "PX" changes the exits of "A", which is finalized.
+  warning [M5] "T1" implements <http://example.org/x#t1>, which does not exist in the specification.
+  note [E1] The extension "PX" was combined with "P".

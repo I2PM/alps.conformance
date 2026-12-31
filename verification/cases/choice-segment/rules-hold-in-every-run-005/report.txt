@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B5] After leaving "F" by "T1" the process can end without "B". Example: S -> F -> Z -> A -> C -> E
+  warning [M5] "A" implements <http://example.org/x#A>, which does not exist in the specification.
+  warning [M5] "C" implements <http://example.org/x#C>, which does not exist in the specification.

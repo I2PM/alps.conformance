@@ -1,0 +1,32 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+@prefix z: <http://example.org/z#> .
+# Behavior: S>C C-t1>B B>F F-t3>A A>E
+z:Y a s:PASSProcessModel ; s:contains z:P .
+z:P a s:FullySpecifiedSubject ; a:implements y:P ; s:containsBaseBehavior z:PB .
+z:PB a s:SubjectBaseBehavior ; s:hasInitialState z:S ; s:contains z:A , z:B , z:C , z:E , z:F , z:S , z:T0 , z:T1 , z:T2 , z:T3 , z:T4 .
+z:S a s:DoState , s:InitialStateOfBehavior .
+z:C a s:DoState  .
+z:C a:implements y:C .
+z:T0 a s:DoTransition .
+z:T0 s:hasSourceState z:S ; s:hasTargetState z:C .
+z:B a s:DoState  .
+z:B a:implements y:B .
+z:T1 a s:DoTransition .
+z:T1 s:hasSourceState z:C ; s:hasTargetState z:B .
+z:T1 a:implements y:t1 .
+z:F a s:DoState  .
+z:F a:implements y:F .
+z:T2 a s:DoTransition .
+z:T2 s:hasSourceState z:B ; s:hasTargetState z:F .
+z:A a s:DoState  .
+z:A a:implements y:A .
+z:T3 a s:DoTransition .
+z:T3 s:hasSourceState z:F ; s:hasTargetState z:A .
+z:T3 a:implements y:t3 .
+z:E a s:DoState , s:EndState .
+z:T4 a s:DoTransition .
+z:T4 s:hasSourceState z:A ; s:hasTargetState z:E .

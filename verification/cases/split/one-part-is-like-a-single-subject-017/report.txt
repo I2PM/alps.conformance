@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [M2] No state of "P" implements "B".
+  warning [M5] "A" implements <http://example.org/x#A>, which does not exist in the specification.
+  warning [M2] "C" implements "C", but no run ever gets there.

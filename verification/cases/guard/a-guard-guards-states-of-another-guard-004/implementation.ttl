@@ -1,0 +1,47 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Behavior: S>A A-t1>B B>E
+y:Y a s:PASSProcessModel ; s:contains y:P .
+y:P a s:FullySpecifiedSubject ; a:implements x:P ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior ; s:hasInitialState y:S ; s:contains y:A , y:B , y:E , y:S , y:T0 , y:T1 , y:T2 .
+y:S a s:DoState , s:InitialStateOfBehavior .
+y:A a s:DoState  .
+y:A a:implements x:A .
+y:T0 a s:DoTransition .
+y:T0 s:hasSourceState y:S ; s:hasTargetState y:A .
+y:B a s:DoState  .
+y:B a:implements x:B .
+y:T1 a s:DoTransition .
+y:T1 s:hasSourceState y:A ; s:hasTargetState y:B .
+y:T1 a:implements x:t1 .
+y:E a s:DoState , s:EndState .
+y:T2 a s:DoTransition .
+y:T2 s:hasSourceState y:B ; s:hasTargetState y:E .
+y:G a s:GuardBehavior ; s:hasInitialState y:F1 ; s:contains y:F1 , y:GT0 , y:GT1 , y:H1 , y:R .
+y:F1 a s:DoState  .
+y:F1 a:implements x:F .
+y:H1 a s:DoState  .
+y:H1 a:implements x:H .
+y:GT0 a s:DoTransition .
+y:GT0 s:hasSourceState y:F1 ; s:hasTargetState y:H1 .
+y:GT0 a:implements x:t8 .
+y:R a s:GenericReturnToOriginReference  .
+y:GT1 a s:DoTransition .
+y:GT1 s:hasSourceState y:H1 ; s:hasTargetState y:R .
+y:GT1 a:implements x:t9 .
+y:F1 a:implements x:F . y:G a:implements x:G .
+y:W a s:GuardBehavior ; s:hasInitialState y:W1 ; s:contains y:W1 , y:WK , y:WT0 .
+y:W1 a s:DoState  .
+y:WK a s:DoState , s:EndState .
+y:WT0 a s:DoTransition .
+y:WT0 s:hasSourceState y:W1 ; s:hasTargetState y:WK .
+y:W s:guardsState y:H1 .
+y:GX a a:GuardExtension ; a:extends y:P ; s:containsBehavior y:G .
+y:LG a a:GuardLayer ; s:contains y:GX ; s:hasPriorityNumber 2 .
+y:Y s:contains y:GX , y:LG .
+y:WX a a:GuardExtension ; a:extends y:P ; s:containsBehavior y:W .
+y:LW a a:GuardLayer ; s:contains y:WX ; s:hasPriorityNumber 1 .
+y:Y s:contains y:WX , y:LW .

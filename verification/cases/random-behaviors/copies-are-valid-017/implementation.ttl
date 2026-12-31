@@ -1,0 +1,69 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Behavior: S>A A-t0>Dt0 Dt0>B B-t1>C B-t2>Dt2 Dt2>F B-t3>F C-t4>F F-t5>Dt5 Dt5>G F-t6>G F-t7>Dt7 Dt7>G G-t8>H G-t9>A H>E
+y:Y a s:PASSProcessModel ; s:contains y:P .
+y:P a s:FullySpecifiedSubject ; a:implements x:P ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior ; s:hasInitialState y:S ; s:contains y:A , y:B , y:C , y:Dt0 , y:Dt2 , y:Dt5 , y:Dt7 , y:E , y:F , y:G , y:H , y:S , y:T0 , y:T1 , y:T10 , y:T11 , y:T12 , y:T13 , y:T14 , y:T15 , y:T2 , y:T3 , y:T4 , y:T5 , y:T6 , y:T7 , y:T8 , y:T9 .
+y:S a s:DoState , s:InitialStateOfBehavior .
+y:A a s:DoState  .
+y:A a:implements x:A .
+y:T0 a s:DoTransition .
+y:T0 s:hasSourceState y:S ; s:hasTargetState y:A .
+y:Dt0 a s:DoState  .
+y:T1 a s:DoTransition .
+y:T1 s:hasSourceState y:A ; s:hasTargetState y:Dt0 .
+y:T1 a:implements x:t0 .
+y:B a s:DoState  .
+y:B a:implements x:B .
+y:T2 a s:DoTransition .
+y:T2 s:hasSourceState y:Dt0 ; s:hasTargetState y:B .
+y:C a s:DoState  .
+y:C a:implements x:C .
+y:T3 a s:DoTransition .
+y:T3 s:hasSourceState y:B ; s:hasTargetState y:C .
+y:T3 a:implements x:t1 .
+y:Dt2 a s:DoState  .
+y:T4 a s:DoTransition .
+y:T4 s:hasSourceState y:B ; s:hasTargetState y:Dt2 .
+y:T4 a:implements x:t2 .
+y:F a s:DoState  .
+y:F a:implements x:F .
+y:T5 a s:DoTransition .
+y:T5 s:hasSourceState y:Dt2 ; s:hasTargetState y:F .
+y:T6 a s:DoTransition .
+y:T6 s:hasSourceState y:B ; s:hasTargetState y:F .
+y:T6 a:implements x:t3 .
+y:T7 a s:DoTransition .
+y:T7 s:hasSourceState y:C ; s:hasTargetState y:F .
+y:T7 a:implements x:t4 .
+y:Dt5 a s:DoState  .
+y:T8 a s:DoTransition .
+y:T8 s:hasSourceState y:F ; s:hasTargetState y:Dt5 .
+y:T8 a:implements x:t5 .
+y:G a s:DoState  .
+y:G a:implements x:G .
+y:T9 a s:DoTransition .
+y:T9 s:hasSourceState y:Dt5 ; s:hasTargetState y:G .
+y:T10 a s:DoTransition .
+y:T10 s:hasSourceState y:F ; s:hasTargetState y:G .
+y:T10 a:implements x:t6 .
+y:Dt7 a s:DoState  .
+y:T11 a s:DoTransition .
+y:T11 s:hasSourceState y:F ; s:hasTargetState y:Dt7 .
+y:T11 a:implements x:t7 .
+y:T12 a s:DoTransition .
+y:T12 s:hasSourceState y:Dt7 ; s:hasTargetState y:G .
+y:H a s:DoState  .
+y:H a:implements x:H .
+y:T13 a s:DoTransition .
+y:T13 s:hasSourceState y:G ; s:hasTargetState y:H .
+y:T13 a:implements x:t8 .
+y:T14 a s:DoTransition .
+y:T14 s:hasSourceState y:G ; s:hasTargetState y:A .
+y:T14 a:implements x:t9 .
+y:E a s:DoState , s:EndState .
+y:T15 a s:DoTransition .
+y:T15 s:hasSourceState y:H ; s:hasTargetState y:E .

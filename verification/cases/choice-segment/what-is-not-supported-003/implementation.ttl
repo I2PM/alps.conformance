@@ -1,0 +1,143 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Behavior: S>Z Z>E A>D2 D2>D03 D03>P0 D11>D12 D12>D13 D13>P1 D21>D22 D22>D23 D23>P2 D31>D32 D32>D33 D33>P3 D41>D42 D42>D43 D43>P4 D51>D52 D52>D53 D53>P5 D61>D62 D62>D63 D63>P6 D71>D72 D72>D73 D73>P7 D81>D82 D82>D83 D83>P8
+y:Y a s:PASSProcessModel ; s:contains y:P .
+y:P a s:FullySpecifiedSubject ; a:implements x:P ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior ; s:hasInitialState y:S ; s:contains y:A , y:D03 , y:D11 , y:D12 , y:D13 , y:D2 , y:D21 , y:D22 , y:D23 , y:D31 , y:D32 , y:D33 , y:D41 , y:D42 , y:D43 , y:D51 , y:D52 , y:D53 , y:D61 , y:D62 , y:D63 , y:D71 , y:D72 , y:D73 , y:D81 , y:D82 , y:D83 , y:E , y:P0 , y:P1 , y:P2 , y:P3 , y:P4 , y:P5 , y:P6 , y:P7 , y:P8 , y:S , y:T0 , y:T1 , y:T10 , y:T11 , y:T12 , y:T13 , y:T14 , y:T15 , y:T16 , y:T17 , y:T18 , y:T19 , y:T2 , y:T20 , y:T21 , y:T22 , y:T23 , y:T24 , y:T25 , y:T26 , y:T27 , y:T28 , y:T3 , y:T4 , y:T5 , y:T6 , y:T7 , y:T8 , y:T9 , y:Z .
+y:S a s:DoState , s:InitialStateOfBehavior .
+y:T0 a s:DoTransition .
+y:T0 s:hasSourceState y:S ; s:hasTargetState y:Z .
+y:E a s:DoState , s:EndState .
+y:T1 a s:DoTransition .
+y:T1 s:hasSourceState y:Z ; s:hasTargetState y:E .
+y:A a s:DoState  .
+y:A a:implements x:A .
+y:D2 a s:DoState  .
+y:T2 a s:DoTransition .
+y:T2 s:hasSourceState y:A ; s:hasTargetState y:D2 .
+y:D03 a s:DoState  .
+y:T3 a s:DoTransition .
+y:T3 s:hasSourceState y:D2 ; s:hasTargetState y:D03 .
+y:T4 a s:DoTransition .
+y:T4 s:hasSourceState y:D03 ; s:hasTargetState y:P0 .
+y:D11 a s:DoState  .
+y:D12 a s:DoState  .
+y:T5 a s:DoTransition .
+y:T5 s:hasSourceState y:D11 ; s:hasTargetState y:D12 .
+y:D13 a s:DoState  .
+y:T6 a s:DoTransition .
+y:T6 s:hasSourceState y:D12 ; s:hasTargetState y:D13 .
+y:T7 a s:DoTransition .
+y:T7 s:hasSourceState y:D13 ; s:hasTargetState y:P1 .
+y:D21 a s:DoState  .
+y:D22 a s:DoState  .
+y:T8 a s:DoTransition .
+y:T8 s:hasSourceState y:D21 ; s:hasTargetState y:D22 .
+y:D23 a s:DoState  .
+y:T9 a s:DoTransition .
+y:T9 s:hasSourceState y:D22 ; s:hasTargetState y:D23 .
+y:T10 a s:DoTransition .
+y:T10 s:hasSourceState y:D23 ; s:hasTargetState y:P2 .
+y:D31 a s:DoState  .
+y:D32 a s:DoState  .
+y:T11 a s:DoTransition .
+y:T11 s:hasSourceState y:D31 ; s:hasTargetState y:D32 .
+y:D33 a s:DoState  .
+y:T12 a s:DoTransition .
+y:T12 s:hasSourceState y:D32 ; s:hasTargetState y:D33 .
+y:T13 a s:DoTransition .
+y:T13 s:hasSourceState y:D33 ; s:hasTargetState y:P3 .
+y:D41 a s:DoState  .
+y:D42 a s:DoState  .
+y:T14 a s:DoTransition .
+y:T14 s:hasSourceState y:D41 ; s:hasTargetState y:D42 .
+y:D43 a s:DoState  .
+y:T15 a s:DoTransition .
+y:T15 s:hasSourceState y:D42 ; s:hasTargetState y:D43 .
+y:T16 a s:DoTransition .
+y:T16 s:hasSourceState y:D43 ; s:hasTargetState y:P4 .
+y:D51 a s:DoState  .
+y:D52 a s:DoState  .
+y:T17 a s:DoTransition .
+y:T17 s:hasSourceState y:D51 ; s:hasTargetState y:D52 .
+y:D53 a s:DoState  .
+y:T18 a s:DoTransition .
+y:T18 s:hasSourceState y:D52 ; s:hasTargetState y:D53 .
+y:T19 a s:DoTransition .
+y:T19 s:hasSourceState y:D53 ; s:hasTargetState y:P5 .
+y:D61 a s:DoState  .
+y:D62 a s:DoState  .
+y:T20 a s:DoTransition .
+y:T20 s:hasSourceState y:D61 ; s:hasTargetState y:D62 .
+y:D63 a s:DoState  .
+y:T21 a s:DoTransition .
+y:T21 s:hasSourceState y:D62 ; s:hasTargetState y:D63 .
+y:T22 a s:DoTransition .
+y:T22 s:hasSourceState y:D63 ; s:hasTargetState y:P6 .
+y:D71 a s:DoState  .
+y:D72 a s:DoState  .
+y:T23 a s:DoTransition .
+y:T23 s:hasSourceState y:D71 ; s:hasTargetState y:D72 .
+y:D73 a s:DoState  .
+y:T24 a s:DoTransition .
+y:T24 s:hasSourceState y:D72 ; s:hasTargetState y:D73 .
+y:T25 a s:DoTransition .
+y:T25 s:hasSourceState y:D73 ; s:hasTargetState y:P7 .
+y:D81 a s:DoState  .
+y:D82 a s:DoState  .
+y:T26 a s:DoTransition .
+y:T26 s:hasSourceState y:D81 ; s:hasTargetState y:D82 .
+y:D83 a s:DoState  .
+y:T27 a s:DoTransition .
+y:T27 s:hasSourceState y:D82 ; s:hasTargetState y:D83 .
+y:T28 a s:DoTransition .
+y:T28 s:hasSourceState y:D83 ; s:hasTargetState y:P8 .
+y:Z a s:ChoiceSegment .
+y:Z s:contains y:P0 .
+y:P0 a s:ChoiceSegmentPath ; s:hasInitialState y:A .
+y:P0 s:contains y:A .
+y:P0 s:contains y:D2 .
+y:P0 s:contains y:D03 .
+y:Z s:contains y:P1 .
+y:P1 a s:ChoiceSegmentPath ; s:hasInitialState y:D11 .
+y:P1 s:contains y:D11 .
+y:P1 s:contains y:D12 .
+y:P1 s:contains y:D13 .
+y:Z s:contains y:P2 .
+y:P2 a s:ChoiceSegmentPath ; s:hasInitialState y:D21 .
+y:P2 s:contains y:D21 .
+y:P2 s:contains y:D22 .
+y:P2 s:contains y:D23 .
+y:Z s:contains y:P3 .
+y:P3 a s:ChoiceSegmentPath ; s:hasInitialState y:D31 .
+y:P3 s:contains y:D31 .
+y:P3 s:contains y:D32 .
+y:P3 s:contains y:D33 .
+y:Z s:contains y:P4 .
+y:P4 a s:ChoiceSegmentPath ; s:hasInitialState y:D41 .
+y:P4 s:contains y:D41 .
+y:P4 s:contains y:D42 .
+y:P4 s:contains y:D43 .
+y:Z s:contains y:P5 .
+y:P5 a s:ChoiceSegmentPath ; s:hasInitialState y:D51 .
+y:P5 s:contains y:D51 .
+y:P5 s:contains y:D52 .
+y:P5 s:contains y:D53 .
+y:Z s:contains y:P6 .
+y:P6 a s:ChoiceSegmentPath ; s:hasInitialState y:D61 .
+y:P6 s:contains y:D61 .
+y:P6 s:contains y:D62 .
+y:P6 s:contains y:D63 .
+y:Z s:contains y:P7 .
+y:P7 a s:ChoiceSegmentPath ; s:hasInitialState y:D71 .
+y:P7 s:contains y:D71 .
+y:P7 s:contains y:D72 .
+y:P7 s:contains y:D73 .
+y:Z s:contains y:P8 .
+y:P8 a s:ChoiceSegmentPath ; s:hasInitialState y:D81 .
+y:P8 s:contains y:D81 .
+y:P8 s:contains y:D82 .
+y:P8 s:contains y:D83 .

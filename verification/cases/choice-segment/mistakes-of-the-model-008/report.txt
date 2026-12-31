@@ -1,0 +1,4 @@
+"Y" implements "X": not fully checked (open world)
+  specification error [H6] The transition "t9" leaves the path "Q1". Only the whole choice segment can be entered and left.
+  warning [M5] "C" implements <http://example.org/x#C>, which does not exist in the specification.
+  warning [M5] "T3" implements <http://example.org/x#t3>, which does not exist in the specification.

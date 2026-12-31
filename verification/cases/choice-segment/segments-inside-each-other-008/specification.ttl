@@ -1,0 +1,12 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Rules: S trigger:t9 D
+x:X a s:PASSProcessModel ; s:contains x:P .
+x:P a a:AbstractSubject ; s:containsBaseBehavior x:PB .
+x:PB a s:SubjectBaseBehavior ; s:contains x:D , x:S , x:t9 .
+x:S a a:GeneralAbstractState .
+x:D a a:GeneralAbstractState .
+x:t9 a a:TriggerDoTransition ; s:hasSourceState x:S ; s:hasTargetState x:D ; s:hasModelComponentID "t9" .

@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B9] The final transition "t1" ("A" to "B") must lead directly to "B". Example: A -> C
+  warning [M5] "C" implements <http://example.org/x#C>, which does not exist in the specification.
+  warning [M5] "T1" implements <http://example.org/x#g>, which does not exist in the specification.

@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [H6] The path "Q1" lies in no choice segment of its behavior.
+  error [H6] The path "Q2" lies in no choice segment of its behavior.
+  warning [M5] "B" implements <http://example.org/x#B>, which does not exist in the specification.
+  warning [M5] "C" implements <http://example.org/x#C>, which does not exist in the specification.

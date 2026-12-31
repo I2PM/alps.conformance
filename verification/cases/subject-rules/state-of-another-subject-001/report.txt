@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [M5] The state "S" implements "S", but its subject does not implement the subject that one belongs to.
+  note [M6] The behavior of "B" is not covered, because "Q" is an interface subject.

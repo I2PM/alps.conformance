@@ -1,0 +1,7 @@
+"Y" implements "X": valid (open world)
+"Y" implements "X": valid (open world)
+  warning [M5] "T1" implements <http://example.org/y#t1>, which does not exist in the specification.
+  note [E1] The extension "PX" was combined with "P".
+"X" implements "X": valid (open world)
+  note [E1] The extension "PX" was combined with "P".
+  note [C2] The behavior "PB" is a specification itself. What it leaves open is no error; the rules of "X" stay in force for the models that implement it.

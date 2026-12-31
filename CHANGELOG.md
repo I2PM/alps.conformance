@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New folder `verification/`: cases for the implementation check ("model Y implements model X"), with the expected results
+  of the Java module alps-verification. Its format is in verification/README.md. The other libraries need not run it yet.
 - Two new models (83 in all): standard-pass-without-layers.ttl (a macro and a guard belonging to a subject directly)
   and extension-behaviors-listed-twice.ttl (behaviors listed in an extension and in the subject it extends belong to the
   extension).

@@ -1,0 +1,14 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+y:Y a s:PASSProcessModel ; s:contains y:L , y:Clerk , y:Boss .
+y:L a a:ModelLayer .
+y:Clerk a s:FullySpecifiedSubject .
+y:Clerk a:implements x:Checker .
+y:Boss a s:FullySpecifiedSubject .
+y:Boss a:implements x:Approver .
+y:Clerk s:containsBaseBehavior y:B . y:B a s:SubjectBaseBehavior ; s:hasInitialState y:Check ; s:contains y:Check , y:Rest , y:t .
+y:Check a s:DoState ; a:implements x:Check . y:Rest a s:DoState , s:EndState ; a:implements x:Rest .
+y:t a s:DoTransition ; s:hasSourceState y:Check ; s:hasTargetState y:Rest ; a:implements x:t1 .

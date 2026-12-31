@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After interrupting "C" by the timeout or guard at Z the process can end without "D". Example: C -> timeout or guard at Z -> Q2
+  error [B7] "Q2" can come without "D" before it. Example: C -> timeout or guard at Z -> Q2

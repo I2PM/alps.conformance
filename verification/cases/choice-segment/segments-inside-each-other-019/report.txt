@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [B6] "B" can come without "A" before it. Example: S -> guard G -> B
+  warning [M5] "C" implements <http://example.org/x#C>, which does not exist in the specification.
+  warning [M5] "D" implements <http://example.org/x#D>, which does not exist in the specification.
+  warning [M5] "G1" implements <http://example.org/x#G>, which does not exist in the specification.

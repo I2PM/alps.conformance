@@ -1,0 +1,16 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+y:Y a s:PASSProcessModel ; s:contains y:L , y:Orders , y:Customer , y:Company , y:Service .
+y:L a a:ModelLayer .
+y:Orders a a:SystemInterfaceSubject .
+y:Orders a:implements x:Orders .
+y:Customer a s:InterfaceSubject .
+y:Company a s:InterfaceSubject .
+y:Service a a:SystemInterfaceSubject .
+y:Service a:implements x:Service .
+y:Orders s:contains y:Customer .
+y:Orders s:contains y:Company .
+y:Ch a a:CommunicationChannel ; s:hasCorrespondent y:Orders , y:Service . y:Y s:contains y:Ch .

@@ -1,0 +1,4 @@
+report http://example.org/x#X http://example.org/y#Y
+result not-valid
+finding error S3 http://example.org/x#E0 http://example.org/y#A
+finding error S3 http://example.org/x#E0 http://example.org/y#C

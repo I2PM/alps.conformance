@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B17] "B" is inside the macro "M", so it cannot implement "B". Only a macro that implements a macro of the specification may do so, for the elements of that macro.
+  error [M2] No state of "P" implements "B".

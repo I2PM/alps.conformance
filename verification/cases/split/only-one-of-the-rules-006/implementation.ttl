@@ -1,0 +1,26 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+y:Y a s:PASSProcessModel ; s:contains y:P , y:Q .
+y:P a s:FullySpecifiedSubject ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior .
+y:P a:implements x:P .
+y:PB s:contains y:T0 .
+y:T0 a s:DoTransition ; s:hasSourceState y:A ; s:hasTargetState y:PK .
+y:PB s:contains y:A .
+y:A a s:DoState , s:InitialStateOfBehavior  .
+y:A a:implements x:A .
+y:PB s:contains y:PK .
+y:PK a s:DoState  , s:EndState .
+y:Q a s:FullySpecifiedSubject ; s:containsBaseBehavior y:QB .
+y:QB a s:SubjectBaseBehavior .
+y:Q a:implements x:P .
+y:QB s:contains y:T1 .
+y:T1 a s:DoTransition ; s:hasSourceState y:B ; s:hasTargetState y:QK .
+y:QB s:contains y:B .
+y:B a s:DoState , s:InitialStateOfBehavior  .
+y:B a:implements x:B .
+y:QB s:contains y:QK .
+y:QK a s:DoState  , s:EndState .

@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "F" by "MT1" the process can end without "G". Example: F -> R
+  error [B7] "R" can come without "G" before it. Example: F -> R

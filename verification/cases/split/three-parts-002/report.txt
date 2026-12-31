@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "B" by "T3" the process can end without "C". "R" stays in "V" forever. Example: P: A -> Q: W -> R: V -> P: H -> P: PK -> Q: B -> Q: QK
+  warning [M2] "C" implements "C", but no run ever gets there.

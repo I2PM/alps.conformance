@@ -1,0 +1,3 @@
+"Y" implements "X": valid (open world)
+  warning [M5] "T1" implements <http://example.org/x#t1>, which does not exist in the specification.
+  note [E1] The extension "PX" was combined with "P".

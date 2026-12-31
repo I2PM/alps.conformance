@@ -1,0 +1,4 @@
+"Y" implements "X": valid (open world)
+"Y" implements "X": valid (open world)
+"X" implements "X": valid (open world)
+  note [C2] The behavior "PB" is a specification itself. What it leaves open is no error; the rules of "X" stay in force for the models that implement it.

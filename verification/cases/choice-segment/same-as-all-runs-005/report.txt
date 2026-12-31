@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B5] After giving up the path "Q1" in "A" the process can end without "B". Example: S -> D2 -> Z -> A -> E
+  error [B5] After leaving "A" by "T2" the process can end without "B". Example: S -> D2 -> Z -> A -> E

@@ -1,0 +1,2 @@
+"Y" implements "X": not fully checked (open world)
+  specification error [H7] The guard "G" guards only a part of the choice segment "Z". It must guard all of it or nothing.

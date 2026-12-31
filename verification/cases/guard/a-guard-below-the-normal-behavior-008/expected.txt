@@ -1,0 +1,6 @@
+report http://example.org/x#X http://example.org/y#Y
+result valid
+finding warning B27 - http://example.org/y#W
+finding warning M5 - http://example.org/y#A
+finding warning M5 - http://example.org/y#B
+finding warning M5 - http://example.org/y#T1

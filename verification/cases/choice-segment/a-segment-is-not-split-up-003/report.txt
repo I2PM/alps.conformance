@@ -1,0 +1,3 @@
+"Y" implements "X": not fully checked (open world)
+  not checked [-] Specification: The behavior of "P" is split up over "P", "P2", but "PB" uses choice segments. This is not supported yet.
+  not checked [-] Implementing model: The behavior of "P" is split up over "P", "P2", but "PB" uses choice segments. This is not supported yet.

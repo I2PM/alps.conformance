@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B22] The guard "M" never continues in a state that implements "C".
+  error [B22] The guard "M" can continue in "B", which implements no state where "XG" can continue.

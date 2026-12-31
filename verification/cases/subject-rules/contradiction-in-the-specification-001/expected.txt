@@ -1,0 +1,4 @@
+report http://example.org/x#X http://example.org/y#Y
+result not-fully-checked
+finding note S8 http://example.org/x#C -
+finding specification-error S6 http://example.org/x#R -

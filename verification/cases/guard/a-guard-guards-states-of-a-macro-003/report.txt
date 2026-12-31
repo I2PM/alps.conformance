@@ -1,0 +1,2 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After interrupting "D1" by the guard W "M" is given up without "R". Example: C1 -> D1 -> guard W

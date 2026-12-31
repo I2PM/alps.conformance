@@ -1,0 +1,53 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Behavior: S>Z Z>E N>B B>Q1 A-t1>Q2 D2>N1 D1>N2
+y:Y a s:PASSProcessModel ; s:contains y:P .
+y:P a s:FullySpecifiedSubject ; a:implements x:P ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior ; s:hasInitialState y:S ; s:contains y:A , y:B , y:D1 , y:D2 , y:E , y:N , y:N1 , y:N2 , y:Q1 , y:Q2 , y:S , y:T0 , y:T1 , y:T2 , y:T3 , y:T4 , y:T5 , y:T6 , y:Z .
+y:S a s:DoState , s:InitialStateOfBehavior .
+y:T0 a s:DoTransition .
+y:T0 s:hasSourceState y:S ; s:hasTargetState y:Z .
+y:E a s:DoState , s:EndState .
+y:T1 a s:DoTransition .
+y:T1 s:hasSourceState y:Z ; s:hasTargetState y:E .
+y:B a s:DoState  .
+y:B a:implements x:B .
+y:T2 a s:DoTransition .
+y:T2 s:hasSourceState y:N ; s:hasTargetState y:B .
+y:T3 a s:DoTransition .
+y:T3 s:hasSourceState y:B ; s:hasTargetState y:Q1 .
+y:A a s:DoState  .
+y:A a:implements x:A .
+y:T4 a s:DoTransition .
+y:T4 s:hasSourceState y:A ; s:hasTargetState y:Q2 .
+y:T4 a:implements x:t1 .
+y:D2 a s:DoState  .
+y:T5 a s:DoTransition .
+y:T5 s:hasSourceState y:D2 ; s:hasTargetState y:N1 .
+y:D1 a s:DoState  .
+y:T6 a s:DoTransition .
+y:T6 s:hasSourceState y:D1 ; s:hasTargetState y:N2 .
+y:Z a s:ChoiceSegment .
+y:Z s:contains y:Q1 .
+y:Q1 a s:ChoiceSegmentPath ; s:hasInitialState y:N .
+y:Q1 s:contains y:N .
+y:Q1 s:contains y:B .
+y:Q1 s:isOptionalToStartChoiceSegmentPath true .
+y:Q1 s:isOptionalToEndChoiceSegmentPath "true" .
+y:Z s:contains y:Q2 .
+y:Q2 a s:ChoiceSegmentPath ; s:hasInitialState y:A .
+y:Q2 s:contains y:A .
+y:Q2 s:isOptionalToStartChoiceSegmentPath true .
+y:N a s:ChoiceSegment .
+y:N s:contains y:N1 .
+y:N1 a s:ChoiceSegmentPath ; s:hasInitialState y:D2 .
+y:N1 s:contains y:D2 .
+y:N1 s:isOptionalToStartChoiceSegmentPath true .
+y:N1 s:isOptionalToEndChoiceSegmentPath "true" .
+y:N s:contains y:N2 .
+y:N2 a s:ChoiceSegmentPath ; s:hasInitialState y:D1 .
+y:N2 s:contains y:D1 .
+y:N2 s:isOptionalToStartChoiceSegmentPath true .

@@ -1,0 +1,21 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+y:Y a s:PASSProcessModel ; s:contains y:L , y:P , y:B , y:Order , y:E0 .
+y:L a a:ModelLayer .
+y:P a s:FullySpecifiedSubject .
+y:P a:implements x:A .
+y:B a s:FullySpecifiedSubject .
+y:B a:implements x:B .
+y:E0 a s:MessageExchange ; s:hasSender y:P ; s:hasReceiver y:B ; s:hasMessageType y:Order .
+y:Order a s:MessageSpecification .
+y:P s:containsBehavior y:SB . y:Y s:contains y:SB .
+y:SB a s:SubjectBaseBehavior ; s:contains y:S1 , y:S2 , y:T1 .
+y:S1 a s:SendState , s:InitialStateOfBehavior .
+y:S2 a s:DoState , s:EndState .
+y:T1 a s:SendTransition ; s:hasSourceState y:S1 ; s:hasTargetState y:S2 ; s:hasTransitionCondition y:C1 .
+y:C1 a s:SendTransitionCondition ; s:requiresSendingOfMessage y:Order ; s:requiresMessageSentTo y:B .
+y:S1 a:implements x:S1 . y:T1 a:implements x:T1 .
+y:Order a:implements x:Order .

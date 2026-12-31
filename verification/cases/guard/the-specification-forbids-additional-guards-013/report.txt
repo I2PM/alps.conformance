@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [B25] "P" has the guard "W", but "P" allows no additional guards.
+  warning [M5] "A" implements <http://example.org/x#A>, which does not exist in the specification.
+  warning [M5] "B" implements <http://example.org/x#B>, which does not exist in the specification.
+  warning [M5] "T1" implements <http://example.org/x#t1>, which does not exist in the specification.

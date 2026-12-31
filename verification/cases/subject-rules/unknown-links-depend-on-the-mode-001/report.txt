@@ -1,0 +1,3 @@
+"Y" implements "X": valid (open world)
+  warning [M5] "King" implements <http://example.org/x#Missing>, which does not exist in the specification.
+  warning [M5] 1 link(s) point to elements of <http://other.org/z#>, which is not available, for example from "King". They cannot be checked.

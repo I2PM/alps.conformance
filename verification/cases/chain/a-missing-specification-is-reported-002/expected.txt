@@ -1,0 +1,3 @@
+report http://example.org/y#X http://example.org/z#Y
+result not-fully-checked
+finding not-checked C1 http://example.org/y#X -

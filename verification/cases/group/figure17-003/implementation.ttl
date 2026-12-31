@@ -1,0 +1,26 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+y:Y a s:PASSProcessModel ; s:contains y:L , y:Final , y:Customer , y:Handling , y:Pool , y:Transport , y:E0 , y:Request , y:E1 , y:Assignment , y:E2 , y:Delivery , y:E3 .
+y:L a a:ModelLayer .
+y:Final a s:InterfaceSubject .
+y:Final a:implements x:Customer .
+y:Customer a s:InterfaceSubject .
+y:Customer a:implements x:Company .
+y:Handling a s:FullySpecifiedSubject .
+y:Handling a:implements x:Contractor .
+y:Pool a s:FullySpecifiedSubject .
+y:Pool a:implements x:Service .
+y:E0 a s:MessageExchange ; s:hasSender y:Customer ; s:hasReceiver y:Handling ; s:hasMessageType y:Transport .
+y:Transport a s:MessageSpecification .
+y:E1 a s:MessageExchange ; s:hasSender y:Handling ; s:hasReceiver y:Pool ; s:hasMessageType y:Request .
+y:Request a s:MessageSpecification .
+y:E2 a s:MessageExchange ; s:hasSender y:Pool ; s:hasReceiver y:Handling ; s:hasMessageType y:Assignment .
+y:Assignment a s:MessageSpecification .
+y:E3 a s:MessageExchange ; s:hasSender y:Pool ; s:hasReceiver y:Final ; s:hasMessageType y:Delivery .
+y:Delivery a s:MessageSpecification .
+y:Transport a:implements x:Transport .
+y:Delivery a:implements x:Delivery .
+y:Y s:contains y:Delivery . y:Delivery a s:MessageSpecification .

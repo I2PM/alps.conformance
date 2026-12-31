@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After interrupting "Z" by the guard G the process can end without "F". Example: S -> Z -> guard G
+  error [H10] The choice segment "Z" can be left before its paths are finished, by the guard G, without coming back to it. "Z" does not allow that. Example: S -> Z -> guard G
+  warning [M5] "G1" implements <http://example.org/x#G>, which does not exist in the specification.
+  warning [M5] "GK" implements <http://example.org/x#GK>, which does not exist in the specification.

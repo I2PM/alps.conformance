@@ -1,0 +1,59 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Behavior: S>Z A-t1>N N-t2>Q1 B-t3>N1 C-t5>N2 D-t6>Q2 Z-t4>F F>E
+y:Y a s:PASSProcessModel ; s:contains y:P .
+y:P a s:FullySpecifiedSubject ; a:implements x:P ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior ; s:hasInitialState y:S ; s:contains y:A , y:B , y:C , y:D , y:E , y:F , y:N , y:N1 , y:N2 , y:Q1 , y:Q2 , y:S , y:T0 , y:T1 , y:T2 , y:T3 , y:T4 , y:T5 , y:T6 , y:T7 , y:Z .
+y:S a s:DoState , s:InitialStateOfBehavior .
+y:T0 a s:DoTransition .
+y:T0 s:hasSourceState y:S ; s:hasTargetState y:Z .
+y:A a s:DoState  .
+y:A a:implements x:A .
+y:T1 a s:DoTransition .
+y:T1 s:hasSourceState y:A ; s:hasTargetState y:N .
+y:T1 a:implements x:t1 .
+y:T2 a s:DoTransition .
+y:T2 s:hasSourceState y:N ; s:hasTargetState y:Q1 .
+y:T2 a:implements x:t2 .
+y:B a s:DoState  .
+y:B a:implements x:B .
+y:T3 a s:DoTransition .
+y:T3 s:hasSourceState y:B ; s:hasTargetState y:N1 .
+y:T3 a:implements x:t3 .
+y:C a s:DoState  .
+y:C a:implements x:C .
+y:T4 a s:DoTransition .
+y:T4 s:hasSourceState y:C ; s:hasTargetState y:N2 .
+y:T4 a:implements x:t5 .
+y:D a s:DoState  .
+y:T5 a s:DoTransition .
+y:T5 s:hasSourceState y:D ; s:hasTargetState y:Q2 .
+y:T5 a:implements x:t6 .
+y:F a s:DoState  .
+y:F a:implements x:F .
+y:T6 a s:DoTransition .
+y:T6 s:hasSourceState y:Z ; s:hasTargetState y:F .
+y:T6 a:implements x:t4 .
+y:E a s:DoState , s:EndState .
+y:T7 a s:DoTransition .
+y:T7 s:hasSourceState y:F ; s:hasTargetState y:E .
+y:Z a s:ChoiceSegment .
+y:Z s:contains y:Q1 .
+y:Q1 a s:ChoiceSegmentPath ; s:hasInitialState y:A .
+y:Q1 s:contains y:A .
+y:Q1 s:contains y:N .
+y:Z s:contains y:Q2 .
+y:Q2 a s:ChoiceSegmentPath ; s:hasInitialState y:D .
+y:Q2 s:contains y:D .
+y:N a s:ChoiceSegment .
+y:N s:contains y:N1 .
+y:N1 a s:ChoiceSegmentPath ; s:hasInitialState y:B .
+y:N1 s:contains y:B .
+y:N s:contains y:N2 .
+y:N2 a s:ChoiceSegmentPath ; s:hasInitialState y:C .
+y:N2 s:contains y:C .
+y:Z a:implements x:Z . y:Q1 a:implements x:Q1 . y:Q2 a:implements x:Q2 .
+y:N a:implements x:N . y:N1 a:implements x:N1 . y:N2 a:implements x:N2 . y:D a:implements x:D .

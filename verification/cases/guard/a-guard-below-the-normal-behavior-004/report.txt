@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After interrupting "A" by the guard W the process can end without "B". Example: S -> A -> guard W
+  not checked [-] Implementing model: Whether the guard "W" can interrupt the normal behavior of "P" everywhere is not clear, because its layer does not have a higher priority than all layers of that behavior.
+  warning [B24] The layers "L0", "LW" have the same priority number 5. Every layer of a model should have its own.

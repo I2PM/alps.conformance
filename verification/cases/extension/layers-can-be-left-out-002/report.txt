@@ -1,0 +1,4 @@
+"Y" implements "X": valid (open world)
+  warning [B24] The layers "LPX", "LPZ" have the same priority number 1. Every layer of a model should have its own.
+  note [E1] The extension "PX" was combined with "P".
+  note [E1] The extension "PZ" was combined with "P".

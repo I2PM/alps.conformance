@@ -1,0 +1,11 @@
+report http://example.org/x#X http://example.org/z#Y
+result not-valid
+finding error B5 http://example.org/x#t1 http://example.org/z#C
+report http://example.org/y#X http://example.org/z#Y
+result not-valid
+finding error B16 http://example.org/y#t1 http://example.org/z#C
+finding error B6 http://example.org/y#t1 http://example.org/z#B
+finding warning M5 - http://example.org/z#F
+report http://example.org/x#X http://example.org/y#X
+result valid
+finding note C2 - http://example.org/y#PB

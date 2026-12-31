@@ -1,0 +1,27 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+x:X a s:PASSProcessModel ; rdfs:label "Abstract Customer Process" ;
+    s:contains x:Customer , x:Somebody , x:Order , x:Confirmation , x:Rejection , x:Ordering , x:Confirming , x:Rejecting .
+x:Customer a a:AbstractSubject ; rdfs:label "Customer" ; s:containsBaseBehavior x:CustomerBehavior .
+x:Somebody a a:SubjectPlaceHolder .
+x:Order a s:MessageSpecification ; rdfs:label "Order" .
+x:Confirmation a s:MessageSpecification ; rdfs:label "Confirmation" .
+x:Rejection a s:MessageSpecification ; rdfs:label "Order Rejection" .
+x:Ordering a s:MessageExchange ; s:hasSender x:Customer ; s:hasReceiver x:Somebody ; s:hasMessageType x:Order .
+x:Confirming a s:MessageExchange ; s:hasSender x:Somebody ; s:hasReceiver x:Customer ; s:hasMessageType x:Confirmation .
+x:Rejecting a s:MessageExchange ; s:hasSender x:Somebody ; s:hasReceiver x:Customer ; s:hasMessageType x:Rejection .
+x:CustomerBehavior a s:SubjectBaseBehavior ; s:hasInitialState x:FillOut ;
+    s:contains x:FillOut , x:SendOrder , x:Wait , x:done , x:sendOrder , x:receiveRejection , x:receiveConfirmation .
+x:FillOut a a:AbstractDoState , s:InitialStateOfBehavior ; rdfs:label "Fill out Order Form" .
+x:SendOrder a a:AbstractSendState ; rdfs:label "Send Order" .
+x:Wait a a:AbstractReceiveState ; rdfs:label "Wait for Answer" .
+x:done a a:TriggerDoTransition ; rdfs:label "done" ; s:hasSourceState x:FillOut ; s:hasTargetState x:SendOrder .
+x:sendOrder a s:SendTransition ; s:hasSourceState x:SendOrder ; s:hasTargetState x:Wait ; s:hasTransitionCondition x:c1 .
+x:c1 a s:SendTransitionCondition ; s:requiresMessageSentTo x:Somebody ; s:requiresSendingOfMessage x:Order .
+x:receiveRejection a s:ReceiveTransition ; s:hasSourceState x:Wait ; s:hasTransitionCondition x:c2 .
+x:c2 a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom x:Somebody ; s:requiresReceptionOfMessage x:Rejection .
+x:receiveConfirmation a s:ReceiveTransition ; s:hasSourceState x:Wait ; s:hasTransitionCondition x:c3 .
+x:c3 a s:ReceiveTransitionCondition ; s:requiresMessageSentFrom x:Somebody ; s:requiresReceptionOfMessage x:Confirmation .

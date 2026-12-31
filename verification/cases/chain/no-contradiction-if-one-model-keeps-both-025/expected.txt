@@ -1,0 +1,18 @@
+report http://example.org/x#X http://example.org/z#Y
+result not-valid
+finding error B7 http://example.org/x#t1 http://example.org/z#A
+finding error B7 http://example.org/x#t1 http://example.org/z#C
+finding error B7 http://example.org/x#t2 http://example.org/z#B
+finding error B7 http://example.org/x#t2 http://example.org/z#C
+finding warning M5 - http://example.org/z#T1
+report http://example.org/y#X http://example.org/z#Y
+result not-valid
+finding error B16 http://example.org/y#t1 http://example.org/z#C
+finding error B16 http://example.org/y#t2 http://example.org/z#C
+finding error B6 http://example.org/y#t1 http://example.org/z#A
+finding error B6 http://example.org/y#t2 http://example.org/z#B
+finding warning M5 - http://example.org/z#F
+report http://example.org/x#X http://example.org/y#X
+result valid
+finding note C2 - http://example.org/y#PB
+finding warning M5 - http://example.org/y#t3

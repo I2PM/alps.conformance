@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "A2" by "T4" the process can end without "B". Example: P: A -> Q: A2 -> P: B -> P: H -> P: H2 -> P: PK -> Q: C -> Q: QK
+  error [B7] After leaving "B" by "T1" the process can end without "C". Example: P: A -> Q: A2 -> P: B -> Q: C -> Q: QK -> P: H -> P: H2 -> P: PK
+  error [B7] "C" can come before "B" is done. Example: P: A -> Q: A2 -> Q: C

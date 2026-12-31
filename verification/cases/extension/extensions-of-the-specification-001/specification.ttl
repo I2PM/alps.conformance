@@ -1,0 +1,25 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Rules: A std:t1 B
+x:X a s:PASSProcessModel ; s:contains x:P .
+x:P a a:AbstractSubject ; s:containsBaseBehavior x:PB .
+x:PB a s:SubjectBaseBehavior ; s:contains x:A , x:B , x:t1 .
+x:A a a:GeneralAbstractState .
+x:B a a:GeneralAbstractState .
+x:t1 a s:DoTransition ; s:hasSourceState x:A ; s:hasTargetState x:B ; s:hasModelComponentID "t1" .
+x:PX a a:SubjectExtension ; a:extends x:P .
+x:LPX a a:ExtensionLayer ; s:contains x:PX ; s:hasPriorityNumber 1 .
+x:X s:contains x:LPX .
+x:PX s:containsBehavior x:PXB .
+x:PXB a a:ExtensionBehavior ;  s:contains x:F , x:PXJA , x:PXJB , x:PXBT0 , x:PXBT1 .
+x:PXJA a s:StateReference ; s:references x:A  .
+x:F a s:DoState  .
+
+x:PXBT0 a s:DoTransition .
+x:PXBT0 s:hasSourceState x:PXJA ; s:hasTargetState x:F .
+x:PXJB a s:StateReference ; s:references x:B  .
+x:PXBT1 a s:DoTransition .
+x:PXBT1 s:hasSourceState x:F ; s:hasTargetState x:PXJB .

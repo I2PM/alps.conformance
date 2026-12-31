@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After interrupting "H1" by the guard V "G" is given up without "R". Example: F1 -> H1 -> guard V
+  error [B22] The guard "V" must guard every state that implements a guarded one, but it does not guard "F1".

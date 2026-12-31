@@ -1,0 +1,9 @@
+"Y" implements "X": valid (open world)
+  warning [M5] "T4" implements <http://example.org/x#t3>, which does not exist in the specification.
+"Y" implements "X": not valid (open world)
+  error [B16] After leaving "A" by "T4", "C" can never be reached.
+  error [B6] "C" can come without "A" before it. Example: S -> C
+  warning [M5] "F" implements <http://example.org/y#F>, which does not exist in the specification.
+"X" implements "X": valid (open world)
+  warning [M5] "t3" implements <http://example.org/x#t3>, which does not exist in the specification.
+  note [C2] The behavior "PB" is a specification itself. What it leaves open is no error; the rules of "X" stay in force for the models that implement it.

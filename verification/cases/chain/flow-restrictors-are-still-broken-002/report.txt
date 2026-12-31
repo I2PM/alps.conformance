@@ -1,0 +1,4 @@
+"X" implements "X": not valid (open world)
+  error [B10] "B" can come after "A", which a flow restrictor forbids. Example: ... -> A -> B
+  warning [M5] "t1" implements <http://example.org/x#t1>, which does not exist in the specification.
+  note [C2] The behavior "PB" is a specification itself. What it leaves open is no error; the rules of "X" stay in force for the models that implement it.

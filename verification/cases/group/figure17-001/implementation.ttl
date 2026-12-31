@@ -1,0 +1,25 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+y:Y a s:PASSProcessModel ; s:contains y:L , y:Customer , y:Company , y:Contractor , y:Order , y:E0 , y:Contract , y:E1 , y:Transport , y:E2 , y:Delivery , y:E3 .
+y:L a a:ModelLayer .
+y:Customer a s:FullySpecifiedSubject .
+y:Customer a:implements x:Customer .
+y:Company a s:FullySpecifiedSubject .
+y:Company a:implements x:Company .
+y:Contractor a s:InterfaceSubject .
+y:Contractor a:implements x:Contractor .
+y:E0 a s:MessageExchange ; s:hasSender y:Customer ; s:hasReceiver y:Company ; s:hasMessageType y:Order .
+y:Order a s:MessageSpecification .
+y:E1 a s:MessageExchange ; s:hasSender y:Company ; s:hasReceiver y:Customer ; s:hasMessageType y:Contract .
+y:Contract a s:MessageSpecification .
+y:E2 a s:MessageExchange ; s:hasSender y:Company ; s:hasReceiver y:Contractor ; s:hasMessageType y:Transport .
+y:Transport a s:MessageSpecification .
+y:E3 a s:MessageExchange ; s:hasSender y:Contractor ; s:hasReceiver y:Customer ; s:hasMessageType y:Delivery .
+y:Delivery a s:MessageSpecification .
+y:Order a:implements x:Order .
+y:Contract a:implements x:Contract .
+y:Transport a:implements x:Transport .
+y:Delivery a:implements x:Delivery .

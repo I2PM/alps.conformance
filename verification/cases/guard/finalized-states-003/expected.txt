@@ -1,0 +1,4 @@
+report http://example.org/x#X http://example.org/y#Y
+result not-valid
+finding error B23 http://example.org/x#A http://example.org/y#A
+finding error B7 http://example.org/x#t1 http://example.org/y#A

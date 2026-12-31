@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [B16] After leaving "A" by "T1", "C" can never be reached. Example: S -> A -> D
+  error [B7] After leaving "A" by "T3" the process can end without "C". Example: S -> A -> B -> EK
+  warning [M5] "B" implements <http://example.org/x#B>, which does not exist in the specification.
+  note [B16] After leaving "A" by "T4", "C" can never be reached. Example: S -> A -> D

@@ -1,0 +1,2 @@
+"Y" implements "X": not fully checked (open world)
+  not checked [-] Implementing model: There are too many ways through the choice segment "Z" to check them all. The behavior rules of "PB" were not checked.

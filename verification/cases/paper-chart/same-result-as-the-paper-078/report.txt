@@ -1,0 +1,6 @@
+"Y" implements "X": not valid (open world)
+  error [B16] After leaving "A" by "T2", "B" can never be reached.
+  error [B12] "B" can come without "A" before it. Example: S -> B
+  error [B12] "C" can come without "A" before it. Example: S -> B -> C
+  warning [M5] "T2" implements <http://example.org/x#g>, which does not exist in the specification.
+  warning [M5] "T3" implements <http://example.org/x#g>, which does not exist in the specification.

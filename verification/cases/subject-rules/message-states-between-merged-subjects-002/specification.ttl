@@ -1,0 +1,16 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+x:X a s:PASSProcessModel ; s:contains x:L , x:Checker , x:Approver , x:Result , x:E0 .
+x:L a a:ModelLayer .
+x:Checker a a:AbstractSubject .
+x:Approver a a:AbstractSubject .
+x:E0 a a:AbstractMessageExchange ; s:hasSender x:Checker ; s:hasReceiver x:Approver ; s:hasMessageType x:Result .
+x:Result a s:MessageSpecification .
+x:Checker s:containsBaseBehavior x:B . x:B a s:SubjectBaseBehavior ; s:contains x:Check , x:Send , x:Rest , x:t1 , x:t2 .
+x:Check a a:AbstractDoState . x:Send a a:AbstractSendState . x:Rest a a:AbstractDoState .
+x:t1 a s:DoTransition ; s:hasSourceState x:Check ; s:hasTargetState x:Send .
+x:t2 a s:SendTransition ; s:hasSourceState x:Send ; s:hasTargetState x:Rest ; s:hasTransitionCondition x:c .
+x:c a s:SendTransitionCondition ; s:requiresMessageSentTo x:Approver ; s:requiresSendingOfMessage x:Result .

@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B22] The guard "G" must guard every state that implements a guarded one, but it does not guard "Z", "A", "D", "B".
+  warning [M5] "FK" implements <http://example.org/x#FK>, which does not exist in the specification.

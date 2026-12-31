@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B21] "F" is inside the guard "M", so it cannot implement "F". Only a guard that implements a guard of the specification may do so, for the elements of that guard.
+  error [B22] No guard of "P" implements the guard "XG".
+  error [B7] After interrupting "A" by the guard M the process can end without "B". Example: S -> A -> guard M

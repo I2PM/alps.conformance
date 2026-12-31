@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B5] After interrupting "A" by the guard M the process can end without "B". Example: S -> A -> guard M
+  error [B5] After leaving "A" by "T1" the process can end without "B". Example: S -> A -> D -> guard M

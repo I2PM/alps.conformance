@@ -1,0 +1,2 @@
+"Y" implements "X": not valid (open world)
+  error [S5] The message "Internal" from "Q" to "Z" is additional, but "S" is finalized.

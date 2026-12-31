@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "A" by "T3" the process can end without "A". Example: S -> A -> EK
+  error [B7] After leaving "A" by "T4" the process can end without "A". Example: S -> A -> EK
+  error [B10] "A" can come after "A", which a flow restrictor forbids. Example: S -> A -> D -> A
+  warning [M2] "B" implements "B", but no run ever gets there.

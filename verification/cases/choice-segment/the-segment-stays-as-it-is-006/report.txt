@@ -1,0 +1,8 @@
+"Y" implements "X": not valid (open world)
+  error [M2] No state of "P" implements "Z".
+  error [H4] "A" implements "A", but it does not lie in a path that implements "Q1".
+  error [H4] "B" implements "B", but it does not lie in a path that implements "Q1".
+  error [H4] "C" implements "C", but it does not lie in a path that implements "Q2".
+  error [H4] "T1" implements "t1", but it does not lie in a path that implements "Q1".
+  error [H4] "T2" implements "t2", but it does not lie in a path that implements "Q1".
+  error [H4] "T3" implements "t3", but it does not lie in a path that implements "Q2".

@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "B" by "T5" the process can end without "H". Example: B -> N1
+  error [B7] "N1" can come without "H" before it. Example: B -> N1

@@ -1,0 +1,7 @@
+"Y" implements "X": not valid (open world)
+  error [B4] No exit of "A" implements the transition "t2" ("A" to "C").
+  error [B16] After leaving "A" by "T2", "B" can never be reached.
+  error [B6] "B" can come without "A" before it. Example: S -> B
+  error [B6] "C" can come without "A" before it. Example: S -> B -> C
+  warning [M5] "T2" implements <http://example.org/x#g>, which does not exist in the specification.
+  warning [M5] "T3" implements <http://example.org/x#g>, which does not exist in the specification.

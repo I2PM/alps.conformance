@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B26] The guard "V" must be on a layer with a higher priority (a smaller number) than "G", as "V" is in the specification.
+  warning [B24] The layers "LG", "LV" have the same priority number 1. Every layer of a model should have its own.

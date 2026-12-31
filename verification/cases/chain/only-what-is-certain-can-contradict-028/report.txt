@@ -1,0 +1,3 @@
+"X" implements "X": valid (open world)
+  warning [M5] "t8" implements <http://example.org/x#t8>, which does not exist in the specification.
+  note [C2] The behavior "PB" is a specification itself. What it leaves open is no error; the rules of "X" stay in force for the models that implement it.

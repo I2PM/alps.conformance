@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B4] No exit of "A" implements the transition "t2" ("A" to "C").
+  warning [M5] "T3" implements <http://example.org/x#g>, which does not exist in the specification.

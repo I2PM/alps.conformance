@@ -1,0 +1,7 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "A" by "T2" the process can end without "B". Example: S -> A -> E
+  warning [M5] "T3" implements <http://example.org/x#t9>, which does not exist in the specification.
+"Y" implements "X": valid (open world)
+"X" implements "X": valid (open world)
+  warning [M5] "t9" implements <http://example.org/x#t9>, which does not exist in the specification.
+  note [C2] The behavior "PB" is a specification itself. What it leaves open is no error; the rules of "X" stay in force for the models that implement it.

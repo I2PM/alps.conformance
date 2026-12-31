@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B22] The guard "G" implements the guard "G", but it is deactivated: its layer has a lower priority than the normal behavior.
+  warning [B27] The guard "G" is deactivated, because its layer has a lower priority (a greater number) than the normal behavior of "P". So it was ignored.

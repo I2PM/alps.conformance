@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [S2] "P" does not send "Request" to the subject that implements "B".
+  error [S2] "Q" does not receive "Request" from the subject that implements "A".

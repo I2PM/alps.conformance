@@ -1,0 +1,2 @@
+"X" implements "Y": not valid (open world)
+  error [M1] No subject of "X" implements a subject of "Y".

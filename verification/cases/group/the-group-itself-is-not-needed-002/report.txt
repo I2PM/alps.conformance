@@ -1,0 +1,2 @@
+"Y" implements "X": not valid (open world)
+  error [M6] No subject implements "B", although it exchanges "Order" with a subject whose behavior is described.

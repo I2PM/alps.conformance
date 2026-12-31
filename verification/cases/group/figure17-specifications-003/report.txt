@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [S6] A communication restriction forbids the message "Transport" from "Company" to "Contractor".
+  error [S6] A communication restriction forbids the message "Delivery" from "Contractor" to "Customer".

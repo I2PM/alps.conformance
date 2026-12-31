@@ -1,0 +1,4 @@
+"Y" implements "X": valid (open world)
+  warning [M5] "A" implements <http://example.org/x#A>, which does not exist in the specification.
+  warning [M2] "B" implements "B", but no run ever gets there.
+  warning [M2] "C" implements "C", but no run ever gets there.

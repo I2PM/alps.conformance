@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B18] "A" calls the macro "XM", but "A" calls the macro "N", which does not implement it.
+  note [B18] The macro "XN" is never called, so nothing follows from it.

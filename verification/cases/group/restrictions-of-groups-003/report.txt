@@ -1,0 +1,2 @@
+"Y" implements "X": not valid (open world)
+  error [S7] "A" implements several subjects, but a communication restriction keeps "A" and "B" apart.

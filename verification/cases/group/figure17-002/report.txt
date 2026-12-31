@@ -1,0 +1,3 @@
+"Y" implements "X": valid (open world)
+  note [M6] The exchange of "Order" from "Customer" to "Company" is not covered.
+  note [M6] The exchange of "Contract" from "Company" to "Customer" is not covered.

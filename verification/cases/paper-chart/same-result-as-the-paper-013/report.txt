@@ -1,0 +1,3 @@
+"Y" implements "X": valid (open world)
+  warning [M5] "C" implements <http://example.org/x#C>, which does not exist in the specification.
+  warning [M5] "T1" implements <http://example.org/x#g>, which does not exist in the specification.

@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [B5] After leaving "C" by "T4" the process can end without "A". Example: C -> B -> EK
+  error [B10] "A" can come after "A", which a flow restrictor forbids. Example: S -> A -> A
+  warning [M5] "B" implements <http://example.org/x#B>, which does not exist in the specification.
+  warning [M2] "C" implements "C", but no run ever gets there.

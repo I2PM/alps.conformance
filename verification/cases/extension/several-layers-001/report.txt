@@ -1,0 +1,4 @@
+"Y" implements "X": valid (open world)
+  note [E1] The extension "PX" was combined with "P".
+  note [E3] "PZBT0" of "PZ" has no effect, because "PX" replaces the same transition and has the higher priority.
+  note [E1] The extension "PZ" was combined with "P".

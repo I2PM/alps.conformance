@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [H4] "V" implements "C", but it does not lie in a path that implements "Q2".
+  not checked [-] Specification: The behavior of "P" is split up over "P", "P2", but "PB" uses choice segments. This is not supported yet.
+  not checked [-] Implementing model: The behavior of "P" is split up over "P", "P2", but "PB" uses choice segments. This is not supported yet.

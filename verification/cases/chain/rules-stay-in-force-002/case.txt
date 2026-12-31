@@ -1,0 +1,5 @@
+test ChainTest.rulesStayInForce
+mode open-world
+specification specification-1.ttl http://example.org/x#X
+specification specification-2.ttl http://example.org/y#X
+implementation implementation.ttl http://example.org/z#Y

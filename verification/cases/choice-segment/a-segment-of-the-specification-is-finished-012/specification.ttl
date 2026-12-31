@@ -1,0 +1,26 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Rules: A std:t1 Q1; C std:t2 D; D std:t3 Q2; Z std:t4 F
+x:X a s:PASSProcessModel ; s:contains x:P .
+x:P a a:AbstractSubject ; s:containsBaseBehavior x:PB .
+x:PB a s:SubjectBaseBehavior ; s:contains x:A , x:C , x:D , x:F , x:Q1 , x:Q2 , x:Z , x:t1 , x:t2 , x:t3 , x:t4 .
+x:A a a:GeneralAbstractState .
+x:t1 a s:DoTransition ; s:hasSourceState x:A ; s:hasTargetState x:Q1 ; s:hasModelComponentID "t1" .
+x:C a a:GeneralAbstractState .
+x:D a a:GeneralAbstractState .
+x:t2 a s:DoTransition ; s:hasSourceState x:C ; s:hasTargetState x:D ; s:hasModelComponentID "t2" .
+x:t3 a s:DoTransition ; s:hasSourceState x:D ; s:hasTargetState x:Q2 ; s:hasModelComponentID "t3" .
+x:F a a:GeneralAbstractState .
+x:t4 a s:DoTransition ; s:hasSourceState x:Z ; s:hasTargetState x:F ; s:hasModelComponentID "t4" .
+x:Z a s:ChoiceSegment .
+x:Z s:contains x:Q1 .
+x:Q1 a s:ChoiceSegmentPath ; s:hasInitialState x:A .
+x:Q1 s:contains x:A .
+x:Z s:contains x:Q2 .
+x:Q2 a s:ChoiceSegmentPath ; s:hasInitialState x:C .
+x:Q2 s:contains x:C .
+x:Q2 s:contains x:D .
+x:Q2 s:isOptionalToStartChoiceSegmentPath true .

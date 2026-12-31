@@ -1,0 +1,22 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Rules: A std:t1 B
+x:X a s:PASSProcessModel ; s:contains x:P .
+x:P a a:AbstractSubject ; s:containsBaseBehavior x:PB .
+x:PB a s:SubjectBaseBehavior ; s:contains x:A , x:B , x:t1 .
+x:A a a:GeneralAbstractState .
+x:B a a:GeneralAbstractState .
+x:t1 a s:DoTransition ; s:hasSourceState x:A ; s:hasTargetState x:B ; s:hasModelComponentID "t1" .
+x:P s:containsBehavior x:XG .
+x:XG a s:GuardBehavior ; s:hasInitialState x:F ; s:contains x:F , x:R , x:g1 .
+x:F a a:GeneralAbstractState .
+x:g1 a s:DoTransition ; s:hasSourceState x:F ; s:hasTargetState x:R ; s:hasModelComponentID "g1" .
+x:R a s:GenericReturnToOriginReference .
+x:JA a s:StateReference ; s:references x:A .
+x:JB a s:StateReference ; s:references x:B .
+x:JC a s:StateReference ; s:references x:C .
+x:HK a s:DoState , s:EndState .
+x:XG s:guardsState x:A .

@@ -1,0 +1,3 @@
+"Y" implements "X": valid (open world)
+  warning [S11] After leaving "B" by "T1" the process can end without "C". This cannot happen if "Shop" always pass(es) things on in the right order and to the right process. That is not checked. Example: P: A -> Q: W -> P: B -> Q: C -> Q: QK -> P: H -> P: PK
+  warning [S11] "C" can come before "B" is done. This cannot happen if "Shop" always pass(es) things on in the right order and to the right process. That is not checked. Example: P: A -> Q: W -> Q: C

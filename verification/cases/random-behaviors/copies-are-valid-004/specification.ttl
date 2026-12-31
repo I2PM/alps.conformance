@@ -1,0 +1,25 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Rules: A std:t0 B;A std:t1 B;A std:t2 G;B std:t3 C;B std:t4 C;B std:t5 F;C std:t6 F;C std:t7 C;C std:t8 A;F std:t9 G;F std:t10 F
+x:X a s:PASSProcessModel ; s:contains x:P .
+x:P a a:AbstractSubject ; s:containsBaseBehavior x:PB .
+x:PB a s:SubjectBaseBehavior ; s:contains x:A , x:B , x:C , x:F , x:G , x:t0 , x:t1 , x:t10 , x:t2 , x:t3 , x:t4 , x:t5 , x:t6 , x:t7 , x:t8 , x:t9 .
+x:B a a:GeneralAbstractState .
+x:t0 a s:DoTransition ; s:hasSourceState x:A ; s:hasTargetState x:B ; s:hasModelComponentID "t0" .
+x:t1 a s:DoTransition ; s:hasSourceState x:A ; s:hasTargetState x:B ; s:hasModelComponentID "t1" .
+x:G a a:GeneralAbstractState .
+x:t2 a s:DoTransition ; s:hasSourceState x:A ; s:hasTargetState x:G ; s:hasModelComponentID "t2" .
+x:C a a:GeneralAbstractState .
+x:t3 a s:DoTransition ; s:hasSourceState x:B ; s:hasTargetState x:C ; s:hasModelComponentID "t3" .
+x:t4 a s:DoTransition ; s:hasSourceState x:B ; s:hasTargetState x:C ; s:hasModelComponentID "t4" .
+x:F a a:GeneralAbstractState .
+x:t5 a s:DoTransition ; s:hasSourceState x:B ; s:hasTargetState x:F ; s:hasModelComponentID "t5" .
+x:t6 a s:DoTransition ; s:hasSourceState x:C ; s:hasTargetState x:F ; s:hasModelComponentID "t6" .
+x:t7 a s:DoTransition ; s:hasSourceState x:C ; s:hasTargetState x:C ; s:hasModelComponentID "t7" .
+x:t8 a s:DoTransition ; s:hasSourceState x:C ; s:hasTargetState x:A ; s:hasModelComponentID "t8" .
+x:t9 a s:DoTransition ; s:hasSourceState x:F ; s:hasTargetState x:G ; s:hasModelComponentID "t9" .
+x:t10 a s:DoTransition ; s:hasSourceState x:F ; s:hasTargetState x:F ; s:hasModelComponentID "t10" .
+x:A a a:GeneralAbstractState , s:InitialStateOfBehavior .

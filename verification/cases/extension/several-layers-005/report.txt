@@ -1,0 +1,3 @@
+"Y" implements "X": valid (open world)
+  note [E1] The extension "PX" was combined with "P".
+  note [E1] The extension "PZ" was combined with "P".

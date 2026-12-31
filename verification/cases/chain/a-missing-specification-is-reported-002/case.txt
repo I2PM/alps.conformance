@@ -1,0 +1,4 @@
+test ChainTest.aMissingSpecificationIsReported
+mode strict
+specification specification.ttl http://example.org/y#X
+implementation implementation.ttl http://example.org/z#Y

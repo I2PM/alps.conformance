@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [S2] "P" does not send "Request" to the subject that implements "B".
+  error [S2] "Q" does not receive "Request" from the subject that implements "A".
+  warning [M5] 1 link(s) point to elements of <http://other.org/z#>, which is not available, for example from "Command". They cannot be checked.

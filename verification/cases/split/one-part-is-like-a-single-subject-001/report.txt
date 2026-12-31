@@ -1,0 +1,7 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "A" by "T1" the process can end without "B". Example: S -> A -> D -> A -> EK
+  error [B7] After leaving "A" by "T7" the process can end without "B" or "C". Example: S -> A -> EK
+  error [B5] After leaving "C" by "T2" the process can end without "B". Example: S -> A -> C -> D -> A -> EK
+  error [B5] After leaving "C" by "T5" the process can end without "B". Example: S -> A -> C -> D -> A -> EK
+  error [B5] After leaving "C" by "T6" the process can end without "B". Example: S -> A -> C -> D -> A -> EK
+  warning [M2] "B" implements "B", but no run ever gets there.

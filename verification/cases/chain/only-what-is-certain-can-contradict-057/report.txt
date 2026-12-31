@@ -1,0 +1,8 @@
+"X" implements "X": not valid (open world)
+  error [B7] After leaving "A" by "t1" the process can end without "B". Example: S -> A -> D -> K
+  error [B7] "B" can come without "A" before it. Example: S -> B
+  warning [M5] "t5" implements <http://example.org/x#t5>, which does not exist in the specification.
+  warning [M5] "t6" implements <http://example.org/x#t6>, which does not exist in the specification.
+  warning [M5] "t7" implements <http://example.org/x#t7>, which does not exist in the specification.
+  warning [M5] "t8" implements <http://example.org/x#t8>, which does not exist in the specification.
+  note [C2] The behavior "PB" is a specification itself. What it leaves open is no error; the rules of "X" stay in force for the models that implement it.

@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [M2] No state of "P" implements "N".
+  error [H4] "B" implements "B", but it does not lie in a path that implements "N1".
+  error [H4] "C" implements "C", but it does not lie in a path that implements "N2".

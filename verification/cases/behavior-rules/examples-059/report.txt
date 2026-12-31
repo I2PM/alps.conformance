@@ -1,0 +1,2 @@
+"Y" implements "X": not valid (open world)
+  error [B13] "B" can come without "A" and "F" or "C" before it. Example: S -> A -> B

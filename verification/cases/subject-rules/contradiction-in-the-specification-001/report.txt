@@ -1,0 +1,3 @@
+"Y" implements "X": not fully checked (open world)
+  specification error [S6] The communication restriction "R" forbids what a communication channel between the same subjects describes.
+  note [S8] The communication channel "C" is not used.

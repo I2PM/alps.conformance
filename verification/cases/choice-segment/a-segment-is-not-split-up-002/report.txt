@@ -1,0 +1,8 @@
+"Y" implements "X": not valid (open world)
+  error [H8] The choice segment "Z" must not be split up: exactly one of "P", "P2" must have it as a whole, but none of them implement it.
+  error [H4] "A" implements "A", but it does not lie in a path that implements "Q1".
+  error [H4] "B" implements "B", but it does not lie in a path that implements "Q1".
+  error [H4] "T1" implements "t1", but it does not lie in a path that implements "Q1".
+  error [H4] "T2" implements "t2", but it does not lie in a path that implements "Q1".
+  error [H4] "V" implements "C", but it does not lie in a path that implements "Q2".
+  not checked [-] Specification: The behavior of "P" is split up over "P", "P2", but "PB" uses choice segments. This is not supported yet.

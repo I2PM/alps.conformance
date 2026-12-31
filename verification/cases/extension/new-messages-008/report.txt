@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [S2] "P" does not send "N" to the subject that implements "Z".
+  note [E1] The extension "PX" was combined with "P".

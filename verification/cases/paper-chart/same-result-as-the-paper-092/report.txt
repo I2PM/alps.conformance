@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B13] "C" can come without "A" and "B" before it. Example: S -> A -> C
+  warning [M5] "T1" implements <http://example.org/x#t1>, which does not exist in the specification.
+  warning [M5] "T2" implements <http://example.org/x#t2>, which does not exist in the specification.

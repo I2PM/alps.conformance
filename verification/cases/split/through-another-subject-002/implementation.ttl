@@ -1,0 +1,59 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+y:Y a s:PASSProcessModel ; s:contains y:P , y:X_Customer_P_Order , y:Order , y:Customer , y:X_P_Warehouse_Checked , y:Checked , y:Warehouse , y:Q , y:X_Warehouse_Q_Go , y:Go , y:X_Q_Customer_Invoice , y:Invoice .
+y:Customer a s:InterfaceSubject .
+y:Warehouse a s:InterfaceSubject .
+y:P a s:FullySpecifiedSubject ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior .
+y:P a:implements x:P .
+y:PB s:contains y:T0 .
+y:T0 a s:ReceiveTransition ; s:hasSourceState y:A ; s:hasTargetState y:B .
+y:T0 a:implements x:t1 .
+y:T0 s:hasTransitionCondition y:T0C . y:T0C a s:ReceiveTransitionCondition ; s:requiresReceptionOfMessage y:Order ; s:requiresMessageSentFrom y:Customer .
+y:Order a s:MessageSpecification .
+y:X_Customer_P_Order a s:MessageExchange ; s:hasSender y:Customer ; s:hasReceiver y:P ; s:hasMessageType y:Order .
+y:PB s:contains y:T1 .
+y:T1 a s:DoTransition ; s:hasSourceState y:B ; s:hasTargetState y:H .
+y:T1 a:implements x:t2 .
+y:PB s:contains y:T2 .
+y:T2 a s:SendTransition ; s:hasSourceState y:H ; s:hasTargetState y:PK .
+y:T2 s:hasTransitionCondition y:T2C . y:T2C a s:SendTransitionCondition ; s:requiresSendingOfMessage y:Checked ; s:requiresMessageSentTo y:Warehouse .
+y:Checked a s:MessageSpecification .
+y:X_P_Warehouse_Checked a s:MessageExchange ; s:hasSender y:P ; s:hasReceiver y:Warehouse ; s:hasMessageType y:Checked .
+y:PB s:contains y:A .
+y:A a s:ReceiveState , s:InitialStateOfBehavior  .
+y:A a:implements x:A .
+y:PB s:contains y:B .
+y:B a s:DoState   .
+y:B a:implements x:B .
+y:PB s:contains y:H .
+y:H a s:SendState   .
+y:PB s:contains y:PK .
+y:PK a s:DoState  , s:EndState .
+y:Q a s:FullySpecifiedSubject ; s:containsBaseBehavior y:QB .
+y:QB a s:SubjectBaseBehavior .
+y:Q a:implements x:P .
+y:QB s:contains y:T3 .
+y:T3 a s:ReceiveTransition ; s:hasSourceState y:W ; s:hasTargetState y:V .
+y:T3 s:hasTransitionCondition y:T3C . y:T3C a s:ReceiveTransitionCondition ; s:requiresReceptionOfMessage y:Go ; s:requiresMessageSentFrom y:Warehouse .
+y:Go a s:MessageSpecification .
+y:X_Warehouse_Q_Go a s:MessageExchange ; s:hasSender y:Warehouse ; s:hasReceiver y:Q ; s:hasMessageType y:Go .
+y:QB s:contains y:T4 .
+y:T4 a s:DoTransition ; s:hasSourceState y:V ; s:hasTargetState y:C .
+y:QB s:contains y:T5 .
+y:T5 a s:SendTransition ; s:hasSourceState y:C ; s:hasTargetState y:QK .
+y:T5 s:hasTransitionCondition y:T5C . y:T5C a s:SendTransitionCondition ; s:requiresSendingOfMessage y:Invoice ; s:requiresMessageSentTo y:Customer .
+y:Invoice a s:MessageSpecification .
+y:X_Q_Customer_Invoice a s:MessageExchange ; s:hasSender y:Q ; s:hasReceiver y:Customer ; s:hasMessageType y:Invoice .
+y:QB s:contains y:C .
+y:C a s:SendState   .
+y:C a:implements x:C .
+y:QB s:contains y:QK .
+y:QK a s:DoState  , s:EndState .
+y:QB s:contains y:V .
+y:V a s:DoState   .
+y:QB s:contains y:W .
+y:W a s:ReceiveState , s:InitialStateOfBehavior  .

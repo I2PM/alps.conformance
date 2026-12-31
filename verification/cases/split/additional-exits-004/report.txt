@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B7] The process can end in "A", but "B" must come after it. "P" stays in "A" and "Q" stays in "W" forever. Example: P: A -> Q: W
+  warning [M2] "B" implements "B", but no run ever gets there.

@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B21] "F" implements "F", which is inside a guard of the specification. Only a guard that implements that guard may contain it.
+  error [B22] No guard of "P" implements the guard "XG".

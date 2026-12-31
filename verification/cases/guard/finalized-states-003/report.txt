@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B23] The state "A" is finalized, but the guard M can interrupt "A" without returning to it.
+  error [B7] After interrupting "A" by the guard M the process can end without "B". Example: S -> A -> guard M

@@ -1,0 +1,20 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+x:X a s:PASSProcessModel ; s:contains x:L , x:Customer , x:Company , x:Service , x:Contractor , x:Order , x:E0 , x:Contract , x:E1 , x:Transport , x:E2 , x:Delivery , x:E3 .
+x:L a a:ModelLayer .
+x:Customer a a:AbstractSubject .
+x:Company a a:AbstractSubject .
+x:Service a a:SystemInterfaceSubject .
+x:Contractor a s:InterfaceSubject .
+x:E0 a s:MessageExchange ; s:hasSender x:Customer ; s:hasReceiver x:Company ; s:hasMessageType x:Order .
+x:Order a s:MessageSpecification .
+x:E1 a s:MessageExchange ; s:hasSender x:Company ; s:hasReceiver x:Customer ; s:hasMessageType x:Contract .
+x:Contract a s:MessageSpecification .
+x:E2 a s:MessageExchange ; s:hasSender x:Company ; s:hasReceiver x:Contractor ; s:hasMessageType x:Transport .
+x:Transport a s:MessageSpecification .
+x:E3 a s:MessageExchange ; s:hasSender x:Service ; s:hasReceiver x:Customer ; s:hasMessageType x:Delivery .
+x:Delivery a s:MessageSpecification .
+x:Service s:contains x:Contractor .

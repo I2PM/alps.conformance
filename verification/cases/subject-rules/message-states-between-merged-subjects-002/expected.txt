@@ -1,0 +1,5 @@
+report http://example.org/x#X http://example.org/y#Y
+result not-valid
+finding error M2 http://example.org/x#Send http://example.org/y#Clerk
+finding error S3 http://example.org/x#E0 http://example.org/y#Boss
+finding error S3 http://example.org/x#E0 http://example.org/y#Clerk

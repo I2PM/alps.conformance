@@ -1,0 +1,44 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+y:Y a s:PASSProcessModel ; s:contains y:P , y:X_Q_P_Never , y:Never , y:Q , y:X_P_Q_Done , y:Done .
+y:P a s:FullySpecifiedSubject ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior .
+y:P a:implements x:P .
+y:PB s:contains y:T0 .
+y:T0 a s:ReceiveTransition ; s:hasSourceState y:A ; s:hasTargetState y:H .
+y:T0 a:implements x:t1 .
+y:T0 s:hasTransitionCondition y:T0C . y:T0C a s:ReceiveTransitionCondition ; s:requiresReceptionOfMessage y:Never ; s:requiresMessageSentFrom y:Q .
+y:Never a s:MessageSpecification .
+y:X_Q_P_Never a s:MessageExchange ; s:hasSender y:Q ; s:hasReceiver y:P ; s:hasMessageType y:Never .
+y:PB s:contains y:T1 .
+y:T1 a s:SendTransition ; s:hasSourceState y:H ; s:hasTargetState y:PK .
+y:T1 s:hasTransitionCondition y:T1C . y:T1C a s:SendTransitionCondition ; s:requiresSendingOfMessage y:Done ; s:requiresMessageSentTo y:Q .
+y:Done a s:MessageSpecification .
+y:X_P_Q_Done a s:MessageExchange ; s:hasSender y:P ; s:hasReceiver y:Q ; s:hasMessageType y:Done .
+y:PB s:contains y:A .
+y:A a s:ReceiveState , s:InitialStateOfBehavior  .
+y:A a:implements x:A .
+y:PB s:contains y:H .
+y:H a s:SendState   .
+y:PB s:contains y:PK .
+y:PK a s:DoState  , s:EndState .
+y:Q a s:FullySpecifiedSubject ; s:containsBaseBehavior y:QB .
+y:QB a s:SubjectBaseBehavior .
+y:Q a:implements x:P .
+y:QB s:contains y:T2 .
+y:T2 a s:ReceiveTransition ; s:hasSourceState y:W ; s:hasTargetState y:B .
+y:T2 s:hasTransitionCondition y:T2C . y:T2C a s:ReceiveTransitionCondition ; s:requiresReceptionOfMessage y:Done ; s:requiresMessageSentFrom y:P .
+y:Done a s:MessageSpecification .
+y:X_P_Q_Done a s:MessageExchange ; s:hasSender y:P ; s:hasReceiver y:Q ; s:hasMessageType y:Done .
+y:QB s:contains y:T3 .
+y:T3 a s:DoTransition ; s:hasSourceState y:B ; s:hasTargetState y:QK .
+y:QB s:contains y:B .
+y:B a s:DoState   .
+y:B a:implements x:B .
+y:QB s:contains y:QK .
+y:QK a s:DoState  , s:EndState .
+y:QB s:contains y:W .
+y:W a s:ReceiveState , s:InitialStateOfBehavior  .

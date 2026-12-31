@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B4] No exit of "C" implements the transition "t4" ("C" to "F").
+  warning [M2] "F" implements "F", but no run ever gets there.

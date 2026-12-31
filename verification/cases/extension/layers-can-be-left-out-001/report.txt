@@ -1,0 +1,8 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "A" by "PWBT0" the process can end without "B". Example: S -> A -> EK
+  warning [B24] The layers "LPX", "LPZ" have the same priority number 1. Every layer of a model should have its own.
+  warning [M2] "B" implements "B", but no run ever gets there.
+  note [E1] The extension "PW" was combined with "P".
+  note [E3] "PXBT0" of "PX" has no effect, because "PW" replaces the same transition and has the higher priority.
+  note [E1] The extension "PX" was combined with "P".
+  note [E1] The extension "PZ" was combined with "P".

@@ -1,0 +1,3 @@
+report http://example.org/x#X http://example.org/y#Y
+result valid
+finding warning M5 - http://example.org/y#Command

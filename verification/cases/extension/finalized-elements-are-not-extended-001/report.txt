@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [E5] The extension "PX" changes the exits of "A", which is finalized.
+  note [E1] The extension "PX" was combined with "P".

@@ -1,0 +1,2 @@
+"Y" implements "X": not valid (open world)
+  error [B17] "A2" is inside the macro "M", so it cannot implement "A". Only a macro that implements a macro of the specification may do so, for the elements of that macro.

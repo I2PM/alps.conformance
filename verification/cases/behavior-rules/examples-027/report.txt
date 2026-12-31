@@ -1,0 +1,2 @@
+"Y" implements "X": not valid (open world)
+  error [B9] After leaving "A" by "T2" the process can end without "B". Example: S -> A -> E

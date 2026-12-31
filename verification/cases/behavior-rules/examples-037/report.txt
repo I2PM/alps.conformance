@@ -1,0 +1,3 @@
+"Y" implements "X": not valid (open world)
+  error [B11] "A_B" implements both ends of the final transition "t1" ("A" to "B").
+  error [B9] The final transition "t1" ("A" to "B") must lead directly to "B". Example: A_B -> E

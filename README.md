@@ -29,6 +29,9 @@ For every editing scenario in `scenarios/` (steps as JSON), the statements the d
 saved as stated and with links in both directions: `expected/scenarios/<name>.*.nt`, and the result in canonical
 Turtle: `<name>.canonical.ttl`.
 
+The folder [verification](verification/README.md) is separate: cases for checking whether one model keeps the rules of
+the abstract model it implements. Only the Java library can do that so far, in its module alps-verification.
+
 [FORMAT.md](FORMAT.md) specifies every file exactly, and the operations of the scenarios, so that a library can be
 checked without reading the reference's code.
 

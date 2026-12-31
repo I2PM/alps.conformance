@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [B10] "A" can come after "B", which a flow restrictor forbids. Example: S -> A -> B -> A
+  warning [M5] "C" implements <http://example.org/x#C>, which does not exist in the specification.
+  warning [M5] "T1" implements <http://example.org/x#t1>, which does not exist in the specification.
+  warning [M5] "T3" implements <http://example.org/x#g>, which does not exist in the specification.

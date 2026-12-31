@@ -1,0 +1,14 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "B" by "T4" the process can end without "C". Example: S -> C -> F -> A -> B -> E
+  error [B7] "C" can come without "B" before it. Example: S -> C
+  error [B10] "B" can come after "A", which a flow restrictor forbids. Example: S -> C -> F -> A -> B
+  warning [M5] "F" implements <http://example.org/x#F>, which does not exist in the specification.
+  warning [M5] "T2" implements <http://example.org/x#t3>, which does not exist in the specification.
+"Y" implements "X": not valid (open world)
+  error [B16] After leaving "B" by "T4", "C" can never be reached.
+  error [B16] After leaving "F" by "T2", "C" can never be reached.
+  error [B6] "C" can come without "B" or "F" before it. Example: S -> C
+"X" implements "X": valid (open world)
+  warning [M5] "F" implements <http://example.org/x#F>, which does not exist in the specification.
+  warning [M5] "t3" implements <http://example.org/x#t3>, which does not exist in the specification.
+  note [C2] The behavior "PB" is a specification itself. What it leaves open is no error; the rules of "X" stay in force for the models that implement it.

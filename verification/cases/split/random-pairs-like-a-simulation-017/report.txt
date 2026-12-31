@@ -1,0 +1,2 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "A" by "T2" the process can end without "B". "Q" stays in "Q1" forever. Example: P: P0 -> Q: Q0 -> P: P1 -> Q: Q1 -> P: A -> P: P3 -> P: P5 -> P: PK

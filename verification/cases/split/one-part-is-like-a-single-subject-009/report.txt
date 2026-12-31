@@ -1,0 +1,3 @@
+"Y" implements "X": valid (open world)
+  warning [M2] "B" implements "B", but no run ever gets there.
+  warning [M2] "C" implements "C", but no run ever gets there.

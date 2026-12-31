@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [S2] None of "Pool", "Handling" can send "Delivery" to the subject that implements "Customer".
+  note [M6] The exchange of "Order" from "Customer" to "Company" is not covered.
+  note [M6] The exchange of "Contract" from "Company" to "Customer" is not covered.

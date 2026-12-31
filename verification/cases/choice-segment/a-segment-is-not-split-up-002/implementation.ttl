@@ -1,0 +1,32 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Behavior: S>A A-t1>B B-t2>F F>E
+y:Y a s:PASSProcessModel ; s:contains y:P .
+y:P a s:FullySpecifiedSubject ; a:implements x:P ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior ; s:hasInitialState y:S ; s:contains y:A , y:B , y:E , y:F , y:S , y:T0 , y:T1 , y:T2 , y:T3 .
+y:S a s:DoState , s:InitialStateOfBehavior .
+y:A a s:DoState  .
+y:A a:implements x:A .
+y:T0 a s:DoTransition .
+y:T0 s:hasSourceState y:S ; s:hasTargetState y:A .
+y:B a s:DoState  .
+y:B a:implements x:B .
+y:T1 a s:DoTransition .
+y:T1 s:hasSourceState y:A ; s:hasTargetState y:B .
+y:T1 a:implements x:t1 .
+y:F a s:DoState  .
+y:F a:implements x:F .
+y:T2 a s:DoTransition .
+y:T2 s:hasSourceState y:B ; s:hasTargetState y:F .
+y:T2 a:implements x:t2 .
+y:E a s:DoState , s:EndState .
+y:T3 a s:DoTransition .
+y:T3 s:hasSourceState y:F ; s:hasTargetState y:E .
+y:P2 a s:FullySpecifiedSubject ; a:implements x:P ; s:containsBaseBehavior y:PB2 . y:Y s:contains y:P2 .
+y:PB2 a s:SubjectBaseBehavior ; s:hasInitialState y:V ; s:contains y:V , y:W , y:VW .
+y:V a s:DoState , s:InitialStateOfBehavior . y:W a s:DoState , s:EndState .
+y:VW a s:DoTransition ; s:hasSourceState y:V ; s:hasTargetState y:W .
+y:V a:implements x:C .

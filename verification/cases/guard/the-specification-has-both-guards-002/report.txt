@@ -1,0 +1,4 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After interrupting "F1" by the guard V "G" is given up without "H". Example: F1 -> guard V
+  error [B7] After interrupting "H1" by the guard V "G" is given up without "R". Example: F1 -> H1 -> guard V
+  error [B26] The guard "G" must be on a layer with a higher priority (a smaller number) than "V", as "G" is in the specification.

@@ -1,0 +1,6 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After interrupting the path "Q1" in "A" the process can end without "B". Example: S -> Z -> A -> guard G
+  error [B7] After interrupting "A" by the guard G the process can end without "B". Example: S -> Z -> A -> guard G
+  warning [M5] "C" implements <http://example.org/x#C>, which does not exist in the specification.
+  warning [M5] "G1" implements <http://example.org/x#G>, which does not exist in the specification.
+  warning [M5] "GK" implements <http://example.org/x#GK>, which does not exist in the specification.

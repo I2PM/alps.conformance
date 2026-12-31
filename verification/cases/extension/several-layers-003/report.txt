@@ -1,0 +1,5 @@
+"Y" implements "X": not valid (open world)
+  error [B7] After leaving "A" by "PZBT0" the process can end without "B". Example: S -> A -> EK
+  warning [M2] "B" implements "B", but no run ever gets there.
+  note [E1] The extension "PX" was combined with "P".
+  note [E1] The extension "PZ" was combined with "P".

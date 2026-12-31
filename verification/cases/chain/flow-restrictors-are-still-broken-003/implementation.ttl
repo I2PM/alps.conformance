@@ -1,0 +1,16 @@
+@prefix s: <http://www.i2pm.net/standard-pass-ont#> .
+@prefix a: <http://www.imi.kit.edu/abstract-pass-ont#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix x: <http://example.org/x#> .
+@prefix y: <http://example.org/y#> .
+# Rules: A prec:t1 B
+y:X a s:PASSProcessModel ; s:contains y:P .
+y:P a a:AbstractSubject ; s:containsBaseBehavior y:PB .
+y:PB a s:SubjectBaseBehavior ; s:contains y:A , y:B , y:t1 .
+y:A a a:GeneralAbstractState .
+y:B a a:GeneralAbstractState .
+y:t1 a a:PrecedenceDoTransition ; s:hasSourceState y:A ; s:hasTargetState y:B ; s:hasModelComponentID "t1" .
+y:P a:implements x:P .
+y:A a:implements x:A .
+y:t1 a:implements x:t1 .
+y:B a:implements x:B .

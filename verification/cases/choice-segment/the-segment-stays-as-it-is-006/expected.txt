@@ -1,0 +1,9 @@
+report http://example.org/x#X http://example.org/y#Y
+result not-valid
+finding error H4 http://example.org/x#A http://example.org/y#A
+finding error H4 http://example.org/x#B http://example.org/y#B
+finding error H4 http://example.org/x#C http://example.org/y#C
+finding error H4 http://example.org/x#t1 http://example.org/y#T1
+finding error H4 http://example.org/x#t2 http://example.org/y#T2
+finding error H4 http://example.org/x#t3 http://example.org/y#T3
+finding error M2 http://example.org/x#Z http://example.org/y#P
